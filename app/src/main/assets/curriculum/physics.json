@@ -1,0 +1,75 @@
+{
+  "id": "physics",
+  "name": "Physics",
+  "stages": [
+    {
+      "id": "classical-mechanics",
+      "title": "Classical Mechanics",
+      "summary": "Understand how objects move, interact and respond to forces.",
+      "chapters": [
+        {
+          "id": "describing-motion",
+          "title": "Describing Motion",
+          "summary": "Position, distance, displacement, speed and velocity",
+          "planned": 6,
+          "lessons": [
+            {
+              "id": "motion",
+              "title": "What is motion?",
+              "status": "AVAILABLE"
+            }
+          ]
+        },
+        {
+          "id": "acceleration",
+          "title": "Acceleration",
+          "summary": "Understanding changes in velocity",
+          "planned": 5,
+          "lessons": []
+        },
+        {
+          "id": "equations-of-motion",
+          "title": "Equations of Motion",
+          "summary": "Deriving and applying motion equations",
+          "planned": 8,
+          "lessons": []
+        },
+        {
+          "id": "newtons-laws",
+          "title": "Forces & Newton's Laws",
+          "summary": "Interactions, inertia and net force",
+          "planned": 8,
+          "lessons": []
+        },
+        {
+          "id": "work-energy",
+          "title": "Work, Energy & Power",
+          "summary": "Energy transfer and conservation",
+          "planned": 7,
+          "lessons": []
+        },
+        {
+          "id": "momentum",
+          "title": "Momentum & Collisions",
+          "summary": "Impulse, momentum and conservation",
+          "planned": 6,
+          "lessons": []
+        },
+        {
+          "id": "rotation",
+          "title": "Circular & Rotational Motion",
+          "summary": "Rotation, torque and angular momentum",
+          "planned": 8,
+          "lessons": []
+        },
+        {
+          "id": "gravitation",
+          "title": "Gravitation",
+          "summary": "Gravity, orbits and gravitational fields",
+          "planned": 7,
+          "lessons": []
+        }
+      ]
+    }
+  ]
+}

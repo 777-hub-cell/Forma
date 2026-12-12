@@ -1,6 +1,9 @@
 package com.pat.forma
 
 import android.content.Context
+import com.pat.forma.record.FormaDatabase
+import com.pat.forma.record.LessonCompletionEntity
+import kotlinx.coroutines.launch
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.items
 import kotlinx.coroutines.delay
@@ -78,6 +81,19 @@ internal fun LessonContent(
                 }
             }
         }
+        item(key = "complete") { CompleteButton("motion") }
+    }
+}
+
+@Composable
+private fun CompleteButton(lessonId: String) {
+    val context = LocalContext.current
+    val dao = remember { FormaDatabase.get(context).dao() }
+    val done by remember { dao.completedLessonIds() }.collectAsState(emptyList())
+    val scope = rememberCoroutineScope()
+    if (lessonId in done) Label("Lesson completed", 15, Green)
+    else PrimaryButton("Mark lesson complete") {
+        scope.launch { dao.markLessonComplete(LessonCompletionEntity(lessonId, System.currentTimeMillis())) }
     }
 }
 

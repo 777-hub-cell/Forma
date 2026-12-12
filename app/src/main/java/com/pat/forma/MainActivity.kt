@@ -21,7 +21,33 @@ class MainActivity : ComponentActivity() {
                 composable("home") {
                     HomeScreen(
                         onOpenMath = { nav.navigate("math") { launchSingleTop = true } },
-                        onOpenPhysics = { nav.navigate("physics") { launchSingleTop = true } }
+                        onOpenPhysics = { nav.navigate("physics") { launchSingleTop = true } },
+                        onOpenSettings = { nav.navigate("settings") { launchSingleTop = true } }
+                    )
+                }
+                composable("settings") {
+                    SettingsScreen({ nav.popBackStack() }, { nav.navigate("profile") }, { nav.navigate("records") })
+                }
+                composable("profile") { ProfileScreen({ nav.popBackStack() }, { nav.navigate("editProfile") }) }
+                composable("editProfile") { EditProfileScreen { nav.popBackStack() } }
+                composable("records") { RecordsScreen({ nav.popBackStack() }) { nav.navigate("record/$it") } }
+                composable("record/{kind}") { entry ->
+                    RecordScreen(entry.arguments?.getString("kind").orEmpty()) { nav.popBackStack() }
+                }
+                composable("stage") {
+                    StageScreen(
+                        "classical-mechanics",
+                        onBack = { nav.popBackStack() },
+                        onChapter = { nav.navigate("chapter/$it") { launchSingleTop = true } }
+                    )
+                }
+                composable("chapter/{id}") { entry ->
+                    ChapterScreen(
+                        "classical-mechanics",
+                        entry.arguments?.getString("id").orEmpty(),
+                        onBack = { nav.popBackStack() },
+                        // Only one lesson file exists so far.
+                        onLesson = { nav.navigate("lesson") { launchSingleTop = true } }
                     )
                 }
                 composable("lesson") { LessonScreen(onBack = { nav.popBackStack() }) }
@@ -32,7 +58,10 @@ class MainActivity : ComponentActivity() {
                             subject,
                             onBack = { nav.popBackStack("home", inclusive = false) },
                             onBegin = { if (subject == physics) openLesson() },
-                            onTopic = { if (it.id == "foundations") openLesson() }
+                            onTopic = {
+                                if (it.id == "foundations") openLesson()
+                                if (it.id == "mechanics") nav.navigate("stage") { launchSingleTop = true }
+                            }
                         )
                     }
                 }

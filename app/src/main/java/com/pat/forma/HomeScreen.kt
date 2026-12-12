@@ -29,7 +29,7 @@ import kotlin.math.cos
 import kotlin.math.sin
 
 @Composable
-fun HomeScreen(onOpenMath: () -> Unit, onOpenPhysics: () -> Unit) {
+fun HomeScreen(onOpenMath: () -> Unit, onOpenPhysics: () -> Unit, onOpenSettings: () -> Unit) {
     var now by remember { mutableStateOf(Date()) }
     LaunchedEffect(Unit) {
         while (true) {
@@ -59,7 +59,7 @@ fun HomeScreen(onOpenMath: () -> Unit, onOpenPhysics: () -> Unit) {
                     .size(48.dp)
                     .clip(CircleShape)
                     .background(Color.White)
-                    .clickable { /* TODO: settings */ }
+                    .clickable(onClick = onOpenSettings)
                     .semantics { contentDescription = "Settings" },
                 contentAlignment = Alignment.Center
             ) { SvgIcon(Svg.Gear, 24.dp) }
