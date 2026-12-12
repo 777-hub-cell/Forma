@@ -27,6 +27,8 @@ jobs:
             git add -A
             if ! git diff --cached --quiet; then
               git commit -m "Sync Forma source from uploaded archive"
+              git fetch origin main
+              git rebase origin/main
               git push origin HEAD:main
             fi
           fi
@@ -36,4 +38,4 @@ jobs:
           name: forma-debug
           path: app/build/outputs/apk/debug/*.apk
 
-# Keep the build workflow revisioned alongside source-import changes.
+# Rebase the source-sync commit if main moved while the build was starting.
