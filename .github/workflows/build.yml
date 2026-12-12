@@ -38,4 +38,4 @@ jobs:
           name: forma-debug
           path: app/build/outputs/apk/debug/*.apk
 
-# Rebase the source-sync commit if main moved while the build was starting.
+# Rebase the source-sync commit if main moved while the build was starting; ZIP import run.
