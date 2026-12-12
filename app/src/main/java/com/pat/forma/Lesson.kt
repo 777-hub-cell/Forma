@@ -54,6 +54,36 @@ fun Float.tidy(): String {
     return if (r % 1f == 0f) r.toInt().toString() else r.toString()
 }
 
+/*
+ * One set of rules for every visual, whether it comes from a lesson file or from the instructor.
+ * Each function reads only the fields it knows, checks them, and throws IllegalArgumentException
+ * (or a JSON exception) if anything is out of range.
+ */
+private const val MAX_VALUE = 1_000_000f
+
+internal fun journeyOf(id: String, b: JSONObject): Block.Journey {
+    val forward = b.getDouble("forward").toFloat()
+    val back = b.getDouble("back").toFloat()
+    require(forward > 0 && back >= 0 && forward <= MAX_VALUE && back <= MAX_VALUE) { "Bad journey in $id" }
+    return Block.Journey(id, forward, back)
+}
+
+internal fun vectorOf(id: String, b: JSONObject): Block.VectorComponents {
+    val magnitude = b.getDouble("magnitude").toFloat()
+    val angle = b.getDouble("angle").toFloat()
+    val unit = b.optString("unit", "")
+    require(magnitude > 0 && magnitude <= MAX_VALUE && angle in 0f..90f) { "Bad vector in $id" }
+    require(unit.length <= 8 && unit.all { it.isLetterOrDigit() || it in "/·°^ " }) { "Bad unit in $id" }
+    return Block.VectorComponents(id, magnitude, angle, unit, b.optBoolean("interactive", false))
+}
+
+internal fun equationOf(id: String, b: JSONObject, caption: String?): Block.Equation {
+    val latex = b.getString("latex")
+    require(latex.length <= 120) { "Equation too long in $id" }
+    simpleMath(latex) // throws if it uses something the renderer can't draw
+    return Block.Equation(id, latex, caption?.takeIf { it.length <= 200 })
+}
+
 private val placeholder = Regex("\\{([\\w.]+)\\}")
 
 /**
@@ -76,23 +106,19 @@ fun loadLesson(context: Context, id: String): Lesson {
         val blockId = b.getString("id")
         when (b.getString("type")) {
             "journey" -> {
-                val forward = b.getDouble("forward").toFloat()
-                val back = b.getDouble("back").toFloat()
-                require(forward > 0 && back >= 0) { "Bad journey in $blockId" }
-                values["$blockId.forward"] = forward.tidy()
-                values["$blockId.back"] = back.tidy()
-                values["$blockId.finish"] = (forward - back).tidy()
-                values["$blockId.distance"] = (forward + back).tidy()
+                val j = journeyOf(blockId, b)
+                values["$blockId.forward"] = j.forward.tidy()
+                values["$blockId.back"] = j.back.tidy()
+                values["$blockId.finish"] = j.finish.tidy()
+                values["$blockId.distance"] = j.distance.tidy()
             }
             "vector_components" -> {
-                val magnitude = b.getDouble("magnitude").toFloat()
-                val angle = b.getDouble("angle").toFloat()
-                require(magnitude > 0 && angle in 0f..90f) { "Bad vector in $blockId" }
-                val rad = Math.toRadians(angle.toDouble())
-                values["$blockId.magnitude"] = magnitude.tidy()
-                values["$blockId.angle"] = angle.tidy()
-                values["$blockId.fx"] = (magnitude * cos(rad)).toFloat().tidy()
-                values["$blockId.fy"] = (magnitude * sin(rad)).toFloat().tidy()
+                val v = vectorOf(blockId, b)
+                val rad = Math.toRadians(v.angle.toDouble())
+                values["$blockId.magnitude"] = v.magnitude.tidy()
+                values["$blockId.angle"] = v.angle.tidy()
+                values["$blockId.fx"] = (v.magnitude * cos(rad)).toFloat().tidy()
+                values["$blockId.fy"] = (v.magnitude * sin(rad)).toFloat().tidy()
             }
         }
     }
@@ -106,16 +132,9 @@ fun loadLesson(context: Context, id: String): Lesson {
         when (val type = b.getString("type")) {
             "section" -> Block.Section(blockId, b.getString("text"))
             "text" -> Block.Text(blockId, fill(blockId, b.getString("text")))
-            "journey" -> Block.Journey(blockId, b.getDouble("forward").toFloat(), b.getDouble("back").toFloat())
-            "vector_components" -> Block.VectorComponents(
-                blockId, b.getDouble("magnitude").toFloat(), b.getDouble("angle").toFloat(),
-                b.optString("unit", ""), b.optBoolean("interactive", false)
-            )
-            "equation" -> {
-                val latex = b.getString("latex")
-                simpleMath(latex) // throws if it uses something the renderer can't draw
-                Block.Equation(blockId, latex, if (b.has("caption")) fill(blockId, b.getString("caption")) else null)
-            }
+            "journey" -> journeyOf(blockId, b)
+            "vector_components" -> vectorOf(blockId, b)
+            "equation" -> equationOf(blockId, b, if (b.has("caption")) fill(blockId, b.getString("caption")) else null)
             "exercise" -> {
                 val list = b.getJSONArray("options")
                 val options = List(list.length()) { list.getString(it) }

@@ -31,13 +31,13 @@ import androidx.compose.ui.unit.sp
 
 @Composable
 internal fun LessonContent(
+    lesson: Lesson,
     onBack: () -> Unit,
     selected: String,
     onSelect: (String) -> Unit,
     onAsk: (String) -> Unit
 ) {
     val context = LocalContext.current
-    val lesson = remember { loadLesson(context, "motion") }
     val prefs = context.getSharedPreferences("forma", Context.MODE_PRIVATE)
     var hint by remember { mutableStateOf(!prefs.getBoolean("hint_seen", false)) }
 
