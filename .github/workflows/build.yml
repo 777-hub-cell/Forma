@@ -35,3 +35,5 @@ jobs:
         with:
           name: forma-debug
           path: app/build/outputs/apk/debug/*.apk
+
+# Keep the build workflow revisioned alongside source-import changes.
