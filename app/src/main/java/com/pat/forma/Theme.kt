@@ -64,5 +64,10 @@ internal fun PrimaryButton(text: String, onClick: () -> Unit) {
         Modifier.fillMaxWidth().heightIn(min = 56.dp).clip(RoundedCornerShape(16.dp))
             .background(Coral).clickable(role = Role.Button, onClick = onClick),
         contentAlignment = Alignment.Center
-    ) { Label("$text   →", 16, Color.White, FontWeight.Medium) }
+    ) {
+        Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(10.dp)) {
+            Label(text, 16, Color.White, FontWeight.Medium)
+            SvgIcon(Svg.Forward, 18.dp, Color.White)
+        }
+    }
 }

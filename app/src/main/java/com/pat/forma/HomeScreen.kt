@@ -62,7 +62,7 @@ fun HomeScreen(onOpenMath: () -> Unit, onOpenPhysics: () -> Unit) {
                     .clickable { /* TODO: settings */ }
                     .semantics { contentDescription = "Settings" },
                 contentAlignment = Alignment.Center
-            ) { Canvas(Modifier.size(22.dp)) { gear() } }
+            ) { SvgIcon(Svg.Gear, 24.dp) }
         }
 
         Spacer(Modifier.height(24.dp))
@@ -81,19 +81,19 @@ fun HomeScreen(onOpenMath: () -> Unit, onOpenPhysics: () -> Unit) {
 
         Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
             SubjectCard("Mathematics", "Build your foundations", Modifier.weight(1f), onClick = onOpenMath) {
-                Label("Σ", 30, Coral)
+                SvgIcon(Svg.Sigma, 28.dp, Coral)
             }
             SubjectCard("Physics", "Explore the universe", Modifier.weight(1f), onClick = onOpenPhysics) {
-                Canvas(Modifier.size(26.dp)) { atom() }
+                SvgIcon(Svg.Atom, 28.dp, Coral)
             }
         }
         Spacer(Modifier.height(8.dp))
         Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
             SubjectCard("Drawing", "Practise your art", Modifier.weight(1f)) {
-                Canvas(Modifier.size(26.dp)) { pencil() }
+                SvgIcon(Svg.Pencil, 28.dp, Coral)
             }
             SubjectCard("My Notebook", "Your workings and ideas", Modifier.weight(1f), outlined = true) {
-                Canvas(Modifier.size(26.dp)) { notebook() }
+                SvgIcon(Svg.Notebook, 28.dp, Coral)
             }
         }
     }
@@ -117,7 +117,7 @@ private fun LessonCard(progress: Float) {
                     .clickable { /* TODO: lesson menu */ }
                     .semantics { contentDescription = "Lesson options" },
                 contentAlignment = Alignment.Center
-            ) { Label("•••", 14, Muted) }
+            ) { SvgIcon(Svg.More, 22.dp, Muted) }
         }
         Spacer(Modifier.height(10.dp))
         Label("Classical Mechanics", 23)

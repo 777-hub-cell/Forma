@@ -1,4 +1,3 @@
-*.iml
 .gradle/
-local.properties
 build/
+local.properties
