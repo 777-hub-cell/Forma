@@ -1,0 +1,68 @@
+package com.pat.forma
+
+import androidx.compose.foundation.*
+import androidx.compose.foundation.layout.*
+import androidx.compose.foundation.shape.CircleShape
+import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.foundation.text.BasicText
+import androidx.compose.runtime.*
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.clip
+import androidx.compose.ui.geometry.CornerRadius
+import androidx.compose.ui.geometry.Offset
+import androidx.compose.ui.geometry.Size
+import androidx.compose.ui.graphics.*
+import androidx.compose.ui.graphics.drawscope.DrawScope
+import androidx.compose.ui.graphics.drawscope.Stroke
+import androidx.compose.ui.graphics.drawscope.rotate
+import androidx.compose.ui.semantics.contentDescription
+import androidx.compose.ui.semantics.semantics
+import androidx.compose.ui.text.TextStyle
+import androidx.compose.ui.text.font.FontFamily
+import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.unit.*
+import kotlinx.coroutines.delay
+import java.text.SimpleDateFormat
+import java.util.*
+import kotlin.math.cos
+import kotlin.math.sin
+import androidx.compose.ui.semantics.Role
+
+internal val Paper = Color(0xFFF5EFE6)
+internal val CardColor = Color(0xFFFFFCF7)
+internal val Ink = Color(0xFF24211E)
+internal val Muted = Color(0xFF8A827C)
+internal val Coral = Color(0xFFE97567)
+internal val CoralText = Color(0xFFBF6A60)
+internal val Track = Color(0xFFE8E1DA)
+
+@Composable
+internal fun Label(
+    text: String,
+    size: Int,
+    color: Color = Ink,
+    weight: FontWeight = FontWeight.Normal,
+    modifier: Modifier = Modifier
+) = BasicText(
+    text,
+    modifier,
+    TextStyle(color = color, fontSize = size.sp, fontWeight = weight, fontFamily = FontFamily.Serif)
+)
+
+
+@Composable
+internal fun ProgressBar(progress: Float) {
+    Box(Modifier.fillMaxWidth().height(6.dp).clip(CircleShape).background(Track)) {
+        Box(Modifier.fillMaxWidth(progress.coerceIn(0f, 1f)).fillMaxHeight().background(Coral, CircleShape))
+    }
+}
+
+@Composable
+internal fun PrimaryButton(text: String, onClick: () -> Unit) {
+    Box(
+        Modifier.fillMaxWidth().heightIn(min = 56.dp).clip(RoundedCornerShape(16.dp))
+            .background(Coral).clickable(role = Role.Button, onClick = onClick),
+        contentAlignment = Alignment.Center
+    ) { Label("$text   →", 16, Color.White, FontWeight.Medium) }
+}
