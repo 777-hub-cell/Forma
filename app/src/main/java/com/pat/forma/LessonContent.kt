@@ -86,7 +86,7 @@ internal fun LessonContent(
 }
 
 @Composable
-private fun CompleteButton(lessonId: String) {
+internal fun CompleteButton(lessonId: String) {
     val context = LocalContext.current
     val dao = remember { FormaDatabase.get(context).dao() }
     val done by remember { dao.completedLessonIds() }.collectAsState(emptyList())

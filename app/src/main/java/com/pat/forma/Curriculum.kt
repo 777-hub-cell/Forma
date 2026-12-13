@@ -55,3 +55,10 @@ val physics = Subject(
     "From the fundamental laws of nature to the deepest questions about space, time and matter.",
     "Build your understanding from foundational physics to advanced theory.", physicsTopics
 )
+
+/** Biology's stages and chapters aren't designed yet, so none are listed. */
+val biology = Subject(
+    "Biology", "Understand living things",
+    "Explore life through interactive diagrams, from cells and processes to whole organisms.",
+    "The Biology curriculum is still being planned.", emptyList()
+)

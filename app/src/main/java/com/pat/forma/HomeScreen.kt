@@ -29,7 +29,14 @@ import kotlin.math.cos
 import kotlin.math.sin
 
 @Composable
-fun HomeScreen(onOpenMath: () -> Unit, onOpenPhysics: () -> Unit, onOpenSettings: () -> Unit) {
+fun HomeScreen(
+    onOpenMath: () -> Unit,
+    onOpenPhysics: () -> Unit,
+    onOpenSettings: () -> Unit,
+    onOpenLanguages: () -> Unit = {},
+    onOpenPractice: () -> Unit = {},
+    onOpenBiology: () -> Unit = {}
+) {
     var now by remember { mutableStateOf(Date()) }
     LaunchedEffect(Unit) {
         while (true) {
@@ -89,11 +96,20 @@ fun HomeScreen(onOpenMath: () -> Unit, onOpenPhysics: () -> Unit, onOpenSettings
         }
         Spacer(Modifier.height(8.dp))
         Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+            SubjectCard("Biology", "Understand living things", Modifier.weight(1f), onClick = onOpenBiology) {
+                SvgIcon(Svg.Leaf, 28.dp, Coral)
+            }
+            SubjectCard("Languages", "Learn to communicate", Modifier.weight(1f), onClick = onOpenLanguages) {
+                SvgIcon(Svg.Globe, 28.dp, Coral)
+            }
+        }
+        Spacer(Modifier.height(8.dp))
+        Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
             SubjectCard("Drawing", "Practise your art", Modifier.weight(1f)) {
                 SvgIcon(Svg.Pencil, 28.dp, Coral)
             }
-            SubjectCard("My Notebook", "Your workings and ideas", Modifier.weight(1f), outlined = true) {
-                SvgIcon(Svg.Notebook, 28.dp, Coral)
+            SubjectCard("Practice", "Work at your own pace", Modifier.weight(1f), onClick = onOpenPractice) {
+                SvgIcon(Svg.Dumbbell, 28.dp, Coral)
             }
         }
     }

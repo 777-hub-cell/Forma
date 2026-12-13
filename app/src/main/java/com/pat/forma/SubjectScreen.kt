@@ -49,12 +49,13 @@ fun SubjectScreen(
                 Spacer(Modifier.height(22.dp))
                 Row {
                     Label("Overall progress", 15, modifier = Modifier.weight(1f))
-                    Label(if (progress <= 0f) "Not started" else "${(progress * 100).toInt()}%", 13, Muted)
+                    Label(if (subject.topics.isEmpty()) "Coming soon" else if (progress <= 0f) "Not started" else "${(progress * 100).toInt()}%", 13, Muted)
                 }
                 Spacer(Modifier.height(14.dp))
                 ProgressBar(progress)
                 Spacer(Modifier.height(14.dp))
-                PrimaryButton(if (progress <= 0f) "Begin learning" else "Continue learning", onBegin)
+                if (subject.topics.isNotEmpty()) PrimaryButton(if (progress <= 0f) "Begin learning" else "Continue learning", onBegin)
+                else Label("Lessons will appear here once the curriculum is ready.", 13, CoralText)
             }
             Spacer(Modifier.height(24.dp))
             Label("Learning path", 16, weight = FontWeight.Medium)

@@ -20,8 +20,8 @@ import java.net.URL
 
 private const val ENDPOINT = "https://api.deepseek.com/chat/completions"
 // Check https://api-docs.deepseek.com for the current model names if this one stops working.
-private const val MODEL = "deepseek-flash"
-private const val MAX_REPLY_TOKENS = 700
+internal const val MODEL = "deepseek-flash"
+internal const val MAX_REPLY_TOKENS = 700
 private const val DAILY_LIMIT = 40
 private const val HISTORY = 7 // an odd number, so the window always starts with a student message
 private const val MAX_VISUALS = 2
@@ -70,7 +70,7 @@ private fun textOf(stored: String): String = parseReply(stored, 0).text
 
 // ---------------------------------------------------------------- spending control
 
-private object Usage {
+internal object Usage {
     /** Counts one request for today (UTC) or throws if the daily limit is used up. */
     fun spend(context: Context) {
         val prefs = context.getSharedPreferences("forma_usage", Context.MODE_PRIVATE)
@@ -158,10 +158,10 @@ suspend fun askInstructor(context: Context, lesson: Lesson, quote: String, messa
         JSONObject().put("text", text).put("visuals", sanitise(reply.optJSONArray("visuals"))).toString()
     }
 
-private fun message(role: String, content: String) =
+internal fun message(role: String, content: String) =
     JSONObject().put("role", role).put("content", content)
 
-private fun post(key: String, body: String): String {
+internal fun post(key: String, body: String): String {
     val c = URL(ENDPOINT).openConnection() as HttpURLConnection
     try {
         c.requestMethod = "POST"

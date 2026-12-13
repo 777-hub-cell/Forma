@@ -48,7 +48,8 @@ fun StageScreen(stageId: String, onBack: () -> Unit, onChapter: (String) -> Unit
                 }
                 Spacer(Modifier.height(24.dp))
             }
-            Label("Course contents", 16, weight = FontWeight.Medium)
+            Label(if (stage.chapters.isEmpty()) "Chapters are coming soon." else "Course contents", 16,
+                weight = FontWeight.Medium)
         }
         itemsIndexed(stage.chapters, key = { _, c -> c.id }) { i, chapter ->
             NumberedRow(i + 1, chapter.title, chapter.summary.orEmpty(), Progress.availabilityLabel(chapter)) {

@@ -43,6 +43,16 @@ internal object Svg {
     const val Orbit = "M9 12a3 3 0 1 0 6 0a3 3 0 1 0 -6 0M3 12a9 9 0 1 0 18 0a9 9 0 1 0 -18 0M17 5a2 2 0 1 0 4 0a2 2 0 1 0 -4 0M3 19a2 2 0 1 0 4 0a2 2 0 1 0 -4 0"
     const val Waves = "M3 6q3-3 6 0t6 0t6 0M3 12q3-3 6 0t6 0t6 0M3 18q3-3 6 0t6 0t6 0"
     const val Bolt = "M13 2L4 14h7l-1 8 10-13h-7z"
+    const val Mic = "M12 3a3 3 0 0 0-3 3v6a3 3 0 0 0 6 0V6a3 3 0 0 0-3-3zM6 11a6 6 0 0 0 12 0M12 17v4"
+    const val Volume = "M4 9v6h4l5 4V5L8 9zM16 9a4 4 0 0 1 0 6M18 7a7 7 0 0 1 0 10"
+    const val Headphones = "M4 16v-4a8 8 0 0 1 16 0v4M4 14h3v6H4zM17 14h3v6h-3z"
+    const val Check = "M5 12l5 5 9-10"
+    const val Book = "M12 6C9 4 5 4 3 5v14c2-1 6-1 9 1 3-2 7-2 9-1V5c-2-1-6-1-9 1zM12 6v14"
+    const val Globe = "M12 3a9 9 0 1 0 0 18a9 9 0 1 0 0-18M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"
+    const val Talk = "M3 4h13v9H9l-4 3v-3H3zM18 9h3v9h-2v3l-4-3H9v-2"
+    const val Camera = "M4 8h3l2-3h6l2 3h3v11H4zM9 13a3 3 0 1 0 6 0a3 3 0 1 0 -6 0"
+    const val Dumbbell = "M7 6v12M4 8v8M17 6v12M20 8v8M7 12h10"
+    const val Leaf = "M5 19c0-9 5-14 14-14 0 9-5 14-14 14zM5 19l8-8"
     const val Thermometer = "M10 14V5a2 2 0 0 1 4 0v9a5 5 0 1 1-4 0zM12 9v8"
 }
 

@@ -3,7 +3,13 @@
   "name": "Physics",
   "stages": [
     {
-      "id": "classical-mechanics",
+      "id": "foundations",
+      "title": "Foundations of Physics",
+      "summary": "Measurements, units, quantities and scientific reasoning",
+      "chapters": []
+    },
+    {
+      "id": "mechanics",
       "title": "Classical Mechanics",
       "summary": "Understand how objects move, interact and respond to forces.",
       "chapters": [
@@ -17,6 +23,31 @@
               "id": "motion",
               "title": "What is motion?",
               "status": "AVAILABLE"
+            },
+            {
+              "id": "position",
+              "title": "Position and reference points",
+              "status": "PLANNED"
+            },
+            {
+              "id": "distance",
+              "title": "Distance and displacement",
+              "status": "PLANNED"
+            },
+            {
+              "id": "speed",
+              "title": "Speed",
+              "status": "PLANNED"
+            },
+            {
+              "id": "velocity",
+              "title": "Velocity",
+              "status": "PLANNED"
+            },
+            {
+              "id": "motion-graphs",
+              "title": "Motion graphs",
+              "status": "PLANNED"
             }
           ]
         },
@@ -70,6 +101,36 @@
           "lessons": []
         }
       ]
+    },
+    {
+      "id": "waves",
+      "title": "Waves, Sound & Optics",
+      "summary": "Oscillations, wave behaviour, light and lenses",
+      "chapters": []
+    },
+    {
+      "id": "electromagnetism",
+      "title": "Electricity & Magnetism",
+      "summary": "Electric fields, circuits, magnetism and electromagnetism",
+      "chapters": []
+    },
+    {
+      "id": "thermal",
+      "title": "Thermal & Statistical Physics",
+      "summary": "Heat, temperature, thermodynamics and statistical behaviour",
+      "chapters": []
+    },
+    {
+      "id": "modern",
+      "title": "Modern Physics",
+      "summary": "Atoms, nuclear physics, quantum mechanics and relativity",
+      "chapters": []
+    },
+    {
+      "id": "theoretical",
+      "title": "Advanced Theoretical Physics",
+      "summary": "Lagrangian mechanics, general relativity, quantum field theory and cosmology",
+      "chapters": []
     }
   ]
 }

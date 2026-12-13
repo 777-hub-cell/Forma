@@ -43,6 +43,12 @@ interface FormaDao {
     )
     suspend fun latestGradedResult(kind: SessionKind, scopeType: ScopeType, scopeId: String): SessionEntity?
 
+    @Query("DELETE FROM session WHERE id = :sessionId")
+    suspend fun deleteSession(sessionId: String)
+
+    @Query("SELECT * FROM session WHERE kind = 'PRACTICE' AND status = 'IN_PROGRESS' ORDER BY startedAt DESC")
+    suspend fun practiceInProgress(): List<SessionEntity>
+
     @Query("SELECT * FROM session WHERE status = 'IN_PROGRESS' AND kind = :kind LIMIT 1")
     suspend fun inProgressSession(kind: SessionKind): SessionEntity?
 

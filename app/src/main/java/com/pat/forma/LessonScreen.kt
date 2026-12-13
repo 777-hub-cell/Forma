@@ -88,7 +88,7 @@ fun LessonScreen(onBack: () -> Unit) {
 }
 
 @Composable
-private fun InstructorPanel(
+internal fun InstructorPanel(
     quote: String,
     messages: List<String>,
     waiting: Boolean,
@@ -186,7 +186,7 @@ private fun InstructorPanel(
 }
 
 @Composable
-private fun KeyCard(onSave: (String) -> Unit) {
+internal fun KeyCard(onSave: (String) -> Unit) {
     var key by remember { mutableStateOf("") }
     Column(
         Modifier.fillMaxWidth().background(Paper, RoundedCornerShape(16.dp)).padding(14.dp),
