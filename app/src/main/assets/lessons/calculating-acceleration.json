@@ -1,0 +1,84 @@
+{
+  "id": "calculating-acceleration",
+  "title": "Calculating uniform acceleration",
+  "stage": "Classical Mechanics",
+  "blocks": [
+    {
+      "id": "s1",
+      "type": "section",
+      "text": "Expanding the acceleration formula"
+    },
+    {
+      "id": "s1.p1",
+      "type": "text",
+      "text": "When an object moves along a straight line and its velocity changes by equal amounts in equal intervals of time, it has uniform (constant) acceleration. To calculate it, subtract the initial velocity v_i from the final velocity v_f, then divide by the time interval \u0394t."
+    },
+    {
+      "id": "s1.e1",
+      "type": "equation",
+      "latex": "a = (v_f - v_i) / \\Delta t",
+      "caption": "Uniform acceleration from initial velocity v_i, final velocity v_f, and time interval \u0394t."
+    },
+    {
+      "id": "s1.p2",
+      "type": "text",
+      "text": "Always keep the order v_f - v_i. Reversing the subtraction flips the sign of your answer and gives the wrong direction for the acceleration."
+    },
+    {
+      "id": "s2",
+      "type": "section",
+      "text": "Step-by-step calculation"
+    },
+    {
+      "id": "s2.p1",
+      "type": "text",
+      "text": "Suppose a train travelling east at +4 m\u00b7s\u207b\u00b9 speeds up uniformly to +20 m\u00b7s\u207b\u00b9 in 8 s. Taking east as the positive direction: v_i = +4 m\u00b7s\u207b\u00b9, v_f = +20 m\u00b7s\u207b\u00b9, and \u0394t = 8 s."
+    },
+    {
+      "id": "s2.p2",
+      "type": "text",
+      "text": "Substituting into the formula gives \u0394v = 20 - 4 = +16 m\u00b7s\u207b\u00b9, and a = +16 / 8 = +2 m\u00b7s\u207b\u00b2 (2 m\u00b7s\u207b\u00b2 east)."
+    },
+    {
+      "id": "s2.q1",
+      "type": "exercise",
+      "question": "A car accelerates uniformly along a straight road from +6 m\u00b7s\u207b\u00b9 to +24 m\u00b7s\u207b\u00b9 in 6 s. What is its acceleration?",
+      "options": [
+        "+3 m\u00b7s\u207b\u00b2",
+        "+4 m\u00b7s\u207b\u00b2",
+        "+5 m\u00b7s\u207b\u00b2"
+      ],
+      "answer": 0,
+      "right": "Correct. \u0394v = 24 - 6 = +18 m\u00b7s\u207b\u00b9, and a = 18 / 6 = +3 m\u00b7s\u207b\u00b2.",
+      "wrong": "Not quite. First find \u0394v = v_f - v_i = 24 - 6 = 18 m\u00b7s\u207b\u00b9, then divide by 6 s."
+    },
+    {
+      "id": "s3",
+      "type": "section",
+      "text": "Converting units before calculating"
+    },
+    {
+      "id": "s3.p1",
+      "type": "text",
+      "text": "If velocities are given in km\u00b7h\u207b\u00b9 and time is given in seconds, convert the velocities to m\u00b7s\u207b\u00b9 (divide by 3.6) before calculating acceleration so all quantities share consistent SI units."
+    },
+    {
+      "id": "s3.p2",
+      "type": "text",
+      "text": "For example, if a car accelerates from rest (0 km\u00b7h\u207b\u00b9) to 108 km\u00b7h\u207b\u00b9 in 10 s, first convert 108 / 3.6 = 30 m\u00b7s\u207b\u00b9. Then a = (30 - 0) / 10 = +3 m\u00b7s\u207b\u00b2."
+    },
+    {
+      "id": "s3.q2",
+      "type": "exercise",
+      "question": "A motorcycle speeds up uniformly from 36 km\u00b7h\u207b\u00b9 to 72 km\u00b7h\u207b\u00b9 in 5 s. What is its acceleration in m\u00b7s\u207b\u00b2?",
+      "options": [
+        "+2 m\u00b7s\u207b\u00b2",
+        "+7.2 m\u00b7s\u207b\u00b2",
+        "+10 m\u00b7s\u207b\u00b2"
+      ],
+      "answer": 0,
+      "right": "Correct. 36 km\u00b7h\u207b\u00b9 = 10 m\u00b7s\u207b\u00b9 and 72 km\u00b7h\u207b\u00b9 = 20 m\u00b7s\u207b\u00b9, so a = (20 - 10) / 5 = +2 m\u00b7s\u207b\u00b2.",
+      "wrong": "Not quite. Divide both speeds by 3.6 to get 10 m\u00b7s\u207b\u00b9 and 20 m\u00b7s\u207b\u00b9 before dividing \u0394v by 5 s."
+    }
+  ]
+}

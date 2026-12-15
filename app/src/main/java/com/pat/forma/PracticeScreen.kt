@@ -22,7 +22,7 @@ import kotlinx.coroutines.launch
 import org.json.JSONObject
 import java.util.UUID
 
-private val PeachChip = Color(0xFFF1DDD3)
+private val PeachChip: Color get() = if (Appearance.dark) Color(0xFF45332C) else Color(0xFFF1DDD3)
 private val RadioOff = Color(0xFFBFB3A8)
 
 /** A full-width coral button that greys out when it can't be used. */
@@ -49,7 +49,7 @@ fun PracticeScreen(onBack: () -> Unit, onStart: (String) -> Unit) {
     var scopeName by rememberSaveable { mutableStateOf("EVERYTHING") }
     var stageId by rememberSaveable { mutableStateOf("") }
     var chapterId by rememberSaveable { mutableStateOf("") }
-    var difficulty by rememberSaveable { mutableStateOf("mixed") }
+    var difficulty by rememberSaveable { mutableStateOf(PracticePrefs.sessionDifficulty(context)) }
     var resume by remember { mutableStateOf<Resumable?>(null) }
 
     // Tidy up sessions that were interrupted before they had any questions, and offer to resume one that has.
@@ -153,7 +153,7 @@ fun PracticeScreen(onBack: () -> Unit, onStart: (String) -> Unit) {
                 val session = SessionEntity(
                     id = UUID.randomUUID().toString(), kind = SessionKind.PRACTICE, subjectId = subjectId,
                     scopeType = picked.type, scopeId = picked.scopeId, startedAt = System.currentTimeMillis(),
-                    configJson = JSONObject().put("subject", subjectName).put("difficulty", difficulty).put("count", QUESTION_COUNT)
+                    configJson = JSONObject().put("subject", subjectName).put("difficulty", difficulty).put("count", PracticePrefs.length(context))
                         .put("scopeTitle", picked.title).put("lessonIds", org.json.JSONArray(picked.lessonIds)).toString()
                 )
                 scope.launch {

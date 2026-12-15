@@ -22,7 +22,7 @@ private const val ENDPOINT = "https://api.deepseek.com/chat/completions"
 // Check https://api-docs.deepseek.com for the current model names if this one stops working.
 internal const val MODEL = "deepseek-flash"
 internal const val MAX_REPLY_TOKENS = 700
-private const val DAILY_LIMIT = 40
+internal const val DAILY_LIMIT = 40
 private const val HISTORY = 7 // an odd number, so the window always starts with a student message
 private const val MAX_VISUALS = 2
 
@@ -72,6 +72,11 @@ private fun textOf(stored: String): String = parseReply(stored, 0).text
 
 internal object Usage {
     /** Counts one request for today (UTC) or throws if the daily limit is used up. */
+    fun today(context: Context): Int {
+        val prefs = context.getSharedPreferences("forma_usage", Context.MODE_PRIVATE)
+        return if (prefs.getLong("day", -1) == System.currentTimeMillis() / 86_400_000L) prefs.getInt("count", 0) else 0
+    }
+
     fun spend(context: Context) {
         val prefs = context.getSharedPreferences("forma_usage", Context.MODE_PRIVATE)
         val today = System.currentTimeMillis() / 86_400_000L
@@ -88,7 +93,7 @@ internal object Usage {
 private val rules = """
 You are the instructor inside FORMA, a personal physics and mathematics textbook app.
 The textbook text below is the source of truth. Use its definitions, notation and numbers. If the question goes beyond it, say so briefly, then teach carefully.
-Teach the student to understand: explain why, not only what. Keep the answer under about 150 words, in plain text with no markdown.
+Teach the student to understand: explain why, not only what. Use plain text with no markdown.
 Do not quote computed numbers you are unsure of. Prefer a visual, because FORMA does the arithmetic exactly.
 
 You may show visuals by describing them. FORMA validates and draws them itself. Never write code, SVG, HTML or image data.
@@ -106,13 +111,13 @@ Reply with ONE JSON object and nothing else:
 Do not repeat in "text" the numbers a visual will show; refer to what the student will see.
 """.trimIndent()
 
-private fun systemPrompt(lesson: Lesson, quote: String): String {
+private fun systemPrompt(context: Context, lesson: Lesson, quote: String): String {
     val book = lesson.blocks.joinToString("\n") {
         if (it is Block.Section) "\n## ${it.text}" else it.quote
     }.take(8000)
     val focus = if (quote.isBlank()) "" else
         "\n\nThe student is asking about this part of the textbook:\n\"$quote\""
-    return "$rules\n\nTEXTBOOK: ${lesson.title}\n$book$focus"
+    return "$rules${InstructorName.promptLine(context)}${LearningPrefs.promptLines(context)}\n\nTEXTBOOK: ${lesson.title}\n$book$focus"
 }
 
 // ---------------------------------------------------------------- request
@@ -124,10 +129,10 @@ private fun systemPrompt(lesson: Lesson, quote: String): String {
  */
 suspend fun askInstructor(context: Context, lesson: Lesson, quote: String, messages: List<String>): String =
     withContext(Dispatchers.IO) {
-        val key = KeyVault.load(context) ?: throw InstructorException("Add your DeepSeek key to start.")
+        val key = KeyVault.load(context) ?: throw InstructorException("Add your DeepSeek key in Settings > AI & API usage to start.")
         Usage.spend(context)
 
-        val chat = JSONArray().put(message("system", systemPrompt(lesson, quote)))
+        val chat = JSONArray().put(message("system", systemPrompt(context, lesson, quote)))
         for (i in maxOf(0, messages.size - HISTORY) until messages.size) {
             if (i % 2 == 0) chat.put(message("user", messages[i]))
             else chat.put(message("assistant", textOf(messages[i])))
@@ -155,7 +160,7 @@ suspend fun askInstructor(context: Context, lesson: Lesson, quote: String, messa
         }
         val text = reply.optString("text").trim().take(2000)
         if (text.isEmpty()) throw InstructorException("The instructor's answer was empty. Try rephrasing.")
-        JSONObject().put("text", text).put("visuals", sanitise(reply.optJSONArray("visuals"))).toString()
+        JSONObject().put("text", text).put("visuals", if (LearningPrefs.visuals(context)) sanitise(reply.optJSONArray("visuals")) else JSONArray()).toString()
     }
 
 internal fun message(role: String, content: String) =
@@ -175,7 +180,7 @@ internal fun post(key: String, body: String): String {
         if (code !in 200..299) {
             throw InstructorException(
                 when (code) {
-                    401 -> "DeepSeek rejected the key. Check it and enter it again."
+                    401 -> "DeepSeek rejected the key. Replace it in Settings > AI & API usage."
                     402 -> "Your DeepSeek balance is empty. Top it up and try again."
                     429 -> "DeepSeek says there are too many requests. Wait a moment and try again."
                     else -> "DeepSeek returned an error ($code). Try again later."

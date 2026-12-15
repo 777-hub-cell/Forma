@@ -6,16 +6,25 @@ import androidx.activity.ComponentActivity
 import androidx.activity.SystemBarStyle
 import androidx.activity.compose.setContent
 import androidx.activity.enableEdgeToEdge
+import androidx.navigation.NavType
 import androidx.navigation.compose.NavHost
+import androidx.navigation.navArgument
 import androidx.navigation.compose.composable
 import androidx.navigation.compose.rememberNavController
 
 class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
+        Appearance.load(this)
+        Reminders.reschedule(this)
         val bars = SystemBarStyle.light(Color.TRANSPARENT, Color.TRANSPARENT)
         enableEdgeToEdge(statusBarStyle = bars, navigationBarStyle = bars)
         setContent {
+            androidx.compose.runtime.LaunchedEffect(Appearance.dark) {
+                val t = android.graphics.Color.TRANSPARENT
+                val style = if (Appearance.dark) SystemBarStyle.dark(t) else SystemBarStyle.light(t, t)
+                enableEdgeToEdge(statusBarStyle = style, navigationBarStyle = style)
+            }
             val nav = rememberNavController()
             NavHost(nav, startDestination = "home") {
                 composable("home") {
@@ -25,11 +34,56 @@ class MainActivity : ComponentActivity() {
                         onOpenSettings = { nav.navigate("settings") { launchSingleTop = true } },
                         onOpenLanguages = { nav.navigate("languages") { launchSingleTop = true } },
                         onOpenPractice = { nav.navigate("practice") { launchSingleTop = true } },
-                        onOpenBiology = { nav.navigate("biology") { launchSingleTop = true } }
+                        onOpenBiology = { nav.navigate("biology") { launchSingleTop = true } },
+                        onOpenDrawing = { nav.navigate("drawing") { launchSingleTop = true } }
                     )
                 }
+                composable("drawing") {
+                    DrawingScreen(
+                        onBack = { nav.popBackStack() },
+                        onFoundations = { nav.navigate("drawing/foundations") { launchSingleTop = true } },
+                        onReview = { nav.navigate("drawing/review") { launchSingleTop = true } }
+                    )
+                }
+                composable("drawing/review") {
+                    DrawingReviewScreen(
+                        onBack = { nav.popBackStack() },
+                        onUploaded = { file, focus ->
+                            nav.navigate("drawing/reviewed/$file?focus=$focus") { launchSingleTop = true }
+                        }
+                    )
+                }
+                composable(
+                    "drawing/reviewed/{file}?focus={focus}",
+                    arguments = listOf(navArgument("focus") { type = NavType.StringType; defaultValue = "" })
+                ) { entry ->
+                    DrawingUploadedScreen(
+                        entry.arguments?.getString("file").orEmpty(),
+                        entry.arguments?.getString("focus").orEmpty(),
+                        onBack = { nav.popBackStack() }
+                    )
+                }
+                composable("drawing/foundations") {
+                    DrawingFoundationsScreen(onBack = { nav.popBackStack() })
+                }
                 composable("settings") {
-                    SettingsScreen({ nav.popBackStack() }, { nav.navigate("profile") }, { nav.navigate("records") })
+                    SettingsScreen(
+                        onBack = { nav.popBackStack() },
+                        onProfile = { nav.navigate("profile") },
+                        onRecords = { nav.navigate("records") },
+                        onAppearance = { nav.navigate("appearance") },
+                        onLearning = { nav.navigate("learningPrefs") },
+                        onPractice = { nav.navigate("practicePrefs") },
+                        onReminders = { nav.navigate("reminders") }
+                    )
+                }
+                composable("learningPrefs") { LearningPreferencesScreen { nav.popBackStack() } }
+                composable("practicePrefs") { PracticePreferencesScreen { nav.popBackStack() } }
+                composable("reminders") {
+                    RemindersScreen { nav.popBackStack() }
+                }
+                composable("appearance") {
+                    AppearanceScreen { nav.popBackStack() }
                 }
                 composable("profile") { ProfileScreen({ nav.popBackStack() }, { nav.navigate("editProfile") }) }
                 composable("editProfile") { EditProfileScreen { nav.popBackStack() } }
@@ -50,11 +104,15 @@ class MainActivity : ComponentActivity() {
                         entry.arguments?.getString("stage").orEmpty(),
                         entry.arguments?.getString("id").orEmpty(),
                         onBack = { nav.popBackStack() },
-                        // Only one lesson file exists so far.
-                        onLesson = { nav.navigate("lesson") { launchSingleTop = true } }
+                        onLesson = { lessonId -> nav.navigate("lesson/$lessonId") { launchSingleTop = true } }
                     )
                 }
-                composable("lesson") { LessonScreen(onBack = { nav.popBackStack() }) }
+                composable("lesson/{id}") { entry ->
+                    LessonScreen(
+                        entry.arguments?.getString("id").orEmpty(),
+                        onBack = { nav.popBackStack() }
+                    )
+                }
                 composable("practice") {
                     PracticeScreen(
                         onBack = { nav.popBackStack() },

@@ -54,14 +54,23 @@ internal object Svg {
     const val Dumbbell = "M7 6v12M4 8v8M17 6v12M20 8v8M7 12h10"
     const val Leaf = "M5 19c0-9 5-14 14-14 0 9-5 14-14 14zM5 19l8-8"
     const val Thermometer = "M10 14V5a2 2 0 0 1 4 0v9a5 5 0 1 1-4 0zM12 9v8"
+    const val Eye = "M2 12C4.5 7.5 8 5 12 5s7.5 2.5 10 7c-2.5 4.5-6 7-10 7s-7.5-2.5-10-7zM9 12a3 3 0 1 0 6 0a3 3 0 1 0 -6 0"
+    const val Sun = "M8 12a4 4 0 1 0 8 0a4 4 0 1 0 -8 0M12 2v3M12 19v3M2 12h3M19 12h3M5.6 5.6l1.8 1.8M16.6 16.6l1.8 1.8M5.6 18.4l1.8-1.8M16.6 7.4l1.8-1.8"
+    const val Person = "M8 7a4 4 0 1 0 8 0a4 4 0 1 0 -8 0M4 21c0-4.5 3.6-7 8-7s8 2.5 8 7"
+    const val Lock = "M5 11h14v10H5zM8 11V7a4 4 0 0 1 8 0v4"
+    /** Draw with filled = true: a solid square. */
+    const val Square = "M5 5h14v14H5z"
+    const val ImagePlus = "M14 4H5a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-9M4 16l4-4 4 4 3-3 5 5M17 2v6M14 5h6M8 8.5a1 1 0 1 0 2 0a1 1 0 1 0 -2 0"
+    const val Frame = "M4 9V4h5M15 4h5v5M20 15v5h-5M9 20H4v-5"
 }
 
 @Composable
-internal fun SvgIcon(path: String, size: Dp, tint: Color = Ink, label: String? = null) {
-    val vector = remember(path) {
+internal fun SvgIcon(path: String, size: Dp, tint: Color = Ink, label: String? = null, filled: Boolean = false) {
+    val vector = remember(path, filled) {
         ImageVector.Builder(defaultWidth = 24.dp, defaultHeight = 24.dp, viewportWidth = 24f, viewportHeight = 24f)
             .addPath(
-                pathData = addPathNodes(path), stroke = SolidColor(Color.Black), strokeLineWidth = 1.8f,
+                pathData = addPathNodes(path), fill = if (filled) SolidColor(Color.Black) else null,
+                stroke = SolidColor(Color.Black), strokeLineWidth = 1.8f,
                 strokeLineCap = StrokeCap.Round, strokeLineJoin = StrokeJoin.Round
             ).build()
     }

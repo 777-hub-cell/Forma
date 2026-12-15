@@ -142,7 +142,7 @@ private const val PARTNER_HISTORY = 12
  */
 internal suspend fun askPartner(context: Context, conversation: Conversation, turns: List<Turn>): Turn =
     withContext(Dispatchers.IO) {
-        val key = KeyVault.load(context) ?: throw InstructorException("Add your DeepSeek key to start.")
+        val key = KeyVault.load(context) ?: throw InstructorException("Add your DeepSeek key in Settings > AI & API usage to start.")
         Usage.spend(context)
 
         val chat = JSONArray().put(message("system", partnerPrompt(conversation)))
@@ -172,7 +172,7 @@ internal suspend fun askPartner(context: Context, conversation: Conversation, tu
 private fun instructorRules(title: String, material: String) = """
 You are the instructor inside FORMA, a personal language-learning app. The learner is an English speaker at the very start of Japanese.
 They are in the lesson "$title". The lesson material is the source of truth; stay consistent with it. If the question goes beyond it, say so briefly, then teach carefully.
-Explain in plain English. Show Japanese in hiragana with romaji beside it, never kanji. Teach for understanding: explain why, not only what. Keep the answer under about 150 words, in plain text with no markdown.
+Explain in plain English. Show Japanese in hiragana with romaji beside it, never kanji. Teach for understanding: explain why, not only what. Use plain text with no markdown.
 Do not claim to judge the learner's pronunciation: you cannot hear them.
 
 Reply with ONE JSON object and nothing else:
@@ -189,10 +189,10 @@ $material
 internal suspend fun askLanguageInstructor(
     context: Context, title: String, material: String, messages: List<String>
 ): String = withContext(Dispatchers.IO) {
-    val key = KeyVault.load(context) ?: throw InstructorException("Add your DeepSeek key to start.")
+    val key = KeyVault.load(context) ?: throw InstructorException("Add your DeepSeek key in Settings > AI & API usage to start.")
     Usage.spend(context)
 
-    val chat = JSONArray().put(message("system", instructorRules(title, material)))
+    val chat = JSONArray().put(message("system", instructorRules(title, material) + InstructorName.promptLine(context) + LearningPrefs.promptLines(context)))
     for (i in maxOf(0, messages.size - 7) until messages.size) {
         if (i % 2 == 0) chat.put(message("user", messages[i]))
         else chat.put(message("assistant", parseReply(messages[i], i).text))

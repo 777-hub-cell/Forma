@@ -38,11 +38,12 @@ import kotlinx.coroutines.flow.combine
 import java.text.DateFormat
 import java.util.Date
 
-private val Peach = Color(0xFFEAD3C6)
-private val Tile = Color(0xFFEFE3D9)
-private val Brown = Color(0xFFA65D45)
+private val Peach: Color get() = if (Appearance.dark) Color(0xFF45332C) else Color(0xFFEAD3C6)
+private val Tile: Color get() = if (Appearance.dark) Color(0xFF332C27) else Color(0xFFEFE3D9)
+private val Brown: Color get() = if (Appearance.dark) Color(0xFFE0957C) else Color(0xFFA65D45)
 
 private const val USER = "M12 4a4 4 0 1 0 0 8a4 4 0 1 0 0 -8zM5 21v-1c0-7 14-7 14 0v1"
+private const val PALETTE = "M12 3a9 9 0 1 0 0 18c1.6 0 2-1 1.5-2s0-2 1.5-2h2a4 4 0 0 0 4-4c0-5-4-10-9-10zM7 11h.01M10 7h.01M15 7h.01"
 private const val CAP = "M2 9l10-5 10 5-10 5zM6 11v6c3 3 9 3 12 0v-6M22 9v6"
 private const val TARGET = "M12 3a9 9 0 1 0 0 18a9 9 0 1 0 0-18M12 7a5 5 0 1 0 0 10a5 5 0 1 0 0-10M12 11v2"
 private const val BELL = "M6 17V11a6 6 0 0 1 12 0v6l2 1H4zM10 21h4"
@@ -109,7 +110,15 @@ private fun SettingRow(
 }
 
 @Composable
-fun SettingsScreen(onBack: () -> Unit, onProfile: () -> Unit, onRecords: () -> Unit) {
+fun SettingsScreen(
+    onBack: () -> Unit, onProfile: () -> Unit, onRecords: () -> Unit, onAppearance: () -> Unit = {},
+    onLearning: () -> Unit = {}, onPractice: () -> Unit = {}, onReminders: () -> Unit = {}
+) {
+    var page by rememberSaveable { mutableStateOf("") }
+    if (page.isNotEmpty()) {
+        InfoScreen(page) { page = "" }
+        return
+    }
     val later = soon()
     Page("Settings", onBack) {
         Label("YOUR LEARNING SPACE", 12, Muted)
@@ -124,22 +133,20 @@ fun SettingsScreen(onBack: () -> Unit, onProfile: () -> Unit, onRecords: () -> U
             SvgIcon(Svg.Chevron, 20.dp, Muted)
         }
         Divider()
-        Heading("Appearance")
-        SettingRow("Theme", "Choose your app appearance", value = "Light", onClick = later)
-        SettingRow("Accent colour", "Personalise your interface", dot = true, onClick = later)
+        SettingRow("Appearance", "Theme, accent colour and text size", PALETTE, onClick = onAppearance)
         Divider()
         Heading("Learning")
-        SettingRow("Learning preferences", "Teaching style and difficulty", CAP, onClick = later)
-        SettingRow("Practice preferences", "Exercise defaults and difficulty", TARGET, onClick = later)
-        SettingRow("Reminders", "Study reminders and notifications", BELL, onClick = later)
+        SettingRow("Learning preferences", "Teaching style and difficulty", CAP, onClick = onLearning)
+        SettingRow("Practice preferences", "Exercise defaults and difficulty", TARGET, onClick = onPractice)
+        SettingRow("Reminders", "Study reminders and notifications", BELL, onClick = onReminders)
         Divider()
         Heading("Data & privacy")
         SettingRow("Academic records", "Progress, mastery and assessment history", DATA, onClick = onRecords)
         SettingRow("Backup & restore", "Export or restore your learning data", DOWNLOAD, onClick = later)
-        SettingRow("AI & API usage", "Provider settings and usage limits", SHIELD, onClick = later)
+        SettingRow("AI & API usage", "Provider settings and usage limits", SHIELD, onClick = { page = "ai" })
         Divider()
         Heading("About")
-        SettingRow("About FORMA", "Version, credits and information", INFO, onClick = later)
+        SettingRow("About FORMA", "Version, credits and information", INFO, onClick = { page = "about" })
         Label("FORMA", 12, Muted, modifier = Modifier.align(Alignment.CenterHorizontally))
     }
 }
@@ -225,6 +232,7 @@ fun ProfileScreen(onBack: () -> Unit, onEdit: () -> Unit) {
         Heading("Personal information")
         Info("Display name", name)
         Info("About me", prefs.getString("about", "")!!.ifBlank { "Not added" })
+        Info("Instructor's name", InstructorName.get(context).ifBlank { "Not named" })
         Divider()
         Heading("Learning overview")
         // "Passed" needs a pass mark, which isn't set yet, so these stay at 0.
@@ -245,6 +253,7 @@ fun EditProfileScreen(onBack: () -> Unit) {
     val later = soon()
     var name by rememberSaveable { mutableStateOf(prefs.getString("name", "")!!) }
     var about by rememberSaveable { mutableStateOf(prefs.getString("about", "")!!) }
+    var instructor by rememberSaveable { mutableStateOf(InstructorName.get(context)) }
     var version by remember { mutableStateOf(0) }
     val picker = rememberLauncherForActivityResult(ActivityResultContracts.PickVisualMedia()) { uri ->
         if (uri != null) {
@@ -263,6 +272,8 @@ fun EditProfileScreen(onBack: () -> Unit) {
         }
         Field("Display name", "Your name", name, 1) { name = it.take(40) }
         Field("About me", "Tell us a little about yourself…", about, 4) { about = it.take(200) }
+        Field("Instructor's name", "Your instructor", instructor, 1) { instructor = it.take(InstructorName.MAX_LENGTH) }
+        Label("Give your AI instructor a name. It appears wherever your instructor speaks. Leave blank to keep \"Your instructor\".", 12, Muted)
         Label("Preferred learning language", 13, Brown)
         Row(Modifier.fillMaxWidth().outlined().clickable(onClick = later).padding(18.dp)) {
             Label("English", 16, modifier = Modifier.weight(1f))
@@ -270,6 +281,7 @@ fun EditProfileScreen(onBack: () -> Unit) {
         }
         PrimaryButton("Save changes") {
             prefs.edit().putString("name", name.trim()).putString("about", about.trim()).apply()
+            InstructorName.set(context, instructor)
             onBack()
         }
     }

@@ -1,0 +1,95 @@
+{
+  "schema_version": "1.0",
+  "principle": "Textbooks determine WHAT is taught (scope, definitions, conventions, worked examples); FORMA determines HOW it is taught (block structure, interactive diagrams, safe LaTeX, parameterized practice).",
+  "sources": [
+    {
+      "id": "siyavula-phys-10-12",
+      "title": "Siyavula Everything Science: Physical Sciences (Grades 10\u201312, Unbranded Editions)",
+      "subject": "physics",
+      "academic_level": "Secondary / High School (Foundations, Classical Mechanics, Waves, Electromagnetism, Matter & Materials)",
+      "edition": "Unbranded CC BY 3.0 Release",
+      "license": "CC BY 3.0 Unported",
+      "attribution_required": "Adapted from Siyavula Physical Sciences (CC BY 3.0), siyavula.com",
+      "permitted_uses": [
+        "transform",
+        "restructure_into_json",
+        "create_derivative_exercises",
+        "commercial_and_noncommercial"
+      ],
+      "restrictions": [
+        "Do NOT ingest branded CC BY-ND PDFs; use only unbranded CC BY 3.0 text/LaTeX releases."
+      ]
+    },
+    {
+      "id": "siyavula-math-10-12",
+      "title": "Siyavula Everything Maths: Mathematics (Grades 10\u201312, Unbranded Editions)",
+      "subject": "mathematics",
+      "academic_level": "Secondary / High School (Arithmetic, Algebra, Powers/Logs, Geometry, Trigonometry, Coordinate Geometry, Functions, Intro Calculus, Statistics, Probability)",
+      "edition": "Unbranded CC BY 3.0 Release",
+      "license": "CC BY 3.0 Unported",
+      "attribution_required": "Adapted from Siyavula Mathematics (CC BY 3.0), siyavula.com",
+      "permitted_uses": [
+        "transform",
+        "restructure_into_json",
+        "create_derivative_exercises",
+        "commercial_and_noncommercial"
+      ],
+      "restrictions": [
+        "Use only unbranded CC BY 3.0 editions."
+      ]
+    },
+    {
+      "id": "siyavula-lifesci-10",
+      "title": "Siyavula Everything Science: Life Sciences (Grade 10+, Unbranded Editions)",
+      "subject": "biology",
+      "academic_level": "Secondary / High School (Cell Biology, Tissues, Organ Systems, Biodiversity, Ecology)",
+      "edition": "Unbranded CC BY 3.0 Release",
+      "license": "CC BY 3.0 Unported",
+      "attribution_required": "Adapted from Siyavula Life Sciences (CC BY 3.0), siyavula.com",
+      "permitted_uses": [
+        "transform",
+        "restructure_into_json",
+        "create_derivative_exercises",
+        "commercial_and_noncommercial"
+      ],
+      "restrictions": [
+        "Use only unbranded CC BY 3.0 editions."
+      ]
+    },
+    {
+      "id": "openstax-college-physics-2e",
+      "title": "OpenStax College Physics 2e & University Physics Vols. 1\u20133",
+      "subject": "physics",
+      "academic_level": "Post-Secondary / Introductory University (Rotational Motion, Gravitation, Thermal & Statistical Physics, Modern Physics)",
+      "edition": "2e / Latest Web Edition",
+      "license": "CC BY 4.0",
+      "attribution_required": "Access for free at openstax.org (CC BY 4.0)",
+      "permitted_uses": [
+        "transform",
+        "restructure_into_json",
+        "create_derivative_exercises",
+        "commercial_and_noncommercial"
+      ],
+      "restrictions": [
+        "Retain OpenStax attribution in curriculum metadata."
+      ]
+    },
+    {
+      "id": "openstax-calculus-1-3",
+      "title": "OpenStax Calculus Volumes 1\u20133 & College Algebra 2e",
+      "subject": "mathematics",
+      "academic_level": "Post-Secondary / University (Calculus, Differential Equations, Vectors in 3D)",
+      "edition": "Latest Web Edition",
+      "license": "CC BY-NC-SA 4.0",
+      "attribution_required": "Access for free at openstax.org (CC BY-NC-SA 4.0)",
+      "permitted_uses": [
+        "transform",
+        "restructure_into_json",
+        "noncommercial_educational_distribution"
+      ],
+      "restrictions": [
+        "Non-commercial and ShareAlike; tag any module sourced here with CC BY-NC-SA 4.0 or substitute Active Calculus (CC BY-SA 4.0) if commercial distribution is needed."
+      ]
+    }
+  ]
+}

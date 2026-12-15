@@ -1,0 +1,90 @@
+{
+  "id": "velocity",
+  "title": "Velocity",
+  "stage": "Classical Mechanics",
+  "blocks": [
+    {
+      "id": "s1",
+      "type": "section",
+      "text": "Rate of change of position"
+    },
+    {
+      "id": "s1.p1",
+      "type": "text",
+      "text": "Velocity is the rate of change of position. Unlike speed, velocity is a vector quantity: it specifies both how fast an object moves and the direction of its displacement."
+    },
+    {
+      "id": "s1.e1",
+      "type": "equation",
+      "latex": "v_{av} = \\Delta x / \\Delta t",
+      "caption": "Average velocity in one dimension equals displacement Δx divided by elapsed time Δt."
+    },
+    {
+      "id": "s1.p2",
+      "type": "text",
+      "text": "Its SI unit is m·s⁻¹, accompanied by a direction (or a + or - sign once a positive direction is defined). If an object moves in the negative direction, its velocity is negative."
+    },
+    {
+      "id": "s2",
+      "type": "section",
+      "text": "Why average speed and average velocity can differ"
+    },
+    {
+      "id": "s2.p1",
+      "type": "text",
+      "text": "Suppose you walk {s2.d1.forward} m east in 10 s, then turn around and walk {s2.d1.back} m west in 10 s."
+    },
+    {
+      "id": "s2.d1",
+      "type": "journey",
+      "forward": 30,
+      "back": 30
+    },
+    {
+      "id": "s2.p2",
+      "type": "text",
+      "text": "The total distance is {s2.d1.distance} m over 20 s, so your average speed is 60 / 20 = 3 m·s⁻¹. Because your net displacement is {s2.d1.finish} m, your average velocity for the round trip is 0 m·s⁻¹."
+    },
+    {
+      "id": "s2.q1",
+      "type": "exercise",
+      "question": "A train moves from x = +100 m to x = +40 m in 12 s along a straight track. What is its average velocity?",
+      "options": [
+        "-5 m·s⁻¹",
+        "+5 m·s⁻¹",
+        "+11.7 m·s⁻¹"
+      ],
+      "answer": 0,
+      "right": "Correct. Δx = 40 - 100 = -60 m, so v_av = -60 m / 12 s = -5 m·s⁻¹.",
+      "wrong": "Not quite. Compute Δx = x_f - x_i = 40 - 100 = -60 m, then divide by 12 s."
+    },
+    {
+      "id": "s3",
+      "type": "section",
+      "text": "Instantaneous velocity and constant velocity"
+    },
+    {
+      "id": "s3.p1",
+      "type": "text",
+      "text": "Instantaneous velocity is the velocity at a specific instant in time: its magnitude is the instantaneous speed, and its direction is the direction of motion at that instant."
+    },
+    {
+      "id": "s3.p2",
+      "type": "text",
+      "text": "An object moves at constant velocity only when both its speed and its direction remain unchanged—that is, it travels equal displacements in equal time intervals along a straight line."
+    },
+    {
+      "id": "s3.q2",
+      "type": "exercise",
+      "question": "A car drives around a circular roundabout at a steady speedometer reading of 30 km·h⁻¹. Is its velocity constant?",
+      "options": [
+        "No, because its direction of motion is continuously changing",
+        "Yes, because the speedometer reading does not change",
+        "Yes, because its average speed is 30 km·h⁻¹"
+      ],
+      "answer": 0,
+      "right": "Correct. Velocity is a vector, so changing direction changes the velocity even at steady speed.",
+      "wrong": "Not quite. Remember that velocity includes direction as well as magnitude."
+    }
+  ]
+}

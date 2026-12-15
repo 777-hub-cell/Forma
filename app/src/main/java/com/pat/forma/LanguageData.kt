@@ -59,6 +59,16 @@ val japaneseUnits = listOf(
 /** Name shown in the academic records for a completed lesson id. */
 internal fun lessonTitle(id: String): String = when (id) {
     "motion" -> "What is motion?"
+    "position" -> "Position and reference points"
+    "distance" -> "Distance and displacement"
+    "speed" -> "Speed"
+    "velocity" -> "Velocity"
+    "motion-graphs" -> "Motion graphs"
+    "acceleration-intro" -> "What is acceleration?"
+    "calculating-acceleration" -> "Calculating uniform acceleration"
+    "sign-of-acceleration" -> "Positive and negative acceleration"
+    "acceleration-graphs" -> "Acceleration in motion graphs"
+    "free-fall-acceleration" -> "Acceleration due to gravity"
     else -> japaneseFoundations.firstOrNull { it.id == id }?.title ?: id
 }
 

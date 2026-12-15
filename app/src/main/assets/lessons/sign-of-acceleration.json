@@ -1,0 +1,84 @@
+{
+  "id": "sign-of-acceleration",
+  "title": "Positive and negative acceleration",
+  "stage": "Classical Mechanics",
+  "blocks": [
+    {
+      "id": "s1",
+      "type": "section",
+      "text": "What the sign of acceleration actually means"
+    },
+    {
+      "id": "s1.p1",
+      "type": "text",
+      "text": "A common mistake in physics is assuming that positive acceleration always means speeding up and negative acceleration always means slowing down. In one-dimensional motion, plus and minus signs indicate direction, not whether speed is increasing or decreasing."
+    },
+    {
+      "id": "s1.p2",
+      "type": "text",
+      "text": "Whether an object speeds up or slows down depends on comparing the direction (sign) of its velocity with the direction (sign) of its acceleration."
+    },
+    {
+      "id": "s2",
+      "type": "section",
+      "text": "Same signs speed up; opposite signs slow down"
+    },
+    {
+      "id": "s2.p1",
+      "type": "text",
+      "text": "When velocity and acceleration have the same sign (both positive or both negative), acceleration acts in the same direction as motion, so the object speeds up. A car reversing in the negative direction from -2 m\u00b7s\u207b\u00b9 to -10 m\u00b7s\u207b\u00b9 in 4 s has a = (-10 - (-2)) / 4 = -2 m\u00b7s\u207b\u00b2\u2014negative acceleration, yet its speed increased from 2 m\u00b7s\u207b\u00b9 to 10 m\u00b7s\u207b\u00b9."
+    },
+    {
+      "id": "s2.p2",
+      "type": "text",
+      "text": "When velocity and acceleration have opposite signs (one positive, one negative), acceleration opposes the motion, so the object slows down. Deceleration is simply a slowdown where velocity and acceleration point in opposite directions."
+    },
+    {
+      "id": "s2.e1",
+      "type": "equation",
+      "latex": "a = (v_f - v_i) / \\Delta t",
+      "caption": "If v and a share the same sign, speed increases; if v and a have opposite signs, speed decreases."
+    },
+    {
+      "id": "s2.q1",
+      "type": "exercise",
+      "question": "A van moving east (+18 m\u00b7s\u207b\u00b9) applies its brakes and slows uniformly to +6 m\u00b7s\u207b\u00b9 in 4 s. Taking east as positive, what is its acceleration?",
+      "options": [
+        "-3 m\u00b7s\u207b\u00b2 (3 m\u00b7s\u207b\u00b2 west)",
+        "+3 m\u00b7s\u207b\u00b2 (3 m\u00b7s\u207b\u00b2 east)",
+        "-6 m\u00b7s\u207b\u00b2 (6 m\u00b7s\u207b\u00b2 west)"
+      ],
+      "answer": 0,
+      "right": "Correct. a = (6 - 18) / 4 = -12 / 4 = -3 m\u00b7s\u207b\u00b2. Because velocity is positive and acceleration is negative, the van slows down.",
+      "wrong": "Not quite. Subtract initial velocity from final velocity: v_f - v_i = 6 - 18 = -12 m\u00b7s\u207b\u00b9, then divide by 4 s."
+    },
+    {
+      "id": "s3",
+      "type": "section",
+      "text": "Speeding up in the negative direction"
+    },
+    {
+      "id": "s3.p1",
+      "type": "text",
+      "text": "Suppose right is chosen as positive. A trolley rolls to the left, starting at v_i = -3 m\u00b7s\u207b\u00b9 and reaching v_f = -15 m\u00b7s\u207b\u00b9 after 3 s. Its acceleration is a = (-15 - (-3)) / 3 = -4 m\u00b7s\u207b\u00b2."
+    },
+    {
+      "id": "s3.p2",
+      "type": "text",
+      "text": "Even though a = -4 m\u00b7s\u207b\u00b2 is negative, the trolley is speeding up to the left because both v and a point in the negative direction."
+    },
+    {
+      "id": "s3.q2",
+      "type": "exercise",
+      "question": "An object has a velocity of -8 m\u00b7s\u207b\u00b9 and an acceleration of +2 m\u00b7s\u207b\u00b2. How is its speed changing?",
+      "options": [
+        "It is slowing down, because velocity and acceleration have opposite signs",
+        "It is speeding up, because acceleration is positive",
+        "Its speed is constant, because the signs cancel out"
+      ],
+      "answer": 0,
+      "right": "Correct. Opposite signs mean the acceleration opposes the object's motion, reducing its speed from 8 m\u00b7s\u207b\u00b9 toward 0 m\u00b7s\u207b\u00b9.",
+      "wrong": "Not quite. Compare the signs of v (-8 m\u00b7s\u207b\u00b9) and a (+2 m\u00b7s\u207b\u00b9): opposite signs always mean slowing down."
+    }
+  ]
+}

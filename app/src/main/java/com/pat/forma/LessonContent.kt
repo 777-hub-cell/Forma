@@ -34,6 +34,7 @@ import androidx.compose.ui.unit.sp
 
 @Composable
 internal fun LessonContent(
+    lessonId: String,
     lesson: Lesson,
     onBack: () -> Unit,
     selected: String,
@@ -81,7 +82,7 @@ internal fun LessonContent(
                 }
             }
         }
-        item(key = "complete") { CompleteButton("motion") }
+        item(key = "complete") { CompleteButton(lessonId) }
     }
 }
 
@@ -93,7 +94,7 @@ internal fun CompleteButton(lessonId: String) {
     val scope = rememberCoroutineScope()
     if (lessonId in done) Label("Lesson completed", 15, Green)
     else PrimaryButton("Mark lesson complete") {
-        scope.launch { dao.markLessonComplete(LessonCompletionEntity(lessonId, System.currentTimeMillis())) }
+        StudyLog.completed(context, lessonId); scope.launch { dao.markLessonComplete(LessonCompletionEntity(lessonId, System.currentTimeMillis())) }
     }
 }
 

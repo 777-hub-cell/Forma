@@ -29,13 +29,14 @@ import kotlin.math.cos
 import kotlin.math.sin
 import androidx.compose.ui.semantics.Role
 
-internal val Paper = Color(0xFFF5EFE6)
-internal val CardColor = Color(0xFFFFFCF7)
-internal val Ink = Color(0xFF24211E)
-internal val Muted = Color(0xFF8A827C)
-internal val Coral = Color(0xFFE97567)
-internal val CoralText = Color(0xFFBF6A60)
-internal val Track = Color(0xFFE8E1DA)
+internal val Paper: Color get() = if (Appearance.dark) Color(0xFF1A1715) else Color(0xFFF5EFE6)
+internal val CardColor: Color get() = if (Appearance.dark) Color(0xFF25211E) else Color(0xFFFFFCF7)
+internal val Ink: Color get() = if (Appearance.dark) Color(0xFFF2ECE4) else Color(0xFF24211E)
+internal val Muted: Color get() = if (Appearance.dark) Color(0xFFABA198) else Color(0xFF6F6760)
+/** Follow the accent colour chosen in Settings > Appearance. */
+internal val Coral: Color get() = Appearance.accent.main
+internal val CoralText: Color get() = Appearance.accent.text
+internal val Track: Color get() = if (Appearance.dark) Color(0xFF3A3430) else Color(0xFFE8E1DA)
 
 @Composable
 internal fun Label(
@@ -47,7 +48,7 @@ internal fun Label(
 ) = BasicText(
     text,
     modifier,
-    TextStyle(color = color, fontSize = size.sp, fontWeight = weight, fontFamily = FontFamily.Serif)
+    TextStyle(color = color, fontSize = (size * Appearance.textScale).sp, fontWeight = weight, fontFamily = FontFamily.Serif)
 )
 
 

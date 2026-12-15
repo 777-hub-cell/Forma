@@ -210,12 +210,27 @@ private fun difficultyBrief(d: String) = when (d) {
     else -> "a mix of easy, medium and hard"
 }
 
-private fun generatorRules(count: Int, difficulty: String, avoid: List<String>) = """
+private fun levelNotes(difficulty: String, progressive: Boolean, challenge: Boolean): String {
+    val out = StringBuilder()
+    if (difficulty == "mixed" || difficulty == "hard") {
+        out.append(if (challenge) " About one exercise in five may be at challenge level." else " Do not write challenge-level exercises.")
+    }
+    if (progressive) out.append(" Order the exercises from easiest to hardest.")
+    return out.toString()
+}
+
+private fun typeNote(mixed: Boolean) =
+    if (mixed) "Use \"numeric\" for calculations and \"multiple_choice\" for understanding. Include both kinds."
+    else "Use \"multiple_choice\" for every exercise."
+
+private fun generatorRules(
+    count: Int, difficulty: String, avoid: List<String>, mixed: Boolean, progressive: Boolean, challenge: Boolean
+) = """
 You write practice exercises for FORMA, a personal physics and mathematics textbook app.
 The learner has studied ONLY the material below. Every exercise must be answerable using only ideas that the material teaches. Do not use concepts, formulas or vocabulary it does not cover.
 
-Write exactly $count exercises. Difficulty: ${difficultyBrief(difficulty)}.
-Use "numeric" for calculations and "multiple_choice" for understanding. Include both kinds.
+Write exactly $count exercises. Difficulty: ${difficultyBrief(difficulty)}.${levelNotes(difficulty, progressive, challenge)}
+${typeNote(mixed)}
 
 Each exercise is one JSON object:
 {
@@ -247,10 +262,13 @@ Reply with ONE JSON object and nothing else: {"questions": [ ... ]}
 private suspend fun generateBatch(
     context: Context, material: String, difficulty: String, count: Int, avoid: List<String>, idPrefix: String
 ): List<Question> {
-    val key = KeyVault.load(context) ?: throw InstructorException("Add your DeepSeek key to start.")
+    val key = KeyVault.load(context) ?: throw InstructorException("Add your DeepSeek key in Settings > AI & API usage to start.")
     Usage.spend(context)
     val chat = JSONArray()
-        .put(message("system", generatorRules(count, difficulty, avoid) + "\n\nMATERIAL:\n" + material))
+        .put(message("system", generatorRules(
+            count, difficulty, avoid,
+            PracticePrefs.mixedTypes(context), PracticePrefs.progressive(context), PracticePrefs.challenge(context)
+        ) + "\n\nMATERIAL:\n" + material))
         .put(message("user", "Write the exercises now."))
     val content = kotlinx.coroutines.withContext(kotlinx.coroutines.Dispatchers.IO) { requestJson(key, chat, 3500) }
     val array = try {
@@ -275,13 +293,17 @@ internal suspend fun createItems(context: Context, dao: FormaDao, session: Sessi
     val config = JSONObject(session.configJson)
     val lessonIds = config.getJSONArray("lessonIds").let { a -> List(a.length()) { a.getString(it) } }
     val difficulty = config.optString("difficulty", "mixed")
-    val total = config.optInt("count", QUESTION_COUNT)
+    val requested = config.optInt("count", QUESTION_COUNT)
+    // "Revisit incorrect answers": bring back a few questions missed before and not since answered correctly.
+    val missed = if (PracticePrefs.revisit(context)) dao.missedPracticeItems(session.subjectId, maxOf(1, requested / 5)) else emptyList()
+    val total = requested - missed.size
     val material = materialFor(context, lessonIds)
     if (material.isBlank()) throw InstructorException("The lessons for this session couldn't be read.")
 
     val made = ArrayList<Question>()
     var round = 0
-    while (made.size < total && round < 2) {
+    val maxRounds = (total + BATCH - 1) / BATCH + 1
+    while (made.size < total && round < maxRounds) {
         val want = minOf(BATCH, total - made.size)
         try {
             made += generateBatch(context, material, difficulty, want, made.map { it.prompt.take(120) }, "g${session.id.take(6)}r$round")
@@ -301,7 +323,16 @@ internal suspend fun createItems(context: Context, dao: FormaDao, session: Sessi
             )
         )
     }
-    return made.size
+    missed.forEachIndexed { i, old ->
+        dao.insertItem(
+            ItemEntity(
+                sessionId = session.id, position = made.size + i, questionId = old.questionId,
+                questionVersion = old.questionVersion, seed = old.seed, objectiveIdsJson = old.objectiveIdsJson,
+                snapshotJson = old.snapshotJson, maxMarks = old.maxMarks
+            )
+        )
+    }
+    return made.size + missed.size
 }
 
 /**

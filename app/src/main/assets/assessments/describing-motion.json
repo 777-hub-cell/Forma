@@ -1,0 +1,311 @@
+{
+  "blueprint": {
+    "id": "bp-describing-motion",
+    "scopeType": "chapter",
+    "scopeId": "describing-motion",
+    "questionCount": 8,
+    "timeLimitMinutes": null,
+    "passMark": 6,
+    "sections": [
+      {
+        "title": "Conceptual Understanding",
+        "category": "CONCEPTUAL_UNDERSTANDING",
+        "count": 3,
+        "marksEach": 1
+      },
+      {
+        "title": "Calculations & Graph Interpretation",
+        "category": "CALCULATION",
+        "count": 5,
+        "marksEach": 1
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "q-mot-01",
+      "version": 1,
+      "objectives": [
+        "obj-mot-1"
+      ],
+      "category": "CONCEPTUAL_UNDERSTANDING",
+      "answerFormat": "MULTIPLE_CHOICE",
+      "difficulty": "easy",
+      "marks": 1,
+      "uses": [
+        "PRACTICE",
+        "CHAPTER"
+      ],
+      "prompt": "A passenger sits quietly in a train moving at 25 m·s⁻¹ past a station platform. Which statement accurately describes the passenger's motion?",
+      "answer": {
+        "options": [
+          {
+            "id": "a",
+            "text": "At rest relative to the train, but in motion relative to the platform"
+          },
+          {
+            "id": "b",
+            "text": "In motion relative to both the train and the platform"
+          },
+          {
+            "id": "c",
+            "text": "At rest relative to both the train and the platform"
+          },
+          {
+            "id": "d",
+            "text": "In motion relative to the train, but at rest relative to the platform"
+          }
+        ],
+        "correctOptionId": "a"
+      },
+      "hints": [
+        "Motion is always measured relative to a chosen reference point."
+      ],
+      "solution": [
+        "The passenger's position does not change relative to the train seat, so they are at rest relative to the train, while their position changes continuously relative to the platform."
+      ]
+    },
+    {
+      "id": "q-mot-02",
+      "version": 1,
+      "objectives": [
+        "obj-mot-2"
+      ],
+      "category": "APPLICATION",
+      "answerFormat": "NUMERIC",
+      "difficulty": "easy",
+      "marks": 1,
+      "uses": [
+        "PRACTICE",
+        "CHAPTER"
+      ],
+      "prompt": "Along a straight east–west road, east is chosen as positive and a bus shelter is at x = 0 m. A tree stands 18 m west of the shelter. What is the tree's position x in metres?",
+      "params": {
+        "d": 18.0
+      },
+      "answer": {
+        "valueExpression": "-d",
+        "unit": "m",
+        "tolerance": {
+          "absolute": 0.01
+        }
+      },
+      "hints": [
+        "West is opposite to the chosen positive direction (east)."
+      ],
+      "solution": [
+        "Since east is positive, 18 m west of the origin has position x = -18 m."
+      ]
+    },
+    {
+      "id": "q-mot-03",
+      "version": 1,
+      "objectives": [
+        "obj-mot-3"
+      ],
+      "category": "CALCULATION",
+      "answerFormat": "NUMERIC",
+      "difficulty": "medium",
+      "marks": 1,
+      "uses": [
+        "PRACTICE",
+        "CHAPTER"
+      ],
+      "prompt": "A hiker walks 14 m north along a straight trail, turns around, and walks 22 m south. Taking north as positive, what is the hiker's net displacement in metres?",
+      "params": {
+        "north": 14.0,
+        "south": 22.0
+      },
+      "answer": {
+        "valueExpression": "north - south",
+        "unit": "m",
+        "tolerance": {
+          "absolute": 0.01
+        }
+      },
+      "hints": [
+        "Displacement is final position minus initial position: Δx = x_f - x_i."
+      ],
+      "solution": [
+        "Δx = +14 m - 22 m = -8 m (8 m south of the starting point)."
+      ]
+    },
+    {
+      "id": "q-mot-04",
+      "version": 1,
+      "objectives": [
+        "obj-mot-4"
+      ],
+      "category": "CALCULATION",
+      "answerFormat": "NUMERIC",
+      "difficulty": "easy",
+      "marks": 1,
+      "uses": [
+        "PRACTICE",
+        "CHAPTER"
+      ],
+      "prompt": "A cyclist travels at 54 km·h⁻¹. Convert this speed to m·s⁻¹.",
+      "params": {
+        "v_kmh": 54.0
+      },
+      "answer": {
+        "valueExpression": "v_kmh / 3.6",
+        "unit": "m·s⁻¹",
+        "tolerance": {
+          "relative": 0.01
+        }
+      },
+      "hints": [
+        "Divide speed in km·h⁻¹ by 3.6 to obtain m·s⁻¹."
+      ],
+      "solution": [
+        "54 / 3.6 = 15 m·s⁻¹."
+      ]
+    },
+    {
+      "id": "q-mot-05",
+      "version": 1,
+      "objectives": [
+        "obj-mot-5"
+      ],
+      "category": "CALCULATION",
+      "answerFormat": "NUMERIC",
+      "difficulty": "medium",
+      "marks": 1,
+      "uses": [
+        "PRACTICE",
+        "CHAPTER"
+      ],
+      "prompt": "A cart moves along a straight track from x = +35 m to x = +11 m in 6 s. What is its average velocity in m·s⁻¹?",
+      "params": {
+        "xi": 35.0,
+        "xf": 11.0,
+        "dt": 6.0
+      },
+      "answer": {
+        "valueExpression": "(xf - xi) / dt",
+        "unit": "m·s⁻¹",
+        "tolerance": {
+          "relative": 0.01
+        }
+      },
+      "hints": [
+        "Use v_av = (x_f - x_i) / Δt and preserve the sign of Δx."
+      ],
+      "solution": [
+        "Δx = 11 - 35 = -24 m. Dividing by 6 s gives v_av = -4 m·s⁻¹."
+      ]
+    },
+    {
+      "id": "q-mot-06",
+      "version": 1,
+      "objectives": [
+        "obj-mot-5"
+      ],
+      "category": "CONCEPTUAL_UNDERSTANDING",
+      "answerFormat": "MULTIPLE_CHOICE",
+      "difficulty": "medium",
+      "marks": 1,
+      "uses": [
+        "PRACTICE",
+        "CHAPTER"
+      ],
+      "prompt": "Which condition is required for an object to have constant velocity?",
+      "answer": {
+        "options": [
+          {
+            "id": "a",
+            "text": "Both its speed and its direction of motion remain unchanged"
+          },
+          {
+            "id": "b",
+            "text": "Its speed stays constant even if it moves along a curved path"
+          },
+          {
+            "id": "c",
+            "text": "Its average speed over the whole trip equals zero"
+          },
+          {
+            "id": "d",
+            "text": "It returns to its starting position at the end of the motion"
+          }
+        ],
+        "correctOptionId": "a"
+      },
+      "hints": [
+        "Velocity is a vector quantity having both magnitude (speed) and direction."
+      ],
+      "solution": [
+        "Because velocity includes direction, constant velocity requires constant speed in a single straight-line direction."
+      ]
+    },
+    {
+      "id": "q-mot-07",
+      "version": 1,
+      "objectives": [
+        "obj-mot-6"
+      ],
+      "category": "CALCULATION",
+      "answerFormat": "NUMERIC",
+      "difficulty": "medium",
+      "marks": 1,
+      "uses": [
+        "PRACTICE",
+        "CHAPTER"
+      ],
+      "prompt": "On a position–time graph, a straight line passes through (t = 2 s, x = 6 m) and (t = 8 s, x = 30 m). What is the object's velocity in m·s⁻¹?",
+      "params": {
+        "x1": 6.0,
+        "x2": 30.0,
+        "t1": 2.0,
+        "t2": 8.0
+      },
+      "answer": {
+        "valueExpression": "(x2 - x1) / (t2 - t1)",
+        "unit": "m·s⁻¹",
+        "tolerance": {
+          "relative": 0.01
+        }
+      },
+      "hints": [
+        "The gradient of a position–time graph equals velocity: Δx / Δt."
+      ],
+      "solution": [
+        "v = (30 - 6) / (8 - 2) = 24 / 6 = +4 m·s⁻¹."
+      ]
+    },
+    {
+      "id": "q-mot-08",
+      "version": 1,
+      "objectives": [
+        "obj-mot-6"
+      ],
+      "category": "CALCULATION",
+      "answerFormat": "NUMERIC",
+      "difficulty": "hard",
+      "marks": 1,
+      "uses": [
+        "PRACTICE",
+        "CHAPTER"
+      ],
+      "prompt": "A velocity–time graph encloses an area of +22 m above the time axis and an area of -9 m below the time axis. What is the net displacement in metres?",
+      "params": {
+        "pos_area": 22.0,
+        "neg_area": -9.0
+      },
+      "answer": {
+        "valueExpression": "pos_area + neg_area",
+        "unit": "m",
+        "tolerance": {
+          "absolute": 0.01
+        }
+      },
+      "hints": [
+        "Net displacement sums the signed areas between the v–t graph and the time axis."
+      ],
+      "solution": [
+        "Net displacement = +22 m + (-9 m) = +13 m."
+      ]
+    }
+  ]
+}

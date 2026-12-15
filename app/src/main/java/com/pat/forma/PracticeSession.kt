@@ -32,6 +32,7 @@ import com.pat.forma.record.AttachmentKind
 import com.pat.forma.record.FormaDatabase
 import com.pat.forma.record.ItemEntity
 import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.delay
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
 import org.json.JSONObject
@@ -48,6 +49,7 @@ fun PracticeSessionScreen(sessionId: String, onExit: () -> Unit) {
     val dao = remember { FormaDatabase.get(context).dao() }
     val scope = rememberCoroutineScope()
 
+    androidx.compose.runtime.LaunchedEffect(sessionId) { StudyLog.practised(context) }
     var configJson by remember { mutableStateOf("{}") }
     var items by remember { mutableStateOf<List<ItemEntity>>(emptyList()) }
     var loading by remember { mutableStateOf(true) }
@@ -129,6 +131,9 @@ fun PracticeSessionScreen(sessionId: String, onExit: () -> Unit) {
     val difficultyLabel = when (config.optString("difficulty")) {
         "easy" -> "Easy"; "hard" -> "Hard"; "challenge" -> "Challenge"; else -> "Mixed"
     }
+    val feedbackOn = remember { PracticePrefs.immediateFeedback(context) }
+    val hintsOn = remember { PracticePrefs.hints(context) }
+    val timedOn = remember { PracticePrefs.timed(context) }
     val subjectLabel = if (config.optString("subject").isNotEmpty()) config.optString("subject") else ""
 
     Column(
@@ -163,7 +168,7 @@ fun PracticeSessionScreen(sessionId: String, onExit: () -> Unit) {
                 ActionButton("Try again") { attempt++ }
                 OutlineButton("Leave") { leave() }
             }
-            finished -> Summary(items, answered, correct, scopeTitle) { leave() }
+            finished -> Summary(items, answered, correct, scopeTitle, !feedbackOn) { leave() }
             current != null -> {
                 val question = remember(current.id) { decodeQuestion(current.snapshotJson) }
                 Label("PERSONAL PRACTICE${if (subjectLabel.isEmpty()) "" else " · ${subjectLabel.uppercase()}"}", 12, CoralText)
@@ -171,11 +176,12 @@ fun PracticeSessionScreen(sessionId: String, onExit: () -> Unit) {
                 Label("$scopeTitle · $difficultyLabel difficulty", 14, Muted)
                 Row {
                     Label("Question ${current.position + 1} of ${items.size}", 13, Muted, modifier = Modifier.weight(1f))
-                    Label("No time limit", 13, Muted)
+                    if (timedOn && question.difficulty == "challenge") ChallengeTimer(current.id, current.responseJson == null)
+                    else Label("No time limit", 13, Muted)
                 }
                 ProgressBar((current.position + 1) / items.size.toFloat())
                 QuestionCard(
-                    item = current, question = question, attached = attached,
+                    item = current, question = question, attached = attached, hintsOn = hintsOn, feedbackOn = feedbackOn,
                     onHint = {
                         if (current.hintsUsed < question.hints.size) scope.launch {
                             dao.updateItem(current.copy(hintsUsed = current.hintsUsed + 1))
@@ -219,6 +225,8 @@ private fun QuestionCard(
     item: ItemEntity,
     question: Question,
     attached: Int,
+    hintsOn: Boolean,
+    feedbackOn: Boolean,
     onHint: () -> Unit,
     onAttach: () -> Unit,
     onCheck: (String, Int) -> Unit,
@@ -243,6 +251,7 @@ private fun QuestionCard(
     ) {
         Label(question.category.name.replace('_', ' '), 12, CoralText)
         Label(fillText(question.prompt, question), 21)
+        AskInstructor(item.id, fillText(question.prompt, question), checked && !right)
 
         Column(
             Modifier.fillMaxWidth().background(Paper, RoundedCornerShape(20.dp)).padding(16.dp),
@@ -305,7 +314,7 @@ private fun QuestionCard(
         for (i in 0 until shownHints) {
             Label("Hint ${i + 1}: ${fillText(question.hints[i], question)}", 14, modifier = Modifier.background(Paper, RoundedCornerShape(12.dp)).padding(12.dp).fillMaxWidth())
         }
-        if (!checked) Row(Modifier.fillMaxWidth().heightIn(min = 48.dp), verticalAlignment = Alignment.CenterVertically) {
+        if (!checked && hintsOn) Row(Modifier.fillMaxWidth().heightIn(min = 48.dp), verticalAlignment = Alignment.CenterVertically) {
             Label("Need help?", 15, Muted, modifier = Modifier.weight(1f))
             if (shownHints < question.hints.size) Box(
                 Modifier.heightIn(min = 48.dp).clip(RoundedCornerShape(12.dp)).clickable(onClick = onHint).padding(horizontal = 8.dp),
@@ -318,6 +327,9 @@ private fun QuestionCard(
             ActionButton("Check answer", enabled = draft.isNotBlank()) {
                 onCheck(draft, ((System.currentTimeMillis() - shownAt) / 1000).toInt())
             }
+        } else if (!feedbackOn) {
+            Label("Answer saved. Explanations come at the end of the session.", 14, Muted)
+            ActionButton("Next question", onClick = onNext)
         } else {
             val expected = expectedValue(question)
             Label(if (right) "Correct." else "Not quite.", 18, if (right) Green else CoralText, FontWeight.Medium)
@@ -336,7 +348,9 @@ private fun QuestionCard(
 }
 
 @Composable
-private fun Summary(items: List<ItemEntity>, answered: Int, correct: Int, scopeTitle: String, onDone: () -> Unit) {
+private fun Summary(
+    items: List<ItemEntity>, answered: Int, correct: Int, scopeTitle: String, showSolutions: Boolean, onDone: () -> Unit
+) {
     Label("PERSONAL PRACTICE", 12, CoralText)
     Label("Session complete.", 32, weight = FontWeight.Medium)
     Label(scopeTitle, 14, Muted)
@@ -352,10 +366,27 @@ private fun Summary(items: List<ItemEntity>, answered: Int, correct: Int, scopeT
                 Box(Modifier.size(24.dp).background(if (ok) Green else Coral, CircleShape), Alignment.Center) {
                     SvgIcon(if (ok) Svg.Check else Svg.Close, 14.dp, Color.White, if (ok) "Correct" else "Incorrect")
                 }
-                Label(fillText(q.prompt, q), 14, modifier = Modifier.weight(1f))
+                Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(4.dp)) {
+                    Label(fillText(q.prompt, q), 14)
+                    if (showSolutions && !ok) q.solution.forEachIndexed { i, step -> Label("${i + 1}.  ${fillText(step, q)}", 12, Muted) }
+                }
             }
         }
     }
     Label("This session is saved in your practice history.", 12, Muted)
     ActionButton("Done", onClick = onDone)
+}
+
+/** An optional, not enforced, suggested time for challenge questions. Counts up and turns coral once it is passed. */
+@Composable
+private fun ChallengeTimer(key: Long, running: Boolean, suggestedSeconds: Int = 180) {
+    var seconds by remember(key) { mutableStateOf(0) }
+    LaunchedEffect(key, running) {
+        while (running) {
+            delay(1000)
+            seconds++
+        }
+    }
+    val clock = "${seconds / 60}:${(seconds % 60).toString().padStart(2, '0')}"
+    Label("Suggested ${suggestedSeconds / 60} min · $clock", 13, if (seconds > suggestedSeconds) CoralText else Muted)
 }

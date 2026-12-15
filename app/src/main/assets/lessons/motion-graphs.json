@@ -1,0 +1,75 @@
+{
+  "id": "motion-graphs",
+  "title": "Motion graphs",
+  "stage": "Classical Mechanics",
+  "blocks": [
+    {
+      "id": "s1",
+      "type": "section",
+      "text": "Position–time (x–t) graphs"
+    },
+    {
+      "id": "s1.p1",
+      "type": "text",
+      "text": "A position–time graph plots an object's position x on the vertical axis against time t on the horizontal axis. A horizontal line means the position is not changing—the object is stationary."
+    },
+    {
+      "id": "s1.p2",
+      "type": "text",
+      "text": "A straight sloping line shows uniform (constant) velocity: equal changes in position occur in equal intervals of time. A steeper slope means a larger speed; a negative slope means motion in the negative direction."
+    },
+    {
+      "id": "s1.e1",
+      "type": "equation",
+      "latex": "v = \\Delta x / \\Delta t",
+      "caption": "The gradient (slope) of a position–time graph gives velocity."
+    },
+    {
+      "id": "s2",
+      "type": "section",
+      "text": "Velocity–time (v–t) graphs"
+    },
+    {
+      "id": "s2.p1",
+      "type": "text",
+      "text": "A velocity–time graph plots velocity v against time t. A horizontal line at v ≠ 0 shows constant velocity, while a sloped straight line shows uniform acceleration."
+    },
+    {
+      "id": "s2.e2",
+      "type": "equation",
+      "latex": "a = \\Delta v / \\Delta t",
+      "caption": "The gradient of a velocity–time graph gives acceleration."
+    },
+    {
+      "id": "s2.p2",
+      "type": "text",
+      "text": "The area between a velocity–time graph and the time axis gives displacement. Areas above the time axis represent positive displacement; areas below the time axis represent negative displacement."
+    },
+    {
+      "id": "s2.q1",
+      "type": "exercise",
+      "question": "On a position–time graph, a straight line goes from (t = 0 s, x = 4 m) to (t = 5 s, x = 24 m). What is the object's velocity?",
+      "options": [
+        "+4 m·s⁻¹",
+        "+4.8 m·s⁻¹",
+        "+20 m·s⁻¹"
+      ],
+      "answer": 0,
+      "right": "Correct. Gradient = Δx / Δt = (24 - 4) / (5 - 0) = 20 / 5 = +4 m·s⁻¹.",
+      "wrong": "Not quite. Find the gradient Δx / Δt = (x_f - x_i) / (t_f - t_i)."
+    },
+    {
+      "id": "s2.q2",
+      "type": "exercise",
+      "question": "A velocity–time graph has a rectangular area of +18 m above the time axis and a triangular area of -6 m below the time axis. What are the total distance and net displacement?",
+      "options": [
+        "Distance 24 m, displacement +12 m",
+        "Distance 12 m, displacement +24 m",
+        "Distance 18 m, displacement -6 m"
+      ],
+      "answer": 0,
+      "right": "Correct. Distance adds all area magnitudes (18 + 6 = 24 m), while net displacement keeps signs (+18 - 6 = +12 m).",
+      "wrong": "Not quite. Distance sums the magnitudes of all areas; net displacement subtracts areas below the time axis."
+    }
+  ]
+}

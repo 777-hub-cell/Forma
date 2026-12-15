@@ -22,41 +22,154 @@
             {
               "id": "motion",
               "title": "What is motion?",
-              "status": "AVAILABLE"
+              "status": "AVAILABLE",
+              "teaches": [
+                "obj-mot-1"
+              ]
             },
             {
               "id": "position",
               "title": "Position and reference points",
-              "status": "PLANNED"
+              "status": "AVAILABLE",
+              "teaches": [
+                "obj-mot-2"
+              ]
             },
             {
               "id": "distance",
               "title": "Distance and displacement",
-              "status": "PLANNED"
+              "status": "AVAILABLE",
+              "teaches": [
+                "obj-mot-3"
+              ]
             },
             {
               "id": "speed",
               "title": "Speed",
-              "status": "PLANNED"
+              "status": "AVAILABLE",
+              "teaches": [
+                "obj-mot-4"
+              ]
             },
             {
               "id": "velocity",
               "title": "Velocity",
-              "status": "PLANNED"
+              "status": "AVAILABLE",
+              "teaches": [
+                "obj-mot-5"
+              ]
             },
             {
               "id": "motion-graphs",
               "title": "Motion graphs",
-              "status": "PLANNED"
+              "status": "AVAILABLE",
+              "teaches": [
+                "obj-mot-6"
+              ]
             }
-          ]
+          ],
+          "objectives": [
+            {
+              "id": "obj-mot-1",
+              "text": "Define motion relative to a fixed frame of reference and distinguish scalar and vector quantities"
+            },
+            {
+              "id": "obj-mot-2",
+              "text": "Determine one-dimensional position x relative to a chosen origin and positive direction"
+            },
+            {
+              "id": "obj-mot-3",
+              "text": "Distinguish between distance (scalar path length) and displacement (Δx = x_f - x_i) in one dimension"
+            },
+            {
+              "id": "obj-mot-4",
+              "text": "Calculate average speed (v_av = D / Δt) and convert between km·h⁻¹ and m·s⁻¹"
+            },
+            {
+              "id": "obj-mot-5",
+              "text": "Calculate average velocity (v_av = Δx / Δt) and contrast instantaneous velocity with constant velocity"
+            },
+            {
+              "id": "obj-mot-6",
+              "text": "Interpret position–time and velocity–time graphs using gradient and area under the curve"
+            }
+          ],
+          "assessment": {
+            "status": "PLANNED"
+          }
         },
         {
           "id": "acceleration",
           "title": "Acceleration",
-          "summary": "Understanding changes in velocity",
+          "summary": "Definition, units, calculation, sign conventions, graphs, and gravitational acceleration",
           "planned": 5,
-          "lessons": []
+          "lessons": [
+            {
+              "id": "acceleration-intro",
+              "title": "What is acceleration?",
+              "status": "AVAILABLE",
+              "teaches": [
+                "obj-acc-1"
+              ]
+            },
+            {
+              "id": "calculating-acceleration",
+              "title": "Calculating uniform acceleration",
+              "status": "AVAILABLE",
+              "teaches": [
+                "obj-acc-2"
+              ]
+            },
+            {
+              "id": "sign-of-acceleration",
+              "title": "Positive and negative acceleration",
+              "status": "AVAILABLE",
+              "teaches": [
+                "obj-acc-3"
+              ]
+            },
+            {
+              "id": "acceleration-graphs",
+              "title": "Acceleration in motion graphs",
+              "status": "AVAILABLE",
+              "teaches": [
+                "obj-acc-4"
+              ]
+            },
+            {
+              "id": "free-fall-acceleration",
+              "title": "Acceleration due to gravity",
+              "status": "AVAILABLE",
+              "teaches": [
+                "obj-acc-5"
+              ]
+            }
+          ],
+          "objectives": [
+            {
+              "id": "obj-acc-1",
+              "text": "Define acceleration as the rate of change of velocity and identify its SI unit (m·s⁻²)"
+            },
+            {
+              "id": "obj-acc-2",
+              "text": "Calculate uniform acceleration from initial velocity, final velocity, and elapsed time"
+            },
+            {
+              "id": "obj-acc-3",
+              "text": "Determine whether an object is speeding up or slowing down from the signs of velocity and acceleration"
+            },
+            {
+              "id": "obj-acc-4",
+              "text": "Interpret acceleration from velocity–time graphs and relate acceleration–time graph area to change in velocity"
+            },
+            {
+              "id": "obj-acc-5",
+              "text": "Describe uniform gravitational acceleration near Earth's surface (g = 9.8 m·s⁻² downwards)"
+            }
+          ],
+          "assessment": {
+            "status": "PLANNED"
+          }
         },
         {
           "id": "equations-of-motion",

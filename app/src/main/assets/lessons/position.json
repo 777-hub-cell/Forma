@@ -1,0 +1,95 @@
+{
+  "id": "position",
+  "title": "Position and reference points",
+  "stage": "Classical Mechanics",
+  "blocks": [
+    {
+      "id": "s1",
+      "type": "section",
+      "text": "Why we need a reference point"
+    },
+    {
+      "id": "s1.p1",
+      "type": "text",
+      "text": "Saying that a shop is '200 metres away' does not tell anyone where it is unless you also say from where and in which direction. Every measurement of position starts with a chosen fixed point called a reference point, or origin."
+    },
+    {
+      "id": "s1.p2",
+      "type": "text",
+      "text": "Along a straight line, we attach a coordinate axis to that reference point and choose one direction to be positive. Together, the origin and the chosen positive direction form a one-dimensional frame of reference."
+    },
+    {
+      "id": "s2",
+      "type": "section",
+      "text": "Signed position on a line"
+    },
+    {
+      "id": "s2.p1",
+      "type": "text",
+      "text": "Position is written as x and measured in metres (m). The reference point sits at x = 0 m. Any point on the positive side of the origin has a positive value of x, and any point on the opposite side has a negative value."
+    },
+    {
+      "id": "s2.p2",
+      "type": "text",
+      "text": "Suppose a lamppost on a straight pavement is chosen as the origin (x = 0 m), with east taken as positive. Walking 6 m east reaches a bench at x = +6 m, whereas walking 6 m east and then 10 m west reaches a bin at x = -4 m."
+    },
+    {
+      "id": "s2.d1",
+      "type": "journey",
+      "forward": 6,
+      "back": 10
+    },
+    {
+      "id": "s2.p3",
+      "type": "text",
+      "text": "Notice how the diagram tracks position along the number line from 0 m: the turn-around point sits at +{s2.d1.forward} m (east of the origin) and the final position is {s2.d1.finish} m (4 m west of the origin)."
+    },
+    {
+      "id": "s2.q1",
+      "type": "exercise",
+      "question": "A school gate is chosen as x = 0 m, and north is positive. A bus stop is 15 m south of the gate. What is the position of the bus stop?",
+      "options": [
+        "-15 m",
+        "+15 m",
+        "0 m"
+      ],
+      "answer": 0,
+      "right": "Correct. Because north is positive, a point 15 m south of the origin has position x = -15 m.",
+      "wrong": "Not quite. Check the sign: south is opposite to the chosen positive direction (north)."
+    },
+    {
+      "id": "s3",
+      "type": "section",
+      "text": "Changing the frame of reference"
+    },
+    {
+      "id": "s3.p1",
+      "type": "text",
+      "text": "The numbers assigned to positions depend on your choice of origin and positive direction, even though the physical objects have not moved. If you move the origin to the bench at +6 m and keep east positive, the lamppost is now at x = -6 m and the bin is at x = -10 m."
+    },
+    {
+      "id": "s3.d1",
+      "type": "journey",
+      "forward": 4,
+      "back": 10
+    },
+    {
+      "id": "s3.p2",
+      "type": "text",
+      "text": "Once you pick a frame of reference for a problem, keep that same origin and positive direction for every step of the calculation so signs stay consistent."
+    },
+    {
+      "id": "s3.q2",
+      "type": "exercise",
+      "question": "Along a straight track, right is chosen as positive. Runner A is at x = -3 m and Runner B is at x = +5 m. Where is Runner A relative to the origin?",
+      "options": [
+        "3 m to the left of the origin",
+        "3 m to the right of the origin",
+        "8 m to the left of the origin"
+      ],
+      "answer": 0,
+      "right": "Correct. The negative sign means 3 m in the opposite direction to positive (to the left).",
+      "wrong": "Not quite. Position is measured from the origin (x = 0 m), and the minus sign indicates left."
+    }
+  ]
+}

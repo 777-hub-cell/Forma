@@ -1,0 +1,69 @@
+{
+  "id": "free-fall-acceleration",
+  "title": "Acceleration due to gravity",
+  "stage": "Classical Mechanics",
+  "blocks": [
+    {
+      "id": "s1",
+      "type": "section",
+      "text": "Free fall near Earth's surface"
+    },
+    {
+      "id": "s1.p1",
+      "type": "text",
+      "text": "When an object moves near Earth's surface under the influence of gravity alone\u2014with air resistance negligible\u2014it is in free fall. Regardless of its mass, every freely falling object near Earth experiences the same constant downward acceleration."
+    },
+    {
+      "id": "s1.p2",
+      "type": "text",
+      "text": "This gravitational acceleration is denoted by the symbol g and has a standard magnitude of 9.8 m\u00b7s\u207b\u00b2 directed vertically downward toward the centre of Earth."
+    },
+    {
+      "id": "s1.e1",
+      "type": "equation",
+      "latex": "g = 9.8\\,m\\cdot s^{-2}",
+      "caption": "Magnitude of acceleration due to gravity near Earth's surface (directed downward)."
+    },
+    {
+      "id": "s2",
+      "type": "section",
+      "text": "Choosing a sign convention for vertical motion"
+    },
+    {
+      "id": "s2.p1",
+      "type": "text",
+      "text": "Because g always points downward, its sign depends on which vertical direction you choose as positive. If upward is chosen as positive, then a = -9.8 m\u00b7s\u207b\u00b2. If downward is chosen as positive, then a = +9.8 m\u00b7s\u207b\u00b2."
+    },
+    {
+      "id": "s2.p2",
+      "type": "text",
+      "text": "Even when a ball is thrown straight upward and momentarily stops at its highest point (where v = 0 m\u00b7s\u207b\u00b9), its acceleration is still 9.8 m\u00b7s\u207b\u00b2 downward\u2014gravity never switches off at the peak."
+    },
+    {
+      "id": "s2.q1",
+      "type": "exercise",
+      "question": "A stone is dropped from rest off a bridge. Taking downward as positive and neglecting air resistance, what is its velocity after 2 s?",
+      "options": [
+        "+19.6 m\u00b7s\u207b\u00b9",
+        "+9.8 m\u00b7s\u207b\u00b9",
+        "+4.9 m\u00b7s\u207b\u00b9"
+      ],
+      "answer": 0,
+      "right": "Correct. With downward positive, a = +9.8 m\u00b7s\u207b\u00b2, so v_f = 0 + (9.8)(2) = +19.6 m\u00b7s\u207b\u00b9.",
+      "wrong": "Not quite. Use v_f = v_i + a \u00d7 \u0394t with v_i = 0 m\u00b7s\u207b\u00b9, a = +9.8 m\u00b7s\u207b\u00b2, and \u0394t = 2 s."
+    },
+    {
+      "id": "s2.q2",
+      "type": "exercise",
+      "question": "A ball is thrown vertically upward. At the very top of its path, what are its velocity and acceleration?",
+      "options": [
+        "Velocity is 0 m\u00b7s\u207b\u00b9 and acceleration is 9.8 m\u00b7s\u207b\u00b2 downward",
+        "Velocity is 0 m\u00b7s\u207b\u00b9 and acceleration is 0 m\u00b7s\u207b\u00b2",
+        "Velocity is 9.8 m\u00b7s\u207b\u00b9 upward and acceleration is 0 m\u00b7s\u207b\u00b2"
+      ],
+      "answer": 0,
+      "right": "Correct. The ball stops instantaneously at the peak (v = 0 m\u00b7s\u207b\u00b9), while gravity continues to accelerate it downward at 9.8 m\u00b7s\u207b\u00b2.",
+      "wrong": "Not quite. Although velocity reaches zero for an instant at the top, velocity is still changing from upward to downward, so g = 9.8 m\u00b7s\u207b\u00b2 downward."
+    }
+  ]
+}

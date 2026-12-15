@@ -1,0 +1,91 @@
+{
+  "id": "distance",
+  "title": "Distance and displacement",
+  "stage": "Classical Mechanics",
+  "blocks": [
+    {
+      "id": "s1",
+      "type": "section",
+      "text": "Path length versus change in position"
+    },
+    {
+      "id": "s1.p1",
+      "type": "text",
+      "text": "Distance is the total length of the path an object travels. It is a scalar quantity: it has magnitude only, no direction, and is always zero or positive."
+    },
+    {
+      "id": "s1.p2",
+      "type": "text",
+      "text": "Displacement is the straight-line change in position from where the motion starts to where it finishes. It is a vector quantity, so it has both magnitude and direction."
+    },
+    {
+      "id": "s1.e1",
+      "type": "equation",
+      "latex": "\\Delta x = x_f - x_i",
+      "caption": "Displacement equals final position minus initial position."
+    },
+    {
+      "id": "s2",
+      "type": "section",
+      "text": "Comparing distance and displacement in one dimension"
+    },
+    {
+      "id": "s2.p1",
+      "type": "text",
+      "text": "Consider a runner who sprints {s2.d1.forward} m forward along a straight track, then jogs {s2.d1.back} m back toward the start."
+    },
+    {
+      "id": "s2.d1",
+      "type": "journey",
+      "forward": 12,
+      "back": 4
+    },
+    {
+      "id": "s2.p2",
+      "type": "text",
+      "text": "The total ground covered is {s2.d1.distance} m, so the distance is {s2.d1.distance} m. Because the runner finishes {s2.d1.finish} m ahead of the starting line, the displacement is +{s2.d1.finish} m."
+    },
+    {
+      "id": "s2.p3",
+      "type": "text",
+      "text": "Now suppose you walk {s2.d2.forward} m forward to a shop and then walk {s2.d2.back} m straight back to your starting point."
+    },
+    {
+      "id": "s2.d2",
+      "type": "journey",
+      "forward": 8,
+      "back": 8
+    },
+    {
+      "id": "s2.p4",
+      "type": "text",
+      "text": "Your distance is {s2.d2.distance} m, because you walked 8 m out and 8 m back. However, your initial and final positions are identical, so your displacement is {s2.d2.finish} m."
+    },
+    {
+      "id": "s2.q1",
+      "type": "exercise",
+      "question": "A cyclist rides 50 m east, turns around, and rides 70 m west. Taking east as positive, what are the distance and displacement?",
+      "options": [
+        "Distance 120 m, displacement -20 m",
+        "Distance 20 m, displacement -120 m",
+        "Distance 120 m, displacement +20 m"
+      ],
+      "answer": 0,
+      "right": "Correct. Total path length is 50 + 70 = 120 m, and final position is 50 - 70 = -20 m (20 m west).",
+      "wrong": "Not quite. Add the two path lengths for distance, and subtract final minus initial position for displacement."
+    },
+    {
+      "id": "s2.q2",
+      "type": "exercise",
+      "question": "When are the magnitude of displacement and the distance travelled equal?",
+      "options": [
+        "When motion is in a straight line without reversing direction",
+        "Whenever the object returns to its starting point",
+        "Only when the object moves at constant speed"
+      ],
+      "answer": 0,
+      "right": "Correct. Without a change of direction along a straight path, path length equals the straight-line separation.",
+      "wrong": "Not quite. Turning around makes total path length larger than net displacement."
+    }
+  ]
+}

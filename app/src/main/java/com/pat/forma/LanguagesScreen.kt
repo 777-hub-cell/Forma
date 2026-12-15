@@ -21,7 +21,7 @@ import java.util.Locale
 import java.text.SimpleDateFormat
 import java.util.UUID
 
-internal val SoftTile = Color(0xFFEFE3D9)
+internal val SoftTile: Color get() = if (Appearance.dark) Color(0xFF332C27) else Color(0xFFEFE3D9)
 private val GreenTint = Color(0xFFE3F0E8)
 
 // ---------------------------------------------------------------- shared pieces
@@ -292,7 +292,7 @@ fun TalkScreen(onBack: () -> Unit, onOpen: (String) -> Unit) {
 
         Spacer(Modifier.height(4.dp))
         Label("Conversations", 20, weight = FontWeight.Medium)
-        Label("Your previous conversations with your language instructor.", 13, Muted)
+        Label("Your previous conversations with ${InstructorName.inSentence(androidx.compose.ui.platform.LocalContext.current)}.", 13, Muted)
         if (saved.isEmpty()) {
             SoftCard {
                 Label("No conversations yet", 16, weight = FontWeight.Medium)

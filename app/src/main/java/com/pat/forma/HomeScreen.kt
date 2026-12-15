@@ -35,7 +35,8 @@ fun HomeScreen(
     onOpenSettings: () -> Unit,
     onOpenLanguages: () -> Unit = {},
     onOpenPractice: () -> Unit = {},
-    onOpenBiology: () -> Unit = {}
+    onOpenBiology: () -> Unit = {},
+    onOpenDrawing: () -> Unit = {}
 ) {
     var now by remember { mutableStateOf(Date()) }
     LaunchedEffect(Unit) {
@@ -65,7 +66,7 @@ fun HomeScreen(
                 Modifier
                     .size(48.dp)
                     .clip(CircleShape)
-                    .background(Color.White)
+                    .background(CardColor)
                     .clickable(onClick = onOpenSettings)
                     .semantics { contentDescription = "Settings" },
                 contentAlignment = Alignment.Center
@@ -105,7 +106,7 @@ fun HomeScreen(
         }
         Spacer(Modifier.height(8.dp))
         Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-            SubjectCard("Drawing", "Practise your art", Modifier.weight(1f)) {
+            SubjectCard("Drawing", "Practise your art", Modifier.weight(1f), onClick = onOpenDrawing) {
                 SvgIcon(Svg.Pencil, 28.dp, Coral)
             }
             SubjectCard("Practice", "Work at your own pace", Modifier.weight(1f), onClick = onOpenPractice) {

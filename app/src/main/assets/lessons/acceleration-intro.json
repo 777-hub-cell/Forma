@@ -1,0 +1,84 @@
+{
+  "id": "acceleration-intro",
+  "title": "What is acceleration?",
+  "stage": "Classical Mechanics",
+  "blocks": [
+    {
+      "id": "s1",
+      "type": "section",
+      "text": "Changing velocity"
+    },
+    {
+      "id": "s1.p1",
+      "type": "text",
+      "text": "Objects rarely move at the exact same velocity from start to finish. A sprinter bursts out of the starting blocks, a bus slows as it approaches a stop, and a ball dropped from your hand falls faster each second. Whenever an object's velocity changes, the object is accelerating."
+    },
+    {
+      "id": "s1.p2",
+      "type": "text",
+      "text": "Acceleration is defined as the rate of change of velocity. Because velocity is a vector quantity\u2014having both magnitude and direction\u2014acceleration is also a vector quantity."
+    },
+    {
+      "id": "s1.e1",
+      "type": "equation",
+      "latex": "a = \\Delta v / \\Delta t",
+      "caption": "Average acceleration equals change in velocity \u0394v divided by elapsed time \u0394t."
+    },
+    {
+      "id": "s2",
+      "type": "section",
+      "text": "Three ways an object can accelerate"
+    },
+    {
+      "id": "s2.p1",
+      "type": "text",
+      "text": "Because velocity combines speed and direction, an object accelerates whenever its speed increases, whenever its speed decreases, or whenever its direction of motion changes\u2014even if its speedometer reading stays constant."
+    },
+    {
+      "id": "s2.p2",
+      "type": "text",
+      "text": "For example, a car rounding a flat curve at a steady 40 km\u00b7h\u207b\u00b9 is accelerating because the direction of its velocity vector is continuously changing."
+    },
+    {
+      "id": "s2.q1",
+      "type": "exercise",
+      "question": "A cyclist rides around a circular velodrome track at a constant speed of 12 m\u00b7s\u207b\u00b9. Is the cyclist accelerating?",
+      "options": [
+        "Yes, because the cyclist's direction of motion is continuously changing",
+        "No, because the cyclist's speed remains 12 m\u00b7s\u207b\u00b9",
+        "No, because acceleration only happens when an object speeds up"
+      ],
+      "answer": 0,
+      "right": "Correct. Velocity includes direction, so a changing direction means a changing velocity\u2014which is acceleration.",
+      "wrong": "Not quite. Remember that velocity is a vector: changing either speed or direction produces acceleration."
+    },
+    {
+      "id": "s3",
+      "type": "section",
+      "text": "SI units of acceleration"
+    },
+    {
+      "id": "s3.p1",
+      "type": "text",
+      "text": "Velocity is measured in metres per second (m\u00b7s\u207b\u00b9) and time is measured in seconds (s). Dividing m\u00b7s\u207b\u00b9 by s gives the SI unit of acceleration: metres per second squared, written m\u00b7s\u207b\u00b2 (or m/s\u00b2)."
+    },
+    {
+      "id": "s3.p2",
+      "type": "text",
+      "text": "An acceleration of +3 m\u00b7s\u207b\u00b2 means that the object's velocity changes by +3 m\u00b7s\u207b\u00b9 during every second of motion. Starting from rest (0 m\u00b7s\u207b\u00b9), its velocity is 3 m\u00b7s\u207b\u00b9 after 1 s, 6 m\u00b7s\u207b\u00b9 after 2 s, and 9 m\u00b7s\u207b\u00b9 after 3 s."
+    },
+    {
+      "id": "s3.q2",
+      "type": "exercise",
+      "question": "A scooter starts from rest and accelerates at +2.5 m\u00b7s\u207b\u00b2 in a straight line. What is its velocity after 4 s?",
+      "options": [
+        "+10 m\u00b7s\u207b\u00b9",
+        "+6.5 m\u00b7s\u207b\u00b9",
+        "+0.625 m\u00b7s\u207b\u00b9"
+      ],
+      "answer": 0,
+      "right": "Correct. Each second adds +2.5 m\u00b7s\u207b\u00b9 to the velocity, so after 4 s the velocity is 4 \u00d7 2.5 = +10 m\u00b7s\u207b\u00b9.",
+      "wrong": "Not quite. Multiply the acceleration (+2.5 m\u00b7s\u207b\u00b2) by the elapsed time (4 s)."
+    }
+  ]
+}

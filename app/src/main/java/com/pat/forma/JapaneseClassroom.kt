@@ -27,7 +27,6 @@ internal fun JapaneseClassroom(title: String, material: String, content: @Compos
     var open by rememberSaveable { mutableStateOf(false) }
     // Alternates question, reply. Held here so the chat survives closing the panel.
     var messages by rememberSaveable { mutableStateOf(arrayListOf<String>()) }
-    var hasKey by remember { mutableStateOf(KeyVault.exists(context)) }
     val waiting = messages.size % 2 == 1
     BackHandler(open) { open = false }
 
@@ -58,17 +57,8 @@ internal fun JapaneseClassroom(title: String, material: String, content: @Compos
             ) { SvgIcon(Svg.Chat, 26.dp, Color.White) }
         }
         if (open) InstructorPanel(
-            "", messages, waiting, hasKey, Modifier.weight(0.55f),
+            "", messages, waiting, Modifier.weight(0.55f),
             onSend = { messages = ArrayList(messages + it) },
-            onSaveKey = { key ->
-                try {
-                    KeyVault.save(context, key)
-                    hasKey = true
-                } catch (e: Exception) {
-                    // Leave the key card showing so the learner can try again.
-                }
-            },
-            onForgetKey = { KeyVault.clear(context); hasKey = false },
             onClose = { open = false }
         )
     }

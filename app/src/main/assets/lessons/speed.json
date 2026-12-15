@@ -1,0 +1,79 @@
+{
+  "id": "speed",
+  "title": "Speed",
+  "stage": "Classical Mechanics",
+  "blocks": [
+    {
+      "id": "s1",
+      "type": "section",
+      "text": "Average speed"
+    },
+    {
+      "id": "s1.p1",
+      "type": "text",
+      "text": "Speed measures how fast an object covers distance, without stating the direction of travel. Because it depends on distance and time—both scalars—speed is a scalar quantity."
+    },
+    {
+      "id": "s1.e1",
+      "type": "equation",
+      "latex": "v_{av} = D / \\Delta t",
+      "caption": "Average speed equals total distance D divided by total time taken Δt."
+    },
+    {
+      "id": "s1.p2",
+      "type": "text",
+      "text": "The SI unit of speed is metres per second, written m·s⁻¹ (or m/s). In everyday transport, speeds are often given in kilometres per hour (km·h⁻¹)."
+    },
+    {
+      "id": "s2",
+      "type": "section",
+      "text": "Converting between km·h⁻¹ and m·s⁻¹"
+    },
+    {
+      "id": "s2.p1",
+      "type": "text",
+      "text": "Since 1 km = 1000 m and 1 hour = 3600 s, a speed of 1 km·h⁻¹ equals 1000 m / 3600 s = 1 / 3.6 m·s⁻¹. To convert from km·h⁻¹ to m·s⁻¹, divide by 3.6. To convert from m·s⁻¹ to km·h⁻¹, multiply by 3.6."
+    },
+    {
+      "id": "s2.p2",
+      "type": "text",
+      "text": "For example, a car travelling at 72 km·h⁻¹ moves at 72 / 3.6 = 20 m·s⁻¹."
+    },
+    {
+      "id": "s2.q1",
+      "type": "exercise",
+      "question": "A runner covers 400 m in 50 s. What is the runner's average speed?",
+      "options": [
+        "8 m·s⁻¹",
+        "0.125 m·s⁻¹",
+        "20 000 m·s⁻¹"
+      ],
+      "answer": 0,
+      "right": "Correct. v_av = 400 m / 50 s = 8 m·s⁻¹.",
+      "wrong": "Not quite. Divide the total distance (400 m) by the elapsed time (50 s)."
+    },
+    {
+      "id": "s3",
+      "type": "section",
+      "text": "Instantaneous speed"
+    },
+    {
+      "id": "s3.p1",
+      "type": "text",
+      "text": "Average speed describes an entire trip, even if you sped up, slowed down, or stopped along the way. Instantaneous speed is how fast you are moving at one exact instant—the reading shown on a car's speedometer at that moment."
+    },
+    {
+      "id": "s3.q2",
+      "type": "exercise",
+      "question": "A bus travels 18 km in 30 minutes. What is its average speed in m·s⁻¹?",
+      "options": [
+        "10 m·s⁻¹",
+        "0.6 m·s⁻¹",
+        "36 m·s⁻¹"
+      ],
+      "answer": 0,
+      "right": "Correct. 18 km = 18 000 m and 30 min = 1800 s, so 18 000 / 1800 = 10 m·s⁻¹.",
+      "wrong": "Not quite. Convert kilometres to metres (× 1000) and minutes to seconds (× 60) first."
+    }
+  ]
+}

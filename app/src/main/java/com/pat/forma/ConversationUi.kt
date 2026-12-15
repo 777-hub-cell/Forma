@@ -35,7 +35,6 @@ internal fun ConversationCard(initial: Conversation) {
     var draft by rememberSaveable(initial.id) { mutableStateOf("") }
     var waiting by remember(initial.id) { mutableStateOf(false) }
     var error by remember(initial.id) { mutableStateOf<String?>(null) }
-    var hasKey by remember { mutableStateOf(KeyVault.exists(context)) }
     val dictate = rememberDictation { heard -> draft = if (draft.isBlank()) heard else "$draft $heard" }
 
     fun save(list: List<Turn>) =
@@ -72,8 +71,8 @@ internal fun ConversationCard(initial: Conversation) {
     }
 
     // A free conversation starts with the partner's opening line.
-    LaunchedEffect(initial.id, hasKey) {
-        if (turns.isEmpty() && hasKey && !waiting) request(emptyList())
+    LaunchedEffect(initial.id) {
+        if (turns.isEmpty() && !waiting) request(emptyList())
     }
 
     Column(Modifier.fillMaxWidth(), verticalArrangement = Arrangement.spacedBy(12.dp)) {
@@ -84,22 +83,11 @@ internal fun ConversationCard(initial: Conversation) {
         error?.let { Label(it, 14, CoralText) }
 
         val stalled = turns.isNotEmpty() && turns.last().fromLearner
-        if (hasKey && !waiting && (error != null || stalled)) {
+        if (!waiting && (error != null || stalled)) {
             OutlineButton("Try again") { request(turns) }
         }
 
-        if (!hasKey) {
-            KeyCard { key ->
-                try {
-                    KeyVault.save(context, key)
-                    hasKey = true
-                } catch (e: Exception) {
-                    // The key card stays so the learner can try again.
-                }
-            }
-        } else {
-            Composer(draft, { draft = it }, canSend = draft.isNotBlank() && !waiting, onSpeak = dictate, onSend = { submit() })
-        }
+        Composer(draft, { draft = it }, canSend = draft.isNotBlank() && !waiting, onSpeak = dictate, onSend = { submit() })
         Label("Conversation saved automatically", 12, Muted)
     }
 }
@@ -126,7 +114,7 @@ private fun InstructorTurn(turn: Turn, speak: (String) -> Unit) {
             Box(Modifier.size(40.dp).background(SoftTile, CircleShape), Alignment.Center) {
                 SvgIcon(Svg.Chat, 20.dp, CoralText)
             }
-            Label("Your instructor", 16, weight = FontWeight.Medium, modifier = Modifier.weight(1f).padding(start = 12.dp))
+            Label(InstructorName.title(androidx.compose.ui.platform.LocalContext.current), 16, weight = FontWeight.Medium, modifier = Modifier.weight(1f).padding(start = 12.dp))
             Label("Japanese", 13, Muted)
         }
         Label(turn.text, 21)
@@ -177,7 +165,7 @@ private fun Composer(
         }
         Label(
             "You can type or speak. Speech is turned into text so you can check it before sending. " +
-                "You can also ask your instructor for help with the button below.",
+                "You can also ask ${InstructorName.inSentence(androidx.compose.ui.platform.LocalContext.current)} for help with the button below.",
             12, Muted
         )
     }

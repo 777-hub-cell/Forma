@@ -1,75 +1,122 @@
 {
   "id": "motion",
   "title": "What is motion?",
-  "stage": "Foundations of Physics",
+  "stage": "Classical Mechanics",
   "blocks": [
-    { "id": "s1", "type": "section", "text": "Introduction" },
     {
-      "id": "s1.p1", "type": "text",
+      "id": "s1",
+      "type": "section",
+      "text": "Introduction"
+    },
+    {
+      "id": "s1.p1",
+      "type": "text",
       "text": "An object is in motion when its position changes over time, compared with something we treat as fixed. A passenger in a moving bus is at rest relative to the seat, but moving relative to the road."
     },
-
-    { "id": "s2", "type": "section", "text": "Position and reference points" },
     {
-      "id": "s2.p1", "type": "text",
+      "id": "s2",
+      "type": "section",
+      "text": "Position and reference points"
+    },
+    {
+      "id": "s2.p1",
+      "type": "text",
       "text": "To say where something is, choose a reference point and a positive direction. On a straight road, position is written x, measured in metres. Points behind the reference point have negative x."
     },
-
-    { "id": "s3", "type": "section", "text": "Distance and displacement" },
     {
-      "id": "s3.p1", "type": "text",
+      "id": "s3",
+      "type": "section",
+      "text": "Distance and displacement"
+    },
+    {
+      "id": "s3.p1",
+      "type": "text",
       "text": "Imagine walking along a straight road. You walk {s3.d1.forward} metres forward, then turn around and walk {s3.d1.back} metres back."
     },
-    { "id": "s3.d1", "type": "journey", "forward": 5, "back": 2 },
     {
-      "id": "s3.p2", "type": "text",
+      "id": "s3.d1",
+      "type": "journey",
+      "forward": 5,
+      "back": 2
+    },
+    {
+      "id": "s3.p2",
+      "type": "text",
       "text": "Distance tells us how much ground you covered. Displacement tells us how far and in which direction you ended up from where you started."
     },
     {
-      "id": "s3.e1", "type": "equation",
+      "id": "s3.e1",
+      "type": "equation",
       "latex": "\\Delta x = x_f - x_i",
       "caption": "Displacement is the final position minus the initial position."
     },
     {
-      "id": "s3.p3", "type": "text",
+      "id": "s3.p3",
+      "type": "text",
       "text": "Here the distance is {s3.d1.distance} m, but the displacement is only {s3.d1.finish} m. The two differ whenever you turn around."
     },
     {
-      "id": "s3.p4", "type": "text",
+      "id": "s3.p4",
+      "type": "text",
       "text": "Displacement can be negative. Walk {s3.d2.forward} m forward and then {s3.d2.back} m back, and you finish behind where you started."
     },
-    { "id": "s3.d2", "type": "journey", "forward": 3, "back": 5 },
     {
-      "id": "s3.p5", "type": "text",
+      "id": "s3.d2",
+      "type": "journey",
+      "forward": 3,
+      "back": 5
+    },
+    {
+      "id": "s3.p5",
+      "type": "text",
       "text": "The distance is {s3.d2.distance} m. The displacement is {s3.d2.finish} m, where the minus sign means 'behind the start'."
     },
     {
-      "id": "s3.q1", "type": "exercise",
+      "id": "s3.q1",
+      "type": "exercise",
       "question": "You walk 4 m forward, then 1 m backward. What is your displacement?",
-      "options": ["3 m forward", "5 m forward", "4 m backward"],
+      "options": [
+        "3 m forward",
+        "5 m forward",
+        "4 m backward"
+      ],
       "answer": 0,
       "right": "Correct. You end 3 m ahead of where you started.",
       "wrong": "Not quite. Find where you finish, not how far you walked."
     },
-
-    { "id": "s4", "type": "section", "text": "Vectors and their components" },
     {
-      "id": "s4.p1", "type": "text",
+      "id": "s4",
+      "type": "section",
+      "text": "Vectors and their components"
+    },
+    {
+      "id": "s4.p1",
+      "type": "text",
       "text": "Displacement has a size and a direction, so it is a vector. In two dimensions, any vector can be split into a horizontal part and a vertical part, called its components. Below, a displacement of {s4.v1.magnitude} m starts at {s4.v1.angle}° above the horizontal. Drag the slider to change the angle."
     },
-    { "id": "s4.v1", "type": "vector_components", "magnitude": 10, "angle": 30, "unit": "m", "interactive": true },
     {
-      "id": "s4.e1", "type": "equation",
+      "id": "s4.v1",
+      "type": "vector_components",
+      "magnitude": 10,
+      "angle": 30,
+      "unit": "m",
+      "interactive": true
+    },
+    {
+      "id": "s4.e1",
+      "type": "equation",
       "latex": "A_x = A\\cos\\theta",
       "caption": "Horizontal component"
     },
     {
-      "id": "s4.e2", "type": "equation",
+      "id": "s4.e2",
+      "type": "equation",
       "latex": "A_y = A\\sin\\theta",
       "caption": "Vertical component"
     },
     {
-      "id": "s4.p2", "type": "text",
+      "id": "s4.p2",
+      "type": "text",
       "text": "At the starting angle the components are {s4.v1.fx} m and {s4.v1.fy} m. As the angle grows, the horizontal component shrinks and the vertical component grows."
     }
   ]

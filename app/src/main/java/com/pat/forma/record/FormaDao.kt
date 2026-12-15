@@ -66,6 +66,19 @@ interface FormaDao {
     @Query("SELECT * FROM item WHERE sessionId = :sessionId AND position = :position LIMIT 1")
     suspend fun item(sessionId: String, position: Int): ItemEntity?
 
+    /**
+     * Practice questions the learner got wrong in this subject and has not since answered correctly,
+     * newest first, one per question. Used by "Revisit incorrect answers".
+     */
+    @Query(
+        "SELECT item.* FROM item JOIN session ON session.id = item.sessionId " +
+            "WHERE session.kind = 'PRACTICE' AND session.subjectId = :subjectId " +
+            "AND item.responseJson IS NOT NULL AND item.marks = 0 " +
+            "AND NOT EXISTS (SELECT 1 FROM item i2 WHERE i2.questionId = item.questionId AND i2.marks > 0) " +
+            "GROUP BY item.questionId ORDER BY item.id DESC LIMIT :limit"
+    )
+    suspend fun missedPracticeItems(subjectId: String, limit: Int): List<ItemEntity>
+
     /** All graded items touching a given objective — the raw evidence mastery is built from. */
     @Query(
         "SELECT item.* FROM item " +

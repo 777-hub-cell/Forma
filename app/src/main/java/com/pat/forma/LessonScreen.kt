@@ -26,15 +26,15 @@ import androidx.compose.ui.unit.sp
 import kotlinx.coroutines.CancellationException
 
 @Composable
-fun LessonScreen(onBack: () -> Unit) {
+fun LessonScreen(lessonId: String, onBack: () -> Unit) {
     val context = LocalContext.current
-    val lesson = remember { loadLesson(context, "motion") }
+    val lesson = remember(lessonId) { loadLesson(context, lessonId) }
+    androidx.compose.runtime.LaunchedEffect(lessonId) { StudyLog.started(context, lessonId) }
     var open by rememberSaveable { mutableStateOf(false) }
     var quote by rememberSaveable { mutableStateOf("") }
     var selected by rememberSaveable { mutableStateOf("") }
     // Held here so the chat survives closing the panel. Alternates question, reply.
     var messages by rememberSaveable { mutableStateOf(arrayListOf<String>()) }
-    var hasKey by remember { mutableStateOf(KeyVault.exists(context)) }
     val waiting = messages.size % 2 == 1
     BackHandler(open) { open = false }
 
@@ -57,7 +57,7 @@ fun LessonScreen(onBack: () -> Unit) {
     // The panel takes the lower part of the screen; the lesson above stays visible and scrollable.
     Column(Modifier.fillMaxSize().background(Paper).safeDrawingPadding()) {
         Box(Modifier.weight(0.45f)) {
-            LessonContent(lesson, onBack, selected, onSelect = { selected = it }) {
+            LessonContent(lessonId, lesson, onBack, selected, onSelect = { selected = it }) {
                 quote = it
                 selected = ""
                 open = true
@@ -71,17 +71,8 @@ fun LessonScreen(onBack: () -> Unit) {
             ) { SvgIcon(Svg.Chat, 26.dp, Color.White) }
         }
         if (open) InstructorPanel(
-            quote, messages, waiting, hasKey, Modifier.weight(0.55f),
+            quote, messages, waiting, Modifier.weight(0.55f),
             onSend = { messages = ArrayList(messages + it) },
-            onSaveKey = { key ->
-                try {
-                    KeyVault.save(context, key)
-                    hasKey = true
-                } catch (e: Exception) {
-                    // Leave the key card showing so the student can try again.
-                }
-            },
-            onForgetKey = { KeyVault.clear(context); hasKey = false },
             onClose = { open = false }
         )
     }
@@ -92,11 +83,8 @@ internal fun InstructorPanel(
     quote: String,
     messages: List<String>,
     waiting: Boolean,
-    hasKey: Boolean,
     modifier: Modifier,
     onSend: (String) -> Unit,
-    onSaveKey: (String) -> Unit,
-    onForgetKey: () -> Unit,
     onClose: () -> Unit
 ) {
     var draft by rememberSaveable { mutableStateOf("") }
@@ -111,12 +99,7 @@ internal fun InstructorPanel(
             .padding(horizontal = 16.dp, vertical = 8.dp)
     ) {
         Row(verticalAlignment = Alignment.CenterVertically) {
-            Label("Your instructor", 17, weight = FontWeight.Medium, modifier = Modifier.weight(1f))
-            if (hasKey) Box(
-                Modifier.heightIn(min = 48.dp).clip(RoundedCornerShape(12.dp))
-                    .clickable(onClick = onForgetKey).padding(horizontal = 12.dp),
-                Alignment.Center
-            ) { Label("Forget key", 13, Muted) }
+            Label(InstructorName.title(androidx.compose.ui.platform.LocalContext.current), 17, weight = FontWeight.Medium, modifier = Modifier.weight(1f))
             Box(Modifier.size(48.dp).clip(CircleShape).clickable(onClick = onClose), Alignment.Center) {
                 SvgIcon(Svg.Close, 22.dp, label = "Close instructor")
             }
@@ -129,7 +112,7 @@ internal fun InstructorPanel(
                 "“$quote”", 13, Muted,
                 modifier = Modifier.background(Paper, RoundedCornerShape(12.dp)).padding(12.dp)
             )
-            if (!hasKey) KeyCard(onSaveKey) else Label("What would you like me to explain?", 16)
+            Label("What would you like me to explain?", 16)
             messages.forEachIndexed { i, message ->
                 if (i % 2 == 0) {
                     // Only the student's messages get a bubble.
@@ -157,7 +140,7 @@ internal fun InstructorPanel(
             }
             if (waiting) Label("Thinking…", 15, Muted)
         }
-        if (hasKey) Row(
+        Row(
             Modifier.fillMaxWidth().border(1.dp, Track, RoundedCornerShape(28.dp)).padding(6.dp),
             verticalAlignment = Alignment.Bottom
         ) {
@@ -168,13 +151,13 @@ internal fun InstructorPanel(
                 textStyle = TextStyle(color = Ink, fontSize = 16.sp, fontFamily = FontFamily.Serif),
                 maxLines = 4,
                 decorationBox = { field ->
-                    if (draft.isEmpty()) Label("Ask your instructor", 16, Muted)
+                    if (draft.isEmpty()) Label(InstructorName.askHint(androidx.compose.ui.platform.LocalContext.current), 16, Muted)
                     field()
                 }
             )
             val canSend = draft.isNotBlank() && !waiting
             Box(
-                Modifier.size(42.dp).clip(CircleShape).background(if (canSend) Ink else Track)
+                Modifier.size(42.dp).clip(CircleShape).background(if (canSend) Coral else Track)
                     .clickable(enabled = canSend) {
                         onSend(draft.trim())
                         draft = ""
@@ -186,7 +169,7 @@ internal fun InstructorPanel(
 }
 
 @Composable
-internal fun KeyCard(onSave: (String) -> Unit) {
+internal fun KeyEntry(onSave: (String) -> Unit) {
     var key by remember { mutableStateOf("") }
     Column(
         Modifier.fillMaxWidth().background(Paper, RoundedCornerShape(16.dp)).padding(14.dp),
@@ -208,7 +191,7 @@ internal fun KeyCard(onSave: (String) -> Unit) {
         val canSave = key.isNotBlank()
         Box(
             Modifier.fillMaxWidth().heightIn(min = 48.dp).clip(RoundedCornerShape(12.dp))
-                .background(if (canSave) Ink else Track)
+                .background(if (canSave) Coral else Track)
                 .clickable(enabled = canSave) { onSave(key); key = "" },
             Alignment.Center
         ) { Label("Save key", 15, Color.White, FontWeight.Medium) }
