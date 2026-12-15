@@ -36,9 +36,11 @@ private val Graphite = Color(0xFF3A3835)
 private fun graphite(alpha: Float) = Graphite.copy(alpha = alpha)
 private fun shade(alpha: Float) = Color.Black.copy(alpha = alpha)
 
-private fun polygon(vararg points: Offset): Path = Path().apply {
-    moveTo(points[0].x, points[0].y)
-    for (i in 1 until points.size) lineTo(points[i].x, points[i].y)
+private fun polygon(p0: Offset, p1: Offset, p2: Offset, p3: Offset? = null): Path = Path().apply {
+    moveTo(p0.x, p0.y)
+    lineTo(p1.x, p1.y)
+    lineTo(p2.x, p2.y)
+    if (p3 != null) lineTo(p3.x, p3.y)
     close()
 }
 
