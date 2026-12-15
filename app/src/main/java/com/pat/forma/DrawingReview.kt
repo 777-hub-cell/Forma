@@ -174,7 +174,7 @@ fun DrawingUploadedScreen(file: String, focus: String, onBack: () -> Unit) {
     val image by produceState<ImageBitmap?>(null, file) {
         value = withContext(Dispatchers.IO) { loadDrawing(context, file) }
     }
-    val asked = focus.split(",).mapNotNull { id -> reviewFocus.firstOrNull { it.id == id }?.title }
+    val asked = focus.split(",").mapNotNull { id -> reviewFocus.firstOrNull { it.id == id }?.title }
 
     LanguagePage {
         BackRow("Review workspace", onBack)
