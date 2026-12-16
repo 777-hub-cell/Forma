@@ -36,6 +36,8 @@ internal val Muted: Color get() = if (Appearance.dark) Color(0xFFABA198) else Co
 /** Follow the accent colour chosen in Settings > Appearance. */
 internal val Coral: Color get() = Appearance.accent.main
 internal val CoralText: Color get() = Appearance.accent.text
+/** Accent for icons and text on the page: lightened in dark mode so it stays readable. */
+internal val AccentOnPaper: Color get() = if (Appearance.dark) lerp(Appearance.accent.main, Color.White, 0.25f) else Appearance.accent.text
 internal val Track: Color get() = if (Appearance.dark) Color(0xFF3A3430) else Color(0xFFE8E1DA)
 
 @Composable
@@ -48,7 +50,7 @@ internal fun Label(
 ) = BasicText(
     text,
     modifier,
-    TextStyle(color = color, fontSize = (size * Appearance.textScale).sp, fontWeight = weight, fontFamily = FontFamily.Serif)
+    TextStyle(color = color, fontSize = (size * Appearance.textScale).sp, fontWeight = weight, fontFamily = Appearance.font)
 )
 
 

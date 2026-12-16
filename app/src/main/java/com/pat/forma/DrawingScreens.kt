@@ -56,7 +56,6 @@ fun DrawingScreen(onBack: () -> Unit, onFoundations: () -> Unit, onReview: () ->
             "Learn the skill first. Learn how different tools help you apply it second."
         )
         OutlineButton("Review your work", Svg.ImagePlus, onReview)
-        PrimaryButton("Begin drawing foundations", onFoundations)
     }
 }
 
@@ -83,25 +82,13 @@ private fun JourneyRow(number: Int, stage: DrawStage, onClick: (() -> Unit)?) {
 private enum class PathState { Done, Current, UpNext, Locked }
 
 @Composable
-fun DrawingFoundationsScreen(onBack: () -> Unit) {
+fun DrawingFoundationsScreen(onBack: () -> Unit, onChapter: (String) -> Unit) {
     val context = LocalContext.current
     val done by remember { FormaDatabase.get(context).dao().completedLessonIds() }.collectAsState(emptyList())
     val total = drawingFoundations.size
     val finished = drawingFoundations.count { it.id in done }
     // The first lesson not yet completed, or -1 once all six are done.
     val current = drawingFoundations.indexOfFirst { it.id !in done }
-    var notice by rememberSaveable { mutableStateOf<String?>(null) }
-
-    fun showUnavailable(lesson: DrawLesson) {
-        notice = "${lesson.title} is still being written. It will open here as soon as it's ready."
-    }
-    LaunchedEffect(notice) {
-        if (notice != null) {
-            delay(4000)
-            notice = null
-        }
-    }
-
     Box(Modifier.fillMaxSize().background(Paper)) {
         LanguagePage {
             BackRow("Drawing", onBack)
@@ -128,7 +115,7 @@ fun DrawingFoundationsScreen(onBack: () -> Unit) {
                         current >= 0 && index == current + 1 -> PathState.UpNext
                         else -> PathState.Locked
                     }
-                    LessonPathRow(lesson, state, started = finished > 0) { showUnavailable(lesson) }
+                    LessonPathRow(lesson, state, started = finished > 0) { onChapter(lesson.id) }
                 }
             }
 
@@ -147,23 +134,6 @@ fun DrawingFoundationsScreen(onBack: () -> Unit) {
                 "Your tools",
                 "A pencil and paper are enough to begin. Digital drawing exercises will also be introduced where they make sense."
             )
-            if (current >= 0) {
-                PrimaryButton(if (finished == 0) "Start first lesson" else "Continue learning") {
-                    showUnavailable(drawingFoundations[current])
-                }
-            }
-        }
-
-        notice?.let { message ->
-            Box(Modifier.align(Alignment.BottomCenter).safeDrawingPadding().padding(16.dp)) {
-                Label(
-                    message, 14, Color.White,
-                    modifier = Modifier.fillMaxWidth().clip(RoundedCornerShape(16.dp)).background(Coral)
-                        .clickable { notice = null }
-                        .padding(16.dp)
-                        .semantics { liveRegion = LiveRegionMode.Polite }
-                )
-            }
         }
     }
 }

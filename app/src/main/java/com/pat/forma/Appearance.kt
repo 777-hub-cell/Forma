@@ -16,6 +16,7 @@ import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.semantics.semantics
+import androidx.compose.ui.text.font.FontFamily
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 
@@ -34,11 +35,23 @@ internal class TextSize(val name: String, val scale: Float)
 /** Every Label is multiplied by this, on top of the phone's own font size setting. */
 internal val textSizes = listOf(TextSize("Standard", 1.0f), TextSize("Large", 1.15f), TextSize("Largest", 1.3f))
 
+internal class FontChoice(val name: String, val family: FontFamily)
+
+/** System fonts only, so nothing has to be downloaded or bundled. */
+internal val fontChoices = listOf(
+    FontChoice("Serif", FontFamily.Serif),
+    FontChoice("Sans", FontFamily.SansSerif),
+    FontChoice("Mono", FontFamily.Monospace),
+    FontChoice("Phone", FontFamily.Default)
+)
+
 /** The look of the app. Held in Compose state, so changing it redraws every screen at once. */
 internal object Appearance {
     var accentIndex by mutableIntStateOf(0)
     var dark by mutableStateOf(false)
     var textIndex by mutableIntStateOf(1)
+    var fontIndex by mutableIntStateOf(0)
+    val font: FontFamily get() = fontChoices[fontIndex].family
     val accent: Accent get() = accents[accentIndex]
     val textScale: Float get() = textSizes[textIndex].scale
 
@@ -46,6 +59,7 @@ internal object Appearance {
 
     fun load(context: Context) {
         dark = prefs(context).getBoolean("dark", false)
+        fontIndex = prefs(context).getInt("font", 0).coerceIn(fontChoices.indices)
         accentIndex = prefs(context).getInt("accent", 0).coerceIn(accents.indices)
         textIndex = prefs(context).getInt("text", 1).coerceIn(textSizes.indices)
     }
@@ -60,6 +74,11 @@ internal object Appearance {
         prefs(context).edit().putBoolean("dark", on).apply()
     }
 
+    fun chooseFont(context: Context, index: Int) {
+        fontIndex = index
+        prefs(context).edit().putInt("font", index).apply()
+    }
+
     fun chooseText(context: Context, index: Int) {
         textIndex = index
         prefs(context).edit().putInt("text", index).apply()
@@ -72,63 +91,48 @@ fun AppearanceScreen(onBack: () -> Unit) {
     LanguagePage {
         BackRow("Settings", onBack)
         Label("Appearance", 28, weight = FontWeight.Medium)
-        Label("Theme, accent colour and text size, all in one place.", 14, Muted)
 
-        Label("Theme", 20, weight = FontWeight.Medium)
-        SoftCard {
-            ChoiceRow("Light", "Warm paper background", !Appearance.dark, true) { Appearance.chooseDark(context, false) }
-            Rule()
-            ChoiceRow("Dark", "Easier on the eyes at night", Appearance.dark, true) { Appearance.chooseDark(context, true) }
-        }
+        Label("Theme", 16, weight = FontWeight.Medium)
+        PrefSegmented(
+            listOf(PrefOption("light", "Light"), PrefOption("dark", "Dark")),
+            if (Appearance.dark) "dark" else "light"
+        ) { Appearance.chooseDark(context, it == "dark") }
 
-        Label("Accent colour", 20, weight = FontWeight.Medium)
-        SoftCard {
-            Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.SpaceBetween) {
-                accents.forEachIndexed { index, accent ->
-                    val on = index == Appearance.accentIndex
-                    Box(
-                        Modifier.size(48.dp).clip(CircleShape).background(accent.main)
-                            .selectable(on, role = Role.RadioButton) { Appearance.chooseAccent(context, index) }
-                            .semantics { contentDescription = accent.name },
-                        Alignment.Center
-                    ) { if (on) SvgIcon(Svg.Check, 24.dp, Color.White) }
-                }
-            }
+        Row(Modifier.fillMaxWidth()) {
+            Label("Accent colour", 16, weight = FontWeight.Medium, modifier = Modifier.weight(1f))
             Label(Appearance.accent.name, 14, Muted)
         }
-
-        Label("Text size", 20, weight = FontWeight.Medium)
-        SoftCard {
-            textSizes.forEachIndexed { index, size ->
-                if (index > 0) Rule()
-                ChoiceRow(size.name, "${(size.scale * 100).toInt()}%", index == Appearance.textIndex, true) {
-                    Appearance.chooseText(context, index)
+        Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.SpaceBetween) {
+            accents.forEachIndexed { index, accent ->
+                val on = index == Appearance.accentIndex
+                Box(
+                    Modifier.size(48.dp).selectable(on, role = Role.RadioButton) { Appearance.chooseAccent(context, index) }
+                        .semantics { contentDescription = accent.name },
+                    Alignment.Center
+                ) {
+                    Box(Modifier.size(40.dp).background(accent.main, CircleShape), Alignment.Center) {
+                        if (on) SvgIcon(Svg.Check, 22.dp, Color.White)
+                    }
                 }
             }
         }
+
+        Label("Font", 16, weight = FontWeight.Medium)
+        PrefSegmented(
+            fontChoices.mapIndexed { index, font -> PrefOption("$index", font.name) },
+            "${Appearance.fontIndex}"
+        ) { Appearance.chooseFont(context, it.toInt()) }
+
+        Label("Text size", 16, weight = FontWeight.Medium)
+        PrefSegmented(
+            textSizes.mapIndexed { index, size -> PrefOption("$index", size.name) },
+            "${Appearance.textIndex}"
+        ) { Appearance.chooseText(context, it.toInt()) }
 
         SoftCard {
             Label("PREVIEW", 12, Muted)
             Label("Learn to see before you draw.", 18, weight = FontWeight.Medium)
             Label("This is how lesson text and descriptions will read.", 14, Muted)
         }
-    }
-}
-
-@Composable
-private fun ChoiceRow(title: String, note: String, selected: Boolean, enabled: Boolean, onClick: () -> Unit) {
-    Row(
-        Modifier.fillMaxWidth().heightIn(min = 52.dp)
-            .selectable(selected, enabled, Role.RadioButton, onClick),
-        verticalAlignment = Alignment.CenterVertically
-    ) {
-        Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(4.dp)) {
-            Label(title, 16, if (enabled) Ink else Muted, FontWeight.Medium)
-            Label(note, 12, Muted)
-        }
-        Box(
-            Modifier.size(24.dp).border(2.dp, if (selected) Coral else Track, CircleShape),
-            Alignment.Center
-        ) { if (selected) Box(Modifier.size(12.dp).background(Coral, CircleShape)) }
     }
 }

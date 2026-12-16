@@ -148,7 +148,7 @@ internal fun InstructorPanel(
                 draft, { if (it.length <= 500) draft = it },
                 Modifier.weight(1f).padding(horizontal = 12.dp, vertical = 10.dp)
                     .semantics { contentDescription = "Your question" },
-                textStyle = TextStyle(color = Ink, fontSize = 16.sp, fontFamily = FontFamily.Serif),
+                textStyle = TextStyle(color = Ink, fontSize = 16.sp, fontFamily = Appearance.font),
                 maxLines = 4,
                 decorationBox = { field ->
                     if (draft.isEmpty()) Label(InstructorName.askHint(androidx.compose.ui.platform.LocalContext.current), 16, Muted)
@@ -171,29 +171,29 @@ internal fun InstructorPanel(
 @Composable
 internal fun KeyEntry(onSave: (String) -> Unit) {
     var key by remember { mutableStateOf("") }
-    Column(
-        Modifier.fillMaxWidth().background(Paper, RoundedCornerShape(16.dp)).padding(14.dp),
-        verticalArrangement = Arrangement.spacedBy(10.dp)
-    ) {
-        Label("Connect DeepSeek", 16, weight = FontWeight.Medium)
-        Label(
-            "Paste an API key from your DeepSeek account. It is encrypted on this phone and only used when you ask a question.",
-            13, Muted
-        )
+    Column(Modifier.fillMaxWidth(), verticalArrangement = Arrangement.spacedBy(10.dp)) {
         BasicTextField(
             key, { key = it },
-            Modifier.fillMaxWidth().border(1.dp, Track, RoundedCornerShape(12.dp)).padding(12.dp)
+            Modifier.fillMaxWidth().background(CardColor, RoundedCornerShape(12.dp))
+                .border(1.dp, Track, RoundedCornerShape(12.dp)).padding(14.dp)
                 .semantics { contentDescription = "DeepSeek API key" },
             textStyle = TextStyle(color = Ink, fontSize = 15.sp, fontFamily = FontFamily.Monospace),
             singleLine = true,
-            visualTransformation = PasswordVisualTransformation()
+            visualTransformation = PasswordVisualTransformation(),
+            decorationBox = { field ->
+                Box {
+                    if (key.isEmpty()) Label("Paste your DeepSeek API key", 14, Muted)
+                    field()
+                }
+            }
         )
+        Label("Encrypted on this phone and only used when you ask a question.", 12, Muted)
         val canSave = key.isNotBlank()
         Box(
             Modifier.fillMaxWidth().heightIn(min = 48.dp).clip(RoundedCornerShape(12.dp))
                 .background(if (canSave) Coral else Track)
                 .clickable(enabled = canSave) { onSave(key); key = "" },
             Alignment.Center
-        ) { Label("Save key", 15, Color.White, FontWeight.Medium) }
+        ) { Label("Save key", 15, if (canSave) Color.White else Muted, FontWeight.Medium) }
     }
 }

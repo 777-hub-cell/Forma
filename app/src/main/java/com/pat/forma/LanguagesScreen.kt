@@ -90,7 +90,10 @@ internal fun ListenLink(text: String, onClick: () -> Unit) {
 
 @Composable
 internal fun Pill(text: String) {
-    Label(text, 12, Green, modifier = Modifier.background(GreenTint, RoundedCornerShape(50)).padding(horizontal = 12.dp, vertical = 6.dp))
+    Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(6.dp)) {
+        SvgIcon(Svg.Check, 16.dp, Green)
+        Label(text, 12, Green)
+    }
 }
 
 private fun whenText(timestamp: Long): String {

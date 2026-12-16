@@ -38,9 +38,9 @@ import kotlinx.coroutines.flow.combine
 import java.text.DateFormat
 import java.util.Date
 
-private val Peach: Color get() = if (Appearance.dark) Color(0xFF45332C) else Color(0xFFEAD3C6)
+private val Peach: Color get() = androidx.compose.ui.graphics.lerp(Paper, Appearance.accent.main, 0.2f)
 private val Tile: Color get() = if (Appearance.dark) Color(0xFF332C27) else Color(0xFFEFE3D9)
-private val Brown: Color get() = if (Appearance.dark) Color(0xFFE0957C) else Color(0xFFA65D45)
+private val Brown: Color get() = AccentOnPaper
 
 private const val USER = "M12 4a4 4 0 1 0 0 8a4 4 0 1 0 0 -8zM5 21v-1c0-7 14-7 14 0v1"
 private const val PALETTE = "M12 3a9 9 0 1 0 0 18c1.6 0 2-1 1.5-2s0-2 1.5-2h2a4 4 0 0 0 4-4c0-5-4-10-9-10zM7 11h.01M10 7h.01M15 7h.01"
@@ -97,7 +97,7 @@ private fun SettingRow(
         Modifier.fillMaxWidth().clickable(onClick = onClick).padding(vertical = 10.dp),
         verticalAlignment = Alignment.CenterVertically
     ) {
-        if (icon != null) Box(Modifier.width(44.dp)) { SvgIcon(icon, 24.dp, Brown) }
+        if (icon != null) Box(Modifier.width(44.dp)) { SvgIcon(icon, 24.dp, Muted) }
         Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(6.dp)) {
             Label(title, 16, weight = FontWeight.Bold)
             Label(note, 12, Muted)
@@ -123,8 +123,8 @@ fun SettingsScreen(
     Page("Settings", onBack) {
         Label("YOUR LEARNING SPACE", 12, Muted)
         Row(Modifier.clickable(onClick = onProfile), verticalAlignment = Alignment.CenterVertically) {
-            Box(Modifier.size(64.dp).background(Peach, RoundedCornerShape(18.dp)), Alignment.Center) {
-                SvgIcon(USER, 30.dp, Brown)
+            Box(Modifier.size(64.dp).background(CardColor, RoundedCornerShape(18.dp)), Alignment.Center) {
+                SvgIcon(USER, 30.dp, Muted)
             }
             Column(Modifier.weight(1f).padding(horizontal = 14.dp), Arrangement.spacedBy(8.dp)) {
                 Label("Your profile", 16, weight = FontWeight.Bold)
@@ -295,7 +295,7 @@ private fun Field(name: String, hint: String, value: String, lines: Int, onChang
     Label(name, 13, Brown)
     BasicTextField(
         value, onChange, Modifier.fillMaxWidth().outlined().padding(18.dp),
-        textStyle = TextStyle(color = Ink, fontSize = 16.sp, fontFamily = FontFamily.Serif),
+        textStyle = TextStyle(color = Ink, fontSize = 16.sp, fontFamily = Appearance.font),
         singleLine = lines == 1, minLines = lines,
         decorationBox = { field ->
             if (value.isEmpty()) Label(hint, 16, Muted)
@@ -346,7 +346,7 @@ private fun Empty(icon: String, title: String, note: String) {
         SvgIcon(icon, 40.dp, Color(0xFFC29A84))
         Label(title, 16, weight = FontWeight.Bold)
         BasicText(note, style = TextStyle(color = Muted, fontSize = 13.sp,
-            fontFamily = FontFamily.Serif, textAlign = TextAlign.Center))
+            fontFamily = Appearance.font, textAlign = TextAlign.Center))
     }
 }
 
@@ -407,11 +407,16 @@ fun RecordScreen(kind: String, onBack: () -> Unit) {
         }
         "mastery" -> Page("Mastery", onBack) {
             Label("Your understanding of individual concepts across Mathematics and Physics.", 13, Muted)
-            Row(horizontalArrangement = Arrangement.spacedBy(10.dp)) {
-                listOf("Strong" to Color(0xFFD5E8D4), "Developing" to Color(0xFFF6DCC8), "Needs work" to Track)
+            Row(horizontalArrangement = Arrangement.spacedBy(18.dp)) {
+                listOf("Strong" to Green, "Developing" to Color(0xFFD08A4E), "Needs work" to Muted)
                     .forEach { (text, color) ->
-                        Label(text, 13, modifier = Modifier.background(color, CircleShape)
-                            .padding(horizontal = 14.dp, vertical = 8.dp))
+                        Row(
+                            verticalAlignment = Alignment.CenterVertically,
+                            horizontalArrangement = Arrangement.spacedBy(6.dp)
+                        ) {
+                            Box(Modifier.size(10.dp).background(color, CircleShape))
+                            Label(text, 13)
+                        }
                     }
             }
             Heading("Mathematics")

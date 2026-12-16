@@ -151,7 +151,7 @@ private fun Composer(
             BasicTextField(
                 draft, { if (it.length <= 300) onDraft(it) },
                 Modifier.weight(1f).padding(vertical = 12.dp).semantics { contentDescription = "Your reply" },
-                textStyle = TextStyle(color = Ink, fontSize = 17.sp, fontFamily = FontFamily.Serif),
+                textStyle = TextStyle(color = Ink, fontSize = 17.sp, fontFamily = Appearance.font),
                 maxLines = 4,
                 decorationBox = { field ->
                     Box {

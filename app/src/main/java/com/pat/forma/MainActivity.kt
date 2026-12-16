@@ -35,7 +35,8 @@ class MainActivity : ComponentActivity() {
                         onOpenLanguages = { nav.navigate("languages") { launchSingleTop = true } },
                         onOpenPractice = { nav.navigate("practice") { launchSingleTop = true } },
                         onOpenBiology = { nav.navigate("biology") { launchSingleTop = true } },
-                        onOpenDrawing = { nav.navigate("drawing") { launchSingleTop = true } }
+                        onOpenDrawing = { nav.navigate("drawing") { launchSingleTop = true } },
+                        onOpenLesson = { nav.navigate("lesson/$it") { launchSingleTop = true } }
                     )
                 }
                 composable("drawing") {
@@ -64,7 +65,13 @@ class MainActivity : ComponentActivity() {
                     )
                 }
                 composable("drawing/foundations") {
-                    DrawingFoundationsScreen(onBack = { nav.popBackStack() })
+                    DrawingFoundationsScreen(
+                        onBack = { nav.popBackStack() },
+                        onChapter = { nav.navigate("drawing/chapter/$it") { launchSingleTop = true } }
+                    )
+                }
+                composable("drawing/chapter/{id}") { entry ->
+                    DrawingChapterScreen(entry.arguments?.getString("id").orEmpty()) { nav.popBackStack() }
                 }
                 composable("settings") {
                     SettingsScreen(

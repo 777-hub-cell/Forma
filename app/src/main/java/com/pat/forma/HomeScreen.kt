@@ -36,7 +36,8 @@ fun HomeScreen(
     onOpenLanguages: () -> Unit = {},
     onOpenPractice: () -> Unit = {},
     onOpenBiology: () -> Unit = {},
-    onOpenDrawing: () -> Unit = {}
+    onOpenDrawing: () -> Unit = {},
+    onOpenLesson: (String) -> Unit = {}
 ) {
     var now by remember { mutableStateOf(Date()) }
     LaunchedEffect(Unit) {
@@ -81,7 +82,7 @@ fun HomeScreen(
         Label(SimpleDateFormat("EEEE · d MMMM", Locale.UK).format(now).uppercase(), 13, Muted)
 
         Spacer(Modifier.height(24.dp))
-        LessonCard(progress = 0.35f)
+        LessonCard(onOpenLesson)
 
         Spacer(Modifier.height(24.dp))
         Label("Explore your subjects", 23)
@@ -117,7 +118,11 @@ fun HomeScreen(
 }
 
 @Composable
-private fun LessonCard(progress: Float) {
+private fun LessonCard(onOpen: (String) -> Unit) {
+    val context = androidx.compose.ui.platform.LocalContext.current
+    val last = StudyLog.lastLesson(context)
+    val id = last ?: "motion"
+    val lesson = remember(id) { loadLesson(context, id) }
     Column(
         Modifier
             .fillMaxWidth()
@@ -137,18 +142,11 @@ private fun LessonCard(progress: Float) {
             ) { SvgIcon(Svg.More, 22.dp, Muted) }
         }
         Spacer(Modifier.height(10.dp))
-        Label("Classical Mechanics", 23)
+        Label(lesson.title, 23)
+        Spacer(Modifier.height(10.dp))
+        Label(lesson.stage, 13, Muted)
         Spacer(Modifier.height(16.dp))
-        Label("Physics · Chapter 02", 13, Muted)
-        Spacer(Modifier.height(24.dp))
-        Row(Modifier.fillMaxWidth()) {
-            Label("Your progress", 13, Muted, modifier = Modifier.weight(1f))
-            Label("${(progress * 100).toInt()}%", 15)
-        }
-        Spacer(Modifier.height(12.dp))
-        ProgressBar(progress)
-        Spacer(Modifier.height(12.dp))
-        PrimaryButton("Resume lesson") { /* lesson screen not built yet */ }
+        PrimaryButton(if (last == null) "Start lesson" else "Resume lesson") { onOpen(id) }
     }
 }
 

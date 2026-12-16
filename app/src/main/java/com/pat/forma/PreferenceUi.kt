@@ -22,8 +22,7 @@ import androidx.compose.ui.window.Dialog
  * Everything is kept on the phone in the "forma_settings" preferences file.
  */
 
-internal val PrefBrown = Color(0xFFA65D45)
-private val PrefGreenTint = Color(0xFFE3F0E8)
+internal val PrefBrown: Color get() = AccentOnPaper
 
 internal object PrefStore {
     private fun p(c: Context) = c.getSharedPreferences("forma_settings", Context.MODE_PRIVATE)
@@ -58,11 +57,13 @@ internal fun PrefPage(title: String, subtitle: String, onBack: () -> Unit, conte
 internal fun PrefHeading(text: String) =
     Label(text, 17, weight = FontWeight.Bold, modifier = Modifier.padding(top = 6.dp))
 
+/** A small switch. The row around it handles the tap. */
 @Composable
-internal fun PrefPill(on: Boolean) {
-    Box(Modifier.background(if (on) PrefGreenTint else Track, RoundedCornerShape(50)).padding(horizontal = 14.dp, vertical = 8.dp)) {
-        Label(if (on) "On" else "Off", 13, if (on) Green else Muted)
-    }
+internal fun PrefSwitch(on: Boolean) {
+    Box(
+        Modifier.size(width = 46.dp, height = 28.dp).background(if (on) Coral else Track, CircleShape).padding(3.dp),
+        if (on) Alignment.CenterEnd else Alignment.CenterStart
+    ) { Box(Modifier.size(22.dp).background(Color.White, CircleShape)) }
 }
 
 /** A row that switches something on or off. The whole row is the switch. */
@@ -76,7 +77,7 @@ internal fun PrefToggle(title: String, note: String, value: Boolean, onChange: (
             Label(title, 16)
             if (note.isNotEmpty()) Label(note, 12, Muted)
         }
-        PrefPill(value)
+        PrefSwitch(value)
     }
 }
 

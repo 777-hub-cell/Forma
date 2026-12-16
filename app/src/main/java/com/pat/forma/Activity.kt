@@ -6,7 +6,8 @@ import android.content.Context
 internal object StudyLog {
     private fun p(c: Context) = c.getSharedPreferences("forma_log", Context.MODE_PRIVATE)
     private fun today() = System.currentTimeMillis() / 86_400_000L
-    fun started(c: Context, id: String) = p(c).edit().putLong("start_$id", today()).apply()
+    fun started(c: Context, id: String) = p(c).edit().putLong("start_$id", today()).putString("last_lesson", id).apply()
+    fun lastLesson(c: Context): String? = p(c).getString("last_lesson", null)
     fun completed(c: Context, id: String) = p(c).edit().putLong("done_$id", today()).apply()
     fun practised(c: Context) = p(c).edit().putLong("practice", today()).apply()
 

@@ -220,7 +220,7 @@ private fun DrawScope.drawFormsStudy() {
     sphere(0.33f * w, 0.36f * h, 0.2f * h)
     cube(0.26f * w, 0.76f * h, 0.34f * h)
     cylinder(0.56f * w, 0.84f * h, min(0.085f * w, 0.14f * h), 0.4f * h)
-    pencil(0.76f * w, 0.08f * h, 0.95f * h, 0.055f * h, -24f)
+    pencil(0.76f * w, 0.08f * h, 0.86f * h, 0.055f * h, -14f)
 }
 
 private fun DrawScope.drawObservationStudy() {
@@ -274,7 +274,7 @@ private fun DrawScope.drawTraditional() {
         drawCircle(graphite(0.7f), 0.1f * u, Offset(0f, 0.16f * u), style = pen)
         drawLine(graphite(0.7f), Offset(-0.18f * u, 0.3f * u), Offset(0.2f * u, 0.3f * u), u * 0.014f, StrokeCap.Round)
     }
-    pencil(w * 0.78f, h * 0.12f, 0.8f * h, 0.075f * u, -32f)
+    pencil(w * 0.76f, h * 0.12f, 0.8f * h, 0.075f * u, -14f)
 }
 
 private fun DrawScope.drawDigital() {

@@ -271,7 +271,7 @@ private fun QuestionCard(
                                 response, { if (!checked && it.length <= 16) draft = it },
                                 Modifier.fillMaxWidth().padding(vertical = 6.dp).semantics { contentDescription = "Your answer" },
                                 enabled = !checked, singleLine = true,
-                                textStyle = TextStyle(color = Ink, fontSize = 24.sp, fontFamily = FontFamily.Serif)
+                                textStyle = TextStyle(color = Ink, fontSize = 24.sp, fontFamily = Appearance.font)
                             )
                             Box(Modifier.fillMaxWidth().height(1.5.dp).background(Muted))
                         }

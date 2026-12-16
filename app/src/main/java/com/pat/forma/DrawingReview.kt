@@ -37,7 +37,7 @@ private class ReviewFocus(val id: String, val title: String, val note: String, v
 private val reviewFocus = listOf(
     ReviewFocus("observation", "Observation", "Accuracy and details", Svg.Eye),
     ReviewFocus("proportions", "Proportions", "Shapes and measurements", Svg.Shapes),
-    ReviewFocus("structure", "Structure", "Form and perspective", Svg.Square, true),
+    ReviewFocus("structure", "Structure", "Form and perspective", Svg.Cube),
     ReviewFocus("light", "Light & shadow", "Values and shading", Svg.Sun),
     ReviewFocus("technique", "Technique", "Lines and execution", Svg.Pencil),
     ReviewFocus("overall", "Overall critique", "Review everything", Svg.Frame)

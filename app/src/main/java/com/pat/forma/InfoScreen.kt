@@ -6,6 +6,7 @@ import androidx.compose.foundation.layout.padding
 import androidx.compose.runtime.*
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 
 @Composable
@@ -17,20 +18,22 @@ internal fun InfoScreen(page: String, onBack: () -> Unit) {
         if (page == "ai") {
             var hasKey by remember { mutableStateOf(KeyVault.exists(context)) }
             Label("AI & API usage", 28)
+            val used = Usage.today(context)
             SoftCard {
-                Label("${Usage.today(context)} of $DAILY_LIMIT questions used today", 18)
-                Label("Resets at midnight UTC. Model: $MODEL (DeepSeek).", 13, Muted)
+                Label("$used of $DAILY_LIMIT questions used today", 18)
+                ProgressBar(used / DAILY_LIMIT.toFloat())
+                Label("Resets at midnight UTC. Model: $MODEL.", 13, Muted)
             }
-            SoftCard {
-                Label(if (hasKey) "API key saved on this phone" else "Paste your DeepSeek API key to use the AI features.", 14)
-                if (!hasKey) KeyEntry { key ->
-                    KeyVault.save(context, key)
-                    hasKey = true
-                }
-                if (hasKey) Label("Remove key", 15, CoralText, modifier = Modifier.clickable {
+            Label("DeepSeek API key", 16, weight = FontWeight.Medium)
+            if (hasKey) {
+                Label("Your key is saved on this phone.", 14, Muted)
+                OutlineButton("Remove key") {
                     KeyVault.clear(context)
                     hasKey = false
-                }.padding(vertical = 12.dp))
+                }
+            } else KeyEntry { key ->
+                KeyVault.save(context, key)
+                hasKey = true
             }
         } else {
             val version = context.packageManager.getPackageInfo(context.packageName, 0).versionName

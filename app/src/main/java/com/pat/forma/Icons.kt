@@ -60,6 +60,7 @@ internal object Svg {
     const val Lock = "M5 11h14v10H5zM8 11V7a4 4 0 0 1 8 0v4"
     /** Draw with filled = true: a solid square. */
     const val Square = "M5 5h14v14H5z"
+    const val Cube = "M12 2l9 5v10l-9 5-9-5V7zM3 7l9 5 9-5M12 12v10"
     const val ImagePlus = "M14 4H5a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-9M4 16l4-4 4 4 3-3 5 5M17 2v6M14 5h6M8 8.5a1 1 0 1 0 2 0a1 1 0 1 0 -2 0"
     const val Frame = "M4 9V4h5M15 4h5v5M20 15v5h-5M9 20H4v-5"
 }
