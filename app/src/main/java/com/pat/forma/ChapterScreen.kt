@@ -24,6 +24,10 @@ fun ChapterScreen(stageId: String, chapterId: String, onBack: () -> Unit, onLess
     ) {
         item {
             BackRow(stage.title, onBack)
+            chapter.level?.let { levelText ->
+                LevelBadge(levelText)
+                Spacer(Modifier.height(10.dp))
+            }
             Label(chapter.title, 28, weight = FontWeight.Medium)
             Spacer(Modifier.height(10.dp))
             Label(chapter.summary.orEmpty(), 13, Muted)
@@ -39,7 +43,9 @@ fun ChapterScreen(stageId: String, chapterId: String, onBack: () -> Unit, onLess
         }
         itemsIndexed(chapter.lessons, key = { _, l -> l.id }) { i, lesson ->
             val ready = lesson.status == LessonStatus.AVAILABLE
-            NumberedRow(i + 1, lesson.title, "", if (ready) "Available" else "Coming soon",
+            val statusLabel = if (ready) "Available" else "Coming soon"
+            val note = listOfNotNull(lesson.level, statusLabel).joinToString(" · ")
+            NumberedRow(i + 1, lesson.title, "", note,
                 if (ready) ({ onLesson(lesson.id) }) else null)
         }
     }

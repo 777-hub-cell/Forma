@@ -32,6 +32,10 @@ fun StageScreen(stageId: String, onBack: () -> Unit, onChapter: (String) -> Unit
     ) {
         item {
             BackRow("Physics", onBack)
+            stage.level?.let { levelText ->
+                LevelBadge(levelText)
+                Spacer(Modifier.height(10.dp))
+            }
             Label(stage.title, 28, weight = FontWeight.Medium)
             Spacer(Modifier.height(10.dp))
             Label(stage.summary, 13, Muted)
@@ -52,7 +56,8 @@ fun StageScreen(stageId: String, onBack: () -> Unit, onChapter: (String) -> Unit
                 weight = FontWeight.Medium)
         }
         itemsIndexed(stage.chapters, key = { _, c -> c.id }) { i, chapter ->
-            NumberedRow(i + 1, chapter.title, chapter.summary.orEmpty(), Progress.availabilityLabel(chapter)) {
+            val note = listOfNotNull(chapter.level, Progress.availabilityLabel(chapter)).joinToString(" · ")
+            NumberedRow(i + 1, chapter.title, chapter.summary.orEmpty(), note) {
                 onChapter(chapter.id)
             }
         }

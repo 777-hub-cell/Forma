@@ -1,0 +1,588 @@
+{
+  "blueprint": {
+    "id": "bp-electrostatics",
+    "scopeType": "chapter",
+    "scopeId": "electrostatics",
+    "questionCount": 12,
+    "timeLimitMinutes": null,
+    "passMark": 9,
+    "sections": [
+      {
+        "title": "Conceptual Understanding",
+        "category": "CONCEPTUAL_UNDERSTANDING",
+        "count": 5,
+        "marksEach": 1
+      },
+      {
+        "title": "Calculations & Applications",
+        "category": "CALCULATION",
+        "count": 7,
+        "marksEach": 1
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "q-elc-01",
+      "version": 1,
+      "objectives": [
+        "obj-elc-1"
+      ],
+      "category": "CONCEPTUAL_UNDERSTANDING",
+      "answerFormat": "MULTIPLE_CHOICE",
+      "difficulty": "easy",
+      "marks": 1,
+      "uses": [
+        "PRACTICE",
+        "CHAPTER"
+      ],
+      "prompt": "When a neutral polythene rod is rubbed with a dry woollen cloth, the rod becomes negatively charged. Why?",
+      "answer": {
+        "options": [
+          {
+            "id": "a",
+            "text": "Electrons are transferred from the woollen cloth onto the polythene rod"
+          },
+          {
+            "id": "b",
+            "text": "Protons are transferred from the polythene rod onto the woollen cloth"
+          },
+          {
+            "id": "c",
+            "text": "New negative charges are created from friction energy"
+          }
+        ],
+        "correctOptionId": "a"
+      },
+      "hints": [
+        "Atomic nuclei (protons) stay fixed in solids; only electrons move."
+      ],
+      "solution": [
+        "Charge is conserved: electrons move from wool to polythene, leaving wool positive and polythene negative."
+      ]
+    },
+    {
+      "id": "q-elc-02",
+      "version": 1,
+      "objectives": [
+        "obj-elc-2"
+      ],
+      "category": "CONCEPTUAL_UNDERSTANDING",
+      "answerFormat": "MULTIPLE_CHOICE",
+      "difficulty": "medium",
+      "marks": 1,
+      "uses": [
+        "PRACTICE",
+        "CHAPTER"
+      ],
+      "prompt": "Two point charges exert an electrostatic force F on each other when separated by distance r. If the distance between them is tripled to 3r, what is the new force?",
+      "answer": {
+        "options": [
+          {
+            "id": "a",
+            "text": "F / 9"
+          },
+          {
+            "id": "b",
+            "text": "F / 3"
+          },
+          {
+            "id": "c",
+            "text": "3F"
+          }
+        ],
+        "correctOptionId": "a"
+      },
+      "hints": [
+        "Coulomb's law follows an inverse-square relationship: F ∝ 1 / r²."
+      ],
+      "solution": [
+        "Tripling r changes 1 / r² by 1 / 3² = 1 / 9, so the force becomes F / 9."
+      ]
+    },
+    {
+      "id": "q-elc-03",
+      "version": 1,
+      "objectives": [
+        "obj-elc-3"
+      ],
+      "category": "CONCEPTUAL_UNDERSTANDING",
+      "answerFormat": "MULTIPLE_CHOICE",
+      "difficulty": "easy",
+      "marks": 1,
+      "uses": [
+        "PRACTICE",
+        "CHAPTER"
+      ],
+      "prompt": "How is the direction of an electric field at a point defined?",
+      "answer": {
+        "options": [
+          {
+            "id": "a",
+            "text": "The direction of the electrostatic force experienced by a small positive test charge placed at that point"
+          },
+          {
+            "id": "b",
+            "text": "The direction in which a free electron accelerates at that point"
+          },
+          {
+            "id": "c",
+            "text": "Always pointing straight toward the nearest negative or positive charge"
+          }
+        ],
+        "correctOptionId": "a"
+      },
+      "hints": [
+        "Electric field direction uses a positive test charge by convention."
+      ],
+      "solution": [
+        "By definition, E = F / q points in the direction of the force on a positive test charge."
+      ]
+    },
+    {
+      "id": "q-elc-04",
+      "version": 1,
+      "objectives": [
+        "obj-elc-3"
+      ],
+      "category": "CONCEPTUAL_UNDERSTANDING",
+      "answerFormat": "MULTIPLE_CHOICE",
+      "difficulty": "medium",
+      "marks": 1,
+      "uses": [
+        "PRACTICE",
+        "CHAPTER"
+      ],
+      "prompt": "Which property of electric field lines indicates where the electric field is strongest?",
+      "answer": {
+        "options": [
+          {
+            "id": "a",
+            "text": "Where the field lines are drawn closest together"
+          },
+          {
+            "id": "b",
+            "text": "Where the field lines cross each other"
+          },
+          {
+            "id": "c",
+            "text": "Where the field lines are farthest apart"
+          }
+        ],
+        "correctOptionId": "a"
+      },
+      "hints": [
+        "Field line density represents field strength."
+      ],
+      "solution": [
+        "Closer spacing of field lines represents a greater electric field magnitude; field lines never cross."
+      ]
+    },
+    {
+      "id": "q-elc-05",
+      "version": 1,
+      "objectives": [
+        "obj-elc-4"
+      ],
+      "category": "CONCEPTUAL_UNDERSTANDING",
+      "answerFormat": "MULTIPLE_CHOICE",
+      "difficulty": "easy",
+      "marks": 1,
+      "uses": [
+        "PRACTICE",
+        "CHAPTER"
+      ],
+      "prompt": "What does a potential difference of 12 V between two points in an electric field mean?",
+      "answer": {
+        "options": [
+          {
+            "id": "a",
+            "text": "12 J of work is done per coulomb of charge moved between the two points"
+          },
+          {
+            "id": "b",
+            "text": "12 C of charge passes between the two points every second"
+          },
+          {
+            "id": "c",
+            "text": "A force of 12 N acts on every electron between the two points"
+          }
+        ],
+        "correctOptionId": "a"
+      },
+      "hints": [
+        "Use V = W / Q (1 volt = 1 joule per coulomb)."
+      ],
+      "solution": [
+        "Potential difference V = W / Q is the electrostatic work done per unit charge (12 J·C⁻¹)."
+      ]
+    },
+    {
+      "id": "q-elc-06",
+      "version": 1,
+      "objectives": [
+        "obj-elc-1"
+      ],
+      "category": "CALCULATION",
+      "answerFormat": "NUMERIC",
+      "difficulty": "easy",
+      "marks": 1,
+      "uses": [
+        "PRACTICE",
+        "CHAPTER"
+      ],
+      "prompt": "Two identical conducting spheres carry charges of +8.0 μC and -2.0 μC. They are touched together and then separated. What is the final charge on each sphere in μC?",
+      "params": {
+        "q1": 8.0,
+        "q2": -2.0
+      },
+      "answer": {
+        "valueExpression": "(q1 + q2) / 2",
+        "unit": "μC",
+        "tolerance": {
+          "relative": 0.01
+        }
+      },
+      "hints": [
+        "Identical spheres share the conserved net charge equally: Q_final = (Q₁ + Q₂) / 2."
+      ],
+      "solution": [
+        "Q_net = +8.0 + (-2.0) = +6.0 μC.",
+        "Each sphere gets +6.0 / 2 = +3.0 μC."
+      ]
+    },
+    {
+      "id": "q-elc-07",
+      "version": 2,
+      "objectives": [
+        "obj-elc-1"
+      ],
+      "category": "CALCULATION",
+      "answerFormat": "NUMERIC",
+      "difficulty": "medium",
+      "marks": 1,
+      "uses": [
+        "PRACTICE",
+        "CHAPTER"
+      ],
+      "prompt": "A plastic ruler acquires a charge of -4.8 × 10⁻¹² C. Taking the elementary charge as 1.6 × 10⁻¹⁹ C, how many millions of excess electrons are on it?",
+      "params": {
+        "q": 4.8e-12,
+        "qe": 1.6e-19
+      },
+      "answer": {
+        "valueExpression": "(q / qe) / (10 ^ 6)",
+        "unit": "million electrons",
+        "tolerance": {
+          "relative": 0.01
+        }
+      },
+      "hints": [
+        "Use n = |Q| / q_e."
+      ],
+      "solution": [
+        "n = q / e = 3.0 × 10⁷ = 30 million electrons."
+      ]
+    },
+    {
+      "id": "q-elc-08",
+      "version": 1,
+      "objectives": [
+        "obj-elc-2"
+      ],
+      "category": "CALCULATION",
+      "answerFormat": "NUMERIC",
+      "difficulty": "medium",
+      "marks": 1,
+      "uses": [
+        "PRACTICE",
+        "CHAPTER"
+      ],
+      "prompt": "Two point charges Q₁ = +3.0 μC and Q₂ = +4.0 μC are separated by 0.30 m in vacuum. Using k = 9.0 × 10⁹ N·m²·C⁻², calculate the magnitude of the repulsive force between them.",
+      "params": {
+        "k": 9000000000.0,
+        "q1": 3e-06,
+        "q2": 4e-06,
+        "r": 0.3
+      },
+      "answer": {
+        "valueExpression": "k * q1 * q2 / (r ^ 2)",
+        "unit": "N",
+        "tolerance": {
+          "relative": 0.01
+        }
+      },
+      "hints": [
+        "Convert μC to C (1 μC = 10⁻⁶ C) and apply F = k × Q₁ × Q₂ / r²."
+      ],
+      "solution": [
+        "F = (9.0 × 10⁹ × 3.0 × 10⁻⁶ × 4.0 × 10⁻⁶) / (0.30)² = 0.108 / 0.09 = 1.2 N."
+      ]
+    },
+    {
+      "id": "q-elc-09",
+      "version": 1,
+      "objectives": [
+        "obj-elc-3"
+      ],
+      "category": "CALCULATION",
+      "answerFormat": "NUMERIC",
+      "difficulty": "easy",
+      "marks": 1,
+      "uses": [
+        "PRACTICE",
+        "CHAPTER"
+      ],
+      "prompt": "A small test charge of +2.5 × 10⁻⁶ C experiences an electrostatic force of 0.075 N at a point in an electric field. What is the magnitude of the electric field strength at that point?",
+      "params": {
+        "f": 0.075,
+        "q": 2.5e-06
+      },
+      "answer": {
+        "valueExpression": "f / q",
+        "unit": "N·C⁻¹",
+        "tolerance": {
+          "relative": 0.01
+        }
+      },
+      "hints": [
+        "Use E = F / q."
+      ],
+      "solution": [
+        "E = 0.075 / (2.5 × 10⁻⁶) = 30 000 N·C⁻¹."
+      ]
+    },
+    {
+      "id": "q-elc-10",
+      "version": 1,
+      "objectives": [
+        "obj-elc-3"
+      ],
+      "category": "CALCULATION",
+      "answerFormat": "NUMERIC",
+      "difficulty": "hard",
+      "marks": 1,
+      "uses": [
+        "PRACTICE",
+        "CHAPTER"
+      ],
+      "prompt": "Calculate the magnitude of the electric field strength at a distance of 0.60 m from a point charge of +8.0 μC in vacuum. Use k = 9.0 × 10⁹ N·m²·C⁻².",
+      "params": {
+        "k": 9000000000.0,
+        "q": 8e-06,
+        "r": 0.6
+      },
+      "answer": {
+        "valueExpression": "k * q / (r ^ 2)",
+        "unit": "N·C⁻¹",
+        "tolerance": {
+          "relative": 0.01
+        }
+      },
+      "hints": [
+        "Use E = k × Q / r²."
+      ],
+      "solution": [
+        "E = (9.0 × 10⁹ × 8.0 × 10⁻⁶) / (0.60)² = 72 000 / 0.36 = 200 000 N·C⁻¹."
+      ]
+    },
+    {
+      "id": "q-elc-11",
+      "version": 1,
+      "objectives": [
+        "obj-elc-4"
+      ],
+      "category": "CALCULATION",
+      "answerFormat": "NUMERIC",
+      "difficulty": "easy",
+      "marks": 1,
+      "uses": [
+        "PRACTICE",
+        "CHAPTER"
+      ],
+      "prompt": "How much electrostatic work is required to move a charge of +0.40 C across a potential difference of 15 V?",
+      "params": {
+        "q": 0.4,
+        "v": 15.0
+      },
+      "answer": {
+        "valueExpression": "v * q",
+        "unit": "J",
+        "tolerance": {
+          "relative": 0.01
+        }
+      },
+      "hints": [
+        "Rearrange V = W / Q to W = V × Q."
+      ],
+      "solution": [
+        "W = 15 × 0.40 = 6.0 J."
+      ]
+    },
+    {
+      "id": "q-elc-12",
+      "version": 1,
+      "objectives": [
+        "obj-elc-4"
+      ],
+      "category": "CALCULATION",
+      "answerFormat": "NUMERIC",
+      "difficulty": "medium",
+      "marks": 1,
+      "uses": [
+        "PRACTICE",
+        "CHAPTER"
+      ],
+      "prompt": "Two parallel metal plates separated by 0.025 m have a uniform electric field of 4000 N·C⁻¹ between them. What is the potential difference between the plates?",
+      "params": {
+        "e": 4000.0,
+        "d": 0.025
+      },
+      "answer": {
+        "valueExpression": "e * d",
+        "unit": "V",
+        "tolerance": {
+          "relative": 0.01
+        }
+      },
+      "hints": [
+        "In a uniform electric field, V = E × d."
+      ],
+      "solution": [
+        "V = 4000 × 0.025 = 100 V."
+      ]
+    },
+    {
+      "id": "q-capacitors-1",
+      "version": 1,
+      "objectives": [
+        "obj-elc-4"
+      ],
+      "category": "CALCULATION",
+      "answerFormat": "NUMERIC",
+      "difficulty": "easy",
+      "marks": 1,
+      "uses": [
+        "PRACTICE",
+        "CHAPTER"
+      ],
+      "prompt": "A 47 μF capacitor is charged to 9 V. Find the charge in μC.",
+      "params": {
+        "C": 47.0,
+        "V": 9.0
+      },
+      "answer": {
+        "valueExpression": "C*V",
+        "unit": "μC",
+        "tolerance": {
+          "relative": 0.01
+        }
+      },
+      "hints": [
+        "Review the lesson formula and check your units."
+      ],
+      "solution": [
+        "C*V with the given values = 423 μC"
+      ]
+    },
+    {
+      "id": "q-capacitors-2",
+      "version": 1,
+      "objectives": [
+        "obj-elc-4"
+      ],
+      "category": "CALCULATION",
+      "answerFormat": "NUMERIC",
+      "difficulty": "medium",
+      "marks": 1,
+      "uses": [
+        "PRACTICE",
+        "CHAPTER"
+      ],
+      "prompt": "Find the energy, in mJ, stored by a 220 μF capacitor at 10 V.",
+      "params": {
+        "C": 220.0,
+        "V": 10.0
+      },
+      "answer": {
+        "valueExpression": "0.5*C*V^2/1000",
+        "unit": "mJ",
+        "tolerance": {
+          "relative": 0.01
+        }
+      },
+      "hints": [
+        "Review the lesson formula and check your units."
+      ],
+      "solution": [
+        "0.5*C*V^2/1000 with the given values = 11 mJ"
+      ]
+    },
+    {
+      "id": "q-charges-in-uniform-fields-1",
+      "version": 1,
+      "objectives": [
+        "obj-elc-4"
+      ],
+      "category": "CALCULATION",
+      "answerFormat": "NUMERIC",
+      "difficulty": "easy",
+      "marks": 1,
+      "uses": [
+        "PRACTICE",
+        "CHAPTER"
+      ],
+      "prompt": "Plates 0.05 m apart have 300 V across them. Find the field strength.",
+      "params": {
+        "d": 0.05,
+        "V": 300.0
+      },
+      "answer": {
+        "valueExpression": "V/d",
+        "unit": "V·m⁻¹",
+        "tolerance": {
+          "relative": 0.01
+        }
+      },
+      "hints": [
+        "Review the lesson formula and check your units."
+      ],
+      "solution": [
+        "V/d with the given values = 6000 V·m⁻¹"
+      ]
+    },
+    {
+      "id": "q-charges-in-uniform-fields-2",
+      "version": 1,
+      "objectives": [
+        "obj-elc-4"
+      ],
+      "category": "CALCULATION",
+      "answerFormat": "NUMERIC",
+      "difficulty": "medium",
+      "marks": 1,
+      "uses": [
+        "PRACTICE",
+        "CHAPTER"
+      ],
+      "prompt": "A particle of charge 4 μC is in a uniform field of 2500 V·m⁻¹. Find the force in mN.",
+      "params": {
+        "q": 4.0,
+        "E": 2500.0
+      },
+      "answer": {
+        "valueExpression": "q*E/1000",
+        "unit": "mN",
+        "tolerance": {
+          "relative": 0.01
+        }
+      },
+      "hints": [
+        "Review the lesson formula and check your units."
+      ],
+      "solution": [
+        "q*E/1000 with the given values = 10 mN"
+      ]
+    }
+  ]
+}

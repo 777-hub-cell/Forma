@@ -1,0 +1,253 @@
+{
+  "id": "inclined-planes-and-components",
+  "title": "Inclined planes and force components",
+  "stage": "Classical Mechanics",
+  "blocks": [
+    {
+      "id": "nl8.s0",
+      "type": "section",
+      "text": "Tilting the axes"
+    },
+    {
+      "id": "nl8.s0.p1",
+      "type": "text",
+      "text": "On a slope, weight points straight down, but the motion is along the slope. The easiest approach is to tilt the axes: one axis along the slope and one perpendicular to it. The weight is then split into two components."
+    },
+    {
+      "id": "nl8.s0.p2",
+      "type": "text",
+      "text": "The normal force acts perpendicular to the slope and balances the component of weight perpendicular to the slope. The component along the slope is what pulls the object down the incline."
+    },
+    {
+      "id": "nl8.s0.q1",
+      "type": "exercise",
+      "question": "On a slope, which axes make the analysis easiest?",
+      "options": [
+        "One along the slope and one perpendicular to it",
+        "Horizontal and vertical only",
+        "Both along the slope"
+      ],
+      "answer": 0,
+      "right": "Correct. Tilting the axes puts the acceleration along one axis.",
+      "wrong": "Not quite. Choosing axes along and perpendicular to the slope keeps the motion on a single axis."
+    },
+    {
+      "id": "nl8.s1",
+      "type": "section",
+      "text": "Components of weight"
+    },
+    {
+      "id": "nl8.s1.p1",
+      "type": "text",
+      "text": "For a slope at angle θ to the horizontal, the weight W = m × g splits into a component along the slope and a component perpendicular to it."
+    },
+    {
+      "id": "nl8.s1.e1",
+      "type": "equation",
+      "latex": "W_{along} = m \\times g \\times \\sin \\theta",
+      "caption": "Component of weight pulling the object down the slope."
+    },
+    {
+      "id": "nl8.s1.e2",
+      "type": "equation",
+      "latex": "N = m \\times g \\times \\cos \\theta",
+      "caption": "Normal force on a slope when no other forces press on or pull away from the surface."
+    },
+    {
+      "id": "nl8.s1.p2",
+      "type": "text",
+      "text": "Splitting a vector into components uses the same geometry as before. Below, a vector of magnitude {nl8.v1.magnitude} N at {nl8.v1.angle} degrees has components {nl8.v1.fx} N and {nl8.v1.fy} N. For a 10 kg block (W = 98 N) on a slope of {nl8.v1.angle} degrees, these are the perpendicular and the along-slope parts of its weight."
+    },
+    {
+      "id": "nl8.v1",
+      "type": "vector_components",
+      "magnitude": 98,
+      "angle": 30,
+      "unit": "N",
+      "interactive": true
+    },
+    {
+      "id": "nl8.s1.q1",
+      "type": "exercise",
+      "question": "A block of weight W sits on a frictionless slope at angle θ. Which expression gives the force pulling it down the slope?",
+      "options": [
+        "W × sin θ",
+        "W × cos θ",
+        "W / sin θ"
+      ],
+      "answer": 0,
+      "right": "Correct. The component along the slope is W sin θ.",
+      "wrong": "Not quite. The along-slope component is W sin θ; W cos θ is the perpendicular component."
+    },
+    {
+      "id": "nl8.s2",
+      "type": "section",
+      "text": "Acceleration on a slope"
+    },
+    {
+      "id": "nl8.s2.p1",
+      "type": "text",
+      "text": "Without friction, the only force along the slope is W sin θ, so m × a = m × g × sin θ. The mass cancels, so every object slides down a frictionless slope with the same acceleration."
+    },
+    {
+      "id": "nl8.s2.e1",
+      "type": "equation",
+      "latex": "a = g \\times \\sin \\theta",
+      "caption": "Acceleration of an object on a frictionless slope."
+    },
+    {
+      "id": "nl8.s2.p2",
+      "type": "text",
+      "text": "With kinetic friction, f_k = μ_k × N = μ_k × m × g × cos θ acts up the slope as the object slides down."
+    },
+    {
+      "id": "nl8.s2.e2",
+      "type": "equation",
+      "latex": "a = g \\times (\\sin \\theta - μ_k \\times \\cos \\theta)",
+      "caption": "Acceleration down a slope with kinetic friction."
+    },
+    {
+      "id": "nl8.s2.q1",
+      "type": "exercise",
+      "question": "On a frictionless slope, what happens to the acceleration if the mass of the block doubles?",
+      "options": [
+        "It stays the same",
+        "It doubles",
+        "It is halved"
+      ],
+      "answer": 0,
+      "right": "Correct. The mass cancels, so a = g × sin θ is independent of mass.",
+      "wrong": "Not quite. Both the pulling component and the inertia are proportional to mass, so they cancel."
+    },
+    {
+      "id": "nl8.s3",
+      "type": "section",
+      "text": "Worked examples"
+    },
+    {
+      "id": "nl8.s3.p1",
+      "type": "text",
+      "text": "Worked example 1 (frictionless slope): A 10 kg block sits on a frictionless slope of 30°. Its weight is 98 N. The component along the slope is 98 × sin 30° = 49 N, and the normal force is 98 × cos 30° ≈ 84.9 N. The acceleration is a = g × sin 30° = (9.8)(0.5) = 4.9 m·s⁻²."
+    },
+    {
+      "id": "nl8.s3.q1",
+      "type": "exercise",
+      "question": "What is the acceleration of a block on a frictionless 30° slope?",
+      "options": [
+        "4.9 m·s⁻²",
+        "9.8 m·s⁻²",
+        "8.5 m·s⁻²"
+      ],
+      "answer": 0,
+      "right": "Correct. g × sin 30° = 9.8 × 0.5 = 4.9 m·s⁻².",
+      "wrong": "Not quite. Use a = g × sin θ with sin 30° = 0.5."
+    },
+    {
+      "id": "nl8.s3.p2",
+      "type": "text",
+      "text": "Worked example 2 (slope with friction): A block slides down a 30° slope with μ_k = 0.20. Then a = g × (sin 30° - 0.20 × cos 30°) = 9.8 × (0.500 - 0.173) = 9.8 × 0.327 ≈ 3.2 m·s⁻²."
+    },
+    {
+      "id": "nl8.s3.q2",
+      "type": "exercise",
+      "question": "A block slides down a 30° slope with μ_k = 0.20. What is its acceleration?",
+      "options": [
+        "3.2 m·s⁻²",
+        "4.9 m·s⁻²",
+        "1.7 m·s⁻²"
+      ],
+      "answer": 0,
+      "right": "Correct. 9.8 × (0.500 - 0.173) ≈ 3.2 m·s⁻².",
+      "wrong": "Not quite. Friction reduces the acceleration: a = 9.8 × (0.500 - 0.20 × 0.866) ≈ 3.2 m·s⁻²."
+    },
+    {
+      "id": "nl8.s3.p3",
+      "type": "text",
+      "text": "Worked example 3 (block held at rest): A 5.0 kg block rests on a 30° slope. Its weight is 49 N, so the along-slope component is 49 × 0.5 = 24.5 N. For equilibrium, static friction must be 24.5 N up the slope."
+    },
+    {
+      "id": "nl8.s3.q3",
+      "type": "exercise",
+      "question": "A 5.0 kg block (W = 49 N) rests on a 30° slope. What static friction force acts on it?",
+      "options": [
+        "24.5 N",
+        "49 N",
+        "42.4 N"
+      ],
+      "answer": 0,
+      "right": "Correct. The block is in equilibrium, so friction equals W sin 30° = 24.5 N.",
+      "wrong": "Not quite. Static friction balances the component of weight along the slope: 49 × 0.5 = 24.5 N."
+    },
+    {
+      "id": "nl8.s3.p4",
+      "type": "text",
+      "text": "Worked example 4 (sliding distance): Starting from rest, a block on the frictionless 30° slope (a = 4.9 m·s⁻²) slides for 2.0 s. Δx = (1/2)(4.9)(2.0)² = 9.8 m down the slope."
+    },
+    {
+      "id": "nl8.s3.q4",
+      "type": "exercise",
+      "question": "Starting from rest, how far does a block slide in 2.0 s on a frictionless 30° slope (a = 4.9 m·s⁻²)?",
+      "options": [
+        "9.8 m",
+        "4.9 m",
+        "19.6 m"
+      ],
+      "answer": 0,
+      "right": "Correct. Δx = (1/2)(4.9)(2.0)² = 9.8 m.",
+      "wrong": "Not quite. Use Δx = v_i × t + (1/2)a × t² with v_i = 0: 0.5 × 4.9 × 4 = 9.8 m."
+    },
+    {
+      "id": "nl8.s4",
+      "type": "section",
+      "text": "Common mistakes"
+    },
+    {
+      "id": "nl8.s4.p1",
+      "type": "text",
+      "text": "Swapping sin θ and cos θ is the most frequent slip. The component along the slope uses sin θ; the component perpendicular uses cos θ, when θ is the angle of the slope to the horizontal."
+    },
+    {
+      "id": "nl8.s4.p2",
+      "type": "text",
+      "text": "Using N = m × g on a slope overestimates the normal force. On a slope, N = m × g × cos θ."
+    },
+    {
+      "id": "nl8.s4.p3",
+      "type": "text",
+      "text": "Forgetting that friction points up the slope when the block slides down gives the wrong sign in F_net."
+    },
+    {
+      "id": "nl8.s4.q1",
+      "type": "exercise",
+      "question": "For a slope at angle θ, what is the normal force on a block with no other perpendicular forces?",
+      "options": [
+        "m × g × cos θ",
+        "m × g × sin θ",
+        "m × g"
+      ],
+      "answer": 0,
+      "right": "Correct. N balances the perpendicular component m × g × cos θ.",
+      "wrong": "Not quite. The perpendicular component of weight is m × g × cos θ."
+    },
+    {
+      "id": "nl8.s5",
+      "type": "section",
+      "text": "Summary"
+    },
+    {
+      "id": "nl8.s5.p1",
+      "type": "text",
+      "text": "On a slope, tilt the axes. Along the slope: m × g × sin θ. Perpendicular: N = m × g × cos θ."
+    },
+    {
+      "id": "nl8.s5.p2",
+      "type": "text",
+      "text": "A frictionless slope gives a = g × sin θ, independent of mass."
+    },
+    {
+      "id": "nl8.s5.p3",
+      "type": "text",
+      "text": "With friction, a = g × (sin θ - μ_k × cos θ) for a block sliding down."
+    }
+  ]
+}

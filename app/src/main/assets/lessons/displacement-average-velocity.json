@@ -1,0 +1,275 @@
+{
+  "id": "displacement-average-velocity",
+  "title": "Displacement and average velocity",
+  "stage": "Classical Mechanics",
+  "blocks": [
+    {
+      "id": "eom3.s0",
+      "type": "section",
+      "text": "Finding displacement when velocity changes steadily"
+    },
+    {
+      "id": "eom3.s0.p1",
+      "type": "text",
+      "text": "Suppose a car speeds up smoothly from +10 m·s⁻¹ to +20 m·s⁻¹ over 6 s along a straight road. Because its velocity is changing, which single velocity value represents the average rate of change of position over those 6 s?"
+    },
+    {
+      "id": "eom3.s0.p2",
+      "type": "text",
+      "text": "When acceleration is constant, velocity changes at a steady rate from v_i to v_f. That makes it possible to connect average velocity directly to displacement and time."
+    },
+    {
+      "id": "eom3.s0.q1",
+      "type": "exercise",
+      "question": "When a velocity-time graph for constant acceleration is a straight line from v_i to v_f, what is the average velocity?",
+      "options": [
+        "(v_i + v_f) / 2",
+        "v_f - v_i",
+        "v_i × v_f"
+      ],
+      "answer": 0,
+      "right": "Correct. For uniform acceleration, average velocity is the mean of initial and final velocity: (v_i + v_f) / 2.",
+      "wrong": "Not quite. Average velocity for uniform acceleration is the average of v_i and v_f, not their difference or product."
+    },
+    {
+      "id": "eom3.s1",
+      "type": "section",
+      "text": "Displacement from average velocity and time"
+    },
+    {
+      "id": "eom3.s1.p1",
+      "type": "text",
+      "text": "Average velocity is displacement divided by time interval: v_av = Δx / t. Multiplying both sides by t gives displacement equal to average velocity multiplied by time."
+    },
+    {
+      "id": "eom3.s1.e1",
+      "type": "equation",
+      "latex": "v_{av} = \\Delta x / t",
+      "caption": "Average velocity is displacement divided by the time interval."
+    },
+    {
+      "id": "eom3.s1.p2",
+      "type": "text",
+      "text": "For constant acceleration, velocity changes steadily, so the average velocity is also the mean of the starting and ending velocities:"
+    },
+    {
+      "id": "eom3.s1.e2",
+      "type": "equation",
+      "latex": "v_{av} = (v_i + v_f) / 2",
+      "caption": "Average velocity for constant acceleration."
+    },
+    {
+      "id": "eom3.s1.p3",
+      "type": "text",
+      "text": "Setting the two expressions for v_av equal and multiplying by t gives the displacement equation below."
+    },
+    {
+      "id": "eom3.s1.e3",
+      "type": "equation",
+      "latex": "\\Delta x = ((v_i + v_f) / 2) \\times t",
+      "caption": "For constant acceleration, displacement equals average velocity ((v_i + v_f) / 2) times time t."
+    },
+    {
+      "id": "eom3.s1.p4",
+      "type": "text",
+      "text": "Geometrically, on a velocity-time graph for constant acceleration, the area under the straight line from v_i to v_f over time t is a trapezium (a rectangle of height v_i plus a triangle of height v_f - v_i). Its area equals ((v_i + v_f) / 2) × t, which is the displacement Δx."
+    },
+    {
+      "id": "eom3.s1.q1",
+      "type": "exercise",
+      "question": "What does the area between a velocity-time graph and the time axis represent?",
+      "options": [
+        "Acceleration",
+        "Displacement",
+        "Initial velocity"
+      ],
+      "answer": 1,
+      "right": "Correct. The area under a velocity-time graph equals the displacement Δx.",
+      "wrong": "Not quite. Gradient of a v-t graph is acceleration; area under a v-t graph is displacement."
+    },
+    {
+      "id": "eom3.s2",
+      "type": "section",
+      "text": "Signed areas and direction of motion"
+    },
+    {
+      "id": "eom3.s2.p1",
+      "type": "text",
+      "text": "Areas above the time axis represent positive displacement, while areas below the time axis represent negative displacement. Consider a walk of {eom3.j1.forward} m forward followed by {eom3.j1.back} m back along a straight line."
+    },
+    {
+      "id": "eom3.j1",
+      "type": "journey",
+      "forward": 9,
+      "back": 3
+    },
+    {
+      "id": "eom3.s2.p2",
+      "type": "text",
+      "text": "The net displacement is +{eom3.j1.finish} m and the total distance is {eom3.j1.distance} m. When velocity stays on one side of the time axis during a uniform-acceleration interval, Δx = ((v_i + v_f) / 2) × t directly gives that displacement with its sign."
+    },
+    {
+      "id": "eom3.s2.q1",
+      "type": "exercise",
+      "question": "If an object has v_i = +10 m·s⁻¹ and v_f = +20 m·s⁻¹ over 4 s, what is its average velocity?",
+      "options": [
+        "+10 m·s⁻¹",
+        "+15 m·s⁻¹",
+        "+30 m·s⁻¹"
+      ],
+      "answer": 1,
+      "right": "Correct. (+10 m·s⁻¹ + +20 m·s⁻¹) / 2 = +30 m·s⁻¹ / 2 = +15 m·s⁻¹.",
+      "wrong": "Not quite. Add +10 m·s⁻¹ and +20 m·s⁻¹, then divide by 2 to get +15 m·s⁻¹."
+    },
+    {
+      "id": "eom3.s3",
+      "type": "section",
+      "text": "Worked examples using displacement and average velocity"
+    },
+    {
+      "id": "eom3.s3.p1",
+      "type": "text",
+      "text": "Worked example 1 (finding displacement from v_i, v_f, and t): A truck decelerates uniformly from +10 m·s⁻¹ to 0 m·s⁻¹ in 8 s along a straight road. Take the forward direction as positive."
+    },
+    {
+      "id": "eom3.s3.p2",
+      "type": "text",
+      "text": "Substitute into Δx = ((v_i + v_f) / 2) × t with units: Δx = ((+10 m·s⁻¹ + 0 m·s⁻¹) / 2) × 8 s = (+5 m·s⁻¹) × 8 s = +40 m."
+    },
+    {
+      "id": "eom3.s3.q1",
+      "type": "exercise",
+      "question": "A vehicle slows uniformly from +10 m·s⁻¹ to 0 m·s⁻¹ in 8 s. What is its displacement?",
+      "options": [
+        "+80 m",
+        "+20 m",
+        "+40 m"
+      ],
+      "answer": 2,
+      "right": "Correct. Average velocity is +5 m·s⁻¹, and (+5 m·s⁻¹)(8 s) = +40 m.",
+      "wrong": "Not quite. Average the initial and final velocities first ((10 + 0) / 2 = 5 m·s⁻¹), then multiply by 8 s."
+    },
+    {
+      "id": "eom3.s3.p3",
+      "type": "text",
+      "text": "Worked example 2 (finding final velocity from displacement and time): A cyclist accelerates uniformly along a straight path, covering +60 m in 6 s starting from v_i = +4 m·s⁻¹."
+    },
+    {
+      "id": "eom3.s3.p4",
+      "type": "text",
+      "text": "Use Δx = ((v_i + v_f) / 2) × t: +60 m = ((+4 m·s⁻¹ + v_f) / 2) × 6 s. Dividing by 6 s gives +10 m·s⁻¹ = (+4 m·s⁻¹ + v_f) / 2, so +20 m·s⁻¹ = +4 m·s⁻¹ + v_f, giving v_f = +16 m·s⁻¹."
+    },
+    {
+      "id": "eom3.s3.q2",
+      "type": "exercise",
+      "question": "An object with v_i = +4 m·s⁻¹ has a displacement of +60 m in 6 s. What is its final velocity v_f?",
+      "options": [
+        "+16 m·s⁻¹",
+        "+10 m·s⁻¹",
+        "+20 m·s⁻¹"
+      ],
+      "answer": 0,
+      "right": "Correct. Average velocity is 60 m / 6 s = +10 m·s⁻¹, and ((4 + v_f) / 2) = 10 gives v_f = +16 m·s⁻¹.",
+      "wrong": "Not quite. Remember that 10 m·s⁻¹ is the average of v_i and v_f, so double 10 to get 20 and subtract 4."
+    },
+    {
+      "id": "eom3.s3.p5",
+      "type": "text",
+      "text": "Worked example 3 (comparing distance and displacement across two parts): Suppose a runner covers +18 m in one interval and -6 m in a second interval along a straight line."
+    },
+    {
+      "id": "eom3.s3.p6",
+      "type": "text",
+      "text": "Adding magnitudes gives a total distance of 18 m + 6 m = 24 m, while adding with signs gives a net displacement of Δx = +18 m + (-6 m) = +12 m."
+    },
+    {
+      "id": "eom3.s3.q3",
+      "type": "exercise",
+      "question": "Two motion intervals give displacements of +18 m and -6 m along a straight line. What are the distance and net displacement?",
+      "options": [
+        "Distance 12 m, displacement +24 m",
+        "Distance 24 m, displacement +12 m",
+        "Distance 18 m, displacement -6 m"
+      ],
+      "answer": 1,
+      "right": "Correct. Distance adds magnitudes (18 + 6 = 24 m), while net displacement sums with signs (+18 - 6 = +12 m).",
+      "wrong": "Not quite. Distance sums magnitudes (24 m) and displacement sums signed values (+12 m)."
+    },
+    {
+      "id": "eom3.s3.p7",
+      "type": "text",
+      "text": "Worked example 4 (velocity changes sign): A ball moves along a line with constant acceleration. Its velocity changes uniformly from v_i = +12 m·s⁻¹ to v_f = -8 m·s⁻¹ in 4 s. Find the net displacement."
+    },
+    {
+      "id": "eom3.s3.p8",
+      "type": "text",
+      "text": "Average velocity = (+12 m·s⁻¹ + (-8 m·s⁻¹)) / 2 = +2 m·s⁻¹, so Δx = (+2 m·s⁻¹)(4 s) = +8 m. This is the net displacement. The ball moved forward, turned around, and came partway back, so the total distance it travelled is greater than 8 m."
+    },
+    {
+      "id": "eom3.s3.q4",
+      "type": "exercise",
+      "question": "What is the net displacement of a ball whose velocity changes uniformly from +12 m·s⁻¹ to -8 m·s⁻¹ in 4 s?",
+      "options": [
+        "+8 m",
+        "+16 m",
+        "+2 m"
+      ],
+      "answer": 0,
+      "right": "Correct. ((12 + (-8)) / 2)(4 s) = (+2 m·s⁻¹)(4 s) = +8 m.",
+      "wrong": "Not quite. Average the signed velocities first: (12 - 8) / 2 = +2 m·s⁻¹, then multiply by 4 s."
+    },
+    {
+      "id": "eom3.s4",
+      "type": "section",
+      "text": "Common mistakes"
+    },
+    {
+      "id": "eom3.s4.p1",
+      "type": "text",
+      "text": "Using (v_i + v_f) / 2 when acceleration is NOT constant is a classic error. That average only equals v_av when velocity changes uniformly along a straight line."
+    },
+    {
+      "id": "eom3.s4.p2",
+      "type": "text",
+      "text": "Forgetting to divide the sum (v_i + v_f) by 2 before multiplying by t overestimates displacement. Always find the average velocity first."
+    },
+    {
+      "id": "eom3.s4.p3",
+      "type": "text",
+      "text": "Subtracting areas below the time axis when finding total distance instead of net displacement mixes up scalar distance and vector displacement. Total distance uses magnitudes; net displacement keeps signs."
+    },
+    {
+      "id": "eom3.s4.q1",
+      "type": "exercise",
+      "question": "When is v_av = (v_i + v_f) / 2 valid?",
+      "options": [
+        "When acceleration is constant",
+        "For every possible motion regardless of acceleration",
+        "Only when initial velocity is zero"
+      ],
+      "answer": 0,
+      "right": "Correct. Averaging initial and final velocity applies to motion with constant acceleration.",
+      "wrong": "Not quite. The formula ((v_i + v_f) / 2) × t applies to uniformly accelerated motion."
+    },
+    {
+      "id": "eom3.s5",
+      "type": "section",
+      "text": "Summary"
+    },
+    {
+      "id": "eom3.s5.p1",
+      "type": "text",
+      "text": "For uniform acceleration, average velocity is ((v_i + v_f) / 2)."
+    },
+    {
+      "id": "eom3.s5.p2",
+      "type": "text",
+      "text": "Displacement equals average velocity multiplied by time: Δx = ((v_i + v_f) / 2) × t, which also matches the area under a velocity-time graph."
+    },
+    {
+      "id": "eom3.s5.p3",
+      "type": "text",
+      "text": "Keep track of signs for displacement and velocity while carrying units (m·s⁻¹, s, m) through each step."
+    }
+  ]
+}

@@ -1,0 +1,664 @@
+{
+  "blueprint": {
+    "id": "bp-kinetic-theory-ideal-gases",
+    "scopeType": "chapter",
+    "scopeId": "kinetic-theory-ideal-gases",
+    "questionCount": 12,
+    "timeLimitMinutes": null,
+    "passMark": 9,
+    "sections": [
+      {
+        "title": "Conceptual Understanding",
+        "category": "CONCEPTUAL_UNDERSTANDING",
+        "count": 5,
+        "marksEach": 1
+      },
+      {
+        "title": "Calculations & Applications",
+        "category": "CALCULATION",
+        "count": 7,
+        "marksEach": 1
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "q-mat-01",
+      "version": 1,
+      "objectives": [
+        "obj-mat-1"
+      ],
+      "category": "CONCEPTUAL_UNDERSTANDING",
+      "answerFormat": "MULTIPLE_CHOICE",
+      "difficulty": "easy",
+      "marks": 1,
+      "uses": [
+        "PRACTICE",
+        "CHAPTER"
+      ],
+      "prompt": "According to the kinetic molecular theory, how does the behaviour of particles in a gas differ from that in a liquid?",
+      "answer": {
+        "options": [
+          {
+            "id": "a",
+            "text": "Gas particles are far apart with negligible intermolecular forces and move rapidly in random straight lines between collisions"
+          },
+          {
+            "id": "b",
+            "text": "Gas particles vibrate about fixed lattice positions with strong attractive bonds"
+          },
+          {
+            "id": "c",
+            "text": "Gas particles are tightly packed and slide slowly over one another"
+          }
+        ],
+        "correctOptionId": "a"
+      },
+      "hints": [
+        "Compare spacing, intermolecular forces, and freedom of motion across solid, liquid, and gas."
+      ],
+      "solution": [
+        "Gas particles have large separations, negligible forces except during collisions, and fill the entire volume of their container."
+      ]
+    },
+    {
+      "id": "q-mat-02",
+      "version": 1,
+      "objectives": [
+        "obj-mat-1"
+      ],
+      "category": "CONCEPTUAL_UNDERSTANDING",
+      "answerFormat": "MULTIPLE_CHOICE",
+      "difficulty": "medium",
+      "marks": 1,
+      "uses": [
+        "PRACTICE",
+        "CHAPTER"
+      ],
+      "prompt": "During melting at a pure substance's melting point, thermal energy is continuously supplied while the temperature stays constant. Where does this energy go?",
+      "answer": {
+        "options": [
+          {
+            "id": "a",
+            "text": "It increases potential energy by overcoming intermolecular forces rather than increasing average kinetic energy"
+          },
+          {
+            "id": "b",
+            "text": "It escapes immediately without changing the internal energy of the substance"
+          },
+          {
+            "id": "c",
+            "text": "It increases the mass of the liquid molecules"
+          }
+        ],
+        "correctOptionId": "a"
+      },
+      "hints": [
+        "Temperature measures average translational kinetic energy of particles."
+      ],
+      "solution": [
+        "Latent heat of fusion breaks rigid intermolecular bonds (increasing potential energy) while average kinetic energy—and thus temperature—remains constant."
+      ]
+    },
+    {
+      "id": "q-mat-03",
+      "version": 1,
+      "objectives": [
+        "obj-mat-2"
+      ],
+      "category": "CONCEPTUAL_UNDERSTANDING",
+      "answerFormat": "MULTIPLE_CHOICE",
+      "difficulty": "easy",
+      "marks": 1,
+      "uses": [
+        "PRACTICE",
+        "CHAPTER"
+      ],
+      "prompt": "How does an ideal gas exert pressure on the walls of a sealed container?",
+      "answer": {
+        "options": [
+          {
+            "id": "a",
+            "text": "Through countless elastic collisions of gas particles exerting average force per unit area on the walls"
+          },
+          {
+            "id": "b",
+            "text": "Through electrostatic repulsion between stationary gas molecules"
+          },
+          {
+            "id": "c",
+            "text": "Solely through the gravitational weight of the gas resting on the floor"
+          }
+        ],
+        "correctOptionId": "a"
+      },
+      "hints": [
+        "Pressure is P = F / A produced by momentum transfer during wall collisions."
+      ],
+      "solution": [
+        "Each colliding molecule changes momentum and exerts a tiny outward force; summed over billions of impacts per second on area A, this creates steady pressure."
+      ]
+    },
+    {
+      "id": "q-mat-04",
+      "version": 1,
+      "objectives": [
+        "obj-mat-2"
+      ],
+      "category": "CONCEPTUAL_UNDERSTANDING",
+      "answerFormat": "MULTIPLE_CHOICE",
+      "difficulty": "medium",
+      "marks": 1,
+      "uses": [
+        "PRACTICE",
+        "CHAPTER"
+      ],
+      "prompt": "A fixed mass of ideal gas is compressed to half its original volume while its temperature is kept strictly constant. What happens to the gas pressure?",
+      "answer": {
+        "options": [
+          {
+            "id": "a",
+            "text": "The pressure doubles because particles strike the walls twice as frequently"
+          },
+          {
+            "id": "b",
+            "text": "The pressure halves because particles have less room to accelerate"
+          },
+          {
+            "id": "c",
+            "text": "The pressure stays constant because temperature did not change"
+          }
+        ],
+        "correctOptionId": "a"
+      },
+      "hints": [
+        "Apply Boyle's law: p₁ × V₁ = p₂ × V₂."
+      ],
+      "solution": [
+        "At constant T, p ∝ 1 / V; halving the volume doubles collision frequency and doubles the pressure."
+      ]
+    },
+    {
+      "id": "q-mat-05",
+      "version": 1,
+      "objectives": [
+        "obj-mat-3"
+      ],
+      "category": "CONCEPTUAL_UNDERSTANDING",
+      "answerFormat": "MULTIPLE_CHOICE",
+      "difficulty": "easy",
+      "marks": 1,
+      "uses": [
+        "PRACTICE",
+        "CHAPTER"
+      ],
+      "prompt": "What physical condition corresponds to absolute zero (0 K or -273.15 °C) in an ideal gas?",
+      "answer": {
+        "options": [
+          {
+            "id": "a",
+            "text": "The theoretical minimum thermal state where classical translational kinetic energy and ideal gas pressure approach zero"
+          },
+          {
+            "id": "b",
+            "text": "The freezing point of pure water at sea level"
+          },
+          {
+            "id": "c",
+            "text": "The temperature at which gas molecules split into free protons and electrons"
+          }
+        ],
+        "correctOptionId": "a"
+      },
+      "hints": [
+        "Kelvin temperature is directly proportional to average molecular kinetic energy."
+      ],
+      "solution": [
+        "At 0 K, classical thermal translational motion ceases and an ideal gas extrapolates to zero pressure/volume."
+      ]
+    },
+    {
+      "id": "q-mat-06",
+      "version": 1,
+      "objectives": [
+        "obj-mat-2"
+      ],
+      "category": "CALCULATION",
+      "answerFormat": "NUMERIC",
+      "difficulty": "easy",
+      "marks": 1,
+      "uses": [
+        "PRACTICE",
+        "CHAPTER"
+      ],
+      "prompt": "A gas inside a cylinder exerts a uniform pressure of 250 000 Pa on a circular piston of area 0.016 m². Calculate the outward force exerted on the piston.",
+      "params": {
+        "p": 250000.0,
+        "a": 0.016
+      },
+      "answer": {
+        "valueExpression": "p * a",
+        "unit": "N",
+        "tolerance": {
+          "relative": 0.01
+        }
+      },
+      "hints": [
+        "Rearrange P = F / A to F = P × A."
+      ],
+      "solution": [
+        "F = 250 000 × 0.016 = 4000 N."
+      ]
+    },
+    {
+      "id": "q-mat-07",
+      "version": 1,
+      "objectives": [
+        "obj-mat-2"
+      ],
+      "category": "CALCULATION",
+      "answerFormat": "NUMERIC",
+      "difficulty": "easy",
+      "marks": 1,
+      "uses": [
+        "PRACTICE",
+        "CHAPTER"
+      ],
+      "prompt": "A sample of gas occupies 6.0 L at a pressure of 120 kPa. If the gas expands at constant temperature to a volume of 15.0 L, what is its new pressure in kPa?",
+      "params": {
+        "p1": 120.0,
+        "v1": 6.0,
+        "v2": 15.0
+      },
+      "answer": {
+        "valueExpression": "p1 * v1 / v2",
+        "unit": "kPa",
+        "tolerance": {
+          "relative": 0.01
+        }
+      },
+      "hints": [
+        "Use Boyle's law: p₁ × V₁ = p₂ × V₂."
+      ],
+      "solution": [
+        "p₂ = (120 × 6.0) / 15.0 = 720 / 15.0 = 48 kPa."
+      ]
+    },
+    {
+      "id": "q-mat-08",
+      "version": 1,
+      "objectives": [
+        "obj-mat-2"
+      ],
+      "category": "CALCULATION",
+      "answerFormat": "NUMERIC",
+      "difficulty": "medium",
+      "marks": 1,
+      "uses": [
+        "PRACTICE",
+        "CHAPTER"
+      ],
+      "prompt": "An air bubble of volume 2.4 cm³ rises from the bottom of a lake where the pressure is 350 kPa to the surface where the pressure is 100 kPa at constant temperature. Calculate its volume at the surface in cm³.",
+      "params": {
+        "p1": 350.0,
+        "v1": 2.4,
+        "p2": 100.0
+      },
+      "answer": {
+        "valueExpression": "p1 * v1 / p2",
+        "unit": "cm³",
+        "tolerance": {
+          "relative": 0.01
+        }
+      },
+      "hints": [
+        "Apply p₁ × V₁ = p₂ × V₂."
+      ],
+      "solution": [
+        "V₂ = (350 × 2.4) / 100 = 8.4 cm³."
+      ]
+    },
+    {
+      "id": "q-mat-09",
+      "version": 1,
+      "objectives": [
+        "obj-mat-3"
+      ],
+      "category": "CALCULATION",
+      "answerFormat": "NUMERIC",
+      "difficulty": "easy",
+      "marks": 1,
+      "uses": [
+        "PRACTICE",
+        "CHAPTER"
+      ],
+      "prompt": "Convert a room temperature of 27 °C into Kelvin (use T(K) = T(°C) + 273).",
+      "params": {
+        "tc": 27.0
+      },
+      "answer": {
+        "valueExpression": "tc + 273",
+        "unit": "K",
+        "tolerance": {
+          "relative": 0.01
+        }
+      },
+      "hints": [
+        "Add 273 to the Celsius temperature."
+      ],
+      "solution": [
+        "T = 27 + 273 = 300 K."
+      ]
+    },
+    {
+      "id": "q-mat-10",
+      "version": 1,
+      "objectives": [
+        "obj-mat-3"
+      ],
+      "category": "CALCULATION",
+      "answerFormat": "NUMERIC",
+      "difficulty": "medium",
+      "marks": 1,
+      "uses": [
+        "PRACTICE",
+        "CHAPTER"
+      ],
+      "prompt": "A balloon contains 3.0 L of helium at 27 °C (300 K). If the balloon is heated at constant pressure to 127 °C (400 K), what is its new volume in litres?",
+      "params": {
+        "v1": 3.0,
+        "t1": 300.0,
+        "t2": 400.0
+      },
+      "answer": {
+        "valueExpression": "v1 * t2 / t1",
+        "unit": "L",
+        "tolerance": {
+          "relative": 0.01
+        }
+      },
+      "hints": [
+        "Use Charles's law with Kelvin temperatures: V₁ / T₁ = V₂ / T₂."
+      ],
+      "solution": [
+        "V₂ = 3.0 × (400 / 300) = 4.0 L."
+      ]
+    },
+    {
+      "id": "q-mat-11",
+      "version": 1,
+      "objectives": [
+        "obj-mat-3"
+      ],
+      "category": "CALCULATION",
+      "answerFormat": "NUMERIC",
+      "difficulty": "medium",
+      "marks": 1,
+      "uses": [
+        "PRACTICE",
+        "CHAPTER"
+      ],
+      "prompt": "A rigid steel tank holds oxygen at 200 kPa and 27 °C (300 K). If the tank is warmed to 87 °C (360 K) without changing volume, what is the new pressure in kPa?",
+      "params": {
+        "p1": 200.0,
+        "t1": 300.0,
+        "t2": 360.0
+      },
+      "answer": {
+        "valueExpression": "p1 * t2 / t1",
+        "unit": "kPa",
+        "tolerance": {
+          "relative": 0.01
+        }
+      },
+      "hints": [
+        "At constant volume, p₁ / T₁ = p₂ / T₂."
+      ],
+      "solution": [
+        "p₂ = 200 × (360 / 300) = 240 kPa."
+      ]
+    },
+    {
+      "id": "q-mat-12",
+      "version": 1,
+      "objectives": [
+        "obj-mat-3"
+      ],
+      "category": "CALCULATION",
+      "answerFormat": "NUMERIC",
+      "difficulty": "hard",
+      "marks": 1,
+      "uses": [
+        "PRACTICE",
+        "CHAPTER"
+      ],
+      "prompt": "Calculate the pressure in kPa exerted by 2.0 mol of an ideal gas inside a 0.050 m³ container at 300 K. Use R = 8.31 J·mol⁻¹·K⁻¹ (divide Pa by 1000 for kPa).",
+      "params": {
+        "n": 2.0,
+        "r": 8.31,
+        "t": 300.0,
+        "v": 0.05
+      },
+      "answer": {
+        "valueExpression": "(n * r * t / v) / 1000",
+        "unit": "kPa",
+        "tolerance": {
+          "relative": 0.01
+        }
+      },
+      "hints": [
+        "Use the ideal gas law p = (n × R × T) / V and convert Pa to kPa."
+      ],
+      "solution": [
+        "p = (2.0 × 8.31 × 300) / 0.050 = 4986 / 0.050 = 99 720 Pa = 99.72 kPa."
+      ]
+    },
+    {
+      "id": "q-combined-gas-law-and-molecular-speeds-1",
+      "version": 1,
+      "objectives": [
+        "obj-mat-3"
+      ],
+      "category": "CALCULATION",
+      "answerFormat": "NUMERIC",
+      "difficulty": "easy",
+      "marks": 1,
+      "uses": [
+        "PRACTICE",
+        "CHAPTER"
+      ],
+      "prompt": "A gas at 120 kPa, 3 L and 290 K changes to 240 kPa and 348 K. Find the new volume.",
+      "params": {
+        "p": 120.0,
+        "V": 3.0,
+        "T": 290.0,
+        "q": 240.0,
+        "U": 348.0
+      },
+      "answer": {
+        "valueExpression": "p*V*U/(T*q)",
+        "unit": "L",
+        "tolerance": {
+          "relative": 0.01
+        }
+      },
+      "hints": [
+        "Review the lesson formula and check your units."
+      ],
+      "solution": [
+        "p*V*U/(T*q) with the given values = 1.8 L"
+      ]
+    },
+    {
+      "id": "q-combined-gas-law-and-molecular-speeds-2",
+      "version": 1,
+      "objectives": [
+        "obj-mat-3"
+      ],
+      "category": "CALCULATION",
+      "answerFormat": "NUMERIC",
+      "difficulty": "medium",
+      "marks": 1,
+      "uses": [
+        "PRACTICE",
+        "CHAPTER"
+      ],
+      "prompt": "Find the RMS speed of nitrogen (M = 0.028 kg·mol⁻¹) at 300 K, with R = 8.314 J·mol⁻¹·K⁻¹.",
+      "params": {
+        "M": 0.028,
+        "T": 300.0,
+        "R": 8.314
+      },
+      "answer": {
+        "valueExpression": "sqrt(3*R*T/M)",
+        "unit": "m·s⁻¹",
+        "tolerance": {
+          "relative": 0.01
+        }
+      },
+      "hints": [
+        "Review the lesson formula and check your units."
+      ],
+      "solution": [
+        "sqrt(3*R*T/M) with the given values = 516.9 m·s⁻¹"
+      ]
+    },
+    {
+      "id": "q-specific-and-latent-heat-1",
+      "version": 1,
+      "objectives": [
+        "obj-mat-1"
+      ],
+      "category": "CALCULATION",
+      "answerFormat": "NUMERIC",
+      "difficulty": "easy",
+      "marks": 1,
+      "uses": [
+        "PRACTICE",
+        "CHAPTER"
+      ],
+      "prompt": "Find the energy in kJ needed to warm 1.5 kg of aluminium by 40 K (c = 900 J·kg⁻¹·K⁻¹).",
+      "params": {
+        "m": 1.5,
+        "t": 40.0,
+        "c": 900.0
+      },
+      "answer": {
+        "valueExpression": "m*c*t/1000",
+        "unit": "kJ",
+        "tolerance": {
+          "relative": 0.01
+        }
+      },
+      "hints": [
+        "Review the lesson formula and check your units."
+      ],
+      "solution": [
+        "m*c*t/1000 with the given values = 54 kJ"
+      ]
+    },
+    {
+      "id": "q-specific-and-latent-heat-2",
+      "version": 1,
+      "objectives": [
+        "obj-mat-1"
+      ],
+      "category": "CALCULATION",
+      "answerFormat": "NUMERIC",
+      "difficulty": "medium",
+      "marks": 1,
+      "uses": [
+        "PRACTICE",
+        "CHAPTER"
+      ],
+      "prompt": "1 kg of water at 90 °C is mixed with 3 kg at 10 °C with no losses. Find the final temperature.",
+      "params": {
+        "a": 1.0,
+        "x": 90.0,
+        "b": 3.0,
+        "y": 10.0
+      },
+      "answer": {
+        "valueExpression": "(a*x+b*y)/(a+b)",
+        "unit": "°C",
+        "tolerance": {
+          "relative": 0.01
+        }
+      },
+      "hints": [
+        "Review the lesson formula and check your units."
+      ],
+      "solution": [
+        "(a*x+b*y)/(a+b) with the given values = 30 °C"
+      ]
+    },
+    {
+      "id": "q-thermal-expansion-and-conduction-1",
+      "version": 1,
+      "objectives": [
+        "obj-mat-1"
+      ],
+      "category": "CALCULATION",
+      "answerFormat": "NUMERIC",
+      "difficulty": "easy",
+      "marks": 1,
+      "uses": [
+        "PRACTICE",
+        "CHAPTER"
+      ],
+      "prompt": "A 12 m copper pipe warms by 50 K (α = 1.7 × 10⁻⁵ K⁻¹). Find the expansion in mm.",
+      "params": {
+        "L": 12.0,
+        "t": 50.0
+      },
+      "answer": {
+        "valueExpression": "1.7*L*t/100",
+        "unit": "mm",
+        "tolerance": {
+          "relative": 0.01
+        }
+      },
+      "hints": [
+        "Review the lesson formula and check your units."
+      ],
+      "solution": [
+        "1.7*L*t/100 with the given values = 10.2 mm"
+      ]
+    },
+    {
+      "id": "q-thermal-expansion-and-conduction-2",
+      "version": 1,
+      "objectives": [
+        "obj-mat-1"
+      ],
+      "category": "CALCULATION",
+      "answerFormat": "NUMERIC",
+      "difficulty": "medium",
+      "marks": 1,
+      "uses": [
+        "PRACTICE",
+        "CHAPTER"
+      ],
+      "prompt": "A wall of area 10 m² and thickness 0.2 m has 18 K across it (k = 0.6 W·m⁻¹·K⁻¹). Find the heat flow rate.",
+      "params": {
+        "A": 10.0,
+        "d": 0.2,
+        "t": 18.0,
+        "k": 0.6
+      },
+      "answer": {
+        "valueExpression": "k*A*t/d",
+        "unit": "W",
+        "tolerance": {
+          "relative": 0.01
+        }
+      },
+      "hints": [
+        "Review the lesson formula and check your units."
+      ],
+      "solution": [
+        "k*A*t/d with the given values = 540 W"
+      ]
+    }
+  ]
+}

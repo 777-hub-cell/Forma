@@ -1,0 +1,120 @@
+{
+  "id": "ultrasound-and-medical-imaging",
+  "title": "Ultrasound and Echo-Ranging Applications",
+  "stage": "Waves, Sound & Optics",
+  "blocks": [
+    {
+      "id": "sn3.s1",
+      "type": "section",
+      "text": "The audible spectrum, infrasound, and ultrasound"
+    },
+    {
+      "id": "sn3.s1.p1",
+      "type": "text",
+      "text": "Healthy young human ears can detect longitudinal sound waves with frequencies ranging from roughly 20 Hz up to 20 000 Hz (20 kHz). This band is called the audible range. Sound waves with frequencies below 20 Hz are called infrasound—elephants, whales, and earthquakes generate infrasound that travels vast distances with little absorption. Sound waves with frequencies above 20 kHz are called ultrasound. Although humans cannot hear ultrasound, bats, dolphins, and porpoises emit high-frequency ultrasound clicks to navigate and hunt insects or fish in complete darkness through echolocation."
+    },
+    {
+      "id": "sn3.s1.p2",
+      "type": "text",
+      "text": "Why is ultrasound so valuable in science, industry, and medicine? Because wave speed v is fixed in a given medium, a very high frequency f produces a very short wavelength λ = v / f. Short wavelengths diffract (spread out) very little around small objects, enabling ultrasound transducers to emit narrow, focused beams that reflect sharply off tiny boundaries—such as internal organs, metal cracks, or schools of fish."
+    },
+    {
+      "id": "sn3.s1.e1",
+      "type": "equation",
+      "latex": "λ = v / f     (f > 20\\,000\\,Hz)",
+      "caption": "High ultrasound frequencies yield millimetre-scale wavelengths for sharp imaging."
+    },
+    {
+      "id": "sn3.s1.q1",
+      "type": "exercise",
+      "question": "What defines an ultrasound wave?",
+      "options": [
+        "A longitudinal sound wave with a frequency greater than 20 kHz (20 000 Hz)",
+        "A sound wave that travels faster than the speed of light",
+        "An electromagnetic wave used in X-ray imaging"
+      ],
+      "answer": 0,
+      "right": "Correct. Ultrasound consists of mechanical longitudinal pressure waves above the upper limit of human hearing (20 kHz).",
+      "wrong": "Not quite. Ultrasound is still a mechanical sound wave, distinguished by having frequency f > 20 kHz."
+    },
+    {
+      "id": "sn3.s2",
+      "type": "section",
+      "text": "Sonar and medical ultrasound imaging"
+    },
+    {
+      "id": "sn3.s2.p1",
+      "type": "text",
+      "text": "Both marine sonar (Sound Navigation and Ranging) and medical diagnostic ultrasound work on the exact same physical principle: pulse-echo timing. A piezoelectric crystal transducer sends a brief pulse of ultrasound into water or body tissue and starts an electronic timer. Whenever the pulse hits a boundary between two media of different density (such as seawater and the seabed, or muscle tissue and a foetal bone), part of the wave reflects back to the transducer. By measuring the round-trip echo time Δt and knowing the speed of sound v in that medium, a computer calculates the depth d = (v × Δt) / 2."
+    },
+    {
+      "id": "sn3.s2.p2",
+      "type": "text",
+      "text": "Worked example 1 (marine sonar depth): A fishing vessel uses sonar to locate a shoal of fish beneath the hull. An ultrasound pulse sent straight downward returns 0.16 s later. Taking the speed of sound in seawater as 1500 m·s⁻¹, how deep is the shoal? During 0.16 s, the pulse travels down and back (2d): 2d = 1500 m·s⁻¹ × 0.16 s = 240 m, so the depth of the shoal is d = 240 m / 2 = 120 m."
+    },
+    {
+      "id": "sn3.s2.p3",
+      "type": "text",
+      "text": "Worked example 2 (prenatal ultrasound): In medical obstetric scans, gel is applied to the patient's skin to eliminate air pockets—otherwise almost 99.9% of the ultrasound would reflect off the skin-air boundary before entering the body! Inside soft human tissue, sound travels at roughly 1540 m·s⁻¹. If an echo from a tissue boundary returns after 60 μs (6.0 × 10⁻⁵ s), the boundary lies at a depth d = (1540 × 6.0 × 10⁻⁵) / 2 = 0.0462 m = 4.62 cm. Unlike X-rays, diagnostic ultrasound uses non-ionising mechanical waves, making it safe for monitoring unborn babies."
+    },
+    {
+      "id": "sn3.s2.q1",
+      "type": "exercise",
+      "question": "A ship's sonar sends an ultrasound pulse vertically downward into seawater (v = 1500 m·s⁻¹) and receives the seabed echo 0.44 s later. What is the ocean depth beneath the ship?",
+      "options": [
+        "330 m",
+        "660 m",
+        "165 m"
+      ],
+      "answer": 0,
+      "right": "Correct. Round-trip distance is 1500 × 0.44 = 660 m, so ocean depth is d = 660 / 2 = 330 m.",
+      "wrong": "Not quite. Divide the round-trip distance (1500 × 0.44 = 660 m) by 2 to get the one-way depth."
+    },
+    {
+      "id": "sn3.s3",
+      "type": "section",
+      "text": "Industrial flaw detection and bat echolocation"
+    },
+    {
+      "id": "sn3.s3.p1",
+      "type": "text",
+      "text": "Engineers also use ultrasound for non-destructive testing of aircraft wings, railway axles, and steel welds. If a metal bar is solid, the pulse reflects only from the far end; if an internal crack is present, an early echo returns from the crack's depth, pinpointing hidden defects without cutting the metal open."
+    },
+    {
+      "id": "sn3.s3b",
+      "type": "section",
+      "text": "Worked example: Bat echolocation and industrial thickness gauging"
+    },
+    {
+      "id": "sn3.s3b.p1",
+      "type": "text",
+      "text": "In industrial quality control, an ultrasonic thickness gauge sends a 5.0 MHz pulse into one face of a steel boiler plate where the speed of sound is v = 5900 m·s⁻¹. If the echo from the far wall of the steel plate returns 8.0 μs (8.0 × 10⁻⁶ s) later, the plate thickness is d = (v × Δt) / 2 = (5900 m·s⁻¹ × 8.0 × 10⁻⁶ s) / 2 = 0.0236 m = 23.6 mm. Similarly, a hunting bat flying in dark air (v = 340 m·s⁻¹) emits a 50 kHz ultrasound chirp and detects an insect echo 0.012 s later, pinpointing the moth at d = (340 × 0.012) / 2 = 2.04 m ahead with a wavelength of λ = 340 / 50 000 = 6.8 mm—small enough to resolve the moth's wings clearly."
+    },
+    {
+      "id": "sn3.s3.q1",
+      "type": "exercise",
+      "question": "Why is coupling gel spread on the skin before a medical ultrasound scan?",
+      "options": [
+        "To remove air gaps so ultrasound enters body tissue instead of reflecting off the skin",
+        "To cool the skin because ultrasound heats tissue to boiling point",
+        "To convert longitudinal ultrasound waves into transverse light waves"
+      ],
+      "answer": 0,
+      "right": "Correct. Without gel, the large mismatch between air and skin reflects nearly all the ultrasound before it can enter the body.",
+      "wrong": "Not quite. Air between the transducer and skin causes strong reflection; coupling gel matches acoustic properties so waves pass smoothly into tissue."
+    },
+    {
+      "id": "sn3.s3.q2",
+      "type": "exercise",
+      "question": "An ultrasound transducer operates at 2.0 MHz (2.0 × 10⁶ Hz) in soft tissue where v = 1540 m·s⁻¹. What is the wavelength of the ultrasound in tissue?",
+      "options": [
+        "0.77 mm (7.7 × 10⁻⁴ m)",
+        "3.08 m",
+        "1300 m"
+      ],
+      "answer": 0,
+      "right": "Correct. λ = v / f = 1540 / (2.0 × 10⁶) = 7.7 × 10⁻⁴ m = 0.77 mm, allowing sub-millimetre imaging resolution.",
+      "wrong": "Not quite. Divide speed (1540 m·s⁻¹) by frequency (2.0 × 10⁶ Hz) to get λ = 7.7 × 10⁻⁴ m."
+    }
+  ]
+}

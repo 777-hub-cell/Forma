@@ -1,0 +1,204 @@
+{
+  "id": "inverse-square-law",
+  "title": "The inverse-square law",
+  "stage": "Classical Mechanics",
+  "blocks": [
+    {
+      "id": "gr2.s0",
+      "type": "section",
+      "text": "How force depends on distance"
+    },
+    {
+      "id": "gr2.s0.p1",
+      "type": "text",
+      "text": "In the law of universal gravitation, the distance appears as 1 / r². This is called an inverse-square law. It means that the force falls off quickly as the distance increases."
+    },
+    {
+      "id": "gr2.s0.p2",
+      "type": "text",
+      "text": "If the distance doubles, the force becomes one quarter as large. If the distance triples, the force becomes one ninth. If the distance is halved, the force becomes four times larger."
+    },
+    {
+      "id": "gr2.s0.e1",
+      "type": "equation",
+      "latex": "F_2 / F_1 = (r_1 / r_2)^2",
+      "caption": "Ratio of the forces at two distances."
+    },
+    {
+      "id": "gr2.s0.q1",
+      "type": "exercise",
+      "question": "The distance between two masses is doubled. What happens to the gravitational force?",
+      "options": [
+        "It becomes one quarter",
+        "It is halved",
+        "It doubles"
+      ],
+      "answer": 0,
+      "right": "Correct. F is proportional to 1 / r², so doubling r divides F by 4.",
+      "wrong": "Not quite. Because of the square, doubling the distance makes the force one quarter as large."
+    },
+    {
+      "id": "gr2.s0.p3",
+      "type": "text",
+      "text": "Graphs show the same idea. A plot of force against distance is a curve that drops steeply at first and then flattens out. The force never reaches zero, however far apart the objects are, but at large distances it becomes very small. This is why the gravity of distant stars has no noticeable effect on us."
+    },
+    {
+      "id": "gr2.s1",
+      "type": "section",
+      "text": "Dependence on the masses"
+    },
+    {
+      "id": "gr2.s1.p1",
+      "type": "text",
+      "text": "The force depends on the masses in a simpler way. It is directly proportional to each mass. Doubling one mass doubles the force. Doubling both masses multiplies the force by four, because 2 × 2 = 4."
+    },
+    {
+      "id": "gr2.s1.q1",
+      "type": "exercise",
+      "question": "Both masses in a gravitating pair are doubled and the distance is unchanged. What happens to the force?",
+      "options": [
+        "It becomes four times larger",
+        "It doubles",
+        "It is unchanged"
+      ],
+      "answer": 0,
+      "right": "Correct. F is proportional to m₁ × m₂, so it is multiplied by 2 × 2 = 4.",
+      "wrong": "Not quite. F is proportional to the product of the masses, so doubling both gives four times the force."
+    },
+    {
+      "id": "gr2.s2",
+      "type": "section",
+      "text": "Using the ratio method"
+    },
+    {
+      "id": "gr2.s2.p1",
+      "type": "text",
+      "text": "We can often avoid the constants completely by comparing two situations. Worked example 1: The gravitational force between two objects is 36 N when they are 2.0 m apart. At 6.0 m the distance is three times larger, so the force is 36 / 3² = 36 / 9 = 4.0 N."
+    },
+    {
+      "id": "gr2.s2.q1",
+      "type": "exercise",
+      "question": "Two objects attract with 36 N at a distance of 2.0 m. What is the force at 6.0 m?",
+      "options": [
+        "4.0 N",
+        "12 N",
+        "108 N"
+      ],
+      "answer": 0,
+      "right": "Correct. The distance is tripled, so the force is divided by 9: 36 / 9 = 4.0 N.",
+      "wrong": "Not quite. Tripling the distance divides the force by 3² = 9, which gives 4.0 N."
+    },
+    {
+      "id": "gr2.s2.p2",
+      "type": "text",
+      "text": "Worked example 2 (combining changes): The force between two masses is F. One mass is doubled and the distance is tripled. The new force is F × 2 / 3² = 2F / 9, which is about 0.22 F."
+    },
+    {
+      "id": "gr2.s2.q2",
+      "type": "exercise",
+      "question": "One mass is doubled and the distance between the masses is tripled. By what factor does the force change?",
+      "options": [
+        "2/9",
+        "6",
+        "2/3"
+      ],
+      "answer": 0,
+      "right": "Correct. The mass gives a factor 2 and the distance a factor 1/9, so the result is 2/9.",
+      "wrong": "Not quite. Multiply the factor 2 from the mass by the factor 1/3² = 1/9 from the distance, giving 2/9."
+    },
+    {
+      "id": "gr2.s3",
+      "type": "section",
+      "text": "Weight far from the Earth"
+    },
+    {
+      "id": "gr2.s3.p1",
+      "type": "text",
+      "text": "Worked example 3: A person has a weight of 687 N at the Earth's surface, a distance of one Earth radius R from the centre. At a height of one Earth radius above the surface the distance from the centre is 2R, so the weight is 687 / 4 ≈ 172 N. At a height of two Earth radii, the distance is 3R and the weight is 687 / 9 ≈ 76 N."
+    },
+    {
+      "id": "gr2.s3.p2",
+      "type": "text",
+      "text": "Notice that the mass of the person has not changed. Only the force of gravity on the person has changed."
+    },
+    {
+      "id": "gr2.s3.q1",
+      "type": "exercise",
+      "question": "A person weighs 687 N on the Earth's surface. What do they weigh at a height of one Earth radius above the surface?",
+      "options": [
+        "About 172 N",
+        "About 344 N",
+        "About 1370 N"
+      ],
+      "answer": 0,
+      "right": "Correct. The distance from the centre is 2R, so the weight is 687 / 4 ≈ 172 N.",
+      "wrong": "Not quite. The distance from the centre doubles, so the weight falls to one quarter, about 172 N."
+    },
+    {
+      "id": "gr2.s4",
+      "type": "section",
+      "text": "Finding a distance from a force"
+    },
+    {
+      "id": "gr2.s4.p1",
+      "type": "text",
+      "text": "Worked example 4: Two objects attract with a force F at a distance r. The force becomes F / 16. Since 16 = 4², the distance must have increased by a factor of 4. So the new distance is 4r."
+    },
+    {
+      "id": "gr2.s4.q1",
+      "type": "exercise",
+      "question": "The gravitational force between two masses becomes one sixteenth of its original value. By what factor has the distance changed?",
+      "options": [
+        "It has increased by a factor of 4",
+        "It has increased by a factor of 16",
+        "It has increased by a factor of 8"
+      ],
+      "answer": 0,
+      "right": "Correct. The force goes as 1 / r², and 4² = 16.",
+      "wrong": "Not quite. For a factor 16 in force you need a factor √16 = 4 in distance."
+    },
+    {
+      "id": "gr2.s5",
+      "type": "section",
+      "text": "Common mistakes"
+    },
+    {
+      "id": "gr2.s5.p1",
+      "type": "text",
+      "text": "The most common error is to forget the square and divide by 2 when the distance doubles. Another is to confuse the height above the surface with the distance from the centre. At one radius above the surface, the distance from the centre is two radii."
+    },
+    {
+      "id": "gr2.s5.q1",
+      "type": "exercise",
+      "question": "An astronaut is at a height equal to the Earth's radius above the surface. Why is the weight divided by 4 and not by 2?",
+      "options": [
+        "The distance from the centre is doubled, and force follows 1 / r²",
+        "The astronaut's mass has halved",
+        "The force follows 1 / r"
+      ],
+      "answer": 0,
+      "right": "Correct. The distance doubles, and F depends on the square of the distance.",
+      "wrong": "Not quite. The distance from the centre doubles, and F is proportional to 1 / r², giving a factor 1/4."
+    },
+    {
+      "id": "gr2.s6",
+      "type": "section",
+      "text": "Summary"
+    },
+    {
+      "id": "gr2.s6.p1",
+      "type": "text",
+      "text": "Gravity follows an inverse-square law: F is proportional to 1 / r²."
+    },
+    {
+      "id": "gr2.s6.p2",
+      "type": "text",
+      "text": "Doubling the distance divides the force by 4, and tripling it divides the force by 9."
+    },
+    {
+      "id": "gr2.s6.p3",
+      "type": "text",
+      "text": "F is proportional to each mass, so changes to the masses and the distance multiply together."
+    }
+  ]
+}

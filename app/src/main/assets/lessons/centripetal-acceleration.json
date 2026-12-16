@@ -1,0 +1,209 @@
+{
+  "id": "centripetal-acceleration",
+  "title": "Centripetal acceleration",
+  "stage": "Classical Mechanics",
+  "blocks": [
+    {
+      "id": "rt3.s0",
+      "type": "section",
+      "text": "Changing direction means accelerating"
+    },
+    {
+      "id": "rt3.s0.p1",
+      "type": "text",
+      "text": "In uniform circular motion the speed is constant, yet the object is accelerating. Acceleration is the rate of change of velocity, and velocity changes when its direction changes. The velocity always points along the tangent, so it keeps turning as the object goes around."
+    },
+    {
+      "id": "rt3.s0.p2",
+      "type": "text",
+      "text": "The acceleration needed to keep the object on a circle points toward the centre of the circle, and is called centripetal acceleration. It is perpendicular to the velocity, so it changes the direction but not the speed."
+    },
+    {
+      "id": "rt3.s0.p3",
+      "type": "text",
+      "text": "The size can be found from the way the velocity turns. In a short time Δt the velocity vector turns through an angle ω × Δt, so its change has size v × ω × Δt. Dividing by Δt gives a = v × ω, which equals v² / r because ω = v / r."
+    },
+    {
+      "id": "rt3.s0.q1",
+      "type": "exercise",
+      "question": "An object moves in a circle at constant speed. Which way does its acceleration point?",
+      "options": [
+        "Toward the centre of the circle",
+        "Along the velocity",
+        "Away from the centre"
+      ],
+      "answer": 0,
+      "right": "Correct. The acceleration is centripetal, toward the centre.",
+      "wrong": "Not quite. The acceleration is perpendicular to the velocity and points toward the centre."
+    },
+    {
+      "id": "rt3.s1",
+      "type": "section",
+      "text": "The size of the acceleration"
+    },
+    {
+      "id": "rt3.s1.p1",
+      "type": "text",
+      "text": "The centripetal acceleration depends on the speed and on the radius. It can be written in two equivalent ways, because v = ω × r."
+    },
+    {
+      "id": "rt3.s1.e1",
+      "type": "equation",
+      "latex": "a_c = v^2 / r = ω^2 × r",
+      "caption": "Centripetal acceleration."
+    },
+    {
+      "id": "rt3.s1.p2",
+      "type": "text",
+      "text": "Its unit is m·s⁻², like any acceleration."
+    },
+    {
+      "id": "rt3.s1.p3",
+      "type": "text",
+      "text": "The direction of the acceleration is not fixed. It always points to the centre, so it turns around with the object, just as the velocity does."
+    },
+    {
+      "id": "rt3.s1.p4",
+      "type": "text",
+      "text": "Worked example 1 (a car): A car travels at 15 m·s⁻¹ around a bend of radius 50 m. Then a_c = 15² / 50 = 225 / 50 = 4.5 m·s⁻²."
+    },
+    {
+      "id": "rt3.s1.q1",
+      "type": "exercise",
+      "question": "A car travels at 15 m·s⁻¹ around a bend of radius 50 m. What is its centripetal acceleration?",
+      "options": [
+        "4.5 m·s⁻²",
+        "0.30 m·s⁻²",
+        "750 m·s⁻²"
+      ],
+      "answer": 0,
+      "right": "Correct. a = v² / r = 225 / 50 = 4.5 m·s⁻².",
+      "wrong": "Not quite. Square the speed first: 15² = 225, then divide by 50 to get 4.5 m·s⁻²."
+    },
+    {
+      "id": "rt3.s1.p5",
+      "type": "text",
+      "text": "Worked example 2 (a spinning disc): A point 0.25 m from the axis of a disc turning at 4.0 rad·s⁻¹ has a_c = ω² × r = 4.0² × 0.25 = 4.0 m·s⁻²."
+    },
+    {
+      "id": "rt3.s1.q2",
+      "type": "exercise",
+      "question": "A point 0.25 m from the axis of a disc rotating at 4.0 rad·s⁻¹ has what centripetal acceleration?",
+      "options": [
+        "4.0 m·s⁻²",
+        "1.0 m·s⁻²",
+        "16 m·s⁻²"
+      ],
+      "answer": 0,
+      "right": "Correct. a = ω² × r = 16 × 0.25 = 4.0 m·s⁻².",
+      "wrong": "Not quite. Use a = ω² × r, so 4.0² × 0.25 = 4.0 m·s⁻²."
+    },
+    {
+      "id": "rt3.s2",
+      "type": "section",
+      "text": "How the acceleration scales"
+    },
+    {
+      "id": "rt3.s2.p1",
+      "type": "text",
+      "text": "Because v is squared, speed has a big effect. Worked example 3: At v = 10 m·s⁻¹ and r = 20 m, a = 100 / 20 = 5.0 m·s⁻². If the speed doubles to 20 m·s⁻¹ on the same circle, a = 400 / 20 = 20 m·s⁻², which is four times larger."
+    },
+    {
+      "id": "rt3.s2.p2",
+      "type": "text",
+      "text": "A tighter circle also means a larger acceleration. At a fixed speed, halving the radius doubles a_c."
+    },
+    {
+      "id": "rt3.s2.q1",
+      "type": "exercise",
+      "question": "A car doubles its speed on the same circular bend. What happens to its centripetal acceleration?",
+      "options": [
+        "It becomes four times larger",
+        "It doubles",
+        "It is unchanged"
+      ],
+      "answer": 0,
+      "right": "Correct. a = v² / r, so doubling v multiplies a by 4.",
+      "wrong": "Not quite. The acceleration depends on v², so doubling the speed gives four times the acceleration."
+    },
+    {
+      "id": "rt3.s2.q2",
+      "type": "exercise",
+      "question": "A cyclist keeps a constant speed but moves onto a circle of half the radius. What happens to a_c?",
+      "options": [
+        "It doubles",
+        "It halves",
+        "It becomes four times larger"
+      ],
+      "answer": 0,
+      "right": "Correct. a = v² / r, so halving r doubles a.",
+      "wrong": "Not quite. With v fixed, a is inversely proportional to r, so halving r doubles a."
+    },
+    {
+      "id": "rt3.s3",
+      "type": "section",
+      "text": "Comparing with gravity"
+    },
+    {
+      "id": "rt3.s3.p1",
+      "type": "text",
+      "text": "Worked example 4: A pilot flies at 100 m·s⁻¹ along a circle of radius 500 m. Then a_c = 10 000 / 500 = 20 m·s⁻², about twice g (9.8 m·s⁻²). Pilots feel this as a strong push into their seats."
+    },
+    {
+      "id": "rt3.s3.q1",
+      "type": "exercise",
+      "question": "A plane flies at 100 m·s⁻¹ along a circle of radius 500 m. What is the centripetal acceleration?",
+      "options": [
+        "20 m·s⁻²",
+        "0.20 m·s⁻²",
+        "200 m·s⁻²"
+      ],
+      "answer": 0,
+      "right": "Correct. a = 100² / 500 = 20 m·s⁻².",
+      "wrong": "Not quite. Square the speed to get 10 000, then divide by 500 to get 20 m·s⁻²."
+    },
+    {
+      "id": "rt3.s4",
+      "type": "section",
+      "text": "Common mistakes"
+    },
+    {
+      "id": "rt3.s4.p1",
+      "type": "text",
+      "text": "A common mistake is to say the acceleration is zero because the speed is constant. Acceleration depends on velocity, which is a vector. Another mistake is to forget to square the speed, or to use the diameter in place of the radius."
+    },
+    {
+      "id": "rt3.s4.q1",
+      "type": "exercise",
+      "question": "A student uses the diameter instead of the radius in a = v² / r. What happens to the answer?",
+      "options": [
+        "It comes out half the correct value",
+        "It comes out double the correct value",
+        "It is unchanged"
+      ],
+      "answer": 0,
+      "right": "Correct. The diameter is twice the radius, so the result is halved.",
+      "wrong": "Not quite. Dividing by 2r instead of r gives half the correct acceleration."
+    },
+    {
+      "id": "rt3.s5",
+      "type": "section",
+      "text": "Summary"
+    },
+    {
+      "id": "rt3.s5.p1",
+      "type": "text",
+      "text": "An object in uniform circular motion accelerates toward the centre, with a_c = v² / r = ω² × r."
+    },
+    {
+      "id": "rt3.s5.p2",
+      "type": "text",
+      "text": "The acceleration changes the direction of the velocity but not the speed."
+    },
+    {
+      "id": "rt3.s5.p3",
+      "type": "text",
+      "text": "Doubling the speed quadruples a_c, and halving the radius doubles it."
+    }
+  ]
+}

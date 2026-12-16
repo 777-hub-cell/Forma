@@ -1,0 +1,330 @@
+{
+  "id": "vertical-motion-and-free-fall",
+  "title": "Vertical motion and free fall",
+  "stage": "Classical Mechanics",
+  "blocks": [
+    {
+      "id": "eom7.s0",
+      "type": "section",
+      "text": "Objects moving up and down near Earth"
+    },
+    {
+      "id": "eom7.s0.p1",
+      "type": "text",
+      "text": "Drop a stone from a bridge or toss a ball straight up into the air. Neglecting air resistance, the object moves in free fall under gravity alone with a constant downward acceleration of magnitude g = 9.8 m·s⁻² near Earth's surface."
+    },
+    {
+      "id": "eom7.s0.p2",
+      "type": "text",
+      "text": "Because this acceleration is uniform, all our straight-line equations of motion apply vertically once we choose which vertical direction—upward or downward—is positive."
+    },
+    {
+      "id": "eom7.s0.q1",
+      "type": "exercise",
+      "question": "Near Earth's surface with air resistance negligible, what is the magnitude and direction of free-fall acceleration?",
+      "options": [
+        "9.8 m·s⁻² downward",
+        "9.8 m·s⁻² upward",
+        "0 m·s⁻² at all times"
+      ],
+      "answer": 0,
+      "right": "Correct. Near Earth's surface in free fall, gravitational acceleration has magnitude 9.8 m·s⁻² directed downward.",
+      "wrong": "Not quite. Gravity accelerates objects downward at 9.8 m·s⁻² near Earth's surface."
+    },
+    {
+      "id": "eom7.s1",
+      "type": "section",
+      "text": "Sign choices for vertical motion"
+    },
+    {
+      "id": "eom7.s1.p1",
+      "type": "text",
+      "text": "If you choose downward as positive, then a = +9.8 m·s⁻², downward velocities are positive, and upward velocities are negative."
+    },
+    {
+      "id": "eom7.s1.p2",
+      "type": "text",
+      "text": "If you choose upward as positive, then a = -9.8 m·s⁻², upward velocities are positive, and downward velocities are negative."
+    },
+    {
+      "id": "eom7.s1.e1",
+      "type": "equation",
+      "latex": "g \\approx 9.8\\,m\\cdot s^{-2}",
+      "caption": "Magnitude of acceleration due to gravity near Earth's surface (directed downward)."
+    },
+    {
+      "id": "eom7.s1.p3",
+      "type": "text",
+      "text": "At the very top of a vertical throw, the object's velocity momentarily reaches 0 m·s⁻¹, yet its acceleration is still 9.8 m·s⁻² downward because gravity continues acting on it."
+    },
+    {
+      "id": "eom7.s1.q1",
+      "type": "exercise",
+      "question": "If upward is chosen as positive, what is the acceleration a of a ball in free fall near Earth's surface?",
+      "options": [
+        "+9.8 m·s⁻²",
+        "-9.8 m·s⁻²",
+        "0 m·s⁻²"
+      ],
+      "answer": 1,
+      "right": "Correct. Because gravity pulls downward and upward is positive, a = -9.8 m·s⁻².",
+      "wrong": "Not quite. When upward is positive, a downward acceleration takes a minus sign: -9.8 m·s⁻²."
+    },
+    {
+      "id": "eom7.s2",
+      "type": "section",
+      "text": "Free-fall forms of the equations"
+    },
+    {
+      "id": "eom7.s2.p1",
+      "type": "text",
+      "text": "With upward positive, the free-fall acceleration is a = -g. Writing vertical displacement as Δy, the constant-acceleration equations become the three below."
+    },
+    {
+      "id": "eom7.s2.e1",
+      "type": "equation",
+      "latex": "v_f = v_i - g \\times t",
+      "caption": "Velocity-time equation for free fall with upward positive."
+    },
+    {
+      "id": "eom7.s2.e2",
+      "type": "equation",
+      "latex": "\\Delta y = v_i \\times t - (1 / 2) \\times g \\times t^2",
+      "caption": "Displacement-time equation for free fall with upward positive."
+    },
+    {
+      "id": "eom7.s2.e3",
+      "type": "equation",
+      "latex": "v_f^2 = v_i^2 - 2 \\times g \\times \\Delta y",
+      "caption": "Velocity-displacement equation for free fall with upward positive."
+    },
+    {
+      "id": "eom7.s2.p2",
+      "type": "text",
+      "text": "Here g is the positive number 9.8 m·s⁻², and the minus signs carry the downward direction. If downward is chosen as positive instead, every minus sign becomes a plus."
+    },
+    {
+      "id": "eom7.s2.q1",
+      "type": "exercise",
+      "question": "With upward positive, which equation gives the velocity of a free-falling object after time t?",
+      "options": [
+        "v_f = v_i - g × t",
+        "v_f = v_i + g × t",
+        "v_f = g / t"
+      ],
+      "answer": 0,
+      "right": "Correct. With upward positive, a = -g, so v_f = v_i + a × t becomes v_f = v_i - g × t.",
+      "wrong": "Not quite. Replace a with -g in v_f = v_i + a × t."
+    },
+    {
+      "id": "eom7.s3",
+      "type": "section",
+      "text": "Tracking vertical steps and components"
+    },
+    {
+      "id": "eom7.s3.p1",
+      "type": "text",
+      "text": "Along a vertical line, going {eom7.j1.forward} m in the chosen positive direction and {eom7.j1.back} m opposite to it gives a net displacement of +{eom7.j1.finish} m and path length {eom7.j1.distance} m."
+    },
+    {
+      "id": "eom7.j1",
+      "type": "journey",
+      "forward": 15,
+      "back": 5
+    },
+    {
+      "id": "eom7.s3.p2",
+      "type": "text",
+      "text": "If a motion is angled at {eom7.v1.angle} degrees above the horizontal with magnitude {eom7.v1.magnitude} m, its horizontal and vertical parts are {eom7.v1.fx} m and {eom7.v1.fy} m; vertical free-fall equations govern motion along the vertical axis."
+    },
+    {
+      "id": "eom7.v1",
+      "type": "vector_components",
+      "magnitude": 10,
+      "angle": 30,
+      "unit": "m",
+      "interactive": true
+    },
+    {
+      "id": "eom7.s3.q1",
+      "type": "exercise",
+      "question": "At the highest point of a ball thrown straight upward, what is its velocity and what is its acceleration?",
+      "options": [
+        "Velocity is 0 m·s⁻¹ and acceleration is 9.8 m·s⁻² downward",
+        "Velocity is 0 m·s⁻¹ and acceleration is 0 m·s⁻²",
+        "Velocity is 9.8 m·s⁻¹ upward and acceleration is 0 m·s⁻²"
+      ],
+      "answer": 0,
+      "right": "Correct. At the peak v = 0 m·s⁻¹, while gravity still gives a downward acceleration of 9.8 m·s⁻².",
+      "wrong": "Not quite. Velocity is momentarily zero at the top, but gravity keeps accelerating the ball downward at 9.8 m·s⁻²."
+    },
+    {
+      "id": "eom7.s4",
+      "type": "section",
+      "text": "Worked examples of vertical motion"
+    },
+    {
+      "id": "eom7.s4.p1",
+      "type": "text",
+      "text": "Worked example 1 (stone dropped from rest): A stone is dropped from rest (v_i = 0 m·s⁻¹) off a bridge. Taking downward as positive, a = +9.8 m·s⁻². Find its velocity after 2 s."
+    },
+    {
+      "id": "eom7.s4.p2",
+      "type": "text",
+      "text": "Use v_f = v_i + a × t with units: v_f = 0 m·s⁻¹ + (+9.8 m·s⁻²)(2 s) = +19.6 m·s⁻¹ (19.6 m·s⁻¹ downward)."
+    },
+    {
+      "id": "eom7.s4.q1",
+      "type": "exercise",
+      "question": "With downward positive and air resistance negligible, what is the velocity after 2 s of a stone dropped from rest?",
+      "options": [
+        "+9.8 m·s⁻¹",
+        "+19.6 m·s⁻¹",
+        "+4.9 m·s⁻¹"
+      ],
+      "answer": 1,
+      "right": "Correct. v_f = 0 + (+9.8 m·s⁻²)(2 s) = +19.6 m·s⁻¹.",
+      "wrong": "Not quite. Multiply +9.8 m·s⁻² by 2 s to get +19.6 m·s⁻¹."
+    },
+    {
+      "id": "eom7.s4.p3",
+      "type": "text",
+      "text": "Worked example 2 (displacement during free fall from rest): A ball is dropped from rest (v_i = 0 m·s⁻¹) and falls freely for 3 s. Taking downward as positive, a = +9.8 m·s⁻²."
+    },
+    {
+      "id": "eom7.s4.p4",
+      "type": "text",
+      "text": "Use Δx = v_i × t + (1 / 2) × a × t²: Δx = (0 m·s⁻¹)(3 s) + (1 / 2)(+9.8 m·s⁻²)(3 s)² = (4.9 m·s⁻²)(9 s²) = +44.1 m downward."
+    },
+    {
+      "id": "eom7.s4.q2",
+      "type": "exercise",
+      "question": "Taking downward as positive, how far does an object starting from rest fall freely in 3 s?",
+      "options": [
+        "+29.4 m",
+        "+88.2 m",
+        "+44.1 m"
+      ],
+      "answer": 2,
+      "right": "Correct. (1 / 2)(9.8 m·s⁻²)(3 s)² = 4.9 × 9 = +44.1 m.",
+      "wrong": "Not quite. Square 3 s first (9 s²), multiply by 9.8 m·s⁻², and divide by 2 to get +44.1 m."
+    },
+    {
+      "id": "eom7.s4.p5",
+      "type": "text",
+      "text": "Worked example 3 (thrown straight upward to its peak): A ball is thrown straight up with v_i = +19.6 m·s⁻¹ (taking upward as positive, so a = -9.8 m·s⁻²). At the highest point, v_f = 0 m·s⁻¹. Find the time to reach the peak."
+    },
+    {
+      "id": "eom7.s4.p6",
+      "type": "text",
+      "text": "Use v_f = v_i + a × t: 0 m·s⁻¹ = +19.6 m·s⁻¹ + (-9.8 m·s⁻²)t. Rearranging gives (9.8 m·s⁻²)t = 19.6 m·s⁻¹, so t = 19.6 / 9.8 = 2 s."
+    },
+    {
+      "id": "eom7.s4.q3",
+      "type": "exercise",
+      "question": "With upward positive, a ball thrown up at +19.6 m·s⁻¹ reaches v_f = 0 m·s⁻¹ with a = -9.8 m·s⁻². How long does that take?",
+      "options": [
+        "2 s",
+        "4 s",
+        "9.8 s"
+      ],
+      "answer": 0,
+      "right": "Correct. 19.6 m·s⁻¹ / 9.8 m·s⁻² = 2 s.",
+      "wrong": "Not quite. Divide 19.6 m·s⁻¹ by 9.8 m·s⁻² to get 2 s."
+    },
+    {
+      "id": "eom7.s4.p7",
+      "type": "text",
+      "text": "Worked example 4 (maximum height): A ball is thrown straight up at v_i = +19.6 m·s⁻¹. Taking upward as positive, find the height reached, where v_f = 0 m·s⁻¹."
+    },
+    {
+      "id": "eom7.s4.p8",
+      "type": "text",
+      "text": "Time is not needed, so use v_f² = v_i² - 2 × g × Δy: 0 = (19.6 m·s⁻¹)² - 2(9.8 m·s⁻²)Δy. Then (19.6 m·s⁻²)Δy = 384.16 (m·s⁻¹)², so Δy = +19.6 m."
+    },
+    {
+      "id": "eom7.s4.q4",
+      "type": "exercise",
+      "question": "A ball is thrown up at +19.6 m·s⁻¹. How high does it rise before stopping?",
+      "options": [
+        "+19.6 m",
+        "+9.8 m",
+        "+39.2 m"
+      ],
+      "answer": 0,
+      "right": "Correct. Δy = 19.6² / (2 × 9.8) = 384.16 / 19.6 = +19.6 m.",
+      "wrong": "Not quite. Use 0 = v_i² - 2 × g × Δy, so Δy = v_i² / (2 × g) = 384.16 / 19.6."
+    },
+    {
+      "id": "eom7.s4.p9",
+      "type": "text",
+      "text": "Worked example 5 (time back at the starting height): The same ball returns to its starting height, so Δy = 0 m. Using Δy = v_i × t - (1 / 2) × g × t²: 0 = 19.6t - 4.9t². Factoring gives t(19.6 - 4.9t) = 0, so t = 0 s (the launch) or t = 4 s. The ball is back at its starting height after 4 s, twice the 2 s it took to reach the peak."
+    },
+    {
+      "id": "eom7.s4.q5",
+      "type": "exercise",
+      "question": "A ball is thrown straight up at +19.6 m·s⁻¹. After how long does it return to its starting height?",
+      "options": [
+        "4 s",
+        "2 s",
+        "8 s"
+      ],
+      "answer": 0,
+      "right": "Correct. Solving 0 = 19.6t - 4.9t² gives t = 4 s, double the time to the peak.",
+      "wrong": "Not quite. Set Δy = 0 and solve 0 = 19.6t - 4.9t²; the non-zero solution is t = 4 s."
+    },
+    {
+      "id": "eom7.s5",
+      "type": "section",
+      "text": "Common mistakes"
+    },
+    {
+      "id": "eom7.s5.p1",
+      "type": "text",
+      "text": "Claiming acceleration is zero at the highest point of a vertical throw is a classic misconception. Velocity is 0 m·s⁻¹ for an instant at the peak, but acceleration remains 9.8 m·s⁻² downward."
+    },
+    {
+      "id": "eom7.s5.p2",
+      "type": "text",
+      "text": "Giving a and v_i conflicting signs without stating which direction is positive causes sign errors. Pick up or down as positive first and assign signs consistently."
+    },
+    {
+      "id": "eom7.s5.p3",
+      "type": "text",
+      "text": "Assuming every falling object in real life is in free fall ignores air resistance. Free-fall equations apply when gravity is the only significant force (air resistance negligible)."
+    },
+    {
+      "id": "eom7.s5.q1",
+      "type": "exercise",
+      "question": "Which error happens if you pick upward as positive for an upward throw but write a = +9.8 m·s⁻²?",
+      "options": [
+        "Acceleration has the wrong sign because gravity acts downward",
+        "Initial velocity becomes negative",
+        "Time becomes negative"
+      ],
+      "answer": 0,
+      "right": "Correct. When upward is positive, downward gravitational acceleration is negative: -9.8 m·s⁻².",
+      "wrong": "Not quite. Gravity points downward, so with upward positive, a must be -9.8 m·s⁻²."
+    },
+    {
+      "id": "eom7.s6",
+      "type": "section",
+      "text": "Summary"
+    },
+    {
+      "id": "eom7.s6.p1",
+      "type": "text",
+      "text": "Near Earth's surface with air resistance negligible, free-fall acceleration has magnitude g = 9.8 m·s⁻² directed downward."
+    },
+    {
+      "id": "eom7.s6.p2",
+      "type": "text",
+      "text": "Choose upward or downward as positive consistently, and remember that acceleration is still 9.8 m·s⁻² downward at the top of an upward throw."
+    },
+    {
+      "id": "eom7.s6.p3",
+      "type": "text",
+      "text": "Substitute signed values and SI units into the constant-acceleration equations to solve vertical motion problems."
+    }
+  ]
+}

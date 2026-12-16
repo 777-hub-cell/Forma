@@ -1,0 +1,181 @@
+{
+  "id": "gravity-with-height-and-weightlessness",
+  "title": "Gravity with height and weightlessness",
+  "stage": "Classical Mechanics",
+  "blocks": [
+    {
+      "id": "gr4.s0",
+      "type": "section",
+      "text": "Field strength at height"
+    },
+    {
+      "id": "gr4.s0.p1",
+      "type": "text",
+      "text": "Near the surface we treat g as a constant 9.8 N·kg⁻¹. In fact g depends on the distance from the centre of the planet. At a height h above the surface the distance from the centre is r = R + h, where R is the planet's radius. So g = G × M / (R + h)²."
+    },
+    {
+      "id": "gr4.s0.e1",
+      "type": "equation",
+      "latex": "g = G × M / (R + h)^2",
+      "caption": "Field strength at height h above the surface."
+    },
+    {
+      "id": "gr4.s0.p2",
+      "type": "text",
+      "text": "Worked example 1 (a mountain): At the top of an 8.0 km mountain, r = 6.37 × 10⁶ + 8.0 × 10³ = 6.378 × 10⁶ m. The field strength is 9.81 × (6.37 / 6.378)² ≈ 9.79 N·kg⁻¹, almost unchanged. This is why g can be treated as constant for everyday heights."
+    },
+    {
+      "id": "gr4.s0.q1",
+      "type": "exercise",
+      "question": "Why can g be treated as constant near the Earth's surface?",
+      "options": [
+        "Heights are tiny compared with the Earth's radius",
+        "Gravity does not depend on distance",
+        "The Earth's mass changes with height"
+      ],
+      "answer": 0,
+      "right": "Correct. A few kilometres is tiny compared with 6370 km, so g hardly changes.",
+      "wrong": "Not quite. Gravity does depend on distance, but everyday heights are very small compared with the Earth's radius."
+    },
+    {
+      "id": "gr4.s1",
+      "type": "section",
+      "text": "In low Earth orbit"
+    },
+    {
+      "id": "gr4.s1.p1",
+      "type": "text",
+      "text": "Worked example 2 (the space station): The International Space Station orbits about 400 km above the surface. Then r = 6.37 × 10⁶ + 4.0 × 10⁵ = 6.77 × 10⁶ m, and g = 6.67 × 10⁻¹¹ × 5.97 × 10²⁴ / (6.77 × 10⁶)² ≈ 8.7 N·kg⁻¹. Gravity there is still about 89% of its surface value."
+    },
+    {
+      "id": "gr4.s1.q1",
+      "type": "exercise",
+      "question": "The space station orbits 400 km above the surface, so r = 6.77 × 10⁶ m. What is g there?",
+      "options": [
+        "About 8.7 N·kg⁻¹",
+        "About 0 N·kg⁻¹",
+        "About 9.8 N·kg⁻¹"
+      ],
+      "answer": 0,
+      "right": "Correct. g = G M / r² ≈ 8.7 N·kg⁻¹.",
+      "wrong": "Not quite. Gravity is still strong at 400 km: G M / r² ≈ 8.7 N·kg⁻¹."
+    },
+    {
+      "id": "gr4.s1.p2",
+      "type": "text",
+      "text": "Worked example 3 (weight in orbit): A 2.0 kg instrument at this height has a weight of 2.0 × 8.7 ≈ 17 N, compared with 2.0 × 9.8 = 19.6 N on the ground."
+    },
+    {
+      "id": "gr4.s1.q2",
+      "type": "exercise",
+      "question": "A 2.0 kg instrument is on the space station, where g ≈ 8.7 N·kg⁻¹. What is the gravitational force on it?",
+      "options": [
+        "About 17 N",
+        "About 20 N",
+        "About 4.4 N"
+      ],
+      "answer": 0,
+      "right": "Correct. W = m × g = 2.0 × 8.7 ≈ 17 N.",
+      "wrong": "Not quite. Multiply the mass by the local field strength: 2.0 × 8.7 ≈ 17 N."
+    },
+    {
+      "id": "gr4.s2",
+      "type": "section",
+      "text": "Higher still"
+    },
+    {
+      "id": "gr4.s2.p1",
+      "type": "text",
+      "text": "At a distance of two Earth radii from the centre, g = 9.81 / 4 ≈ 2.5 N·kg⁻¹. At three radii it is 9.81 / 9 ≈ 1.1 N·kg⁻¹. The ratio method from the inverse-square lesson works here too."
+    },
+    {
+      "id": "gr4.s2.q1",
+      "type": "exercise",
+      "question": "What is g at a distance of two Earth radii from the Earth's centre?",
+      "options": [
+        "About 2.5 N·kg⁻¹",
+        "About 4.9 N·kg⁻¹",
+        "About 19.6 N·kg⁻¹"
+      ],
+      "answer": 0,
+      "right": "Correct. The distance doubles, so g falls to a quarter of 9.8.",
+      "wrong": "Not quite. Doubling the distance divides g by 4, giving about 2.5 N·kg⁻¹."
+    },
+    {
+      "id": "gr4.s3",
+      "type": "section",
+      "text": "Why astronauts float"
+    },
+    {
+      "id": "gr4.s3.p1",
+      "type": "text",
+      "text": "Astronauts on the space station appear weightless, but gravity has not disappeared. It is about 89% as strong as on the ground. The astronauts float because they and the station are in free fall together. Both accelerate toward the Earth at the same rate, so nothing pushes the astronauts against the floor."
+    },
+    {
+      "id": "gr4.s3.p2",
+      "type": "text",
+      "text": "The same thing happens in any free fall. A person in a falling lift would also feel weightless, because the floor falls away at the same rate as the person. The weight we feel is really the contact force of the floor or a scale, and that force disappears in free fall even though gravity still acts."
+    },
+    {
+      "id": "gr4.s3.p3",
+      "type": "text",
+      "text": "The station does not fall to the ground because it also moves sideways at great speed. As it falls, the Earth's surface curves away beneath it, so it keeps falling around the planet."
+    },
+    {
+      "id": "gr4.s3.q1",
+      "type": "exercise",
+      "question": "Why do astronauts in orbit feel weightless?",
+      "options": [
+        "They and the station are in free fall together",
+        "There is no gravity in space",
+        "The Earth's gravity cancels the Moon's"
+      ],
+      "answer": 0,
+      "right": "Correct. Free fall removes the contact force that we feel as weight.",
+      "wrong": "Not quite. Gravity is still strong at that height; the astronauts feel weightless because they are in free fall."
+    },
+    {
+      "id": "gr4.s4",
+      "type": "section",
+      "text": "Common mistakes"
+    },
+    {
+      "id": "gr4.s4.p1",
+      "type": "text",
+      "text": "It is wrong to say that there is no gravity in orbit. Gravity at the height of the space station is almost as strong as on the ground. Another mistake is to use the height h as the distance in the equation instead of R + h."
+    },
+    {
+      "id": "gr4.s4.q1",
+      "type": "exercise",
+      "question": "A satellite is 400 km above the surface. What distance should be used in g = G M / r²?",
+      "options": [
+        "R + 400 km, measured from the centre",
+        "400 km",
+        "R - 400 km"
+      ],
+      "answer": 0,
+      "right": "Correct. The distance is measured from the centre of the Earth.",
+      "wrong": "Not quite. Use r = R + h, the distance from the centre of the Earth."
+    },
+    {
+      "id": "gr4.s5",
+      "type": "section",
+      "text": "Summary"
+    },
+    {
+      "id": "gr4.s5.p1",
+      "type": "text",
+      "text": "At height h, g = G × M / (R + h)², so g decreases as we move away from the planet."
+    },
+    {
+      "id": "gr4.s5.p2",
+      "type": "text",
+      "text": "Near the surface g is almost constant, but at the height of the space station it is still about 8.7 N·kg⁻¹."
+    },
+    {
+      "id": "gr4.s5.p3",
+      "type": "text",
+      "text": "Astronauts in orbit are weightless because they are in free fall, not because gravity is absent."
+    }
+  ]
+}

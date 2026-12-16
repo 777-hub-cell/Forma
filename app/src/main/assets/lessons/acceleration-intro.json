@@ -16,13 +16,13 @@
     {
       "id": "s1.p2",
       "type": "text",
-      "text": "Acceleration is defined as the rate of change of velocity. Because velocity is a vector quantity\u2014having both magnitude and direction\u2014acceleration is also a vector quantity."
+      "text": "Acceleration is defined as the rate of change of velocity. Because velocity is a vector quantity—having both magnitude and direction—acceleration is also a vector quantity."
     },
     {
       "id": "s1.e1",
       "type": "equation",
       "latex": "a = \\Delta v / \\Delta t",
-      "caption": "Average acceleration equals change in velocity \u0394v divided by elapsed time \u0394t."
+      "caption": "Average acceleration equals change in velocity Δv divided by elapsed time Δt."
     },
     {
       "id": "s2",
@@ -32,24 +32,24 @@
     {
       "id": "s2.p1",
       "type": "text",
-      "text": "Because velocity combines speed and direction, an object accelerates whenever its speed increases, whenever its speed decreases, or whenever its direction of motion changes\u2014even if its speedometer reading stays constant."
+      "text": "Because velocity combines speed and direction, an object accelerates whenever its speed increases, whenever its speed decreases, or whenever its direction of motion changes—even if its speedometer reading stays constant."
     },
     {
       "id": "s2.p2",
       "type": "text",
-      "text": "For example, a car rounding a flat curve at a steady 40 km\u00b7h\u207b\u00b9 is accelerating because the direction of its velocity vector is continuously changing."
+      "text": "For example, a car rounding a flat curve at a steady 40 km·h⁻¹ is accelerating because the direction of its velocity vector is continuously changing."
     },
     {
       "id": "s2.q1",
       "type": "exercise",
-      "question": "A cyclist rides around a circular velodrome track at a constant speed of 12 m\u00b7s\u207b\u00b9. Is the cyclist accelerating?",
+      "question": "A cyclist rides around a circular velodrome track at a constant speed of 12 m·s⁻¹. Is the cyclist accelerating?",
       "options": [
         "Yes, because the cyclist's direction of motion is continuously changing",
-        "No, because the cyclist's speed remains 12 m\u00b7s\u207b\u00b9",
+        "No, because the cyclist's speed remains 12 m·s⁻¹",
         "No, because acceleration only happens when an object speeds up"
       ],
       "answer": 0,
-      "right": "Correct. Velocity includes direction, so a changing direction means a changing velocity\u2014which is acceleration.",
+      "right": "Correct. Velocity includes direction, so a changing direction means a changing velocity—which is acceleration.",
       "wrong": "Not quite. Remember that velocity is a vector: changing either speed or direction produces acceleration."
     },
     {
@@ -60,25 +60,81 @@
     {
       "id": "s3.p1",
       "type": "text",
-      "text": "Velocity is measured in metres per second (m\u00b7s\u207b\u00b9) and time is measured in seconds (s). Dividing m\u00b7s\u207b\u00b9 by s gives the SI unit of acceleration: metres per second squared, written m\u00b7s\u207b\u00b2 (or m/s\u00b2)."
+      "text": "Velocity is measured in metres per second (m·s⁻¹) and time is measured in seconds (s). Dividing m·s⁻¹ by s gives the SI unit of acceleration: metres per second squared, written m·s⁻² (or m/s²)."
     },
     {
       "id": "s3.p2",
       "type": "text",
-      "text": "An acceleration of +3 m\u00b7s\u207b\u00b2 means that the object's velocity changes by +3 m\u00b7s\u207b\u00b9 during every second of motion. Starting from rest (0 m\u00b7s\u207b\u00b9), its velocity is 3 m\u00b7s\u207b\u00b9 after 1 s, 6 m\u00b7s\u207b\u00b9 after 2 s, and 9 m\u00b7s\u207b\u00b9 after 3 s."
+      "text": "An acceleration of +3 m·s⁻² means that the object's velocity changes by +3 m·s⁻¹ during every second of motion. Starting from rest (0 m·s⁻¹), its velocity is 3 m·s⁻¹ after 1 s, 6 m·s⁻¹ after 2 s, and 9 m·s⁻¹ after 3 s."
     },
     {
       "id": "s3.q2",
       "type": "exercise",
-      "question": "A scooter starts from rest and accelerates at +2.5 m\u00b7s\u207b\u00b2 in a straight line. What is its velocity after 4 s?",
+      "question": "A scooter starts from rest and accelerates at +2.5 m·s⁻² in a straight line. What is its velocity after 4 s?",
       "options": [
-        "+10 m\u00b7s\u207b\u00b9",
-        "+6.5 m\u00b7s\u207b\u00b9",
-        "+0.625 m\u00b7s\u207b\u00b9"
+        "+10 m·s⁻¹",
+        "+6.5 m·s⁻¹",
+        "+0.625 m·s⁻¹"
       ],
       "answer": 0,
-      "right": "Correct. Each second adds +2.5 m\u00b7s\u207b\u00b9 to the velocity, so after 4 s the velocity is 4 \u00d7 2.5 = +10 m\u00b7s\u207b\u00b9.",
-      "wrong": "Not quite. Multiply the acceleration (+2.5 m\u00b7s\u207b\u00b2) by the elapsed time (4 s)."
+      "right": "Correct. Each second adds +2.5 m·s⁻¹ to the velocity, so after 4 s the velocity is 4 × 2.5 = +10 m·s⁻¹.",
+      "wrong": "Not quite. Multiply the acceleration (+2.5 m·s⁻²) by the elapsed time (4 s)."
+    },
+    {
+      "id": "ext.s1",
+      "type": "section",
+      "text": "Acceleration in everyday life and uniform vs non-uniform acceleration"
+    },
+    {
+      "id": "ext.s1.p1",
+      "type": "text",
+      "text": "In everyday conversation, people use 'accelerating' to mean only 'speeding up', and use 'decelerating' for slowing down. In physics, acceleration has a broader, unified definition: it is the rate of change of velocity, a = Δv / Δt. Because velocity is a vector with both speed and direction, an object accelerates whenever its speed increases, whenever its speed decreases, or whenever its direction of travel changes. A commuter train pulling out of a station speeds up and accelerates; the same train applying its brakes before the next platform slows down and also accelerates (in the direction opposite to its motion); and a satellite orbiting Earth at constant speed accelerates continuously because its velocity vector is constantly turning."
+    },
+    {
+      "id": "ext.s1.p2",
+      "type": "text",
+      "text": "The SI unit of acceleration is metres per second squared, written m·s⁻² (or m/s²). Why is 'second' squared? Because acceleration divides a change in velocity (measured in m·s⁻¹) by a time interval (measured in s): (m·s⁻¹) / s = m·s⁻². Saying a motorcycle accelerates at +3.5 m·s⁻² means that with every single second that passes, its velocity increases by +3.5 m·s⁻¹. Starting from rest at t = 0 s, its velocity is +3.5 m·s⁻¹ at t = 1 s, +7.0 m·s⁻¹ at t = 2 s, +10.5 m·s⁻¹ at t = 3 s, and +14.0 m·s⁻¹ at t = 4 s."
+    },
+    {
+      "id": "ext.s1.p3",
+      "type": "text",
+      "text": "When velocity changes by equal amounts in every equal time interval, the motion is called uniform (or constant) acceleration. Most introductory kinematics equations apply specifically to uniform acceleration, such as an object falling freely near Earth's surface or a block sliding down a smooth inclined ramp. When the rate of velocity change itself varies—for instance, a rocket whose acceleration climbs as it burns fuel and loses mass—we distinguish average acceleration over an interval from instantaneous acceleration at a single moment."
+    },
+    {
+      "id": "ext.s1.q1",
+      "type": "exercise",
+      "question": "A cheetah starts from rest and accelerates uniformly at +6.0 m·s⁻² along a straight path. What is its velocity after 3.5 s?",
+      "options": [
+        "+21 m·s⁻¹",
+        "+9.5 m·s⁻¹",
+        "+1.7 m·s⁻¹"
+      ],
+      "answer": 0,
+      "right": "Correct. Each second adds +6.0 m·s⁻¹ to the velocity, so after 3.5 s we have Δv = 6.0 × 3.5 = +21 m·s⁻¹.",
+      "wrong": "Not quite. Multiply the constant acceleration (+6.0 m·s⁻²) by the elapsed time (3.5 s)."
+    },
+    {
+      "id": "ext.s2",
+      "type": "section",
+      "text": "Distinguishing velocity from acceleration"
+    },
+    {
+      "id": "ext.s2.p1",
+      "type": "text",
+      "text": "Velocity tells you how fast and in what direction position is changing right now; acceleration tells you how fast and in what direction velocity is changing right now. An object can have a large velocity and zero acceleration (cruising at a steady 100 km·h⁻¹ on a straight highway), or zero instantaneous velocity and non-zero acceleration (a ball at the exact apex of a vertical throw, or a car at the exact instant it starts moving from rest)."
+    },
+    {
+      "id": "ext.s2.q1",
+      "type": "exercise",
+      "question": "A car moves along a straight highway at a constant velocity of +28 m·s⁻¹ for 15 s. What is its acceleration during this interval?",
+      "options": [
+        "0 m·s⁻²",
+        "+1.87 m·s⁻²",
+        "+28 m·s⁻²"
+      ],
+      "answer": 0,
+      "right": "Correct. Because velocity does not change (Δv = 0), acceleration is a = 0 / 15 = 0 m·s⁻².",
+      "wrong": "Not quite. Acceleration depends on the CHANGE in velocity (Δv = v_f - v_i), not on how large the steady velocity is."
     }
   ]
 }

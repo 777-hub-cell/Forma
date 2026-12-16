@@ -1,0 +1,135 @@
+{
+  "id": "lenz-law-and-motional-emf",
+  "title": "Lenz’s law and motional emf",
+  "stage": "Electricity & Magnetism",
+  "blocks": [
+    {
+      "id": "lenz-law-and-motional-emf.s1",
+      "type": "section",
+      "text": "Lenz’s law"
+    },
+    {
+      "id": "lenz-law-and-motional-emf.s1.p1",
+      "type": "text",
+      "text": "An induced current flows in the direction that opposes the change producing it. This follows from conservation of energy."
+    },
+    {
+      "id": "lenz-law-and-motional-emf.dia",
+      "type": "diagram",
+      "shapes": "L 10 12 90 12;L 10 48 90 48;L 10 12 10 48;L 60 8 60 52;A 60 30 80 30;A 60 30 44 30;T 80 24 v;T 44 24 F;T 30 22 × × ×;T 30 40 × × ×;T 66 56 rod",
+      "caption": "The rod moves right across a field into the page (×). The force from the induced current points left, opposing the motion."
+    },
+    {
+      "id": "lenz-law-and-motional-emf.s2",
+      "type": "section",
+      "text": "Motional emf"
+    },
+    {
+      "id": "lenz-law-and-motional-emf.s2.p1",
+      "type": "text",
+      "text": "A rod of length L moving at speed v at right angles to both itself and a field B has an emf of ε = BLv."
+    },
+    {
+      "id": "lenz-law-and-motional-emf.more1",
+      "type": "section",
+      "text": "Finding the direction"
+    },
+    {
+      "id": "lenz-law-and-motional-emf.more1.p1",
+      "type": "text",
+      "text": "First decide which way the magnetic flux through the loop points. Next decide whether it is increasing or decreasing. The induced field opposes that change: it points against a growing flux and along a shrinking one. Finally, curl your right hand with the thumb along the induced field, and your fingers show the current."
+    },
+    {
+      "id": "lenz-law-and-motional-emf.more1.p2",
+      "type": "text",
+      "text": "So when a north pole moves away, the near face of the coil becomes a south pole and attracts it back. Either way, you must do work to move the magnet."
+    },
+    {
+      "id": "lenz-law-and-motional-emf.more2",
+      "type": "section",
+      "text": "Faraday’s law gives the size"
+    },
+    {
+      "id": "lenz-law-and-motional-emf.more2.p1",
+      "type": "text",
+      "text": "The induced emf in a coil of N turns is N times the change in flux divided by the time taken. For 200 turns with a flux change of 0.0030 Wb in 0.10 s, the emf is 200 × 0.0030 / 0.10 = 6.0 V. Moving the magnet faster shortens the time and increases the emf. An open circuit still has an emf, but no current."
+    },
+    {
+      "id": "lenz-law-and-motional-emf.more3",
+      "type": "section",
+      "text": "Worked problem: a rod on rails"
+    },
+    {
+      "id": "lenz-law-and-motional-emf.more3.p1",
+      "type": "text",
+      "text": "A 0.50 m rod slides at 4.0 m·s⁻¹ on rails across a 0.30 T field. The emf is BLv = 0.60 V. With 2.0 Ω in the circuit, the current is 0.30 A."
+    },
+    {
+      "id": "lenz-law-and-motional-emf.more3.p2",
+      "type": "text",
+      "text": "That current feels a force BIL = 0.045 N opposing the motion, so you must push with 0.045 N to keep the speed steady. Your power is Fv = 0.18 W. The electrical heating is I²R = 0.30² × 2.0 = 0.18 W. They match, which is energy conservation in numbers."
+    },
+    {
+      "id": "lenz-law-and-motional-emf.more4",
+      "type": "section",
+      "text": "Where this is used"
+    },
+    {
+      "id": "lenz-law-and-motional-emf.more4.p1",
+      "type": "text",
+      "text": "Regenerative braking turns a vehicle’s kinetic energy into electrical energy, and the opposing force slows it. Induction cookers and metal detectors rely on currents induced in metal."
+    },
+    {
+      "id": "lenz-law-and-motional-emf.q1",
+      "type": "exercise",
+      "question": "A magnet’s north pole approaches a coil. What does the near end of the coil become?",
+      "options": [
+        "A south pole",
+        "A north pole",
+        "Neither"
+      ],
+      "answer": 1,
+      "right": "Correct. It repels the magnet to oppose the approach.",
+      "wrong": "Not quite. It repels the magnet to oppose the approach."
+    },
+    {
+      "id": "lenz-law-and-motional-emf.q2",
+      "type": "exercise",
+      "question": "B = 0.40 T, L = 0.50 m and v = 3.0 m·s⁻¹. What is the emf?",
+      "options": [
+        "2.4 V",
+        "0.067 V",
+        "0.60 V"
+      ],
+      "answer": 2,
+      "right": "Correct. ε = BLv.",
+      "wrong": "Not quite. ε = BLv."
+    },
+    {
+      "id": "lenz-law-and-motional-emf.q3",
+      "type": "exercise",
+      "question": "Which principle does Lenz’s law follow from?",
+      "options": [
+        "Conservation of energy",
+        "Conservation of charge",
+        "Newton’s first law"
+      ],
+      "answer": 0,
+      "right": "Correct. Otherwise the current would create energy.",
+      "wrong": "Not quite. Otherwise the current would create energy."
+    },
+    {
+      "id": "lenz-law-and-motional-emf.q4",
+      "type": "exercise",
+      "question": "A 0.20 m rod moves at 5.0 m·s⁻¹ across a 0.50 T field in a 4.0 Ω circuit. What current flows?",
+      "options": [
+        "0.50 A",
+        "0.125 A",
+        "2.0 A"
+      ],
+      "answer": 1,
+      "right": "Correct. emf = 0.50 V, so I = 0.50/4.0.",
+      "wrong": "Not quite. emf = 0.50 V, so I = 0.50/4.0."
+    }
+  ]
+}

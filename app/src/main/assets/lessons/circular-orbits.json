@@ -1,0 +1,199 @@
+{
+  "id": "circular-orbits",
+  "title": "Circular orbits and orbital speed",
+  "stage": "Classical Mechanics",
+  "blocks": [
+    {
+      "id": "gr5.s0",
+      "type": "section",
+      "text": "Falling around the Earth"
+    },
+    {
+      "id": "gr5.s0.p1",
+      "type": "text",
+      "text": "A satellite in orbit is a projectile with such a high sideways speed that it keeps missing the ground. Gravity pulls it toward the centre of the Earth all the time, and this force changes the direction of its velocity but not its speed. So gravity is the centripetal force for a circular orbit."
+    },
+    {
+      "id": "gr5.s0.p2",
+      "type": "text",
+      "text": "Newton imagined a cannon on a very high mountain. A slow shot lands nearby, and a faster shot lands farther away. If the shot is fast enough, the ground curves away as quickly as the shot falls, and it never lands. That is an orbit."
+    },
+    {
+      "id": "gr5.s0.p3",
+      "type": "text",
+      "text": "Setting the gravitational force equal to the centripetal force gives G × M × m / r² = m × v² / r. The mass m of the satellite cancels, leaving an equation for the orbital speed."
+    },
+    {
+      "id": "gr5.s0.e1",
+      "type": "equation",
+      "latex": "v^2 = G × M / r",
+      "caption": "Speed of a circular orbit of radius r."
+    },
+    {
+      "id": "gr5.s0.q1",
+      "type": "exercise",
+      "question": "In a circular orbit, what provides the centripetal force on a satellite?",
+      "options": [
+        "The gravitational force of the planet",
+        "The satellite's engine",
+        "The satellite's weight pointing outward"
+      ],
+      "answer": 0,
+      "right": "Correct. Gravity is the net force that points toward the centre.",
+      "wrong": "Not quite. For an orbiting satellite, gravity acts as the centripetal force."
+    },
+    {
+      "id": "gr5.s1",
+      "type": "section",
+      "text": "What the speed depends on"
+    },
+    {
+      "id": "gr5.s1.p1",
+      "type": "text",
+      "text": "The orbital speed depends on the mass M of the planet and on the orbital radius r. It does not depend on the mass of the satellite. A small satellite and a large space station at the same height travel at the same speed."
+    },
+    {
+      "id": "gr5.s1.p2",
+      "type": "text",
+      "text": "Orbits at larger radius are slower. Because v² = G M / r, doubling r divides v² by 2, so v is divided by √2 and falls to about 71% of its value."
+    },
+    {
+      "id": "gr5.s1.q1",
+      "type": "exercise",
+      "question": "Does the orbital speed at a given radius depend on the satellite's mass?",
+      "options": [
+        "No, the mass cancels",
+        "Yes, heavier satellites are faster",
+        "Yes, heavier satellites are slower"
+      ],
+      "answer": 0,
+      "right": "Correct. Both sides of the equation contain m, so it cancels.",
+      "wrong": "Not quite. The satellite's mass appears on both sides of the equation and cancels."
+    },
+    {
+      "id": "gr5.s1.q2",
+      "type": "exercise",
+      "question": "A satellite moves to an orbit of larger radius around the same planet. What happens to its orbital speed?",
+      "options": [
+        "It decreases",
+        "It increases",
+        "It stays the same"
+      ],
+      "answer": 0,
+      "right": "Correct. v² = G M / r, so a larger r gives a smaller v.",
+      "wrong": "Not quite. Since v² = G M / r, a larger radius means a smaller speed."
+    },
+    {
+      "id": "gr5.s2",
+      "type": "section",
+      "text": "The space station"
+    },
+    {
+      "id": "gr5.s2.p1",
+      "type": "text",
+      "text": "Worked example 1: For the space station, r = 6.77 × 10⁶ m. Then v² = 6.67 × 10⁻¹¹ × 5.97 × 10²⁴ / (6.77 × 10⁶) ≈ 5.88 × 10⁷ m²·s⁻², so v ≈ 7.7 × 10³ m·s⁻¹. This is about 7.7 km·s⁻¹, or 27 600 km·h⁻¹."
+    },
+    {
+      "id": "gr5.s2.q1",
+      "type": "exercise",
+      "question": "What is the orbital speed of a satellite at r = 6.77 × 10⁶ m around the Earth?",
+      "options": [
+        "About 7.7 × 10³ m·s⁻¹",
+        "About 5.9 × 10⁷ m·s⁻¹",
+        "About 9.8 m·s⁻¹"
+      ],
+      "answer": 0,
+      "right": "Correct. v = √(G M / r) ≈ 7.7 × 10³ m·s⁻¹.",
+      "wrong": "Not quite. Calculate G M / r ≈ 5.88 × 10⁷, then take the square root to get about 7.7 × 10³ m·s⁻¹."
+    },
+    {
+      "id": "gr5.s3",
+      "type": "section",
+      "text": "A higher orbit"
+    },
+    {
+      "id": "gr5.s3.p1",
+      "type": "text",
+      "text": "Worked example 2 (a communications satellite): For r = 4.22 × 10⁷ m, v² = 6.67 × 10⁻¹¹ × 5.97 × 10²⁴ / (4.22 × 10⁷) ≈ 9.44 × 10⁶, so v ≈ 3.1 × 10³ m·s⁻¹. The higher satellite is much slower than the space station."
+    },
+    {
+      "id": "gr5.s3.q1",
+      "type": "exercise",
+      "question": "A satellite orbits at r = 4.22 × 10⁷ m around the Earth. Roughly what is its speed?",
+      "options": [
+        "About 3.1 × 10³ m·s⁻¹",
+        "About 7.7 × 10³ m·s⁻¹",
+        "About 9.4 × 10⁶ m·s⁻¹"
+      ],
+      "answer": 0,
+      "right": "Correct. v = √(G M / r) ≈ 3.1 × 10³ m·s⁻¹.",
+      "wrong": "Not quite. Calculate G M / r ≈ 9.44 × 10⁶ and take the square root, giving about 3.1 × 10³ m·s⁻¹."
+    },
+    {
+      "id": "gr5.s4",
+      "type": "section",
+      "text": "Finding the radius from the speed"
+    },
+    {
+      "id": "gr5.s4.p1",
+      "type": "text",
+      "text": "The relation can also be turned around. Worked example 3: A satellite has an orbital speed of 7.0 × 10³ m·s⁻¹ around the Earth. Then r = G M / v² = 3.98 × 10¹⁴ / (4.9 × 10⁷) ≈ 8.1 × 10⁶ m. This is about 1.7 × 10⁶ m, or 1700 km, above the surface."
+    },
+    {
+      "id": "gr5.s4.q1",
+      "type": "exercise",
+      "question": "A satellite orbits the Earth at 7.0 × 10³ m·s⁻¹. Roughly what is the radius of its orbit?",
+      "options": [
+        "About 8.1 × 10⁶ m",
+        "About 4.9 × 10⁷ m",
+        "About 7.0 × 10³ m"
+      ],
+      "answer": 0,
+      "right": "Correct. r = G M / v² ≈ 8.1 × 10⁶ m.",
+      "wrong": "Not quite. Use r = G M / v², where G M = 3.98 × 10¹⁴ and v² = 4.9 × 10⁷, giving about 8.1 × 10⁶ m."
+    },
+    {
+      "id": "gr5.s5",
+      "type": "section",
+      "text": "Common mistakes"
+    },
+    {
+      "id": "gr5.s5.p1",
+      "type": "text",
+      "text": "A common error is to forget the square root at the end, because the equation gives v². Another is to use the height above the surface as r. The radius r is always measured from the centre of the planet. Finally, many students expect higher satellites to be faster, but they are slower."
+    },
+    {
+      "id": "gr5.s5.q1",
+      "type": "exercise",
+      "question": "A student calculates G M / r = 5.88 × 10⁷ and quotes it as the speed. What did they forget?",
+      "options": [
+        "To take the square root",
+        "To multiply by the satellite's mass",
+        "To divide by 2"
+      ],
+      "answer": 0,
+      "right": "Correct. The equation gives v², so v is its square root.",
+      "wrong": "Not quite. G M / r equals v², so the speed needs a square root."
+    },
+    {
+      "id": "gr5.s6",
+      "type": "section",
+      "text": "Summary"
+    },
+    {
+      "id": "gr5.s6.p1",
+      "type": "text",
+      "text": "For a circular orbit, gravity supplies the centripetal force, so v² = G × M / r."
+    },
+    {
+      "id": "gr5.s6.p2",
+      "type": "text",
+      "text": "The orbital speed is independent of the satellite's mass."
+    },
+    {
+      "id": "gr5.s6.p3",
+      "type": "text",
+      "text": "Satellites in higher orbits move more slowly than those in lower orbits."
+    }
+  ]
+}

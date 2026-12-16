@@ -86,6 +86,62 @@
       "answer": 0,
       "right": "Correct. Without a change of direction along a straight path, path length equals the straight-line separation.",
       "wrong": "Not quite. Turning around makes total path length larger than net displacement."
+    },
+    {
+      "id": "ext.s1",
+      "type": "section",
+      "text": "Worked examples and sign conventions in 1D motion"
+    },
+    {
+      "id": "ext.s1.p1",
+      "type": "text",
+      "text": "Understanding the distinction between distance and displacement is essential throughout Grade 10–12 mechanics because distance pairs with speed (a scalar), whereas displacement pairs with velocity (a vector). Suppose a delivery van starts at a depot at x_i = +10 m along a straight avenue (taking east as positive), drives east to a warehouse at x_1 = +90 m, and then reverses direction to deliver a parcel at a shop located at x_f = +30 m. On the eastward leg, the van covers |+90 - (+10)| = 80 m. On the westward leg, it covers |+30 - (+90)| = 60 m. Adding both legs gives a total distance D = 80 m + 60 m = 140 m. By contrast, displacement depends solely on the initial and final positions: Δx = x_f - x_i = +30 m - (+10 m) = +20 m (20 m east of the depot)."
+    },
+    {
+      "id": "ext.s1.p2",
+      "type": "text",
+      "text": "What happens if the van continues past the depot to a fuel station at x_f = -25 m? The third leg adds another | -25 - (+30) | = 55 m to the odometer reading, bringing total distance to 140 m + 55 m = 195 m. Meanwhile, the net displacement from the original starting point at x_i = +10 m is Δx = -25 m - (+10 m) = -35 m, meaning the van finishes 35 m west of where it began. Notice that distance can never decrease during a journey—every step adds a positive length—whereas displacement can increase, decrease, become zero, or turn negative whenever an object moves opposite to the chosen positive direction."
+    },
+    {
+      "id": "ext.s1.p3",
+      "type": "text",
+      "text": "A classic sports example makes this crystal clear. An athlete runs one complete lap around a 400 m oval athletics track, starting and finishing at the exact same white line. Because the runner's boots trace the entire perimeter of the lane, the distance travelled is 400 m. Yet because the final position equals the initial position (x_f = x_i), the net displacement for the full lap is Δx = 0 m. At the halfway mark (200 m along the curved track), the distance is 200 m, while the magnitude of the displacement is simply the straight-line chord across the infield between start and halfway—much shorter than 200 m!"
+    },
+    {
+      "id": "ext.s1.q1",
+      "type": "exercise",
+      "question": "A hiker walks 300 m east along a straight trail, rests, and then walks 450 m west. Taking east as positive, what are the total distance and net displacement?",
+      "options": [
+        "Distance = 750 m, displacement = -150 m",
+        "Distance = 150 m, displacement = -750 m",
+        "Distance = 750 m, displacement = +150 m"
+      ],
+      "answer": 0,
+      "right": "Correct. Total distance is 300 + 450 = 750 m, and net displacement is +300 - 450 = -150 m (150 m west).",
+      "wrong": "Not quite. Add the two path lengths for distance (300 + 450) and combine signed displacements (+300 - 450) for net displacement."
+    },
+    {
+      "id": "ext.s2",
+      "type": "section",
+      "text": "Common mistakes when comparing distance and displacement"
+    },
+    {
+      "id": "ext.s2.p1",
+      "type": "text",
+      "text": "Students frequently make two avoidable errors on tests: first, forgetting that distance never subtracts when an object turns around; second, reporting displacement without a direction or sign. Whenever an object moves along a straight line and reverses direction, split the journey into segments at every turning point. Compute the positive length of each segment and add them together for distance, then apply Δx = x_f - x_i using only the very first and very last coordinates for displacement. Always state both magnitude and direction (such as '+20 m' or '20 m east') when asked for displacement."
+    },
+    {
+      "id": "ext.s2.q1",
+      "type": "exercise",
+      "question": "A toy train moves from x = -5 m to x = +15 m, then back to x = +3 m along a straight track. What are the distance and displacement?",
+      "options": [
+        "Distance = 32 m, displacement = +8 m",
+        "Distance = 8 m, displacement = +32 m",
+        "Distance = 32 m, displacement = -8 m"
+      ],
+      "answer": 0,
+      "right": "Correct. Forward leg is 15 - (-5) = 20 m and return leg is 15 - 3 = 12 m, giving distance 32 m; net displacement is +3 - (-5) = +8 m.",
+      "wrong": "Not quite. Add the two segment lengths (20 m + 12 m = 32 m) for distance, and calculate x_f - x_i = +3 - (-5) = +8 m for displacement."
     }
   ]
 }

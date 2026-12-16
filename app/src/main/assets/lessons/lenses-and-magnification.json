@@ -1,0 +1,139 @@
+{
+  "id": "lenses-and-magnification",
+  "title": "The lens equation and magnification",
+  "stage": "Waves, Sound & Optics",
+  "blocks": [
+    {
+      "id": "lenses-and-magnification.s1",
+      "type": "section",
+      "text": "The lens equation"
+    },
+    {
+      "id": "lenses-and-magnification.s1.p1",
+      "type": "text",
+      "text": "For a thin lens, 1/f = 1/u + 1/v, where u is the object distance and v the image distance."
+    },
+    {
+      "id": "lenses-and-magnification.lens",
+      "type": "lens",
+      "focal": 15
+    },
+    {
+      "id": "lenses-and-magnification.s1.p2",
+      "type": "text",
+      "text": "Take f as positive for a converging lens and negative for a diverging one. A positive v means a real image; a negative v means a virtual image."
+    },
+    {
+      "id": "lenses-and-magnification.s2",
+      "type": "section",
+      "text": "Magnification"
+    },
+    {
+      "id": "lenses-and-magnification.s2.p1",
+      "type": "text",
+      "text": "The size of the magnification is m = v/u, or image height divided by object height. A real image from a single lens is inverted."
+    },
+    {
+      "id": "lenses-and-magnification.more1",
+      "type": "section",
+      "text": "Three rays for a diagram"
+    },
+    {
+      "id": "lenses-and-magnification.more1.p1",
+      "type": "text",
+      "text": "For a converging lens, a ray parallel to the axis passes through the far focal point. A ray through the centre continues straight. A ray through the near focal point leaves parallel to the axis. Where they meet is the image. Drawing this before calculating tells you what sign and size to expect."
+    },
+    {
+      "id": "lenses-and-magnification.more2",
+      "type": "section",
+      "text": "Worked problem: a diverging lens"
+    },
+    {
+      "id": "lenses-and-magnification.more2.p1",
+      "type": "text",
+      "text": "An object is 30 cm from a diverging lens with f = −20 cm. Then 1/v = −1/20 − 1/30 = −1/12, so v = −12 cm. The magnification is 12/30 = 0.40. The image is virtual, upright and smaller, on the same side as the object."
+    },
+    {
+      "id": "lenses-and-magnification.more3",
+      "type": "section",
+      "text": "Worked problem: a magnifying glass"
+    },
+    {
+      "id": "lenses-and-magnification.more3.p1",
+      "type": "text",
+      "text": "Hold an object 6.0 cm from a lens with f = 10 cm. Then 1/v = 1/10 − 1/6, giving v = −15 cm. The magnification is 15/6 = 2.5, and the image is virtual and upright."
+    },
+    {
+      "id": "lenses-and-magnification.more4",
+      "type": "section",
+      "text": "Worked problem: a projector"
+    },
+    {
+      "id": "lenses-and-magnification.more4.p1",
+      "type": "text",
+      "text": "With f = 10 cm and the slide at 10.5 cm, the image forms at 210 cm and is 20 times larger. It is real and inverted, so slides go in upside down."
+    },
+    {
+      "id": "lenses-and-magnification.more5",
+      "type": "section",
+      "text": "Where the image goes"
+    },
+    {
+      "id": "lenses-and-magnification.more5.p1",
+      "type": "text",
+      "text": "Beyond 2f, the image is real and smaller, as in a camera. At 2f it is the same size. Between f and 2f it is real and larger. Inside f it is virtual, as in a magnifier."
+    },
+    {
+      "id": "lenses-and-magnification.q1",
+      "type": "exercise",
+      "question": "An object is 30 cm from a converging lens with f = 10 cm. Where is the image?",
+      "options": [
+        "20 cm",
+        "15 cm",
+        "7.5 cm"
+      ],
+      "answer": 1,
+      "right": "Correct. 1/v = 1/10 − 1/30, so v = 15 cm.",
+      "wrong": "Not quite. 1/v = 1/10 − 1/30, so v = 15 cm."
+    },
+    {
+      "id": "lenses-and-magnification.q2",
+      "type": "exercise",
+      "question": "What is the magnification in that case?",
+      "options": [
+        "2.0",
+        "3.0",
+        "0.50"
+      ],
+      "answer": 2,
+      "right": "Correct. m = v/u = 15/30.",
+      "wrong": "Not quite. m = v/u = 15/30."
+    },
+    {
+      "id": "lenses-and-magnification.q3",
+      "type": "exercise",
+      "question": "An object is 15 cm from a lens with f = 10 cm. Describe the image.",
+      "options": [
+        "Real, inverted and twice the size",
+        "Virtual, upright and twice the size",
+        "Real, inverted and half the size"
+      ],
+      "answer": 0,
+      "right": "Correct. v = 30 cm, so m = 2 and the image is real.",
+      "wrong": "Not quite. v = 30 cm, so m = 2 and the image is real."
+    },
+    {
+      "id": "lenses-and-magnification.q4",
+      "type": "exercise",
+      "question": "What image does a diverging lens form of a real object?",
+      "options": [
+        "Real, inverted and larger",
+        "Virtual, upright and smaller",
+        "Virtual, inverted and larger"
+      ],
+      "answer": 1,
+      "right": "Correct. The rays spread and only appear to meet.",
+      "wrong": "Not quite. The rays spread and only appear to meet."
+    }
+  ]
+}

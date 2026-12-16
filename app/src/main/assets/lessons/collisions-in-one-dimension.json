@@ -1,0 +1,204 @@
+{
+  "id": "collisions-in-one-dimension",
+  "title": "Collisions in one dimension",
+  "stage": "Classical Mechanics",
+  "blocks": [
+    {
+      "id": "mo5.s0",
+      "type": "section",
+      "text": "Types of collision"
+    },
+    {
+      "id": "mo5.s0.p1",
+      "type": "text",
+      "text": "In every collision between objects in an isolated system, the total momentum is conserved. What differs between collisions is what happens to the total kinetic energy."
+    },
+    {
+      "id": "mo5.s0.p2",
+      "type": "text",
+      "text": "In an elastic collision the total kinetic energy is also conserved, and the objects bounce apart. In an inelastic collision some kinetic energy is transformed into other forms, such as heat, sound and deformation. In a perfectly inelastic collision the objects stick together and move off with a common velocity, which loses the most kinetic energy that is allowed."
+    },
+    {
+      "id": "mo5.s0.p3",
+      "type": "text",
+      "text": "Everyday collisions lie on a spectrum. Two billiard balls are close to elastic, and a clay ball that thuds into a wall is almost perfectly inelastic. A car crash is strongly inelastic, because much of the kinetic energy goes into crumpling the metal. No collision between large everyday objects is perfectly elastic, since some energy always becomes sound and heat."
+    },
+    {
+      "id": "mo5.s0.q1",
+      "type": "exercise",
+      "question": "Which quantity is conserved in every collision in an isolated system?",
+      "options": [
+        "Total momentum",
+        "Total kinetic energy",
+        "The speed of each object"
+      ],
+      "answer": 0,
+      "right": "Correct. Momentum is conserved in elastic and inelastic collisions alike.",
+      "wrong": "Not quite. Total momentum is always conserved; kinetic energy is conserved only in an elastic collision."
+    },
+    {
+      "id": "mo5.s1",
+      "type": "section",
+      "text": "Objects that stick together"
+    },
+    {
+      "id": "mo5.s1.p1",
+      "type": "text",
+      "text": "When two objects stick together, the final velocity is common to both, so conservation of momentum becomes a single equation."
+    },
+    {
+      "id": "mo5.s1.e1",
+      "type": "equation",
+      "latex": "m_1 v_{1i} + m_2 v_{2i} = (m_1 + m_2) \\times v_f",
+      "caption": "Perfectly inelastic collision."
+    },
+    {
+      "id": "mo5.s1.p2",
+      "type": "text",
+      "text": "Worked example 1 (carts): A 2.0 kg cart moves at +3.0 m·s⁻¹ and hits a 1.0 kg cart at rest, and they stick. The total momentum is 2.0 × 3.0 = 6.0 kg·m·s⁻¹. Then v = 6.0 / 3.0 = 2.0 m·s⁻¹."
+    },
+    {
+      "id": "mo5.s1.q1",
+      "type": "exercise",
+      "question": "A 2.0 kg cart at +3.0 m·s⁻¹ sticks to a 1.0 kg cart at rest. What is their common velocity?",
+      "options": [
+        "+2.0 m·s⁻¹",
+        "+3.0 m·s⁻¹",
+        "+1.5 m·s⁻¹"
+      ],
+      "answer": 0,
+      "right": "Correct. 6.0 = 3.0 × v gives v = 2.0 m·s⁻¹.",
+      "wrong": "Not quite. Total momentum 6.0 kg·m·s⁻¹ is shared by 3.0 kg, so v = 2.0 m·s⁻¹."
+    },
+    {
+      "id": "mo5.s2",
+      "type": "section",
+      "text": "Checking the kinetic energy"
+    },
+    {
+      "id": "mo5.s2.p1",
+      "type": "text",
+      "text": "To decide whether a collision is elastic, compare the kinetic energy before and after, using E_k = ½ × m × v². For worked example 1, the kinetic energy before is ½ × 2.0 × 3.0² = 9.0 J. After, it is ½ × 3.0 × 2.0² = 6.0 J. So 3.0 J were transformed into other forms and the collision is inelastic."
+    },
+    {
+      "id": "mo5.s2.q1",
+      "type": "exercise",
+      "question": "In worked example 1, how much kinetic energy was lost in the collision?",
+      "options": [
+        "3.0 J",
+        "9.0 J",
+        "6.0 J"
+      ],
+      "answer": 0,
+      "right": "Correct. 9.0 J - 6.0 J = 3.0 J.",
+      "wrong": "Not quite. Subtract the final kinetic energy 6.0 J from the initial 9.0 J to get 3.0 J."
+    },
+    {
+      "id": "mo5.s2.q2",
+      "type": "exercise",
+      "question": "Two objects collide and stick together. Which statement is true?",
+      "options": [
+        "Momentum is conserved but kinetic energy is not",
+        "Both are conserved",
+        "Neither is conserved"
+      ],
+      "answer": 0,
+      "right": "Correct. A perfectly inelastic collision conserves momentum but loses kinetic energy.",
+      "wrong": "Not quite. Momentum is conserved in an isolated system; sticking together loses kinetic energy."
+    },
+    {
+      "id": "mo5.s3",
+      "type": "section",
+      "text": "A vehicle collision"
+    },
+    {
+      "id": "mo5.s3.p1",
+      "type": "text",
+      "text": "Worked example 2 (a rear-end crash): A 1500 kg car travelling at +12 m·s⁻¹ hits the back of a 2500 kg truck travelling at +4.0 m·s⁻¹, and the two lock together. The momentum before is 1500 × 12 + 2500 × 4.0 = 18 000 + 10 000 = 28 000 kg·m·s⁻¹. The combined mass is 4000 kg, so v = 28 000 / 4000 = 7.0 m·s⁻¹."
+    },
+    {
+      "id": "mo5.s3.q1",
+      "type": "exercise",
+      "question": "A 1500 kg car at +12 m·s⁻¹ locks onto a 2500 kg truck at +4.0 m·s⁻¹. What is their common velocity?",
+      "options": [
+        "+7.0 m·s⁻¹",
+        "+8.0 m·s⁻¹",
+        "+4.5 m·s⁻¹"
+      ],
+      "answer": 0,
+      "right": "Correct. 28 000 / 4000 = 7.0 m·s⁻¹.",
+      "wrong": "Not quite. Total momentum is 28 000 kg·m·s⁻¹ and the combined mass is 4000 kg, giving 7.0 m·s⁻¹."
+    },
+    {
+      "id": "mo5.s4",
+      "type": "section",
+      "text": "Elastic collisions"
+    },
+    {
+      "id": "mo5.s4.p1",
+      "type": "text",
+      "text": "Worked example 3 (equal masses): A 1.0 kg ball at +4.0 m·s⁻¹ collides elastically with an identical ball at rest. The first ball stops and the second moves off at +4.0 m·s⁻¹. The momentum is 4.0 kg·m·s⁻¹ before and after, and the kinetic energy is 8.0 J before and after, so both quantities are conserved."
+    },
+    {
+      "id": "mo5.s4.q1",
+      "type": "exercise",
+      "question": "A 1.0 kg ball at +4.0 m·s⁻¹ collides elastically with an identical ball at rest. What is the kinetic energy after the collision?",
+      "options": [
+        "8.0 J",
+        "4.0 J",
+        "16 J"
+      ],
+      "answer": 0,
+      "right": "Correct. Elastic means kinetic energy is conserved, and ½ × 1.0 × 4.0² = 8.0 J.",
+      "wrong": "Not quite. In an elastic collision the kinetic energy stays at its original value, ½ × 1.0 × 4.0² = 8.0 J."
+    },
+    {
+      "id": "mo5.s5",
+      "type": "section",
+      "text": "Common mistakes"
+    },
+    {
+      "id": "mo5.s5.p1",
+      "type": "text",
+      "text": "A frequent error is to assume kinetic energy is conserved in every collision. It is conserved only when the collision is elastic. Another is to use the unadjusted mass after objects join. Once they stick, use the sum of the masses."
+    },
+    {
+      "id": "mo5.s5.p2",
+      "type": "text",
+      "text": "When objects approach each other, remember that one velocity is negative. Choose a positive direction before you substitute values."
+    },
+    {
+      "id": "mo5.s5.q1",
+      "type": "exercise",
+      "question": "Why is the total mass used after two objects stick together?",
+      "options": [
+        "They move as one object with a common velocity",
+        "Mass is not conserved",
+        "Only the larger object moves"
+      ],
+      "answer": 0,
+      "right": "Correct. The combined object has mass m₁ + m₂ and one velocity.",
+      "wrong": "Not quite. After sticking, the two objects move together as one body of mass m₁ + m₂."
+    },
+    {
+      "id": "mo5.s6",
+      "type": "section",
+      "text": "Summary"
+    },
+    {
+      "id": "mo5.s6.p1",
+      "type": "text",
+      "text": "Total momentum is conserved in every collision of an isolated system."
+    },
+    {
+      "id": "mo5.s6.p2",
+      "type": "text",
+      "text": "Kinetic energy is conserved only in elastic collisions; objects that stick together lose the most."
+    },
+    {
+      "id": "mo5.s6.p3",
+      "type": "text",
+      "text": "For objects that stick, use m₁v₁ + m₂v₂ = (m₁ + m₂) × v_f."
+    }
+  ]
+}

@@ -1,0 +1,285 @@
+{
+  "id": "energy-losses-and-efficiency",
+  "title": "Energy losses and efficiency",
+  "stage": "Classical Mechanics",
+  "blocks": [
+    {
+      "id": "we7.s0",
+      "type": "section",
+      "text": "Where the energy goes"
+    },
+    {
+      "id": "we7.s0.p1",
+      "type": "text",
+      "text": "Mechanical energy is conserved only when no friction or air resistance acts. When a sliding block slows down, its kinetic energy does not vanish. Friction transfers it to the surfaces and surrounding air as thermal energy, warming them slightly."
+    },
+    {
+      "id": "we7.s0.p2",
+      "type": "text",
+      "text": "The total energy is still conserved, but not all of it remains as useful mechanical energy. We can describe the loss using the work done by non-conservative forces such as friction."
+    },
+    {
+      "id": "we7.s0.e1",
+      "type": "equation",
+      "latex": "W_{nc} = \\Delta E_{mech}",
+      "caption": "Work done by non-conservative forces (such as friction) equals the change in mechanical energy."
+    },
+    {
+      "id": "we7.s0.q1",
+      "type": "exercise",
+      "question": "A block slides to a stop on a rough floor. Where does its initial kinetic energy go?",
+      "options": [
+        "It is transferred as thermal energy to the block, floor, and air",
+        "It disappears",
+        "It becomes gravitational potential energy"
+      ],
+      "answer": 0,
+      "right": "Correct. Energy is conserved overall; friction transfers it to thermal energy.",
+      "wrong": "Not quite. Energy is never destroyed; friction converts the kinetic energy into thermal energy."
+    },
+    {
+      "id": "we7.s1",
+      "type": "section",
+      "text": "Efficiency"
+    },
+    {
+      "id": "we7.s1.p1",
+      "type": "text",
+      "text": "Efficiency compares the useful energy output of a device with the total energy input. It is usually given as a percentage."
+    },
+    {
+      "id": "we7.s1.e1",
+      "type": "equation",
+      "latex": "efficiency = (E_{useful} / E_{in}) \\times 100",
+      "caption": "Efficiency as a percentage of input energy that becomes useful output."
+    },
+    {
+      "id": "we7.s1.p2",
+      "type": "text",
+      "text": "Because some energy is always transferred to the surroundings as thermal energy, the efficiency of a real machine is always less than 100%."
+    },
+    {
+      "id": "we7.s1.q1",
+      "type": "exercise",
+      "question": "Which value is possible for the efficiency of a real machine?",
+      "options": [
+        "75%",
+        "100%",
+        "120%"
+      ],
+      "answer": 0,
+      "right": "Correct. Real machines always waste some energy, so efficiency is below 100%.",
+      "wrong": "Not quite. Efficiency cannot reach or exceed 100% because energy is always lost to the surroundings."
+    },
+    {
+      "id": "we7.s2",
+      "type": "section",
+      "text": "Worked examples"
+    },
+    {
+      "id": "we7.s2.p1",
+      "type": "text",
+      "text": "Worked example 1 (efficiency of a motor): A motor receives 800 J of electrical energy and delivers 600 J of useful mechanical work. Efficiency = (600 / 800) × 100 = 75%."
+    },
+    {
+      "id": "we7.s2.q1",
+      "type": "exercise",
+      "question": "A motor receives 800 J and delivers 600 J of useful work. What is its efficiency?",
+      "options": [
+        "75%",
+        "133%",
+        "25%"
+      ],
+      "answer": 0,
+      "right": "Correct. 600 / 800 × 100 = 75%.",
+      "wrong": "Not quite. Divide useful output by input: 600 / 800 = 0.75, or 75%."
+    },
+    {
+      "id": "we7.s2.p2",
+      "type": "text",
+      "text": "Worked example 2 (useful energy): A device with an efficiency of 60% is supplied with 500 J. Useful output = 0.60 × 500 J = 300 J, and the remaining 200 J is wasted as thermal energy."
+    },
+    {
+      "id": "we7.s2.q2",
+      "type": "exercise",
+      "question": "A device with an efficiency of 60% is supplied with 500 J. How much useful energy does it deliver?",
+      "options": [
+        "300 J",
+        "200 J",
+        "833 J"
+      ],
+      "answer": 0,
+      "right": "Correct. 0.60 × 500 J = 300 J.",
+      "wrong": "Not quite. Multiply the input by the efficiency as a fraction: 0.60 × 500 = 300 J."
+    },
+    {
+      "id": "we7.s2.p3",
+      "type": "text",
+      "text": "Worked example 3 (a rough slide): A 2.0 kg block slides from rest down a ramp that starts 3.0 m above the bottom and reaches the bottom at 6.0 m·s⁻¹. E_p lost = (2.0)(9.8)(3.0) = 58.8 J. E_k gained = (1/2)(2.0)(6.0)² = 36 J. The energy lost to friction is 58.8 - 36 = 22.8 J."
+    },
+    {
+      "id": "we7.s2.q3",
+      "type": "exercise",
+      "question": "A 2.0 kg block slides from rest down a ramp 3.0 m high and reaches the bottom at 6.0 m·s⁻¹ (g = 9.8 m·s⁻²). How much energy is lost to friction?",
+      "options": [
+        "22.8 J",
+        "36 J",
+        "58.8 J"
+      ],
+      "answer": 0,
+      "right": "Correct. 58.8 J - 36 J = 22.8 J.",
+      "wrong": "Not quite. Subtract the kinetic energy gained (36 J) from the potential energy lost (58.8 J)."
+    },
+    {
+      "id": "we7.s2.p4",
+      "type": "text",
+      "text": "Worked example 4 (a bouncing ball): A ball dropped from 2.0 m rebounds to 1.5 m. The mechanical energy is proportional to the height, so it keeps 1.5 / 2.0 = 75% of its energy at each bounce; the other 25% goes to thermal energy and sound."
+    },
+    {
+      "id": "we7.s2.q4",
+      "type": "exercise",
+      "question": "A ball dropped from 2.0 m rebounds to 1.5 m. What percentage of its mechanical energy remains after the bounce?",
+      "options": [
+        "75%",
+        "25%",
+        "133%"
+      ],
+      "answer": 0,
+      "right": "Correct. Energy is proportional to height: 1.5 / 2.0 = 75%.",
+      "wrong": "Not quite. The ratio of the heights equals the ratio of the energies: 1.5 / 2.0 = 0.75."
+    },
+    {
+      "id": "we7.s3",
+      "type": "section",
+      "text": "Finding the friction force"
+    },
+    {
+      "id": "we7.s3.p1",
+      "type": "text",
+      "text": "The work done by friction is W = F × d, where d is the distance over which the friction acts. So if we know how much energy was lost, we can find the average friction force. Rearranging gives F = W / d."
+    },
+    {
+      "id": "we7.s3.p2",
+      "type": "text",
+      "text": "Worked example 5 (the rough ramp): Suppose the ramp in worked example 3 is 5.0 m long, so the block lost 22.8 J while sliding 5.0 m. The average friction force is F = 22.8 / 5.0 = 4.56 N, or about 4.6 N."
+    },
+    {
+      "id": "we7.s3.q1",
+      "type": "exercise",
+      "question": "A block loses 22.8 J of mechanical energy while sliding 5.0 m down a ramp. What is the average friction force?",
+      "options": [
+        "4.6 N",
+        "114 N",
+        "0.22 N"
+      ],
+      "answer": 0,
+      "right": "Correct. F = W / d = 22.8 / 5.0 ≈ 4.6 N.",
+      "wrong": "Not quite. Divide the energy lost by the distance: 22.8 / 5.0 ≈ 4.6 N."
+    },
+    {
+      "id": "we7.s4",
+      "type": "section",
+      "text": "Efficiency and power"
+    },
+    {
+      "id": "we7.s4.p1",
+      "type": "text",
+      "text": "Efficiency can also be calculated from rates of energy transfer. If we divide the energy by the time, we get power, so the efficiency is the useful output power divided by the input power."
+    },
+    {
+      "id": "we7.s4.e1",
+      "type": "equation",
+      "latex": "efficiency = (P_{useful} / P_{in}) \\times 100",
+      "caption": "Efficiency from power."
+    },
+    {
+      "id": "we7.s4.p2",
+      "type": "text",
+      "text": "Worked example 6 (a lamp): A lamp takes in 40 W of electrical power and gives out 4.0 W as light. Its efficiency is (4.0 / 40) × 100 = 10%. The other 36 W is wasted as thermal energy."
+    },
+    {
+      "id": "we7.s4.q1",
+      "type": "exercise",
+      "question": "A lamp takes in 40 W and gives out 4.0 W as light. What is its efficiency?",
+      "options": [
+        "10%",
+        "90%",
+        "1000%"
+      ],
+      "answer": 0,
+      "right": "Correct. (4.0 / 40) × 100 = 10%.",
+      "wrong": "Not quite. Divide the useful power by the input power: 4.0 / 40 = 0.10, which is 10%."
+    },
+    {
+      "id": "we7.s4.p3",
+      "type": "text",
+      "text": "Worked example 7 (a lift motor): A motor takes in 2.0 kW and has an efficiency of 80%. Its useful power is 0.80 × 2.0 = 1.6 kW. In 10 s it does 1600 × 10 = 16 000 J, or 16 kJ, of useful work."
+    },
+    {
+      "id": "we7.s4.q2",
+      "type": "exercise",
+      "question": "A motor takes in 2.0 kW and is 80% efficient. How much useful work does it do in 10 s?",
+      "options": [
+        "16 kJ",
+        "20 kJ",
+        "1.6 kJ"
+      ],
+      "answer": 0,
+      "right": "Correct. P = 1.6 kW, so the work is 1600 × 10 = 16 000 J.",
+      "wrong": "Not quite. Useful power is 0.80 × 2000 = 1600 W, and in 10 s that is 16 000 J."
+    },
+    {
+      "id": "we7.s5",
+      "type": "section",
+      "text": "Common mistakes"
+    },
+    {
+      "id": "we7.s5.p1",
+      "type": "text",
+      "text": "Saying that energy is used up or destroyed contradicts conservation of energy. The energy is transferred to other forms, usually thermal energy that is hard to recover."
+    },
+    {
+      "id": "we7.s5.p2",
+      "type": "text",
+      "text": "Dividing input by output instead of output by input inverts the efficiency. Efficiency is always useful output divided by total input."
+    },
+    {
+      "id": "we7.s5.p3",
+      "type": "text",
+      "text": "Assuming mechanical energy is conserved when friction acts leads to speeds that are too high. Include the work done by friction."
+    },
+    {
+      "id": "we7.s5.q1",
+      "type": "exercise",
+      "question": "A calculation gives an efficiency of 130% for a machine. What does this suggest?",
+      "options": [
+        "An error was made, since efficiency cannot exceed 100%",
+        "The machine creates energy",
+        "The machine is perfectly efficient"
+      ],
+      "answer": 0,
+      "right": "Correct. Efficiency above 100% would mean creating energy, which is impossible.",
+      "wrong": "Not quite. An efficiency above 100% signals a mistake, often swapped input and output."
+    },
+    {
+      "id": "we7.s6",
+      "type": "section",
+      "text": "Summary"
+    },
+    {
+      "id": "we7.s6.p1",
+      "type": "text",
+      "text": "Friction and air resistance transfer mechanical energy to thermal energy; W_nc = ΔE_mech."
+    },
+    {
+      "id": "we7.s6.p2",
+      "type": "text",
+      "text": "Efficiency = (useful energy output / total energy input) × 100%, and is always below 100%."
+    },
+    {
+      "id": "we7.s6.p3",
+      "type": "text",
+      "text": "Total energy is always conserved even when mechanical energy is not."
+    }
+  ]
+}

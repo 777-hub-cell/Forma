@@ -1,0 +1,273 @@
+{
+  "id": "weight-mass-and-normal-force",
+  "title": "Weight, mass, and the normal force",
+  "stage": "Classical Mechanics",
+  "blocks": [
+    {
+      "id": "nl4.s0",
+      "type": "section",
+      "text": "Mass and weight are different"
+    },
+    {
+      "id": "nl4.s0.p1",
+      "type": "text",
+      "text": "Mass is the amount of matter in an object and a measure of its inertia. It is measured in kilograms and is the same everywhere. Weight is the gravitational force on an object. It is a vector, measured in newtons, and it points toward the centre of Earth."
+    },
+    {
+      "id": "nl4.s0.e1",
+      "type": "equation",
+      "latex": "W = m \\times g",
+      "caption": "Weight equals mass times gravitational field strength (g = 9.8 m·s⁻² near Earth)."
+    },
+    {
+      "id": "nl4.s0.p2",
+      "type": "text",
+      "text": "Because weight is a force, W = m × g is just Newton's second law for free fall, where the acceleration is g = 9.8 m·s⁻². It can also be written g = 9.8 N·kg⁻¹."
+    },
+    {
+      "id": "nl4.s0.q1",
+      "type": "exercise",
+      "question": "Which statement about mass and weight is correct?",
+      "options": [
+        "Mass is in kilograms and does not change with location; weight is a force in newtons",
+        "Mass and weight are the same quantity in different units",
+        "Weight is measured in kilograms"
+      ],
+      "answer": 0,
+      "right": "Correct. Mass is the same everywhere, while weight depends on gravity.",
+      "wrong": "Not quite. Mass is in kg and constant; weight is a force measured in N."
+    },
+    {
+      "id": "nl4.s1",
+      "type": "section",
+      "text": "Weight on different worlds"
+    },
+    {
+      "id": "nl4.s1.p1",
+      "type": "text",
+      "text": "Gravitational field strength differs from place to place. On the Moon, g is about 1.6 m·s⁻², so the same object weighs much less, yet its mass does not change."
+    },
+    {
+      "id": "nl4.s1.q1",
+      "type": "exercise",
+      "question": "An object has a mass of 10 kg on Earth. What is its mass on the Moon?",
+      "options": [
+        "10 kg",
+        "1.6 kg",
+        "98 kg"
+      ],
+      "answer": 0,
+      "right": "Correct. Mass does not depend on location.",
+      "wrong": "Not quite. Only the weight changes; the mass stays 10 kg."
+    },
+    {
+      "id": "nl4.s2",
+      "type": "section",
+      "text": "The normal force"
+    },
+    {
+      "id": "nl4.s2.p1",
+      "type": "text",
+      "text": "When an object rests on a surface, the surface pushes back on it. This contact force is the normal force N. It acts perpendicular to the surface and adjusts its size to whatever is needed to stop the object from sinking in."
+    },
+    {
+      "id": "nl4.s2.p2",
+      "type": "text",
+      "text": "The normal force is not always equal to the weight. On a level surface with no other vertical forces, N = W. If something else pushes down or pulls up on the object, N changes."
+    },
+    {
+      "id": "nl4.s2.q1",
+      "type": "exercise",
+      "question": "A book rests on a level table with no other vertical forces. How do the normal force N and the weight W compare?",
+      "options": [
+        "N equals W",
+        "N is greater than W",
+        "N is zero"
+      ],
+      "answer": 0,
+      "right": "Correct. The vertical net force is zero, so N = W.",
+      "wrong": "Not quite. With no vertical acceleration and no other vertical forces, N must equal W."
+    },
+    {
+      "id": "nl4.s3",
+      "type": "section",
+      "text": "Worked examples"
+    },
+    {
+      "id": "nl4.s3.p1",
+      "type": "text",
+      "text": "Worked example 1 (weight from mass): Find the weight of a 5.0 kg object on Earth."
+    },
+    {
+      "id": "nl4.s3.p2",
+      "type": "text",
+      "text": "W = m × g = (5.0 kg)(9.8 m·s⁻²) = 49 N, directed downward."
+    },
+    {
+      "id": "nl4.s3.q1",
+      "type": "exercise",
+      "question": "What is the weight of a 70 kg person on Earth?",
+      "options": [
+        "686 N",
+        "70 N",
+        "7.1 N"
+      ],
+      "answer": 0,
+      "right": "Correct. 70 × 9.8 = 686 N.",
+      "wrong": "Not quite. Multiply mass by g: 70 kg × 9.8 m·s⁻² = 686 N."
+    },
+    {
+      "id": "nl4.s3.p3",
+      "type": "text",
+      "text": "Worked example 2 (mass from weight): A bag weighs 98 N on Earth. Find its mass."
+    },
+    {
+      "id": "nl4.s3.p4",
+      "type": "text",
+      "text": "m = W / g = (98 N) / (9.8 m·s⁻²) = 10 kg."
+    },
+    {
+      "id": "nl4.s3.q2",
+      "type": "exercise",
+      "question": "A bag weighs 98 N on Earth. What is its mass?",
+      "options": [
+        "10 kg",
+        "960 kg",
+        "98 kg"
+      ],
+      "answer": 0,
+      "right": "Correct. 98 / 9.8 = 10 kg.",
+      "wrong": "Not quite. Divide weight by g: 98 N / 9.8 m·s⁻² = 10 kg."
+    },
+    {
+      "id": "nl4.s3.p5",
+      "type": "text",
+      "text": "Worked example 3 (comparing planets): A 10 kg rock has a weight of (10 kg)(9.8 m·s⁻²) = 98 N on Earth and (10 kg)(1.6 m·s⁻²) = 16 N on the Moon."
+    },
+    {
+      "id": "nl4.s3.q3",
+      "type": "exercise",
+      "question": "Using g = 1.6 m·s⁻² on the Moon, what is the weight of a 10 kg rock there?",
+      "options": [
+        "16 N",
+        "98 N",
+        "1.6 N"
+      ],
+      "answer": 0,
+      "right": "Correct. 10 kg × 1.6 m·s⁻² = 16 N.",
+      "wrong": "Not quite. Multiply the mass by the Moon's g: 10 × 1.6 = 16 N."
+    },
+    {
+      "id": "nl4.s3.p6",
+      "type": "text",
+      "text": "Worked example 4 (extra vertical forces): A 5.0 kg book (weight 49 N) lies on a table. A hand presses down on it with 20 N. Take up as positive. The book is at rest, so N - 49 N - 20 N = 0 and N = +69 N."
+    },
+    {
+      "id": "nl4.s3.q4",
+      "type": "exercise",
+      "question": "A 5.0 kg book (weight 49 N) rests on a table while a hand presses down with 20 N. What is the normal force?",
+      "options": [
+        "69 N",
+        "49 N",
+        "29 N"
+      ],
+      "answer": 0,
+      "right": "Correct. N must balance 49 N + 20 N = 69 N.",
+      "wrong": "Not quite. The table must support both the weight and the extra push: 49 + 20 = 69 N."
+    },
+    {
+      "id": "nl4.s3.p7",
+      "type": "text",
+      "text": "Worked example 5 (pulling up): The same book is lifted slightly by a string pulling up with 10 N, but it stays on the table. Then N + 10 N - 49 N = 0, so N = +39 N."
+    },
+    {
+      "id": "nl4.s3.q5",
+      "type": "exercise",
+      "question": "The 5.0 kg book (weight 49 N) stays on the table while a string pulls up on it with 10 N. What is the normal force?",
+      "options": [
+        "39 N",
+        "59 N",
+        "49 N"
+      ],
+      "answer": 0,
+      "right": "Correct. N = 49 N - 10 N = 39 N.",
+      "wrong": "Not quite. The string supports part of the weight, so the table supports less: 49 - 10 = 39 N."
+    },
+    {
+      "id": "nl4.s4",
+      "type": "section",
+      "text": "What a bathroom scale reads"
+    },
+    {
+      "id": "nl4.s4.p1",
+      "type": "text",
+      "text": "A bathroom scale does not measure weight directly. It measures the normal force N that it exerts on you. When you stand still on it, N equals your weight, so the reading matches W; when you accelerate, as in a lift, the reading changes even though your weight does not."
+    },
+    {
+      "id": "nl4.s4.q1",
+      "type": "exercise",
+      "question": "What quantity does a bathroom scale directly measure?",
+      "options": [
+        "The normal force it exerts on you",
+        "Your mass",
+        "The gravitational field strength"
+      ],
+      "answer": 0,
+      "right": "Correct. The scale reads the normal force; at rest it equals your weight.",
+      "wrong": "Not quite. The spring inside responds to the normal force pushing on it."
+    },
+    {
+      "id": "nl4.s5",
+      "type": "section",
+      "text": "Common mistakes"
+    },
+    {
+      "id": "nl4.s5.p1",
+      "type": "text",
+      "text": "Using kilograms as a unit of weight is a common slip. Weight is a force and is measured in newtons."
+    },
+    {
+      "id": "nl4.s5.p2",
+      "type": "text",
+      "text": "Assuming that the normal force always equals the weight fails whenever other vertical forces act, or when the surface is tilted."
+    },
+    {
+      "id": "nl4.s5.p3",
+      "type": "text",
+      "text": "Thinking that an object has less mass on the Moon confuses mass with weight. Mass is a fixed property of the object."
+    },
+    {
+      "id": "nl4.s5.q1",
+      "type": "exercise",
+      "question": "Which statement is true of the normal force?",
+      "options": [
+        "It acts perpendicular to the surface",
+        "It always points upward",
+        "It always equals the weight"
+      ],
+      "answer": 0,
+      "right": "Correct. The normal force is perpendicular to the contact surface.",
+      "wrong": "Not quite. It is perpendicular to the surface and need not equal the weight or point upward on a slope."
+    },
+    {
+      "id": "nl4.s6",
+      "type": "section",
+      "text": "Summary"
+    },
+    {
+      "id": "nl4.s6.p1",
+      "type": "text",
+      "text": "Mass (kg) is constant; weight (N) is the gravitational force W = m × g."
+    },
+    {
+      "id": "nl4.s6.p2",
+      "type": "text",
+      "text": "The normal force is perpendicular to the surface and adjusts to the situation."
+    },
+    {
+      "id": "nl4.s6.p3",
+      "type": "text",
+      "text": "Always draw the free-body diagram before assuming N = W."
+    }
+  ]
+}

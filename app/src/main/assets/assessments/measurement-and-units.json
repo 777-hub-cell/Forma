@@ -1,0 +1,408 @@
+{
+  "blueprint": {
+    "id": "bp-measurement-and-units",
+    "scopeType": "chapter",
+    "scopeId": "measurement-and-units",
+    "questionCount": 10,
+    "timeLimitMinutes": null,
+    "passMark": 8,
+    "sections": [
+      {
+        "title": "Conceptual Understanding",
+        "category": "CONCEPTUAL_UNDERSTANDING",
+        "count": 4,
+        "marksEach": 1
+      },
+      {
+        "title": "Calculations & Conversions",
+        "category": "CALCULATION",
+        "count": 6,
+        "marksEach": 1
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "q-meas-01",
+      "version": 1,
+      "objectives": [
+        "obj-meas-1"
+      ],
+      "category": "CONCEPTUAL_UNDERSTANDING",
+      "answerFormat": "MULTIPLE_CHOICE",
+      "difficulty": "easy",
+      "marks": 1,
+      "uses": [
+        "PRACTICE",
+        "CHAPTER"
+      ],
+      "prompt": "In physics, what happens when careful experimental measurements conflict with a scientific model?",
+      "answer": {
+        "options": [
+          {
+            "id": "a",
+            "text": "The measurements are ignored because theory comes first"
+          },
+          {
+            "id": "b",
+            "text": "The model is tested, revised, or replaced to match reality"
+          },
+          {
+            "id": "c",
+            "text": "The experiment is stopped and never repeated"
+          }
+        ],
+        "correctOptionId": "b"
+      },
+      "hints": [
+        "Think about how models relate to observed and measured evidence in physics."
+      ],
+      "solution": [
+        "Physicists build simplified models and test their predictions against observations and experiments.",
+        "When measurements disagree with a model, the model is revised or replaced to match reality."
+      ]
+    },
+    {
+      "id": "q-meas-02",
+      "version": 1,
+      "objectives": [
+        "obj-meas-2"
+      ],
+      "category": "CONCEPTUAL_UNDERSTANDING",
+      "answerFormat": "MULTIPLE_CHOICE",
+      "difficulty": "easy",
+      "marks": 1,
+      "uses": [
+        "PRACTICE",
+        "CHAPTER"
+      ],
+      "prompt": "Which statement is a quantitative measurement rather than a qualitative description?",
+      "answer": {
+        "options": [
+          {
+            "id": "a",
+            "text": "The soup tastes very hot"
+          },
+          {
+            "id": "b",
+            "text": "The runner looks fast"
+          },
+          {
+            "id": "c",
+            "text": "The rod has a length of 2.50 m"
+          },
+          {
+            "id": "d",
+            "text": "The wind feels strong"
+          }
+        ],
+        "correctOptionId": "c"
+      },
+      "hints": [
+        "A quantitative measurement pairs a numerical value with a standard unit."
+      ],
+      "solution": [
+        "Qualitative descriptions use words and impressions such as fast or hot.",
+        "Quantitative measurements give a number together with a unit, such as 2.50 m."
+      ]
+    },
+    {
+      "id": "q-meas-03",
+      "version": 1,
+      "objectives": [
+        "obj-meas-4"
+      ],
+      "category": "CONCEPTUAL_UNDERSTANDING",
+      "answerFormat": "MULTIPLE_CHOICE",
+      "difficulty": "medium",
+      "marks": 1,
+      "uses": [
+        "PRACTICE",
+        "CHAPTER"
+      ],
+      "prompt": "Which list contains only SI base unit symbols?",
+      "answer": {
+        "options": [
+          {
+            "id": "a",
+            "text": "m, kg, s, A, K, mol, cd"
+          },
+          {
+            "id": "b",
+            "text": "m, km, s, A, K, mol, cd"
+          },
+          {
+            "id": "c",
+            "text": "m, kg, min, A, K, mol, cd"
+          },
+          {
+            "id": "d",
+            "text": "m, kg, s, A, C, mol, cd"
+          }
+        ],
+        "correctOptionId": "a"
+      },
+      "hints": [
+        "Check the seven SI base units: metre, kilogram, second, ampere, kelvin, mole, and candela."
+      ],
+      "solution": [
+        "The seven SI base units have exact symbols: m (metre), kg (kilogram), s (second), A (ampere), K (kelvin), mol (mole), and cd (candela).",
+        "Prefixed or non-SI units such as km or min are not base unit symbols."
+      ]
+    },
+    {
+      "id": "q-meas-04",
+      "version": 1,
+      "objectives": [
+        "obj-meas-5"
+      ],
+      "category": "CONCEPTUAL_UNDERSTANDING",
+      "answerFormat": "MULTIPLE_CHOICE",
+      "difficulty": "medium",
+      "marks": 1,
+      "uses": [
+        "PRACTICE",
+        "CHAPTER"
+      ],
+      "prompt": "How many significant figures are in the measurement 2.50 × 10³ m, and why?",
+      "answer": {
+        "options": [
+          {
+            "id": "a",
+            "text": "2 significant figures because leading zeros are not counted"
+          },
+          {
+            "id": "b",
+            "text": "3 significant figures because 2, 5, and the trailing zero after the decimal point are significant"
+          },
+          {
+            "id": "c",
+            "text": "4 significant figures because the exponent 3 adds a digit"
+          }
+        ],
+        "correctOptionId": "b"
+      },
+      "hints": [
+        "Count the significant digits in the coefficient 2.50; the power of ten does not add extra significant digits."
+      ],
+      "solution": [
+        "In 2.50, the digits 2 and 5 are non-zero (significant), and the trailing zero after the decimal point is significant.",
+        "That gives 3 significant figures; the factor 10³ sets the scale."
+      ]
+    },
+    {
+      "id": "q-meas-05",
+      "version": 1,
+      "objectives": [
+        "obj-meas-5"
+      ],
+      "category": "CALCULATION",
+      "answerFormat": "NUMERIC",
+      "difficulty": "easy",
+      "marks": 1,
+      "uses": [
+        "PRACTICE",
+        "CHAPTER"
+      ],
+      "params": {
+        "km_val": 4.2
+      },
+      "answer": {
+        "valueExpression": "km_val * 1000",
+        "unit": "m",
+        "tolerance": {
+          "relative": 0.001
+        }
+      },
+      "prompt": "A runner covers 4.2 km along a straight path. Express this distance in metres (m).",
+      "hints": [
+        "Because 1 km = 1 000 m and m is a smaller unit than km, multiply by 1 000."
+      ],
+      "solution": [
+        "Start with 4.2 km and use 1 km = 1 000 m.",
+        "Multiply with units: 4.2 km × (1 000 m / 1 km) = 4 200 m."
+      ]
+    },
+    {
+      "id": "q-meas-06",
+      "version": 1,
+      "objectives": [
+        "obj-meas-5"
+      ],
+      "category": "CALCULATION",
+      "answerFormat": "NUMERIC",
+      "difficulty": "easy",
+      "marks": 1,
+      "uses": [
+        "PRACTICE",
+        "CHAPTER"
+      ],
+      "params": {
+        "g_val": 4500
+      },
+      "answer": {
+        "valueExpression": "g_val / 1000",
+        "unit": "kg",
+        "tolerance": {
+          "relative": 0.001
+        }
+      },
+      "prompt": "A sample has a mass of 4500 g. Express this mass in kilograms (kg).",
+      "hints": [
+        "Because 1 kg = 1 000 g and kg is a larger unit than g, divide by 1 000."
+      ],
+      "solution": [
+        "Start with 4500 g and use 1 kg = 1 000 g.",
+        "Divide with units: 4500 g / (1 000 g / 1 kg) = 4.5 kg."
+      ]
+    },
+    {
+      "id": "q-meas-07",
+      "version": 1,
+      "objectives": [
+        "obj-meas-5"
+      ],
+      "category": "CALCULATION",
+      "answerFormat": "NUMERIC",
+      "difficulty": "medium",
+      "marks": 1,
+      "uses": [
+        "PRACTICE",
+        "CHAPTER"
+      ],
+      "params": {
+        "speed_kmh": 72
+      },
+      "answer": {
+        "valueExpression": "speed_kmh / 3.6",
+        "unit": "m·s⁻¹",
+        "tolerance": {
+          "relative": 0.001
+        }
+      },
+      "prompt": "A car travels at 72 km·h⁻¹ along a straight road. Express this speed in m·s⁻¹.",
+      "hints": [
+        "Convert 72 km to metres and 1 h to seconds, or divide by 3.6."
+      ],
+      "solution": [
+        "Convert distance and time: 72 km = 72 000 m and 1 h = 3 600 s.",
+        "Divide with units: 72 000 m / 3 600 s = 20 m·s⁻¹ (also 72 / 3.6 = 20 m·s⁻¹)."
+      ]
+    },
+    {
+      "id": "q-meas-08",
+      "version": 1,
+      "objectives": [
+        "obj-meas-3",
+        "obj-meas-5"
+      ],
+      "category": "CALCULATION",
+      "answerFormat": "NUMERIC",
+      "difficulty": "medium",
+      "marks": 1,
+      "uses": [
+        "PRACTICE",
+        "CHAPTER"
+      ],
+      "params": {
+        "mm_val": 350,
+        "time_s": 5
+      },
+      "answer": {
+        "valueExpression": "(mm_val / 1000) / time_s",
+        "unit": "m·s⁻¹",
+        "tolerance": {
+          "absolute": 0.001
+        }
+      },
+      "prompt": "A toy car moves 350 mm in 5 s at a steady speed. First convert the distance to metres, then calculate its speed in m·s⁻¹.",
+      "hints": [
+        "Divide 350 mm by 1 000 to get metres, then divide that distance in metres by 5 s."
+      ],
+      "solution": [
+        "Convert distance to metres: 350 mm / (1 000 mm / 1 m) = 0.35 m.",
+        "Calculate speed with units: 0.35 m / 5 s = 0.07 m·s⁻¹."
+      ]
+    },
+    {
+      "id": "q-meas-09",
+      "version": 1,
+      "objectives": [
+        "obj-meas-3",
+        "obj-meas-5"
+      ],
+      "category": "CALCULATION",
+      "answerFormat": "NUMERIC",
+      "difficulty": "hard",
+      "marks": 1,
+      "uses": [
+        "PRACTICE",
+        "CHAPTER"
+      ],
+      "params": {
+        "min_val": 90,
+        "speed_kmh": 36
+      },
+      "answer": {
+        "valueExpression": "(min_val * 60) * (speed_kmh / 3.6)",
+        "unit": "m",
+        "tolerance": {
+          "relative": 0.001
+        }
+      },
+      "prompt": "An object moves at 36 km·h⁻¹ for 90 minutes. Convert the time to seconds and the speed to m·s⁻¹, then find the distance travelled in metres (m).",
+      "hints": [
+        "Convert 90 min to seconds (multiply by 60) and 36 km·h⁻¹ to m·s⁻¹ (divide by 3.6), then multiply speed by time."
+      ],
+      "solution": [
+        "Convert time to seconds: 90 min × (60 s / 1 min) = 5 400 s.",
+        "Convert speed to m·s⁻¹: 36 km·h⁻¹ = 36 000 m / 3 600 s = 10 m·s⁻¹.",
+        "Multiply speed and time with units: 10 m·s⁻¹ × 5 400 s = 54 000 m."
+      ]
+    },
+    {
+      "id": "q-meas-10",
+      "version": 1,
+      "objectives": [
+        "obj-meas-5"
+      ],
+      "category": "CALCULATION",
+      "answerFormat": "MULTIPLE_CHOICE",
+      "difficulty": "hard",
+      "marks": 1,
+      "uses": [
+        "PRACTICE",
+        "CHAPTER"
+      ],
+      "prompt": "What is 0.0467 m rounded to 2 significant figures?",
+      "answer": {
+        "options": [
+          {
+            "id": "a",
+            "text": "0.05 m"
+          },
+          {
+            "id": "b",
+            "text": "0.046 m"
+          },
+          {
+            "id": "c",
+            "text": "0.047 m"
+          },
+          {
+            "id": "d",
+            "text": "0.0470 m"
+          }
+        ],
+        "correctOptionId": "c"
+      },
+      "hints": [
+        "Leading zeros are not significant; find the first two significant digits and look at the next digit."
+      ],
+      "solution": [
+        "Leading zeros (0.0) are not significant; the first two significant figures are 4 and 6.",
+        "The next digit is 7 (7 or greater), so round 6 up to 7, giving 0.047 m."
+      ]
+    }
+  ]
+}

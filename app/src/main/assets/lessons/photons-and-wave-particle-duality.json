@@ -1,0 +1,125 @@
+{
+  "id": "photons-and-wave-particle-duality",
+  "title": "Photons, Energy Quantisation and Wave-Particle Duality",
+  "stage": "Waves, Sound & Optics",
+  "blocks": [
+    {
+      "id": "po3.s1",
+      "type": "section",
+      "text": "Photons and Planck's energy equation"
+    },
+    {
+      "id": "po3.s1.p1",
+      "type": "text",
+      "text": "While diffraction and interference show that light propagates like a wave, experiments at the atomic scale—such as the photoelectric effect, where light knocks electrons out of a clean metal surface—revealed that light delivers its energy in discrete, indivisible packets called photons (quanta). In 1900–1905, Max Planck and Albert Einstein showed that the energy E of a single photon is directly proportional to the frequency f of the electromagnetic wave:"
+    },
+    {
+      "id": "po3.s1.e1",
+      "type": "equation",
+      "latex": "E = h \\times f = (h \\times c) / λ",
+      "caption": "Photon energy equation: h = 6.63 × 10⁻³⁴ J·s (Planck's constant), c = 3.00 × 10⁸ m·s⁻¹."
+    },
+    {
+      "id": "po3.s1.p2",
+      "type": "text",
+      "text": "Here h = 6.63 × 10⁻³⁴ J·s is Planck's constant. Look at what E = h × f = (h × c) / λ tells us: a single blue or ultraviolet photon (high frequency, short wavelength) carries significantly more energy than a single red or infrared photon (low frequency, long wavelength). Increasing the brightness (intensity) of a beam of red light increases the NUMBER of red photons arriving per second, NOT the energy of each individual red photon!"
+    },
+    {
+      "id": "po3.s1.p3",
+      "type": "text",
+      "text": "Worked example 1 (photon energy from frequency): Calculate the energy of a photon of ultraviolet light with frequency f = 1.2 × 10¹⁵ Hz. Multiplying by Planck's constant gives E = (6.63 × 10⁻³⁴ J·s) × (1.2 × 10¹⁵ Hz) = 7.96 × 10⁻¹⁹ J."
+    },
+    {
+      "id": "po3.s1.p4",
+      "type": "text",
+      "text": "Worked example 2 (photon energy from wavelength): A green laser pointer emits light of wavelength λ = 532 nm = 5.32 × 10⁻⁷ m. What is the energy of one photon? Using E = (h × c) / λ = (6.63 × 10⁻³⁴ × 3.00 × 10⁸) / (5.32 × 10⁻⁷) = (1.989 × 10⁻²⁵) / (5.32 × 10⁻⁷) = 3.74 × 10⁻¹⁹ J. Notice how compactly the product h × c ≈ 1.99 × 10⁻²⁵ J·m appears in every wavelength-to-energy calculation!"
+    },
+    {
+      "id": "po3.s1.q1",
+      "type": "exercise",
+      "question": "What is the energy of a single photon of frequency 5.0 × 10¹⁴ Hz (h = 6.63 × 10⁻³⁴ J·s)?",
+      "options": [
+        "3.32 × 10⁻¹⁹ J",
+        "1.33 × 10⁻⁴⁸ J",
+        "7.54 × 10⁴⁷ J"
+      ],
+      "answer": 0,
+      "right": "Correct. E = h × f = (6.63 × 10⁻³⁴ J·s) × (5.0 × 10¹⁴ Hz) = 3.315 × 10⁻¹⁹ J ≈ 3.32 × 10⁻¹⁹ J.",
+      "wrong": "Not quite. Multiply Planck's constant (6.63 × 10⁻³⁴ J·s) by the frequency (5.0 × 10¹⁴ Hz)."
+    },
+    {
+      "id": "po3.s2",
+      "type": "section",
+      "text": "Wave-particle duality of light"
+    },
+    {
+      "id": "po3.s2.p1",
+      "type": "text",
+      "text": "Does light consist of waves or particles? Modern physics answers: light exhibits wave-particle duality—it possesses both wave-like and particle-like properties, revealing one aspect or the other depending on how it interacts with matter. When light travels through space, passes through narrow slits, or overlaps with other beams, it behaves as a continuous electromagnetic wave (demonstrated by diffraction and interference). When light is emitted by an atom or absorbed by a metal plate, camera sensor, or retina, it exchanges energy in discrete, localised photon packets E = h × f (demonstrated by the photoelectric effect and atomic emission spectra)."
+    },
+    {
+      "id": "po3.s2.p2",
+      "type": "text",
+      "text": "In the photoelectric effect, electrons are ejected from a metal surface only when the incident light's frequency exceeds the metal's threshold frequency f_0 (so each photon carries at least the work function energy W_0 = h × f_0). If the frequency is below f_0, even an intensely bright beam ejects zero electrons because no single photon has enough energy to free an electron."
+    },
+    {
+      "id": "po3.s2.q1",
+      "type": "exercise",
+      "question": "If you double the brightness (intensity) of a monochromatic violet laser beam without changing its colour, what happens to the photons in the beam?",
+      "options": [
+        "Twice as many photons arrive per second, each with the exact same energy",
+        "The same number of photons arrive per second, each with double the energy",
+        "The wavelength of each photon is cut in half"
+      ],
+      "answer": 0,
+      "right": "Correct. Photon energy E = h × f depends only on frequency (colour); higher intensity means a greater flux of identical photons per second.",
+      "wrong": "Not quite. Because colour (frequency) is unchanged, each photon still carries E = h × f; brighter light simply delivers more photons per second."
+    },
+    {
+      "id": "po3.s3",
+      "type": "section",
+      "text": "Summary of quantum light relations"
+    },
+    {
+      "id": "po3.s3.p1",
+      "type": "text",
+      "text": "Always convert wavelengths in nanometres (1 nm = 10⁻⁹ m) into metres before substituting into E = (h × c) / λ. Higher frequency means shorter wavelength and higher individual photon energy."
+    },
+    {
+      "id": "po3.s3b",
+      "type": "section",
+      "text": "Worked example: Photoelectric threshold frequency and kinetic energy"
+    },
+    {
+      "id": "po3.s3b.p1",
+      "type": "text",
+      "text": "Consider a clean potassium metal plate whose work function (minimum energy needed to free a surface electron) is W_0 = 3.68 × 10⁻¹⁹ J. First, find potassium's threshold frequency f_0 = W_0 / h = (3.68 × 10⁻¹⁹ J) / (6.63 × 10⁻³⁴ J·s) = 5.55 × 10¹⁴ Hz (corresponding to green light of wavelength λ_0 = c / f_0 ≈ 541 nm). If red light of frequency 4.50 × 10¹⁴ Hz shines on potassium, each photon carries E = 6.63 × 10⁻³⁴ × 4.50 × 10¹⁴ = 2.98 × 10⁻¹⁹ J < W_0, so ZERO electrons are emitted regardless of brightness. If ultraviolet light of frequency 8.00 × 10¹⁴ Hz shines on the plate, each photon supplies E = 5.30 × 10⁻¹⁹ J, freeing electrons with maximum kinetic energy E_{k,max} = E - W_0 = 5.30 × 10⁻¹⁹ - 3.68 × 10⁻¹⁹ = 1.62 × 10⁻¹⁹ J."
+    },
+    {
+      "id": "po3.s3.q1",
+      "type": "exercise",
+      "question": "Calculate the energy of a photon whose wavelength is 4.0 × 10⁻⁷ m (h = 6.63 × 10⁻³⁴ J·s, c = 3.00 × 10⁸ m·s⁻¹).",
+      "options": [
+        "4.97 × 10⁻¹⁹ J",
+        "7.96 × 10⁻³² J",
+        "1.99 × 10⁻²⁵ J"
+      ],
+      "answer": 0,
+      "right": "Correct. E = (6.63 × 10⁻³⁴ × 3.00 × 10⁸) / (4.0 × 10⁻⁷) = 1.989 × 10⁻²⁵ / 4.0 × 10⁻⁷ = 4.97 × 10⁻¹⁹ J.",
+      "wrong": "Not quite. Compute (h × c) / λ = (6.63 × 10⁻³⁴ × 3.00 × 10⁸) / (4.0 × 10⁻⁷)."
+    },
+    {
+      "id": "po3.s3.q2",
+      "type": "exercise",
+      "question": "Which phenomenon provides direct evidence for the particle (photon) nature of light rather than its wave nature?",
+      "options": [
+        "The photoelectric effect",
+        "Single-slit diffraction",
+        "Refraction of water waves"
+      ],
+      "answer": 0,
+      "right": "Correct. The photoelectric effect shows that light energy is absorbed in discrete quanta E = h × f, demonstrating particle-like behaviour.",
+      "wrong": "Not quite. Diffraction and interference are wave phenomena; the photoelectric effect demonstrates discrete photon packets."
+    }
+  ]
+}

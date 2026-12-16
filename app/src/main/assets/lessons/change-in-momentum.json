@@ -1,0 +1,204 @@
+{
+  "id": "change-in-momentum",
+  "title": "Change in momentum",
+  "stage": "Classical Mechanics",
+  "blocks": [
+    {
+      "id": "mo2.s0",
+      "type": "section",
+      "text": "When momentum changes"
+    },
+    {
+      "id": "mo2.s0.p1",
+      "type": "text",
+      "text": "Momentum changes whenever the velocity of an object changes. This can mean speeding up, slowing down, stopping, or turning around. The change in momentum is the final momentum minus the initial momentum, and it is written Δp."
+    },
+    {
+      "id": "mo2.s0.e1",
+      "type": "equation",
+      "latex": "\\Delta p = p_f - p_i",
+      "caption": "Change in momentum is final momentum minus initial momentum."
+    },
+    {
+      "id": "mo2.s0.p2",
+      "type": "text",
+      "text": "When the mass stays constant this becomes Δp = m × v_f - m × v_i = m × Δv. Notice that Δp is a vector quantity, so its sign matters."
+    },
+    {
+      "id": "mo2.s0.p3",
+      "type": "text",
+      "text": "The sign of Δp tells us the direction of the change. A positive Δp means the momentum changed toward the positive direction, and a negative Δp means it changed toward the negative direction."
+    },
+    {
+      "id": "mo2.s0.q1",
+      "type": "exercise",
+      "question": "An object has an initial momentum of 12 kg·m·s⁻¹ and a final momentum of 30 kg·m·s⁻¹ in the same direction. What is Δp?",
+      "options": [
+        "+18 kg·m·s⁻¹",
+        "-18 kg·m·s⁻¹",
+        "+42 kg·m·s⁻¹"
+      ],
+      "answer": 0,
+      "right": "Correct. Δp = 30 - 12 = +18 kg·m·s⁻¹.",
+      "wrong": "Not quite. Subtract the initial from the final: 30 - 12 = +18 kg·m·s⁻¹."
+    },
+    {
+      "id": "mo2.s1",
+      "type": "section",
+      "text": "Speeding up and slowing down"
+    },
+    {
+      "id": "mo2.s1.p1",
+      "type": "text",
+      "text": "A 1000 kg car speeds up from 10 m·s⁻¹ to 25 m·s⁻¹ in the positive direction. Then Δp = 1000 × (25 - 10) = +15 000 kg·m·s⁻¹. The positive sign tells us the momentum increased in the positive direction."
+    },
+    {
+      "id": "mo2.s1.p2",
+      "type": "text",
+      "text": "A 1200 kg car slows from 20 m·s⁻¹ to 5.0 m·s⁻¹. Here Δp = 1200 × (5.0 - 20) = -18 000 kg·m·s⁻¹. The negative sign shows that the change points opposite to the direction of motion, which is what slowing down means."
+    },
+    {
+      "id": "mo2.s1.q1",
+      "type": "exercise",
+      "question": "A 1000 kg car speeds up from 10 m·s⁻¹ to 25 m·s⁻¹ in the positive direction. What is its change in momentum?",
+      "options": [
+        "+15 000 kg·m·s⁻¹",
+        "+35 000 kg·m·s⁻¹",
+        "-15 000 kg·m·s⁻¹"
+      ],
+      "answer": 0,
+      "right": "Correct. Δp = 1000 × (25 - 10) = +15 000 kg·m·s⁻¹.",
+      "wrong": "Not quite. Use Δp = m × (v_f - v_i) = 1000 × 15 = +15 000 kg·m·s⁻¹."
+    },
+    {
+      "id": "mo2.s1.q2",
+      "type": "exercise",
+      "question": "A 1200 kg car slows from 20 m·s⁻¹ to 5.0 m·s⁻¹ in the positive direction. What is Δp?",
+      "options": [
+        "-18 000 kg·m·s⁻¹",
+        "+18 000 kg·m·s⁻¹",
+        "-30 000 kg·m·s⁻¹"
+      ],
+      "answer": 0,
+      "right": "Correct. Δp = 1200 × (5.0 - 20) = -18 000 kg·m·s⁻¹.",
+      "wrong": "Not quite. Use Δp = m × (v_f - v_i) = 1200 × (-15) = -18 000 kg·m·s⁻¹."
+    },
+    {
+      "id": "mo2.s2",
+      "type": "section",
+      "text": "Reversing direction"
+    },
+    {
+      "id": "mo2.s2.p1",
+      "type": "text",
+      "text": "Reversing direction needs extra care, because the final velocity has the opposite sign to the initial velocity. Choose a positive direction first, then put each velocity in with its sign."
+    },
+    {
+      "id": "mo2.s2.p2",
+      "type": "text",
+      "text": "Worked example 1 (a ball and a wall): A 0.50 kg ball hits a wall at 6.0 m·s⁻¹ and rebounds at 4.0 m·s⁻¹. Take the direction toward the wall as positive, so v_i = +6.0 and v_f = -4.0 m·s⁻¹. Then Δp = 0.50 × (-4.0 - 6.0) = -5.0 kg·m·s⁻¹."
+    },
+    {
+      "id": "mo2.s2.q1",
+      "type": "exercise",
+      "question": "A 0.50 kg ball hits a wall at 6.0 m·s⁻¹ and rebounds at 4.0 m·s⁻¹. Taking the direction toward the wall as positive, what is Δp?",
+      "options": [
+        "-5.0 kg·m·s⁻¹",
+        "-1.0 kg·m·s⁻¹",
+        "+5.0 kg·m·s⁻¹"
+      ],
+      "answer": 0,
+      "right": "Correct. Δp = 0.50 × (-4.0 - 6.0) = -5.0 kg·m·s⁻¹.",
+      "wrong": "Not quite. The final velocity is -4.0 m·s⁻¹, so Δp = 0.50 × (-4.0 - 6.0) = -5.0 kg·m·s⁻¹."
+    },
+    {
+      "id": "mo2.s3",
+      "type": "section",
+      "text": "Stopping versus bouncing"
+    },
+    {
+      "id": "mo2.s3.p1",
+      "type": "text",
+      "text": "Worked example 2 (two ways to end a motion): A 0.16 kg ball travels at 20 m·s⁻¹ toward a wall. If it sticks and stops, Δp = 0.16 × (0 - 20) = -3.2 kg·m·s⁻¹. If it bounces straight back at 20 m·s⁻¹, Δp = 0.16 × (-20 - 20) = -6.4 kg·m·s⁻¹."
+    },
+    {
+      "id": "mo2.s3.p2",
+      "type": "text",
+      "text": "The bounce produces twice the change in momentum of simply stopping, because the velocity must change from +20 to -20 m·s⁻¹ rather than from +20 to 0. This is why a bouncing ball exerts a bigger push on a wall than a ball of putty."
+    },
+    {
+      "id": "mo2.s3.q1",
+      "type": "exercise",
+      "question": "A 0.16 kg ball hits a wall at 20 m·s⁻¹ and bounces straight back at 20 m·s⁻¹. What is the size of its change in momentum?",
+      "options": [
+        "6.4 kg·m·s⁻¹",
+        "3.2 kg·m·s⁻¹",
+        "0 kg·m·s⁻¹"
+      ],
+      "answer": 0,
+      "right": "Correct. The velocity changes from +20 to -20 m·s⁻¹, so |Δp| = 0.16 × 40 = 6.4 kg·m·s⁻¹.",
+      "wrong": "Not quite. The velocity changes by 40 m·s⁻¹, so |Δp| = 0.16 × 40 = 6.4 kg·m·s⁻¹."
+    },
+    {
+      "id": "mo2.s3.q2",
+      "type": "exercise",
+      "question": "Why is the change in momentum larger when a ball bounces back than when it sticks to the wall?",
+      "options": [
+        "The velocity changes by a larger amount",
+        "The mass of the ball increases",
+        "The wall has more mass"
+      ],
+      "answer": 0,
+      "right": "Correct. Going from +v to -v is a velocity change of 2v, compared with v for stopping.",
+      "wrong": "Not quite. Δp = m × Δv, and the velocity changes by 2v when the ball reverses instead of v when it stops."
+    },
+    {
+      "id": "mo2.s4",
+      "type": "section",
+      "text": "Common mistakes"
+    },
+    {
+      "id": "mo2.s4.p1",
+      "type": "text",
+      "text": "The most common mistake is to ignore signs and subtract the sizes of the velocities. When an object reverses, the sizes must be added: from +6.0 to -4.0 is a change of 10, not 2.0."
+    },
+    {
+      "id": "mo2.s4.p2",
+      "type": "text",
+      "text": "Another mistake is to subtract in the wrong order. Always compute final minus initial. Finally, a negative Δp does not mean the momentum is negative. It means the momentum changed toward the negative direction."
+    },
+    {
+      "id": "mo2.s4.q1",
+      "type": "exercise",
+      "question": "A cart moves at +3.0 m·s⁻¹ and reverses to -2.0 m·s⁻¹. What is the change in velocity?",
+      "options": [
+        "-5.0 m·s⁻¹",
+        "-1.0 m·s⁻¹",
+        "+5.0 m·s⁻¹"
+      ],
+      "answer": 0,
+      "right": "Correct. Δv = -2.0 - 3.0 = -5.0 m·s⁻¹.",
+      "wrong": "Not quite. Use final minus initial: -2.0 - 3.0 = -5.0 m·s⁻¹."
+    },
+    {
+      "id": "mo2.s5",
+      "type": "section",
+      "text": "Summary"
+    },
+    {
+      "id": "mo2.s5.p1",
+      "type": "text",
+      "text": "The change in momentum is Δp = p_f - p_i, which equals m × Δv when the mass is constant."
+    },
+    {
+      "id": "mo2.s5.p2",
+      "type": "text",
+      "text": "Choose a positive direction and keep the signs of the velocities, especially when an object reverses."
+    },
+    {
+      "id": "mo2.s5.p3",
+      "type": "text",
+      "text": "A bounce produces a larger change in momentum than a stop from the same speed."
+    }
+  ]
+}

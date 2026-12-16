@@ -1,0 +1,114 @@
+{
+  "id": "permanent-magnets-and-magnetic-fields",
+  "title": "Permanent Magnets and Magnetic Fields",
+  "stage": "Electricity & Magnetism",
+  "blocks": [
+    {
+      "id": "mg1.s1",
+      "type": "section",
+      "text": "Magnetic poles and ferromagnetic materials"
+    },
+    {
+      "id": "mg1.s1.p1",
+      "type": "text",
+      "text": "Every permanent magnet—whether a bar magnet, horseshoe magnet, or compass needle—has two magnetic poles: a north-seeking pole (N) and a south-seeking pole (S). When suspended freely so it can rotate horizontally, a bar magnet aligns itself roughly north-south with Earth's magnetic field, with its north pole pointing toward geographic north. Just as with electric charges, like magnetic poles repel each other (N repels N; S repels S) and opposite magnetic poles attract each other (N attracts S). Unlike electric charges, however, isolated single magnetic poles (magnetic monopoles) have never been found: if you saw a bar magnet cleanly in half, you do NOT get a separate north piece and south piece—instead, each half immediately becomes a complete smaller magnet with its own N and S poles!"
+    },
+    {
+      "id": "mg1.s1.p2",
+      "type": "text",
+      "text": "Only a few materials—principally iron, nickel, cobalt, and their alloys (such as steel)—are strongly attracted by magnets. These are called ferromagnetic materials. Inside a ferromagnetic material, billions of atomic magnetic dipoles align in microscopic regions called magnetic domains. In an unmagnetised iron nail, the domains point in random directions and cancel out; bringing a strong magnet nearby aligns the domains, temporarily magnetising the nail so it is attracted to either pole of the magnet. Soft iron magnetises and demagnetises easily (ideal for electromagnet cores), whereas hard steel retains its domain alignment to form permanent magnets."
+    },
+    {
+      "id": "mg1.s1.q1",
+      "type": "exercise",
+      "question": "If you break a bar magnet cleanly into two equal pieces across its middle, what do you obtain?",
+      "options": [
+        "Two complete smaller bar magnets, each having both a north pole and a south pole",
+        "One isolated north pole piece and one isolated south pole piece",
+        "Two completely non-magnetic pieces of metal"
+      ],
+      "answer": 0,
+      "right": "Correct. Magnetic poles always occur in north-south dipole pairs; breaking a magnet creates new N and S poles at the fracture faces.",
+      "wrong": "Not quite. Magnetic monopoles do not exist in ordinary matter—each piece retains aligned magnetic domains with both an N and an S pole."
+    },
+    {
+      "id": "mg1.s2",
+      "type": "section",
+      "text": "Magnetic field lines and Earth's magnetic field"
+    },
+    {
+      "id": "mg1.s2.p1",
+      "type": "text",
+      "text": "A magnetic field is a region of space in which a magnetic pole or moving electric charge experiences a magnetic force. We map magnetic fields using magnetic field lines (visualised by sprinkling iron filings around a bar magnet or moving a tiny plotting compass around it). Magnetic field lines obey four rules: (1) Outside a magnet, field lines point FROM the north pole TO the south pole (and continue inside the magnet from S back to N to form continuous closed loops). (2) Field lines never cross one another. (3) The tangent to a field line at any point gives the direction in which the north pole of a compass needle points. (4) Closer spacing of field lines indicates a stronger magnetic field (strongest near the poles)."
+    },
+    {
+      "id": "mg1.s2.p2",
+      "type": "text",
+      "text": "Earth itself behaves as though a giant bar magnet sits tilted inside its molten outer core. Because the north pole of a compass needle is attracted toward Earth's geographic north (Arctic) region, the magnetic pole located near geographic north is actually a magnetic SOUTH pole! Furthermore, Earth's magnetic axis is tilted by roughly 11° relative to Earth's geographic rotation axis, so a compass needle points toward magnetic north rather than true geographic north. The horizontal angle between true geographic north and magnetic north at any location is called the angle of declination."
+    },
+    {
+      "id": "mg1.s2.p3",
+      "type": "text",
+      "text": "Earth's magnetic field extends thousands of kilometres into space as the magnetosphere, deflecting high-energy charged particles streaming from the Sun (the solar wind) and protecting Earth's atmosphere and living organisms from harmful cosmic radiation—while channelling some particles toward the poles to create the aurora australis and aurora borealis."
+    },
+    {
+      "id": "mg1.s2.q1",
+      "type": "exercise",
+      "question": "Outside a permanent bar magnet, in which direction do magnetic field lines point?",
+      "options": [
+        "From the north pole toward the south pole",
+        "From the south pole toward the north pole",
+        "Radially outward from both poles"
+      ],
+      "answer": 0,
+      "right": "Correct. Outside a magnet, field lines emerge from the north pole and curve around to enter the south pole, forming closed loops through the interior.",
+      "wrong": "Not quite. A compass needle's north pole is repelled by the magnet's north pole and attracted to its south pole, so external field lines run from N to S."
+    },
+    {
+      "id": "mg1.s3",
+      "type": "section",
+      "text": "Testing whether a metal bar is a permanent magnet"
+    },
+    {
+      "id": "mg1.s3.p1",
+      "type": "text",
+      "text": "Attraction alone cannot prove a metal bar is a permanent magnet, because an unmagnetised iron bar is attracted to BOTH poles of a known magnet. Only REPULSION between two ends proves both objects are permanent magnets."
+    },
+    {
+      "id": "mg1.s3b",
+      "type": "section",
+      "text": "Worked example: Magnetic shielding, demagnetisation, and compass navigation"
+    },
+    {
+      "id": "mg1.s3b.p1",
+      "type": "text",
+      "text": "How can a permanent steel magnet lose its magnetism, and how do engineers protect sensitive instruments from stray magnetic fields? Heating a permanent magnet strongly (above its Curie temperature, ~770 °C for iron) or hammering it repeatedly while aligned east-west scrambles the aligned magnetic domains back into random orientations, demagnetising the bar. Conversely, delicate electronic sensors are shielded by enclosing them inside a thick soft-iron box: because soft iron concentrates magnetic field lines inside its own walls, the interior cavity remains nearly field-free. When navigating with a magnetic compass in Cape Town, where magnetic declination is roughly 25° west of true north, a pilot or hiker must subtract 25° from true geographic bearings to set the correct magnetic compass heading."
+    },
+    {
+      "id": "mg1.s3.q1",
+      "type": "exercise",
+      "question": "Why is the magnetic pole near Earth's geographic North Pole actually a magnetic south pole?",
+      "options": [
+        "Because it attracts the north-seeking pole of a magnetic compass needle",
+        "Because compass needles point toward geographic south",
+        "Because Earth has no magnetic field in the Southern Hemisphere"
+      ],
+      "answer": 0,
+      "right": "Correct. Opposite magnetic poles attract, so the pole that attracts a compass's north pole must be a magnetic south pole.",
+      "wrong": "Not quite. Since opposite poles attract, Earth's northern magnetic pole attracts the north pole of a compass and is therefore magnetically a south pole."
+    },
+    {
+      "id": "mg1.s3.q2",
+      "type": "exercise",
+      "question": "What is the angle of declination in navigation?",
+      "options": [
+        "The horizontal angle between true geographic north and magnetic north at a given location",
+        "The angle at which a magnet breaks when dropped",
+        "The angle between two repelling bar magnets"
+      ],
+      "answer": 0,
+      "right": "Correct. Because Earth's magnetic poles do not coincide exactly with the geographic poles, navigators correct compass bearings using the local angle of declination.",
+      "wrong": "Not quite. Angle of declination measures the offset angle between true north (rotation axis) and magnetic north (compass direction)."
+    }
+  ]
+}

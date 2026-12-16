@@ -1,0 +1,187 @@
+{
+  "id": "gravitational-potential-energy-and-escape-speed",
+  "title": "Gravitational potential energy and escape speed",
+  "stage": "Classical Mechanics",
+  "blocks": [
+    {
+      "id": "gr7.s0",
+      "type": "section",
+      "text": "Beyond mgh"
+    },
+    {
+      "id": "gr7.s0.p1",
+      "type": "text",
+      "text": "The expression E_p = m × g × h works only near the surface, where g is nearly constant. For larger distances we need the general result. We choose the zero of potential energy at an infinite distance from the mass, where the force has faded away. Closer than this, gravity has pulled the object in, and its energy is below zero."
+    },
+    {
+      "id": "gr7.s0.e1",
+      "type": "equation",
+      "latex": "E_p = - G × M × m / r",
+      "caption": "Gravitational potential energy at distance r from the centre of M."
+    },
+    {
+      "id": "gr7.s0.p2",
+      "type": "text",
+      "text": "The energy is negative, and it becomes more negative as r decreases. To lift an object away from the Earth, work must be done against gravity, so its potential energy rises toward zero."
+    },
+    {
+      "id": "gr7.s0.q1",
+      "type": "exercise",
+      "question": "Why is gravitational potential energy negative in this convention?",
+      "options": [
+        "Zero is defined at infinite distance, and objects closer have less energy",
+        "Gravity is a repulsive force",
+        "Mass can be negative"
+      ],
+      "answer": 0,
+      "right": "Correct. Energy rises as the object moves away, up to zero at infinity.",
+      "wrong": "Not quite. We set zero at infinity, and an object nearer the planet has less energy than that."
+    },
+    {
+      "id": "gr7.s1",
+      "type": "section",
+      "text": "Energy at the surface"
+    },
+    {
+      "id": "gr7.s1.p1",
+      "type": "text",
+      "text": "Worked example 1: A 1000 kg object at the Earth's surface has E_p = -6.67 × 10⁻¹¹ × 5.97 × 10²⁴ × 1000 / (6.37 × 10⁶) ≈ -6.3 × 10¹⁰ J. To take it out of the Earth's gravitational pull completely, we must supply +6.3 × 10¹⁰ J."
+    },
+    {
+      "id": "gr7.s1.q1",
+      "type": "exercise",
+      "question": "A 1000 kg object is at the Earth's surface. Roughly what is its gravitational potential energy?",
+      "options": [
+        "About -6.3 × 10¹⁰ J",
+        "About +6.3 × 10¹⁰ J",
+        "About -9.8 × 10³ J"
+      ],
+      "answer": 0,
+      "right": "Correct. E_p = -G M m / R ≈ -6.3 × 10¹⁰ J.",
+      "wrong": "Not quite. Use E_p = -G M m / r with r = R, which gives about -6.3 × 10¹⁰ J."
+    },
+    {
+      "id": "gr7.s2",
+      "type": "section",
+      "text": "Escape speed"
+    },
+    {
+      "id": "gr7.s2.p1",
+      "type": "text",
+      "text": "The escape speed is the minimum launch speed needed for an object to escape from a planet and never fall back, ignoring air resistance. At that speed the kinetic energy at launch just cancels the negative potential energy, so the total energy is zero."
+    },
+    {
+      "id": "gr7.s2.e1",
+      "type": "equation",
+      "latex": "v_{esc}^2 = 2 × G × M / R",
+      "caption": "Escape speed from the surface of a planet of mass M and radius R."
+    },
+    {
+      "id": "gr7.s2.p2",
+      "type": "text",
+      "text": "Worked example 2 (the Earth): v² = 2 × 6.67 × 10⁻¹¹ × 5.97 × 10²⁴ / (6.37 × 10⁶) ≈ 1.25 × 10⁸ m²·s⁻², so the escape speed is about 1.12 × 10⁴ m·s⁻¹, or 11.2 km·s⁻¹."
+    },
+    {
+      "id": "gr7.s2.q1",
+      "type": "exercise",
+      "question": "What is the approximate escape speed from the Earth's surface?",
+      "options": [
+        "About 1.1 × 10⁴ m·s⁻¹",
+        "About 1.1 × 10² m·s⁻¹",
+        "About 3.0 × 10⁸ m·s⁻¹"
+      ],
+      "answer": 0,
+      "right": "Correct. v = √(2 G M / R) ≈ 1.1 × 10⁴ m·s⁻¹.",
+      "wrong": "Not quite. Evaluate 2 G M / R ≈ 1.25 × 10⁸ and take the square root to get about 1.1 × 10⁴ m·s⁻¹."
+    },
+    {
+      "id": "gr7.s3",
+      "type": "section",
+      "text": "The Moon"
+    },
+    {
+      "id": "gr7.s3.p1",
+      "type": "text",
+      "text": "Worked example 3: For the Moon, v² = 2 × 6.67 × 10⁻¹¹ × 7.35 × 10²² / (1.74 × 10⁶) ≈ 5.6 × 10⁶ m²·s⁻², so v ≈ 2.4 × 10³ m·s⁻¹. This is much smaller than for the Earth, which is why the Moon cannot hold an atmosphere as well, and why rockets leaving it need far less energy."
+    },
+    {
+      "id": "gr7.s3.q1",
+      "type": "exercise",
+      "question": "The Moon has M = 7.35 × 10²² kg and R = 1.74 × 10⁶ m. What is the escape speed?",
+      "options": [
+        "About 2.4 × 10³ m·s⁻¹",
+        "About 1.1 × 10⁴ m·s⁻¹",
+        "About 5.6 × 10⁶ m·s⁻¹"
+      ],
+      "answer": 0,
+      "right": "Correct. v = √(2 G M / R) ≈ 2.4 × 10³ m·s⁻¹.",
+      "wrong": "Not quite. Calculate 2 G M / R ≈ 5.6 × 10⁶ and take the square root to get about 2.4 × 10³ m·s⁻¹."
+    },
+    {
+      "id": "gr7.s4",
+      "type": "section",
+      "text": "Escape and orbit"
+    },
+    {
+      "id": "gr7.s4.p1",
+      "type": "text",
+      "text": "The escape speed is related to the orbital speed at the surface. The orbital speed is v² = G M / R, while the escape speed has an extra factor 2. So the escape speed is √2 ≈ 1.41 times the speed needed to orbit just above the surface. For the Earth the surface orbital speed is 7.9 × 10³ m·s⁻¹, and 7.9 × 1.41 ≈ 11.2 km·s⁻¹."
+    },
+    {
+      "id": "gr7.s4.q1",
+      "type": "exercise",
+      "question": "How does the escape speed from a planet's surface compare with the speed of a low circular orbit just above it?",
+      "options": [
+        "It is √2 times larger",
+        "It is twice as large",
+        "It is the same"
+      ],
+      "answer": 0,
+      "right": "Correct. v_esc² = 2 G M / R and v_orbit² = G M / R.",
+      "wrong": "Not quite. The ratio of the squares is 2, so the escape speed is √2 times the orbital speed."
+    },
+    {
+      "id": "gr7.s5",
+      "type": "section",
+      "text": "Common mistakes"
+    },
+    {
+      "id": "gr7.s5.p1",
+      "type": "text",
+      "text": "A frequent error is to quote a positive value for E_p, or to forget the minus sign. Another is to forget the factor 2 in the escape speed. The escape speed does not depend on the mass of the escaping object, only on the mass and radius of the planet. Finally, it is the speed at launch, not a speed that must be kept up, since engines are not needed once it is reached."
+    },
+    {
+      "id": "gr7.s5.q1",
+      "type": "exercise",
+      "question": "Does the escape speed from the Earth depend on the mass of the rocket?",
+      "options": [
+        "No, only on the Earth's mass and radius",
+        "Yes, heavier rockets need more speed",
+        "Yes, heavier rockets need less speed"
+      ],
+      "answer": 0,
+      "right": "Correct. The rocket's mass cancels in the energy equation.",
+      "wrong": "Not quite. The mass of the escaping object appears on both sides and cancels."
+    },
+    {
+      "id": "gr7.s6",
+      "type": "section",
+      "text": "Summary"
+    },
+    {
+      "id": "gr7.s6.p1",
+      "type": "text",
+      "text": "Gravitational potential energy is E_p = -G × M × m / r, with zero at infinity."
+    },
+    {
+      "id": "gr7.s6.p2",
+      "type": "text",
+      "text": "The escape speed is v = √(2 × G × M / R), about 11.2 km·s⁻¹ for the Earth."
+    },
+    {
+      "id": "gr7.s6.p3",
+      "type": "text",
+      "text": "It does not depend on the escaping object's mass, and is √2 times the surface orbital speed."
+    }
+  ]
+}

@@ -1,0 +1,525 @@
+{
+  "blueprint": {
+    "id": "bp-geometrical-optics",
+    "scopeType": "chapter",
+    "scopeId": "geometrical-optics",
+    "questionCount": 12,
+    "timeLimitMinutes": null,
+    "passMark": 9,
+    "sections": [
+      {
+        "title": "Conceptual Understanding",
+        "category": "CONCEPTUAL_UNDERSTANDING",
+        "count": 5,
+        "marksEach": 1
+      },
+      {
+        "title": "Calculations & Applications",
+        "category": "CALCULATION",
+        "count": 7,
+        "marksEach": 1
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "q-opt-01",
+      "version": 1,
+      "objectives": [
+        "obj-opt-1"
+      ],
+      "category": "CONCEPTUAL_UNDERSTANDING",
+      "answerFormat": "MULTIPLE_CHOICE",
+      "difficulty": "easy",
+      "marks": 1,
+      "uses": [
+        "PRACTICE",
+        "CHAPTER"
+      ],
+      "prompt": "Which set of properties correctly describes the image formed by a flat plane mirror?",
+      "answer": {
+        "options": [
+          {
+            "id": "a",
+            "text": "Virtual, upright, laterally inverted, and the same size as the object"
+          },
+          {
+            "id": "b",
+            "text": "Real, inverted, and smaller than the object"
+          },
+          {
+            "id": "c",
+            "text": "Virtual, inverted, and located on the reflecting surface"
+          }
+        ],
+        "correctOptionId": "a"
+      },
+      "hints": [
+        "Think about looking at yourself in a bathroom mirror."
+      ],
+      "solution": [
+        "A plane mirror always produces a virtual, upright, laterally inverted image at the same distance behind the mirror as the object is in front."
+      ]
+    },
+    {
+      "id": "q-opt-02",
+      "version": 1,
+      "objectives": [
+        "obj-opt-2"
+      ],
+      "category": "CONCEPTUAL_UNDERSTANDING",
+      "answerFormat": "MULTIPLE_CHOICE",
+      "difficulty": "easy",
+      "marks": 1,
+      "uses": [
+        "PRACTICE",
+        "CHAPTER"
+      ],
+      "prompt": "A ray of light passes obliquely from air (n = 1.00) into glass (n = 1.50). How does the ray bend?",
+      "answer": {
+        "options": [
+          {
+            "id": "a",
+            "text": "It slows down and bends toward the normal"
+          },
+          {
+            "id": "b",
+            "text": "It speeds up and bends away from the normal"
+          },
+          {
+            "id": "c",
+            "text": "It continues straight without changing direction or speed"
+          }
+        ],
+        "correctOptionId": "a"
+      },
+      "hints": [
+        "Higher refractive index means lower light speed: v = c / n."
+      ],
+      "solution": [
+        "Entering an optically denser medium slows light down, bending the refracted ray toward the normal (θ₂ < θ₁)."
+      ]
+    },
+    {
+      "id": "q-opt-03",
+      "version": 1,
+      "objectives": [
+        "obj-opt-3"
+      ],
+      "category": "CONCEPTUAL_UNDERSTANDING",
+      "answerFormat": "MULTIPLE_CHOICE",
+      "difficulty": "medium",
+      "marks": 1,
+      "uses": [
+        "PRACTICE",
+        "CHAPTER"
+      ],
+      "prompt": "Which two conditions are both required for total internal reflection to occur?",
+      "answer": {
+        "options": [
+          {
+            "id": "a",
+            "text": "Light travels from a higher-index medium toward a lower-index medium, and the angle of incidence exceeds the critical angle"
+          },
+          {
+            "id": "b",
+            "text": "Light travels from air into glass, and the angle of incidence is smaller than the critical angle"
+          },
+          {
+            "id": "c",
+            "text": "Light strikes a boundary at 0° along the normal regardless of refractive indices"
+          }
+        ],
+        "correctOptionId": "a"
+      },
+      "hints": [
+        "Total internal reflection cannot occur when moving from low n to high n."
+      ],
+      "solution": [
+        "TIR occurs only when n₁ > n₂ and θ₁ > θ_c where sin θ_c = n₂ / n₁."
+      ]
+    },
+    {
+      "id": "q-opt-04",
+      "version": 1,
+      "objectives": [
+        "obj-opt-4"
+      ],
+      "category": "CONCEPTUAL_UNDERSTANDING",
+      "answerFormat": "MULTIPLE_CHOICE",
+      "difficulty": "medium",
+      "marks": 1,
+      "uses": [
+        "PRACTICE",
+        "CHAPTER"
+      ],
+      "prompt": "An object is placed between the optical centre and the principal focus (d_o < f) of a converging (convex) lens. What kind of image is formed?",
+      "answer": {
+        "options": [
+          {
+            "id": "a",
+            "text": "A virtual, upright, magnified image on the same side of the lens as the object"
+          },
+          {
+            "id": "b",
+            "text": "A real, inverted, diminished image on the opposite side of the lens"
+          },
+          {
+            "id": "c",
+            "text": "No image is formed because rays remain parallel"
+          }
+        ],
+        "correctOptionId": "a"
+      },
+      "hints": [
+        "This is how a magnifying glass works."
+      ],
+      "solution": [
+        "When d_o < f for a converging lens, refracted rays diverge and trace back to a virtual, upright, enlarged image."
+      ]
+    },
+    {
+      "id": "q-opt-05",
+      "version": 1,
+      "objectives": [
+        "obj-opt-4"
+      ],
+      "category": "CONCEPTUAL_UNDERSTANDING",
+      "answerFormat": "MULTIPLE_CHOICE",
+      "difficulty": "easy",
+      "marks": 1,
+      "uses": [
+        "PRACTICE",
+        "CHAPTER"
+      ],
+      "prompt": "What type of image does a single diverging (concave) lens always form for a real object?",
+      "answer": {
+        "options": [
+          {
+            "id": "a",
+            "text": "Virtual, upright, and diminished"
+          },
+          {
+            "id": "b",
+            "text": "Real, inverted, and magnified"
+          },
+          {
+            "id": "c",
+            "text": "Real, upright, and the same size"
+          }
+        ],
+        "correctOptionId": "a"
+      },
+      "hints": [
+        "Diverging lenses spread parallel rays outward from a virtual focus."
+      ],
+      "solution": [
+        "For any real object, a diverging lens produces a virtual, upright, reduced image between the lens and its focal point."
+      ]
+    },
+    {
+      "id": "q-opt-06",
+      "version": 1,
+      "objectives": [
+        "obj-opt-1"
+      ],
+      "category": "CALCULATION",
+      "answerFormat": "NUMERIC",
+      "difficulty": "easy",
+      "marks": 1,
+      "uses": [
+        "PRACTICE",
+        "CHAPTER"
+      ],
+      "prompt": "An incident light ray strikes a plane mirror making an angle of 32° with the mirror surface. What is the angle of reflection measured from the normal?",
+      "params": {
+        "surf_deg": 32.0
+      },
+      "answer": {
+        "valueExpression": "90 - surf_deg",
+        "unit": "°",
+        "tolerance": {
+          "relative": 0.01
+        }
+      },
+      "hints": [
+        "Angles of incidence and reflection are measured from the normal, which is 90° to the mirror."
+      ],
+      "solution": [
+        "Angle of incidence θ_i = 90° - 32° = 58°.",
+        "By the law of reflection, θ_r = θ_i = 58°."
+      ]
+    },
+    {
+      "id": "q-opt-07",
+      "version": 2,
+      "objectives": [
+        "obj-opt-2"
+      ],
+      "category": "CALCULATION",
+      "answerFormat": "NUMERIC",
+      "difficulty": "easy",
+      "marks": 1,
+      "uses": [
+        "PRACTICE",
+        "CHAPTER"
+      ],
+      "prompt": "Diamond has a refractive index of 2.42. Calculate the speed of light in diamond in Mm·s⁻¹ (1 Mm = 10⁶ m; c = 300 Mm·s⁻¹).",
+      "params": {
+        "c": 300.0,
+        "n": 2.42
+      },
+      "answer": {
+        "valueExpression": "c / n",
+        "unit": "Mm·s⁻¹",
+        "tolerance": {
+          "relative": 0.01
+        }
+      },
+      "hints": [
+        "Use v = c / n with c = 3.00 × 10⁸ m·s⁻¹."
+      ],
+      "solution": [
+        "v = c / n = 300 / 2.42 ≈ 124 Mm·s⁻¹."
+      ]
+    },
+    {
+      "id": "q-opt-08",
+      "version": 2,
+      "objectives": [
+        "obj-opt-2"
+      ],
+      "category": "CALCULATION",
+      "answerFormat": "NUMERIC",
+      "difficulty": "medium",
+      "marks": 1,
+      "uses": [
+        "PRACTICE",
+        "CHAPTER"
+      ],
+      "prompt": "A light ray in air (n₁ = 1.00) enters water (n₂ = 1.33) at an angle of incidence of 40°. Calculate the angle of refraction in degrees.",
+      "params": {
+        "n1": 1.0,
+        "n2": 1.33,
+        "a": 40.0
+      },
+      "answer": {
+        "valueExpression": "asin(n1 * sin(a * 3.14159265/180) / n2) * 180/3.14159265",
+        "unit": "°",
+        "tolerance": {
+          "relative": 0.01
+        }
+      },
+      "hints": [
+        "Apply Snell's law: sin θ₂ = (n₁ / n₂) sin 40°."
+      ],
+      "solution": [
+        "sin θ₂ = (1.00 / 1.33) × sin 40° = 0.64279 / 1.33 = 0.4833.",
+        "θ₂ = arcsin(0.4833) ≈ 28.9°."
+      ]
+    },
+    {
+      "id": "q-opt-09",
+      "version": 2,
+      "objectives": [
+        "obj-opt-3"
+      ],
+      "category": "CALCULATION",
+      "answerFormat": "NUMERIC",
+      "difficulty": "medium",
+      "marks": 1,
+      "uses": [
+        "PRACTICE",
+        "CHAPTER"
+      ],
+      "prompt": "Crown glass has a refractive index of 1.52 in air (n = 1.00). What is the critical angle in degrees for light travelling from crown glass into air?",
+      "params": {
+        "n1": 1.52,
+        "n2": 1.0
+      },
+      "answer": {
+        "valueExpression": "asin(n2 / n1) * 180/3.14159265",
+        "unit": "°",
+        "tolerance": {
+          "relative": 0.01
+        }
+      },
+      "hints": [
+        "Use sin θ_c = n₂ / n₁ = 1.00 / 1.52."
+      ],
+      "solution": [
+        "sin θ_c = 1.00 / 1.52 = 0.6579.",
+        "θ_c = arcsin(0.6579) ≈ 41.1°."
+      ]
+    },
+    {
+      "id": "q-opt-10",
+      "version": 2,
+      "objectives": [
+        "obj-opt-3"
+      ],
+      "category": "CALCULATION",
+      "answerFormat": "NUMERIC",
+      "difficulty": "hard",
+      "marks": 1,
+      "uses": [
+        "PRACTICE",
+        "CHAPTER"
+      ],
+      "prompt": "A step-index optical fibre has a core of refractive index 1.48 and cladding of refractive index 1.44. Calculate the critical angle in degrees at the core-cladding boundary.",
+      "params": {
+        "n1": 1.48,
+        "n2": 1.44
+      },
+      "answer": {
+        "valueExpression": "asin(n2 / n1) * 180/3.14159265",
+        "unit": "°",
+        "tolerance": {
+          "relative": 0.01
+        }
+      },
+      "hints": [
+        "Use sin θ_c = n_cladding / n_core."
+      ],
+      "solution": [
+        "sin θ_c = 1.44 / 1.48 = 0.9730.",
+        "θ_c = arcsin(0.9730) ≈ 76.7°."
+      ]
+    },
+    {
+      "id": "q-opt-11",
+      "version": 1,
+      "objectives": [
+        "obj-opt-4"
+      ],
+      "category": "CALCULATION",
+      "answerFormat": "NUMERIC",
+      "difficulty": "medium",
+      "marks": 1,
+      "uses": [
+        "PRACTICE",
+        "CHAPTER"
+      ],
+      "prompt": "An object is placed 30 cm in front of a converging lens of focal length 10 cm. At what image distance d_i behind the lens is the real image formed?",
+      "params": {
+        "f": 10.0,
+        "do": 30.0
+      },
+      "answer": {
+        "valueExpression": "1 / (1 / f - 1 / do)",
+        "unit": "cm",
+        "tolerance": {
+          "relative": 0.01
+        }
+      },
+      "hints": [
+        "Use the thin-lens equation: 1 / f = 1 / d_o + 1 / d_i."
+      ],
+      "solution": [
+        "1 / d_i = 1 / 10 - 1 / 30 = 2 / 30 = 1 / 15.",
+        "d_i = 15 cm."
+      ]
+    },
+    {
+      "id": "q-opt-12",
+      "version": 1,
+      "objectives": [
+        "obj-opt-4"
+      ],
+      "category": "CALCULATION",
+      "answerFormat": "NUMERIC",
+      "difficulty": "hard",
+      "marks": 1,
+      "uses": [
+        "PRACTICE",
+        "CHAPTER"
+      ],
+      "prompt": "A 4.0 cm tall object stands 24 cm from a converging lens and produces a real inverted image 12 cm behind the lens. What is the magnitude of the image height?",
+      "params": {
+        "ho": 4.0,
+        "do": 24.0,
+        "di": 12.0
+      },
+      "answer": {
+        "valueExpression": "ho * di / do",
+        "unit": "cm",
+        "tolerance": {
+          "relative": 0.01
+        }
+      },
+      "hints": [
+        "Magnification magnitude is |m| = d_i / d_o = h_i / h_o."
+      ],
+      "solution": [
+        "|m| = 12 / 24 = 0.50.",
+        "h_i = 0.50 × 4.0 = 2.0 cm."
+      ]
+    },
+    {
+      "id": "q-lenses-and-magnification-1",
+      "version": 1,
+      "objectives": [
+        "obj-opt-4"
+      ],
+      "category": "CALCULATION",
+      "answerFormat": "NUMERIC",
+      "difficulty": "easy",
+      "marks": 1,
+      "uses": [
+        "PRACTICE",
+        "CHAPTER"
+      ],
+      "prompt": "An object is 60 cm from a converging lens of focal length 20 cm. Find the image distance.",
+      "params": {
+        "u": 60.0,
+        "f": 20.0
+      },
+      "answer": {
+        "valueExpression": "1/(1/f-1/u)",
+        "unit": "cm",
+        "tolerance": {
+          "relative": 0.01
+        }
+      },
+      "hints": [
+        "Review the lesson formula and check your units."
+      ],
+      "solution": [
+        "1/(1/f-1/u) with the given values = 30 cm"
+      ]
+    },
+    {
+      "id": "q-lenses-and-magnification-2",
+      "version": 1,
+      "objectives": [
+        "obj-opt-4"
+      ],
+      "category": "CALCULATION",
+      "answerFormat": "NUMERIC",
+      "difficulty": "medium",
+      "marks": 1,
+      "uses": [
+        "PRACTICE",
+        "CHAPTER"
+      ],
+      "prompt": "An object is 25 cm from a converging lens of focal length 20 cm. Find the size of the magnification.",
+      "params": {
+        "u": 25.0,
+        "f": 20.0
+      },
+      "answer": {
+        "valueExpression": "f/(u-f)",
+        "unit": "×",
+        "tolerance": {
+          "relative": 0.01
+        }
+      },
+      "hints": [
+        "Review the lesson formula and check your units."
+      ],
+      "solution": [
+        "f/(u-f) with the given values = 4 ×"
+      ]
+    }
+  ]
+}

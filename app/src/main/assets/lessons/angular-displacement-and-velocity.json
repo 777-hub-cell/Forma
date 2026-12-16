@@ -1,0 +1,209 @@
+{
+  "id": "angular-displacement-and-velocity",
+  "title": "Angles and angular velocity",
+  "stage": "Classical Mechanics",
+  "blocks": [
+    {
+      "id": "rt1.s0",
+      "type": "section",
+      "text": "Measuring rotation"
+    },
+    {
+      "id": "rt1.s0.p1",
+      "type": "text",
+      "text": "A spinning wheel, a turning fan and the rotating Earth all turn about an axis. To describe how far something has turned we use the angle θ. In everyday life we measure angles in degrees, with 360° in one full revolution. In physics we measure them in radians (rad)."
+    },
+    {
+      "id": "rt1.s0.p2",
+      "type": "text",
+      "text": "One revolution is 2π rad, which is about 6.28 rad. Half a revolution is π rad (180°), and a quarter revolution is π/2 rad (90°). To convert, multiply degrees by π/180 to get radians."
+    },
+    {
+      "id": "rt1.s0.p3",
+      "type": "text",
+      "text": "To go the other way and count revolutions, divide the angle in radians by 2π. For example, 50 rad is 50 / 6.28 ≈ 8.0 revolutions."
+    },
+    {
+      "id": "rt1.s0.q1",
+      "type": "exercise",
+      "question": "How many radians are there in a half revolution (180°)?",
+      "options": [
+        "π rad",
+        "2π rad",
+        "π/2 rad"
+      ],
+      "answer": 0,
+      "right": "Correct. A full revolution is 2π rad, so half a revolution is π rad.",
+      "wrong": "Not quite. One full revolution is 2π rad, so 180° is π rad."
+    },
+    {
+      "id": "rt1.s0.q2",
+      "type": "exercise",
+      "question": "A wheel turns through 3.0 revolutions. What is its angular displacement in radians?",
+      "options": [
+        "18.8 rad",
+        "3.0 rad",
+        "6.3 rad"
+      ],
+      "answer": 0,
+      "right": "Correct. 3.0 × 2π ≈ 18.8 rad.",
+      "wrong": "Not quite. Each revolution is 2π ≈ 6.28 rad, so 3.0 revolutions is about 18.8 rad."
+    },
+    {
+      "id": "rt1.s1",
+      "type": "section",
+      "text": "Angular velocity"
+    },
+    {
+      "id": "rt1.s1.p1",
+      "type": "text",
+      "text": "Angular velocity is the rate at which the angle changes. Its symbol is ω and its SI unit is the radian per second, rad·s⁻¹. Every point on a rigid spinning object has the same angular velocity."
+    },
+    {
+      "id": "rt1.s1.p2",
+      "type": "text",
+      "text": "We usually take anticlockwise rotation as positive, so a clockwise rotation has a negative angular velocity. This is the same idea as choosing a positive direction for motion in a straight line."
+    },
+    {
+      "id": "rt1.s1.e1",
+      "type": "equation",
+      "latex": "ω = Δθ / Δt",
+      "caption": "Angular velocity is the change in angle divided by the time."
+    },
+    {
+      "id": "rt1.s1.p3",
+      "type": "text",
+      "text": "Worked example 1 (a wheel): A wheel turns through 12 rad in 3.0 s. Then ω = 12 / 3.0 = 4.0 rad·s⁻¹."
+    },
+    {
+      "id": "rt1.s1.q1",
+      "type": "exercise",
+      "question": "A wheel turns through 12 rad in 3.0 s. What is its angular velocity?",
+      "options": [
+        "4.0 rad·s⁻¹",
+        "36 rad·s⁻¹",
+        "0.25 rad·s⁻¹"
+      ],
+      "answer": 0,
+      "right": "Correct. ω = Δθ / Δt = 12 / 3.0 = 4.0 rad·s⁻¹.",
+      "wrong": "Not quite. Divide the angle by the time: 12 / 3.0 = 4.0 rad·s⁻¹."
+    },
+    {
+      "id": "rt1.s2",
+      "type": "section",
+      "text": "Revolutions per minute"
+    },
+    {
+      "id": "rt1.s2.p1",
+      "type": "text",
+      "text": "Machines are often rated in revolutions per minute (rpm). To convert to rad·s⁻¹, multiply by 2π for the radians in each revolution, and divide by 60 for the seconds in a minute. So 1 rpm = 2π / 60 ≈ 0.105 rad·s⁻¹."
+    },
+    {
+      "id": "rt1.s2.p2",
+      "type": "text",
+      "text": "Worked example 2 (a fan): A fan spins at 600 rpm. Then ω = 600 × 2π / 60 = 20π ≈ 63 rad·s⁻¹."
+    },
+    {
+      "id": "rt1.s2.q1",
+      "type": "exercise",
+      "question": "A fan spins at 600 rpm. What is its angular velocity in rad·s⁻¹?",
+      "options": [
+        "63 rad·s⁻¹",
+        "10 rad·s⁻¹",
+        "3800 rad·s⁻¹"
+      ],
+      "answer": 0,
+      "right": "Correct. 600 × 2π / 60 ≈ 63 rad·s⁻¹.",
+      "wrong": "Not quite. Multiply by 2π and divide by 60: 600 × 2π / 60 ≈ 63 rad·s⁻¹."
+    },
+    {
+      "id": "rt1.s3",
+      "type": "section",
+      "text": "Turning through an angle"
+    },
+    {
+      "id": "rt1.s3.p1",
+      "type": "text",
+      "text": "When ω is constant we can rearrange the definition to Δθ = ω × Δt. Worked example 3: At 5.0 rad·s⁻¹, a turntable needs Δt = 50 / 5.0 = 10 s to turn through 50 rad."
+    },
+    {
+      "id": "rt1.s3.p2",
+      "type": "text",
+      "text": "Worked example 4 (the Earth): The Earth makes one revolution in 24 hours, which is 86 400 s. So ω = 2π / 86 400 ≈ 7.3 × 10⁻⁵ rad·s⁻¹. This is small, but it is the same for every point on the planet."
+    },
+    {
+      "id": "rt1.s3.q1",
+      "type": "exercise",
+      "question": "A turntable spins at 5.0 rad·s⁻¹. How long does it take to turn through 50 rad?",
+      "options": [
+        "10 s",
+        "250 s",
+        "0.10 s"
+      ],
+      "answer": 0,
+      "right": "Correct. Δt = Δθ / ω = 50 / 5.0 = 10 s.",
+      "wrong": "Not quite. Divide the angle by the angular velocity: 50 / 5.0 = 10 s."
+    },
+    {
+      "id": "rt1.s3.q2",
+      "type": "exercise",
+      "question": "Roughly what is the angular velocity of the Earth's rotation?",
+      "options": [
+        "7.3 × 10⁻⁵ rad·s⁻¹",
+        "7.3 × 10⁻² rad·s⁻¹",
+        "0.26 rad·s⁻¹"
+      ],
+      "answer": 0,
+      "right": "Correct. 2π rad in 86 400 s gives about 7.3 × 10⁻⁵ rad·s⁻¹.",
+      "wrong": "Not quite. Divide 2π rad by 86 400 s to get about 7.3 × 10⁻⁵ rad·s⁻¹."
+    },
+    {
+      "id": "rt1.s4",
+      "type": "section",
+      "text": "Common mistakes"
+    },
+    {
+      "id": "rt1.s4.p1",
+      "type": "text",
+      "text": "The most common error is to use degrees in formulas that need radians. Always convert before using ω = Δθ / Δt in SI units. Another is to forget the factor 2π when converting between revolutions and radians."
+    },
+    {
+      "id": "rt1.s4.p2",
+      "type": "text",
+      "text": "It is also easy to confuse a revolution with a radian. A revolution is a whole turn, while one radian is just under one sixth of a turn."
+    },
+    {
+      "id": "rt1.s4.q1",
+      "type": "exercise",
+      "question": "A student uses 360 for one revolution in a formula that needs radians. What should they use instead?",
+      "options": [
+        "2π",
+        "π",
+        "1"
+      ],
+      "answer": 0,
+      "right": "Correct. One revolution is 2π rad.",
+      "wrong": "Not quite. In radians, one revolution is 2π."
+    },
+    {
+      "id": "rt1.s5",
+      "type": "section",
+      "text": "Summary"
+    },
+    {
+      "id": "rt1.s5.p1",
+      "type": "text",
+      "text": "Rotation is measured with an angle in radians, and one revolution is 2π rad."
+    },
+    {
+      "id": "rt1.s5.p2",
+      "type": "text",
+      "text": "Angular velocity is ω = Δθ / Δt, in rad·s⁻¹, and 1 rpm = 2π / 60 rad·s⁻¹."
+    },
+    {
+      "id": "rt1.s5.p3",
+      "type": "text",
+      "text": "All points on a rigid rotating object share the same angular velocity."
+    }
+  ]
+}

@@ -1,0 +1,266 @@
+{
+  "id": "newtons-second-law",
+  "title": "Newton's second law",
+  "stage": "Classical Mechanics",
+  "blocks": [
+    {
+      "id": "nl3.s0",
+      "type": "section",
+      "text": "Net force produces acceleration"
+    },
+    {
+      "id": "nl3.s0.p1",
+      "type": "text",
+      "text": "When the net force on an object is not zero, the velocity changes. Pushing a trolley harder makes it speed up faster, and loading the trolley with more mass makes it speed up more slowly."
+    },
+    {
+      "id": "nl3.s0.p2",
+      "type": "text",
+      "text": "Newton's second law states that the acceleration of an object is directly proportional to the net force on it, inversely proportional to its mass, and in the same direction as the net force."
+    },
+    {
+      "id": "nl3.s0.e1",
+      "type": "equation",
+      "latex": "F_{net} = m \\times a",
+      "caption": "Net force equals mass times acceleration."
+    },
+    {
+      "id": "nl3.s0.q1",
+      "type": "exercise",
+      "question": "If the net force on an object doubles and its mass stays the same, what happens to its acceleration?",
+      "options": [
+        "It doubles",
+        "It is halved",
+        "It stays the same"
+      ],
+      "answer": 0,
+      "right": "Correct. Acceleration is proportional to net force.",
+      "wrong": "Not quite. With F_net = m × a and constant m, doubling F_net doubles a."
+    },
+    {
+      "id": "nl3.s1",
+      "type": "section",
+      "text": "Units and rearranging"
+    },
+    {
+      "id": "nl3.s1.p1",
+      "type": "text",
+      "text": "With mass in kilograms and acceleration in m·s⁻², the net force comes out in newtons: 1 N = 1 kg·m·s⁻². The equation can be rearranged to find acceleration or mass."
+    },
+    {
+      "id": "nl3.s1.e1",
+      "type": "equation",
+      "latex": "a = F_{net} / m",
+      "caption": "Acceleration is net force divided by mass."
+    },
+    {
+      "id": "nl3.s1.p2",
+      "type": "text",
+      "text": "The acceleration points in the direction of the net force. A positive net force gives a positive acceleration, and a negative net force gives a negative acceleration."
+    },
+    {
+      "id": "nl3.s1.q1",
+      "type": "exercise",
+      "question": "If the same net force acts on a mass of 2 kg and on a mass of 4 kg, how do their accelerations compare?",
+      "options": [
+        "The 2 kg mass has twice the acceleration",
+        "The 4 kg mass has twice the acceleration",
+        "They are equal"
+      ],
+      "answer": 0,
+      "right": "Correct. a = F_net / m, so halving the mass doubles the acceleration.",
+      "wrong": "Not quite. Acceleration is inversely proportional to mass, so the smaller mass accelerates more."
+    },
+    {
+      "id": "nl3.s2",
+      "type": "section",
+      "text": "Worked examples"
+    },
+    {
+      "id": "nl3.s2.p1",
+      "type": "text",
+      "text": "Worked example 1 (finding acceleration): A net force of +12 N acts on a 3.0 kg trolley. Find its acceleration."
+    },
+    {
+      "id": "nl3.s2.p2",
+      "type": "text",
+      "text": "a = F_net / m = (+12 N) / (3.0 kg) = +4.0 m·s⁻²."
+    },
+    {
+      "id": "nl3.s2.q1",
+      "type": "exercise",
+      "question": "A net force of +12 N acts on a 3.0 kg trolley. What is its acceleration?",
+      "options": [
+        "+4.0 m·s⁻²",
+        "+36 m·s⁻²",
+        "+0.25 m·s⁻²"
+      ],
+      "answer": 0,
+      "right": "Correct. 12 N / 3.0 kg = +4.0 m·s⁻².",
+      "wrong": "Not quite. Divide force by mass: 12 / 3.0 = 4.0 m·s⁻²."
+    },
+    {
+      "id": "nl3.s2.p3",
+      "type": "text",
+      "text": "Worked example 2 (finding force): A 1200 kg car accelerates at +2.5 m·s⁻². Find the net force on it."
+    },
+    {
+      "id": "nl3.s2.p4",
+      "type": "text",
+      "text": "F_net = m × a = (1200 kg)(+2.5 m·s⁻²) = +3000 N."
+    },
+    {
+      "id": "nl3.s2.q2",
+      "type": "exercise",
+      "question": "A 1200 kg car accelerates at +2.5 m·s⁻². What is the net force on it?",
+      "options": [
+        "+3000 N",
+        "+480 N",
+        "+1202.5 N"
+      ],
+      "answer": 0,
+      "right": "Correct. 1200 × 2.5 = +3000 N.",
+      "wrong": "Not quite. Multiply mass by acceleration: 1200 kg × 2.5 m·s⁻² = 3000 N."
+    },
+    {
+      "id": "nl3.s2.p5",
+      "type": "text",
+      "text": "Worked example 3 (combining with kinematics): A 2.0 kg cart at rest is pushed by a constant net force of +6.0 N for 4.0 s. Find its final velocity."
+    },
+    {
+      "id": "nl3.s2.p6",
+      "type": "text",
+      "text": "First, a = F_net / m = (+6.0 N) / (2.0 kg) = +3.0 m·s⁻². Then v_f = v_i + a × t = 0 + (+3.0 m·s⁻²)(4.0 s) = +12 m·s⁻¹."
+    },
+    {
+      "id": "nl3.s2.q3",
+      "type": "exercise",
+      "question": "A 2.0 kg cart at rest feels a constant net force of +6.0 N for 4.0 s. What is its final velocity?",
+      "options": [
+        "+12 m·s⁻¹",
+        "+3.0 m·s⁻¹",
+        "+24 m·s⁻¹"
+      ],
+      "answer": 0,
+      "right": "Correct. a = +3.0 m·s⁻², so v_f = 0 + 3.0 × 4.0 = +12 m·s⁻¹.",
+      "wrong": "Not quite. Find a = 6.0 / 2.0 = 3.0 m·s⁻² first, then use v_f = v_i + a × t."
+    },
+    {
+      "id": "nl3.s2.p7",
+      "type": "text",
+      "text": "Worked example 4 (a braking car): A 1500 kg car moving at +20 m·s⁻¹ brakes uniformly to rest in 5.0 s. Find the net force."
+    },
+    {
+      "id": "nl3.s2.p8",
+      "type": "text",
+      "text": "a = (0 - 20 m·s⁻¹) / 5.0 s = -4.0 m·s⁻². Then F_net = m × a = (1500 kg)(-4.0 m·s⁻²) = -6000 N. The minus sign means the force points opposite to the motion."
+    },
+    {
+      "id": "nl3.s2.q4",
+      "type": "exercise",
+      "question": "A 1500 kg car slows from +20 m·s⁻¹ to rest in 5.0 s. What is the net force on it?",
+      "options": [
+        "-6000 N",
+        "+6000 N",
+        "-300 N"
+      ],
+      "answer": 0,
+      "right": "Correct. a = -4.0 m·s⁻², so F_net = 1500 × (-4.0) = -6000 N.",
+      "wrong": "Not quite. The car is slowing down in the positive direction, so a and F_net are negative: -6000 N."
+    },
+    {
+      "id": "nl3.s3",
+      "type": "section",
+      "text": "Free fall as a second-law example"
+    },
+    {
+      "id": "nl3.s3.p1",
+      "type": "text",
+      "text": "In free fall the only force on an object is its weight, W = m × g. Applying the second law gives a = W / m = (m × g) / m = g. The mass cancels, so heavy and light objects fall with the same acceleration of 9.8 m·s⁻² when air resistance is negligible."
+    },
+    {
+      "id": "nl3.s3.q1",
+      "type": "exercise",
+      "question": "Why do a heavy stone and a light stone have the same acceleration in free fall?",
+      "options": [
+        "Weight is proportional to mass, so the mass cancels in a = W / m",
+        "The heavy stone has less inertia",
+        "Gravity does not act on the light stone"
+      ],
+      "answer": 0,
+      "right": "Correct. A larger mass has a larger weight and a larger inertia, and the two effects cancel.",
+      "wrong": "Not quite. Both the pulling force and the resistance to acceleration grow with mass, so a stays 9.8 m·s⁻²."
+    },
+    {
+      "id": "nl3.s3.p2",
+      "type": "text",
+      "text": "Worked example 5 (resisted fall): A 2.0 kg object falls with a downward weight of 19.6 N and an upward air resistance of 4.0 N. Taking down as positive: F_net = +19.6 N - 4.0 N = +15.6 N, so a = 15.6 / 2.0 = +7.8 m·s⁻²."
+    },
+    {
+      "id": "nl3.s3.q2",
+      "type": "exercise",
+      "question": "A 2.0 kg object has weight 19.6 N downward and 4.0 N of air resistance upward. What is its acceleration?",
+      "options": [
+        "+7.8 m·s⁻²",
+        "+9.8 m·s⁻²",
+        "+11.8 m·s⁻²"
+      ],
+      "answer": 0,
+      "right": "Correct. (19.6 - 4.0) / 2.0 = +7.8 m·s⁻², less than g because of air resistance.",
+      "wrong": "Not quite. Use the net force 15.6 N and divide by 2.0 kg."
+    },
+    {
+      "id": "nl3.s4",
+      "type": "section",
+      "text": "Common mistakes"
+    },
+    {
+      "id": "nl3.s4.p1",
+      "type": "text",
+      "text": "Using only one of several forces in F = m × a is a frequent error. The law needs the net force, the sum of all forces on the object."
+    },
+    {
+      "id": "nl3.s4.p2",
+      "type": "text",
+      "text": "Using weight where mass is needed, or the other way round, leads to errors by a factor of 9.8. Mass is in kilograms; weight is a force in newtons."
+    },
+    {
+      "id": "nl3.s4.p3",
+      "type": "text",
+      "text": "Dropping the sign of a force or acceleration gives the wrong direction. Check that a has the same sign as F_net."
+    },
+    {
+      "id": "nl3.s4.q1",
+      "type": "exercise",
+      "question": "Which quantity must be used in F_net = m × a?",
+      "options": [
+        "The vector sum of all forces on the object",
+        "The largest single force only",
+        "The weight of the object only"
+      ],
+      "answer": 0,
+      "right": "Correct. The second law uses the net force, which is the sum of all forces.",
+      "wrong": "Not quite. The acceleration depends on the net force, not on just one force."
+    },
+    {
+      "id": "nl3.s5",
+      "type": "section",
+      "text": "Summary"
+    },
+    {
+      "id": "nl3.s5.p1",
+      "type": "text",
+      "text": "Newton's second law: F_net = m × a, with the acceleration in the direction of the net force."
+    },
+    {
+      "id": "nl3.s5.p2",
+      "type": "text",
+      "text": "One newton is the force that gives a 1 kg mass an acceleration of 1 m·s⁻²."
+    },
+    {
+      "id": "nl3.s5.p3",
+      "type": "text",
+      "text": "Force problems often combine F_net = m × a with the equations of motion to link forces to velocity and displacement."
+    }
+  ]
+}

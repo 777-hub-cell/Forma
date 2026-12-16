@@ -1,0 +1,199 @@
+{
+  "id": "torque",
+  "title": "Torque",
+  "stage": "Classical Mechanics",
+  "blocks": [
+    {
+      "id": "rt6.s0",
+      "type": "section",
+      "text": "What makes things turn"
+    },
+    {
+      "id": "rt6.s0.p1",
+      "type": "text",
+      "text": "A force makes an object accelerate in a straight line. To make an object rotate, the force must be applied away from the axis. A door is hard to open if you push near the hinge, and easy to open if you push at the handle. The quantity that measures the turning effect of a force is torque."
+    },
+    {
+      "id": "rt6.s0.p2",
+      "type": "text",
+      "text": "Torque depends on the size of the force and on the distance from the axis to the point where the force acts. For a force perpendicular to the line from the axis, τ = F × r. The SI unit is the newton metre, N·m."
+    },
+    {
+      "id": "rt6.s0.e1",
+      "type": "equation",
+      "latex": "τ = r × F × sin θ",
+      "caption": "Torque of a force at angle θ to the line from the axis."
+    },
+    {
+      "id": "rt6.s0.p3",
+      "type": "text",
+      "text": "The angle θ is the angle between the force and the line from the axis to the point of application. When θ = 90° the force is perpendicular and sin θ = 1, so the torque is largest."
+    },
+    {
+      "id": "rt6.s0.q1",
+      "type": "exercise",
+      "question": "A force is applied at the end of a spanner at 90° to the spanner. Compared with other angles, the torque is",
+      "options": [
+        "the largest possible",
+        "zero",
+        "the smallest possible"
+      ],
+      "answer": 0,
+      "right": "Correct. At 90° we have sin θ = 1, which gives the largest torque.",
+      "wrong": "Not quite. The torque is largest when the force is perpendicular, since sin 90° = 1."
+    },
+    {
+      "id": "rt6.s1",
+      "type": "section",
+      "text": "Calculating torque"
+    },
+    {
+      "id": "rt6.s1.p1",
+      "type": "text",
+      "text": "Worked example 1 (a spanner): A 50 N force is applied perpendicular to a 0.30 m spanner. Then τ = 0.30 × 50 = 15 N·m."
+    },
+    {
+      "id": "rt6.s1.q1",
+      "type": "exercise",
+      "question": "A 50 N force acts perpendicular to a 0.30 m spanner. What is the torque?",
+      "options": [
+        "15 N·m",
+        "167 N·m",
+        "0.0060 N·m"
+      ],
+      "answer": 0,
+      "right": "Correct. τ = r × F = 0.30 × 50 = 15 N·m.",
+      "wrong": "Not quite. Multiply the distance by the force: 0.30 × 50 = 15 N·m."
+    },
+    {
+      "id": "rt6.s1.p2",
+      "type": "text",
+      "text": "Worked example 2 (an angled push): The same 50 N force is applied to the 0.30 m spanner at 30° to the spanner. Then τ = 0.30 × 50 × sin 30° = 0.30 × 50 × 0.50 = 7.5 N·m."
+    },
+    {
+      "id": "rt6.s1.q2",
+      "type": "exercise",
+      "question": "A 50 N force acts at 30° to a 0.30 m spanner. What is the torque (sin 30° = 0.50)?",
+      "options": [
+        "7.5 N·m",
+        "15 N·m",
+        "13 N·m"
+      ],
+      "answer": 0,
+      "right": "Correct. τ = 0.30 × 50 × 0.50 = 7.5 N·m.",
+      "wrong": "Not quite. Include the factor sin 30° = 0.50: 15 × 0.50 = 7.5 N·m."
+    },
+    {
+      "id": "rt6.s2",
+      "type": "section",
+      "text": "Direction of torque"
+    },
+    {
+      "id": "rt6.s2.p1",
+      "type": "text",
+      "text": "Torque has a direction of rotation. We take anticlockwise torque as positive and clockwise torque as negative. The net torque is the sum of the torques with their signs."
+    },
+    {
+      "id": "rt6.s2.p2",
+      "type": "text",
+      "text": "Worked example 3 (adding torques): A torque of +12 N·m acts on a wheel along with a torque of -5.0 N·m. The net torque is +12 + (-5.0) = +7.0 N·m, so the wheel tends to turn anticlockwise."
+    },
+    {
+      "id": "rt6.s2.q1",
+      "type": "exercise",
+      "question": "Torques of +12 N·m and -5.0 N·m act on a wheel. What is the net torque?",
+      "options": [
+        "+7.0 N·m",
+        "+17 N·m",
+        "-7.0 N·m"
+      ],
+      "answer": 0,
+      "right": "Correct. +12 - 5.0 = +7.0 N·m.",
+      "wrong": "Not quite. Add the torques with their signs: +12 + (-5.0) = +7.0 N·m."
+    },
+    {
+      "id": "rt6.s3",
+      "type": "section",
+      "text": "Balanced torques"
+    },
+    {
+      "id": "rt6.s3.p1",
+      "type": "text",
+      "text": "An object that does not rotate, or rotates at a constant rate, has zero net torque. A seesaw is balanced when the clockwise torque equals the anticlockwise torque."
+    },
+    {
+      "id": "rt6.s3.p2",
+      "type": "text",
+      "text": "Worked example 4 (a seesaw): A 40 kg child sits 1.5 m from the pivot. Where must a 30 kg child sit on the other side to balance it? Balance gives 40 × g × 1.5 = 30 × g × d. The factor g cancels, so d = 40 × 1.5 / 30 = 2.0 m."
+    },
+    {
+      "id": "rt6.s3.q1",
+      "type": "exercise",
+      "question": "A 40 kg child sits 1.5 m from the pivot of a seesaw. How far from the pivot must a 30 kg child sit on the other side to balance it?",
+      "options": [
+        "2.0 m",
+        "1.1 m",
+        "1.5 m"
+      ],
+      "answer": 0,
+      "right": "Correct. 40 × 1.5 = 30 × d, so d = 2.0 m.",
+      "wrong": "Not quite. Equal torques give 40 × 1.5 = 30 × d, so d = 2.0 m. The lighter child must sit farther out."
+    },
+    {
+      "id": "rt6.s3.q2",
+      "type": "exercise",
+      "question": "Why is a long spanner better than a short one for loosening a tight nut?",
+      "options": [
+        "The same force gives a larger torque",
+        "It makes the force larger",
+        "It makes sin θ larger"
+      ],
+      "answer": 0,
+      "right": "Correct. A larger r gives a larger torque for the same force.",
+      "wrong": "Not quite. Torque is r × F × sin θ, so a longer spanner gives more torque for the same force."
+    },
+    {
+      "id": "rt6.s4",
+      "type": "section",
+      "text": "Common mistakes"
+    },
+    {
+      "id": "rt6.s4.p1",
+      "type": "text",
+      "text": "Using the distance from the wrong point is a frequent error. The distance must be measured from the axis of rotation. Another is to forget sin θ when the force is not perpendicular. Finally, torque is not the same as force: a large force close to the axis can have a smaller torque than a small force far from it."
+    },
+    {
+      "id": "rt6.s4.q1",
+      "type": "exercise",
+      "question": "A force is applied along the line through the axis, so θ = 0°. What is the torque?",
+      "options": [
+        "Zero",
+        "Maximum",
+        "Equal to F × r"
+      ],
+      "answer": 0,
+      "right": "Correct. sin 0° = 0, so such a force cannot turn the object.",
+      "wrong": "Not quite. When the force passes through the axis, sin 0° = 0 and the torque is zero."
+    },
+    {
+      "id": "rt6.s5",
+      "type": "section",
+      "text": "Summary"
+    },
+    {
+      "id": "rt6.s5.p1",
+      "type": "text",
+      "text": "Torque measures the turning effect of a force: τ = r × F × sin θ, in N·m."
+    },
+    {
+      "id": "rt6.s5.p2",
+      "type": "text",
+      "text": "Anticlockwise torque is positive and clockwise torque is negative; the net torque is the signed sum."
+    },
+    {
+      "id": "rt6.s5.p3",
+      "type": "text",
+      "text": "An object in rotational balance has zero net torque."
+    }
+  ]
+}

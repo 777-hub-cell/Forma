@@ -1,0 +1,115 @@
+{
+  "id": "pitch-loudness-and-quality",
+  "title": "Pitch, Loudness and Waveform Quality",
+  "stage": "Waves, Sound & Optics",
+  "blocks": [
+    {
+      "id": "sn2.s1",
+      "type": "section",
+      "text": "Linking subjective perception to physical wave properties"
+    },
+    {
+      "id": "sn2.s1.p1",
+      "type": "text",
+      "text": "When we listen to music or speech, we describe sounds using three everyday perceptual qualities: pitch (how high or low a note sounds), loudness (how strong or faint it sounds), and quality or timbre (what makes a middle C played on a flute sound unmistakably different from the exact same note played on a violin or guitar). In Siyavula Physical Sciences, each of these three human perceptions corresponds directly to a measurable physical property of the longitudinal sound wave."
+    },
+    {
+      "id": "sn2.s1.p2",
+      "type": "text",
+      "text": "First, pitch is determined by the frequency f of the sound wave. A high-frequency vibration—such as a soprano singer or a piccolo—produces a high-pitched note, whereas a low-frequency vibration—such as a bass drum or thunder—produces a low-pitched note. In Western music, raising a note by one octave exactly doubles its frequency: concert A above middle C has f = 440 Hz, while the A one octave higher has f = 880 Hz, and the A one octave lower has f = 220 Hz."
+    },
+    {
+      "id": "sn2.s1.p3",
+      "type": "text",
+      "text": "Second, loudness is determined primarily by the amplitude A of the sound wave (which governs the intensity or energy carried by the wave per square metre per second). Plucking a guitar string gently produces small-amplitude air pressure variations and a soft sound; plucking the exact same string vigorously produces large-amplitude pressure variations and a loud sound, while keeping the pitch (frequency) unchanged! Because human hearing spans an enormous range of intensities, sound level is often expressed on the logarithmic decibel (dB) scale, where a whisper is around 30 dB, normal conversation is 60 dB, and prolonged exposure above 85–90 dB can damage inner-ear hair cells."
+    },
+    {
+      "id": "sn2.s1.e1",
+      "type": "equation",
+      "latex": "v = f \\times λ",
+      "caption": "In air at fixed temperature, higher frequency (higher pitch) means shorter wavelength."
+    },
+    {
+      "id": "sn2.s1.q1",
+      "type": "exercise",
+      "question": "A pianist strikes the middle-C key softly and then strikes the exact same key much harder. How does the second sound wave compare with the first?",
+      "options": [
+        "Greater amplitude (louder), with the same frequency (same pitch)",
+        "Higher frequency (higher pitch), with the same amplitude",
+        "Greater wave speed in air and longer wavelength"
+      ],
+      "answer": 0,
+      "right": "Correct. Striking harder transfers more energy, increasing wave amplitude (loudness) while the string's vibration frequency (pitch) remains the same.",
+      "wrong": "Not quite. Loudness depends on amplitude, whereas pitch depends on frequency."
+    },
+    {
+      "id": "sn2.s2",
+      "type": "section",
+      "text": "Oscilloscope traces and waveform quality (timbre)"
+    },
+    {
+      "id": "sn2.s2.p1",
+      "type": "text",
+      "text": "Although sound is a longitudinal pressure wave, a microphone connected to an oscilloscope converts air pressure variations into a visual transverse graph of voltage versus time. Reading an oscilloscope trace lets us compare pitch, loudness, and quality at a glance: (1) More wave cycles packed into the same horizontal time span means a shorter period T, higher frequency f = 1 / T, and higher pitch. (2) Taller peaks and deeper troughs along the vertical axis mean larger amplitude A and louder sound."
+    },
+    {
+      "id": "sn2.s2.p2",
+      "type": "text",
+      "text": "(3) Waveform shape determines sound quality (timbre). A pure tuning fork vibrates at a single frequency, producing a smooth, simple sine wave on an oscilloscope. By contrast, real musical instruments and human voices vibrate at a main fundamental frequency plus several fainter overtones (harmonics) at integer multiples of that frequency (2f, 3f, 4f, ...). Superimposing these harmonics produces a complex, distinctive repeating waveform shape—smooth for a flute, saw-toothed for a violin, rich and spiky for a trumpet—allowing your ear to identify the instrument immediately even when two instruments play the exact same note at the exact same loudness."
+    },
+    {
+      "id": "sn2.s2.p3",
+      "type": "text",
+      "text": "Worked example (comparing two sound waves in air): Note X has frequency 220 Hz and amplitude 2.0 Pa, while Note Y has frequency 660 Hz and amplitude 0.8 Pa. Note Y has three times the frequency of Note X, so Note Y has a much higher pitch (and one-third the wavelength in air). However, Note X has 2.5 times the amplitude of Note Y, so Note X sounds noticeably louder."
+    },
+    {
+      "id": "sn2.s2.q1",
+      "type": "exercise",
+      "question": "On an oscilloscope screen with fixed settings, Sound A shows 2 complete waves of height 4 divisions, while Sound B shows 6 complete waves of height 2 divisions. Which statement is correct?",
+      "options": [
+        "Sound A is louder, and Sound B has a higher pitch",
+        "Sound B is louder, and Sound A has a higher pitch",
+        "Both sounds have the same pitch because they travel at the same speed"
+      ],
+      "answer": 0,
+      "right": "Correct. Sound A has double the vertical amplitude (4 vs 2 divisions, so louder), while Sound B has three times as many cycles in the same time (higher frequency, so higher pitch).",
+      "wrong": "Not quite. Vertical height represents amplitude (loudness), and the number of cycles per unit time represents frequency (pitch)."
+    },
+    {
+      "id": "sn2.s3",
+      "type": "section",
+      "text": "Noise versus musical notes"
+    },
+    {
+      "id": "sn2.s3.p1",
+      "type": "text",
+      "text": "A musical tone has a regular, repeating waveform with a well-defined fundamental frequency. By contrast, noise—such as a dropped tray of dishes or static hiss—consists of irregular, non-repeating pressure fluctuations containing a chaotic jumble of unrelated frequencies with no definite pitch."
+    },
+    {
+      "id": "sn2.s3.q1",
+      "type": "exercise",
+      "question": "A clarinet and a cello play the exact same musical note (440 Hz) at the exact same loudness. Which wave property allows you to tell the two instruments apart?",
+      "options": [
+        "Waveform shape (timbre), caused by different combinations of overtones",
+        "Wave speed through the concert hall",
+        "Fundamental period T of the note"
+      ],
+      "answer": 0,
+      "right": "Correct. Different instruments produce different mixtures of harmonics that combine into distinct waveform shapes (timbre).",
+      "wrong": "Not quite. Both instruments have the same fundamental frequency (440 Hz), period, and speed in air; their differing overtone mixtures create distinct waveform shapes."
+    },
+    {
+      "id": "sn2.s3.q2",
+      "type": "exercise",
+      "question": "Raising a musical note by one octave doubles its frequency. If a note at 330 Hz is raised by one octave in air at constant temperature, what happens to its wavelength?",
+      "options": [
+        "It is halved",
+        "It doubles",
+        "It stays the same"
+      ],
+      "answer": 0,
+      "right": "Correct. Since v = f × λ is constant in air at fixed temperature, doubling f cuts λ in half.",
+      "wrong": "Not quite. Because wave speed v in air stays constant, λ = v / f is inversely proportional to frequency."
+    }
+  ]
+}

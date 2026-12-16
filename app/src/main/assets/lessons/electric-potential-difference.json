@@ -1,0 +1,125 @@
+{
+  "id": "electric-potential-difference",
+  "title": "Electric Potential Energy and Potential Difference",
+  "stage": "Electricity & Magnetism",
+  "blocks": [
+    {
+      "id": "el4.s1",
+      "type": "section",
+      "text": "Electrostatic work and electric potential energy"
+    },
+    {
+      "id": "el4.s1.p1",
+      "type": "text",
+      "text": "Lifting a heavy brick upward against Earth's gravitational field requires external work and stores gravitational potential energy. In the exact same way, pushing a positive charge closer to another positive charge—or pulling a negative electron away from a positive nucleus—requires work against the electrostatic force and increases the system's electric potential energy (symbol U or E_p, measured in joules, J). Conversely, when a positive charge is released in an electric field and accelerates naturally in the direction of the electric force, the field does positive work and converts electric potential energy into kinetic energy."
+    },
+    {
+      "id": "el4.s1.p2",
+      "type": "text",
+      "text": "In a uniform electric field E between two parallel metal plates separated by distance d, a charge q experiences a constant electrostatic force F = q × E. Moving the charge through distance d parallel to the field involves work W = F × d = q × E × d."
+    },
+    {
+      "id": "el4.s1.q1",
+      "type": "exercise",
+      "question": "When a free proton (+1.6 × 10⁻¹⁹ C) is released from rest inside a uniform electric field and accelerates in the direction of the field, what happens to its energy?",
+      "options": [
+        "Its electric potential energy decreases while its kinetic energy increases by the same amount",
+        "Both its electric potential energy and kinetic energy increase",
+        "Its electric potential energy stays constant because charge is conserved"
+      ],
+      "answer": 0,
+      "right": "Correct. Just like a falling stone in gravity, moving naturally in the force direction converts stored electric potential energy into kinetic energy.",
+      "wrong": "Not quite. By conservation of energy, the electrostatic force does work on the proton, trading electric potential energy for kinetic energy."
+    },
+    {
+      "id": "el4.s2",
+      "type": "section",
+      "text": "Electric potential difference (voltage)"
+    },
+    {
+      "id": "el4.s2.p1",
+      "type": "text",
+      "text": "Rather than quoting potential energy for every different size of charge, physicists define electric potential difference (symbol V, measured in volts, V) between two points A and B as the work done per unit positive charge moved between those two points:"
+    },
+    {
+      "id": "el4.s2.e1",
+      "latex": "V = W / Q     and     W = V \\times Q",
+      "caption": "Potential difference in volts: 1 volt = 1 joule per coulomb (1 V = 1 J·C⁻¹).",
+      "type": "equation"
+    },
+    {
+      "id": "el4.s2.p2",
+      "type": "text",
+      "text": "This definition gives the exact physical meaning of voltage: a 12 V car battery transfers 12 joules of chemical-to-electrical energy to every 1 coulomb of charge that passes through it. Similarly, a 230 V household wall socket delivers 230 J of energy per coulomb of charge flowing through an appliance. Notice that potential difference is a scalar quantity—it has magnitude and sign (+ or -), but no spatial direction."
+    },
+    {
+      "id": "el4.s2.p3",
+      "type": "text",
+      "text": "Worked example 1 (work done moving charge across a potential difference): How much electrical work is done when Q = 2.5 C of charge moves across a potential difference of V = 9.0 V? Rearranging V = W / Q gives W = V × Q = 9.0 V × 2.5 C = 22.5 J."
+    },
+    {
+      "id": "el4.s2.p4",
+      "type": "text",
+      "text": "Worked example 2 (accelerating an electron and the electron-volt): In an X-ray tube, an electron (charge magnitude q_e = 1.6 × 10⁻¹⁹ C) is accelerated from rest through a potential difference of V = 5000 V (5.0 kV). How much kinetic energy does it gain? Using ΔE_k = W = V × q_e = 5000 V × (1.6 × 10⁻¹⁹ C) = 8.0 × 10⁻¹⁶ J. In atomic and particle physics, the energy gained by one elementary charge accelerated through 1 volt is defined as 1 electron-volt: 1 eV = 1.6 × 10⁻¹⁹ J, so this electron gains 5000 eV (5.0 keV)."
+    },
+    {
+      "id": "el4.s2.q1",
+      "type": "exercise",
+      "question": "A battery does 45 J of work to move 3.0 C of charge from its negative terminal to its positive terminal. What is the potential difference across the battery?",
+      "options": [
+        "15 V",
+        "135 V",
+        "0.067 V"
+      ],
+      "answer": 0,
+      "right": "Correct. V = W / Q = 45 J / 3.0 C = 15 V.",
+      "wrong": "Not quite. Divide the work done in joules (45 J) by the charge moved in coulombs (3.0 C)."
+    },
+    {
+      "id": "el4.s3",
+      "type": "section",
+      "text": "Linking uniform electric field and potential difference"
+    },
+    {
+      "id": "el4.s3.p1",
+      "type": "text",
+      "text": "Equating W = q × E × d and W = q × V between parallel plates separated by distance d yields E = V / d—showing that electric field strength can equivalently be expressed in volts per metre (1 V·m⁻¹ = 1 N·C⁻¹)."
+    },
+    {
+      "id": "el4.s3b",
+      "type": "section",
+      "text": "Worked example: Speed of a proton accelerated across a potential difference"
+    },
+    {
+      "id": "el4.s3b.p1",
+      "type": "text",
+      "text": "Combining electrostatic work W = V × q with the work-energy theorem W = ΔE_k = (1/2) × m × v² lets us calculate the exact speed gained by charged particles in particle accelerators and mass spectrometers. Suppose a proton (charge q = +1.60 × 10⁻¹⁹ C, mass m = 1.67 × 10⁻²⁷ kg) starts from rest and accelerates through a potential difference of V = 2000 V. First, find the kinetic energy gained: E_k = V × q = 2000 V × 1.60 × 10⁻¹⁹ C = 3.20 × 10⁻¹⁶ J. Second, solve (1/2) × m × v² = 3.20 × 10⁻¹⁶ J for speed: v² = (2 × 3.20 × 10⁻¹⁶) / (1.67 × 10⁻²⁷) ≈ 3.83 × 10¹¹ m²·s⁻², so v ≈ 6.19 × 10⁵ m·s⁻¹."
+    },
+    {
+      "id": "el4.s3.q1",
+      "type": "exercise",
+      "question": "How much energy is transferred when 0.40 C of charge passes through a lamp connected across a 240 V mains supply?",
+      "options": [
+        "96 J",
+        "600 J",
+        "0.0017 J"
+      ],
+      "answer": 0,
+      "right": "Correct. W = V × Q = 240 V × 0.40 C = 96 J.",
+      "wrong": "Not quite. Multiply potential difference (240 V) by charge (0.40 C): 240 × 0.40 = 96 J."
+    },
+    {
+      "id": "el4.s3.q2",
+      "type": "exercise",
+      "question": "Two parallel metal plates are separated by 0.020 m and connected to a 100 V power supply. What is the magnitude of the uniform electric field between the plates?",
+      "options": [
+        "5000 V·m⁻¹ (or 5000 N·C⁻¹)",
+        "2.0 V·m⁻¹",
+        "200 V·m⁻¹"
+      ],
+      "answer": 0,
+      "right": "Correct. E = V / d = 100 V / 0.020 m = 5000 V·m⁻¹.",
+      "wrong": "Not quite. Use E = V / d = 100 V / 0.020 m = 5000 V·m⁻¹."
+    }
+  ]
+}

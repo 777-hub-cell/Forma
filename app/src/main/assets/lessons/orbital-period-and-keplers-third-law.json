@@ -1,0 +1,194 @@
+{
+  "id": "orbital-period-and-keplers-third-law",
+  "title": "Orbital period and Kepler's third law",
+  "stage": "Classical Mechanics",
+  "blocks": [
+    {
+      "id": "gr6.s0",
+      "type": "section",
+      "text": "The time for one orbit"
+    },
+    {
+      "id": "gr6.s0.p1",
+      "type": "text",
+      "text": "The orbital period T is the time for one complete orbit. In one period the satellite travels the circumference 2πr at speed v, so T = 2π × r / v. Substituting v² = G × M / r and simplifying gives a direct relation between the period and the radius."
+    },
+    {
+      "id": "gr6.s0.e1",
+      "type": "equation",
+      "latex": "T^2 = 4π^2 × r^3 / (G × M)",
+      "caption": "Period of a circular orbit around a mass M."
+    },
+    {
+      "id": "gr6.s0.p2",
+      "type": "text",
+      "text": "The square of the period is proportional to the cube of the radius, which is Kepler's third law. For all objects orbiting the same central body, T² / r³ has the same value."
+    },
+    {
+      "id": "gr6.s0.q1",
+      "type": "exercise",
+      "question": "According to Kepler's third law, T² is proportional to which quantity?",
+      "options": [
+        "r³",
+        "r²",
+        "r"
+      ],
+      "answer": 0,
+      "right": "Correct. T² = 4π² r³ / (G M), so T² is proportional to r³.",
+      "wrong": "Not quite. Kepler's third law links the square of the period to the cube of the radius."
+    },
+    {
+      "id": "gr6.s1",
+      "type": "section",
+      "text": "The space station"
+    },
+    {
+      "id": "gr6.s1.p1",
+      "type": "text",
+      "text": "Worked example 1: For the space station, r = 6.77 × 10⁶ m and v ≈ 7.67 × 10³ m·s⁻¹. Then T = 2π × 6.77 × 10⁶ / 7.67 × 10³ ≈ 5.5 × 10³ s. This is about 92 minutes, so the station circles the Earth roughly 15.6 times every day."
+    },
+    {
+      "id": "gr6.s1.q1",
+      "type": "exercise",
+      "question": "The space station moves at 7.67 × 10³ m·s⁻¹ on a circle of radius 6.77 × 10⁶ m. What is its period?",
+      "options": [
+        "About 5.5 × 10³ s",
+        "About 8.8 × 10⁸ s",
+        "About 1.1 × 10³ s"
+      ],
+      "answer": 0,
+      "right": "Correct. T = 2π r / v ≈ 5.5 × 10³ s, or about 92 minutes.",
+      "wrong": "Not quite. Use T = 2π × r / v = 2π × 6.77 × 10⁶ / 7.67 × 10³ ≈ 5.5 × 10³ s."
+    },
+    {
+      "id": "gr6.s2",
+      "type": "section",
+      "text": "Geostationary satellites"
+    },
+    {
+      "id": "gr6.s2.p1",
+      "type": "text",
+      "text": "A geostationary satellite has a period of 24 hours, the same as the rotation of the Earth, and it orbits above the equator. So it stays above the same point on the ground, which makes it ideal for communications and weather observation."
+    },
+    {
+      "id": "gr6.s2.p2",
+      "type": "text",
+      "text": "Worked example 2: Rearranging gives r³ = G × M × T² / (4π²). With T = 86 400 s, r³ = 3.98 × 10¹⁴ × (86 400)² / 39.5 ≈ 7.5 × 10²² m³, so r ≈ 4.2 × 10⁷ m. The height above the surface is 4.2 × 10⁷ - 6.4 × 10⁶, which is about 3.6 × 10⁷ m, or 36 000 km."
+    },
+    {
+      "id": "gr6.s2.q1",
+      "type": "exercise",
+      "question": "Roughly what is the orbital radius of a geostationary satellite around the Earth?",
+      "options": [
+        "About 4.2 × 10⁷ m",
+        "About 6.8 × 10⁶ m",
+        "About 3.8 × 10⁸ m"
+      ],
+      "answer": 0,
+      "right": "Correct. A period of 24 hours gives r ≈ 4.2 × 10⁷ m.",
+      "wrong": "Not quite. Solve r³ = G M T² / (4π²) with T = 86 400 s, giving r ≈ 4.2 × 10⁷ m."
+    },
+    {
+      "id": "gr6.s2.q2",
+      "type": "exercise",
+      "question": "Why does a geostationary satellite appear to stay above one point on the Earth?",
+      "options": [
+        "Its period equals the Earth's rotation period",
+        "It is not moving",
+        "It has no gravity acting on it"
+      ],
+      "answer": 0,
+      "right": "Correct. It orbits once every 24 hours, matching the Earth's rotation.",
+      "wrong": "Not quite. The satellite is moving, but its period matches the 24 hours of the Earth's rotation."
+    },
+    {
+      "id": "gr6.s3",
+      "type": "section",
+      "text": "The Moon"
+    },
+    {
+      "id": "gr6.s3.p1",
+      "type": "text",
+      "text": "Worked example 3: For the Moon, r = 3.84 × 10⁸ m. Then T² = 4π² × (3.84 × 10⁸)³ / (6.67 × 10⁻¹¹ × 5.97 × 10²⁴) ≈ 5.6 × 10¹² s², so T ≈ 2.4 × 10⁶ s, which is about 27 days. This matches the Moon's observed orbital period."
+    },
+    {
+      "id": "gr6.s3.q1",
+      "type": "exercise",
+      "question": "The Moon is 3.84 × 10⁸ m from the Earth. About how long does it take to orbit once?",
+      "options": [
+        "About 27 days",
+        "About 27 hours",
+        "About 27 years"
+      ],
+      "answer": 0,
+      "right": "Correct. T ≈ 2.4 × 10⁶ s, or roughly 27 days.",
+      "wrong": "Not quite. The calculation gives about 2.4 × 10⁶ s, which is roughly 27 days."
+    },
+    {
+      "id": "gr6.s4",
+      "type": "section",
+      "text": "Using ratios"
+    },
+    {
+      "id": "gr6.s4.p1",
+      "type": "text",
+      "text": "Because T² is proportional to r³, we can compare two orbits around the same body without knowing G or M. Worked example 4: If the orbital radius doubles, T² is multiplied by 2³ = 8, so T is multiplied by √8 ≈ 2.8."
+    },
+    {
+      "id": "gr6.s4.q1",
+      "type": "exercise",
+      "question": "A satellite moves to an orbit with twice the radius around the same planet. By what factor does the period change?",
+      "options": [
+        "About 2.8",
+        "4",
+        "8"
+      ],
+      "answer": 0,
+      "right": "Correct. T² grows by 2³ = 8, so T grows by √8 ≈ 2.8.",
+      "wrong": "Not quite. T² is multiplied by 8 when r doubles, so T is multiplied by √8 ≈ 2.8."
+    },
+    {
+      "id": "gr6.s5",
+      "type": "section",
+      "text": "Common mistakes"
+    },
+    {
+      "id": "gr6.s5.p1",
+      "type": "text",
+      "text": "A common error is to forget to take the square root of T² at the end. Another is to think that T is proportional to r. In fact T is proportional to r to the power of 3/2, so the period grows faster than the radius. Make sure the units are seconds and metres throughout."
+    },
+    {
+      "id": "gr6.s5.q1",
+      "type": "exercise",
+      "question": "A student finds T² = 5.6 × 10¹² s². What is the period?",
+      "options": [
+        "About 2.4 × 10⁶ s",
+        "About 5.6 × 10¹² s",
+        "About 2.8 × 10⁶ s²"
+      ],
+      "answer": 0,
+      "right": "Correct. Take the square root: T ≈ 2.4 × 10⁶ s.",
+      "wrong": "Not quite. The equation gives T², so take its square root to get about 2.4 × 10⁶ s."
+    },
+    {
+      "id": "gr6.s6",
+      "type": "section",
+      "text": "Summary"
+    },
+    {
+      "id": "gr6.s6.p1",
+      "type": "text",
+      "text": "The period of a circular orbit is T = 2π × r / v, and T² = 4π² × r³ / (G × M)."
+    },
+    {
+      "id": "gr6.s6.p2",
+      "type": "text",
+      "text": "Kepler's third law: T² is proportional to r³ for all orbits around the same body."
+    },
+    {
+      "id": "gr6.s6.p3",
+      "type": "text",
+      "text": "A geostationary satellite has T = 24 h and orbits at r ≈ 4.2 × 10⁷ m."
+    }
+  ]
+}

@@ -85,6 +85,62 @@
       "answer": 0,
       "right": "Correct. Velocity is a vector, so changing direction changes the velocity even at steady speed.",
       "wrong": "Not quite. Remember that velocity includes direction as well as magnitude."
+    },
+    {
+      "id": "ext.s1",
+      "type": "section",
+      "text": "Why direction makes velocity a vector"
+    },
+    {
+      "id": "ext.s1.p1",
+      "type": "text",
+      "text": "Two cars can pass each other on a straight highway both travelling at 25 m·s⁻¹, yet their velocities are opposite: one has velocity +25 m·s⁻¹ (northbound) while the other has velocity -25 m·s⁻¹ (southbound). Because velocity is defined as the rate of change of position—average velocity v_av = Δx / Δt—it inherits both the magnitude and the direction of the displacement Δx. In one-dimensional motion, a positive velocity means the object is moving in the chosen positive direction (its position coordinate x is increasing), whereas a negative velocity means the object is moving in the negative direction (its position coordinate x is decreasing)."
+    },
+    {
+      "id": "ext.s1.p2",
+      "type": "text",
+      "text": "Worked example (comparing average speed and average velocity): Consider a swimmer in a 50 m Olympic pool who swims one length east in 25 s and immediately turns around and swims back west to the starting wall in 30 s. Taking east as the positive direction, the outward leg has displacement +50 m and average velocity +50 m / 25 s = +2.0 m·s⁻¹. The return leg has displacement -50 m and average velocity -50 m / 30 s ≈ -1.67 m·s⁻¹. Now look at the complete 100 m round trip lasting 55 s: the swimmer's total distance is 100 m, so average speed is 100 m / 55 s ≈ 1.82 m·s⁻¹. However, because the swimmer finishes at the exact wall where they started, the net displacement is Δx = 0 m, making the average velocity for the round trip v_av = 0 m / 55 s = 0 m·s⁻¹!"
+    },
+    {
+      "id": "ext.s1.p3",
+      "type": "text",
+      "text": "Notice also that an object's velocity changes whenever its speed changes, its direction changes, or both change. A car rounding a traffic circle at a steady speedometer reading of 30 km·h⁻¹ has a constant speed, yet its velocity is continuously changing because its direction of motion rotates around the circle. Whenever velocity changes, the object is accelerating—a link we explore in the next chapter."
+    },
+    {
+      "id": "ext.s1.q1",
+      "type": "exercise",
+      "question": "Taking right as positive, a remote-controlled car moves from x_i = +14 m to x_f = -6 m in 5.0 s. What is its average velocity?",
+      "options": [
+        "-4.0 m·s⁻¹",
+        "+4.0 m·s⁻¹",
+        "-1.6 m·s⁻¹"
+      ],
+      "answer": 0,
+      "right": "Correct. Displacement is Δx = x_f - x_i = -6 - 14 = -20 m, so v_av = -20 / 5.0 = -4.0 m·s⁻¹.",
+      "wrong": "Not quite. Compute displacement carefully: Δx = x_f - x_i = -6 m - (+14 m) = -20 m, then divide by 5.0 s."
+    },
+    {
+      "id": "ext.s2",
+      "type": "section",
+      "text": "Common mistakes with velocity signs and unit conversions"
+    },
+    {
+      "id": "ext.s2.p1",
+      "type": "text",
+      "text": "Because velocity is a vector, writing '20 m·s⁻¹' without indicating direction or sign leaves the answer incomplete in one-dimensional kinematics. Always define your positive axis at the top of your working (for instance, 'Let right be positive') and carry that sign convention consistently through Δx = x_f - x_i and v_av = Δx / Δt. Remember also that when an object travels at constant velocity, its instantaneous velocity at every moment equals its average velocity over the entire interval."
+    },
+    {
+      "id": "ext.s2.q1",
+      "type": "exercise",
+      "question": "If an object has a constant velocity of -6.0 m·s⁻¹ for 8.0 s, what is its displacement?",
+      "options": [
+        "-48 m",
+        "+48 m",
+        "-0.75 m"
+      ],
+      "answer": 0,
+      "right": "Correct. Δx = v_av × Δt = (-6.0 m·s⁻¹) × 8.0 s = -48 m.",
+      "wrong": "Not quite. Multiply the signed velocity (-6.0 m·s⁻¹) by the time interval (8.0 s) to get -48 m."
     }
   ]
 }

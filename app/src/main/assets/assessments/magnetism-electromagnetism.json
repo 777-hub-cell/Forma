@@ -1,0 +1,664 @@
+{
+  "blueprint": {
+    "id": "bp-magnetism-electromagnetism",
+    "scopeType": "chapter",
+    "scopeId": "magnetism-electromagnetism",
+    "questionCount": 12,
+    "timeLimitMinutes": null,
+    "passMark": 9,
+    "sections": [
+      {
+        "title": "Conceptual Understanding",
+        "category": "CONCEPTUAL_UNDERSTANDING",
+        "count": 5,
+        "marksEach": 1
+      },
+      {
+        "title": "Calculations & Applications",
+        "category": "CALCULATION",
+        "count": 7,
+        "marksEach": 1
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "q-mag-01",
+      "version": 1,
+      "objectives": [
+        "obj-mag-1"
+      ],
+      "category": "CONCEPTUAL_UNDERSTANDING",
+      "answerFormat": "MULTIPLE_CHOICE",
+      "difficulty": "easy",
+      "marks": 1,
+      "uses": [
+        "PRACTICE",
+        "CHAPTER"
+      ],
+      "prompt": "Outside a bar magnet, in which direction do magnetic field lines point?",
+      "answer": {
+        "options": [
+          {
+            "id": "a",
+            "text": "From the north pole toward the south pole"
+          },
+          {
+            "id": "b",
+            "text": "From the south pole toward the north pole"
+          },
+          {
+            "id": "c",
+            "text": "Radially outward from both poles equally"
+          }
+        ],
+        "correctOptionId": "a"
+      },
+      "hints": [
+        "Think about which way a small compass needle's north pole points."
+      ],
+      "solution": [
+        "Magnetic field lines emerge from the north pole and enter the south pole externally, forming closed loops internally."
+      ]
+    },
+    {
+      "id": "q-mag-02",
+      "version": 1,
+      "objectives": [
+        "obj-mag-2"
+      ],
+      "category": "CONCEPTUAL_UNDERSTANDING",
+      "answerFormat": "MULTIPLE_CHOICE",
+      "difficulty": "easy",
+      "marks": 1,
+      "uses": [
+        "PRACTICE",
+        "CHAPTER"
+      ],
+      "prompt": "Using the right-hand thumb rule for a straight wire carrying conventional current directly upward, in which direction do the circular magnetic field lines point when viewed from above?",
+      "answer": {
+        "options": [
+          {
+            "id": "a",
+            "text": "Anticlockwise around the wire"
+          },
+          {
+            "id": "b",
+            "text": "Clockwise around the wire"
+          },
+          {
+            "id": "c",
+            "text": "Parallel to the wire pointing downward"
+          }
+        ],
+        "correctOptionId": "a"
+      },
+      "hints": [
+        "Point your right thumb upward along the current and observe the curl of your fingers."
+      ],
+      "solution": [
+        "With the right thumb pointing up, the fingers curl anticlockwise when viewed from above."
+      ]
+    },
+    {
+      "id": "q-mag-03",
+      "version": 1,
+      "objectives": [
+        "obj-mag-3"
+      ],
+      "category": "CONCEPTUAL_UNDERSTANDING",
+      "answerFormat": "MULTIPLE_CHOICE",
+      "difficulty": "medium",
+      "marks": 1,
+      "uses": [
+        "PRACTICE",
+        "CHAPTER"
+      ],
+      "prompt": "According to Lenz's law, what is the direction of an induced current in a closed conducting loop?",
+      "answer": {
+        "options": [
+          {
+            "id": "a",
+            "text": "Such that its own magnetic field opposes the change in magnetic flux that produced it"
+          },
+          {
+            "id": "b",
+            "text": "Such that its magnetic field reinforces and speeds up the change in flux"
+          },
+          {
+            "id": "c",
+            "text": "Always clockwise regardless of whether flux increases or decreases"
+          }
+        ],
+        "correctOptionId": "a"
+      },
+      "hints": [
+        "Lenz's law expresses conservation of energy in electromagnetic induction."
+      ],
+      "solution": [
+        "Lenz's law states that the induced current creates a magnetic field opposing the change in magnetic flux through the loop."
+      ]
+    },
+    {
+      "id": "q-mag-04",
+      "version": 1,
+      "objectives": [
+        "obj-mag-3"
+      ],
+      "category": "CONCEPTUAL_UNDERSTANDING",
+      "answerFormat": "MULTIPLE_CHOICE",
+      "difficulty": "easy",
+      "marks": 1,
+      "uses": [
+        "PRACTICE",
+        "CHAPTER"
+      ],
+      "prompt": "A bar magnet is held completely stationary inside a stationary wire coil. What is the induced EMF across the coil?",
+      "answer": {
+        "options": [
+          {
+            "id": "a",
+            "text": "Zero, because the magnetic flux through the coil is not changing"
+          },
+          {
+            "id": "b",
+            "text": "Maximum, because the magnet is completely inside the coil"
+          },
+          {
+            "id": "c",
+            "text": "Constant and positive as long as the magnet remains inside"
+          }
+        ],
+        "correctOptionId": "a"
+      },
+      "hints": [
+        "Faraday's law depends on the rate of change of flux ΔΦ / Δt."
+      ],
+      "solution": [
+        "Since ΔΦ / Δt = 0 when there is no relative motion or field change, ε = -N × (ΔΦ / Δt) = 0."
+      ]
+    },
+    {
+      "id": "q-mag-05",
+      "version": 1,
+      "objectives": [
+        "obj-mag-4"
+      ],
+      "category": "CONCEPTUAL_UNDERSTANDING",
+      "answerFormat": "MULTIPLE_CHOICE",
+      "difficulty": "medium",
+      "marks": 1,
+      "uses": [
+        "PRACTICE",
+        "CHAPTER"
+      ],
+      "prompt": "What is the primary function of a split-ring commutator in a simple DC electric motor?",
+      "answer": {
+        "options": [
+          {
+            "id": "a",
+            "text": "To reverse the current direction in the armature coil every half-turn so torque remains in one rotational sense"
+          },
+          {
+            "id": "b",
+            "text": "To step up the battery voltage before it reaches the armature"
+          },
+          {
+            "id": "c",
+            "text": "To convert DC supply into three-phase AC current"
+          }
+        ],
+        "correctOptionId": "a"
+      },
+      "hints": [
+        "Without reversing current every half-cycle, the coil would oscillate back and forth."
+      ],
+      "solution": [
+        "The split-ring commutator reverses coil current every 180° so magnetic forces continue turning the rotor in the same direction."
+      ]
+    },
+    {
+      "id": "q-mag-06",
+      "version": 1,
+      "objectives": [
+        "obj-mag-3"
+      ],
+      "category": "CALCULATION",
+      "answerFormat": "NUMERIC",
+      "difficulty": "easy",
+      "marks": 1,
+      "uses": [
+        "PRACTICE",
+        "CHAPTER"
+      ],
+      "prompt": "A flat rectangular coil of area 0.040 m² lies perpendicular (θ = 0°) to a uniform magnetic field of 0.35 T. Calculate the magnetic flux through a single turn of the coil.",
+      "params": {
+        "b": 0.35,
+        "a": 0.04
+      },
+      "answer": {
+        "valueExpression": "b * a",
+        "unit": "Wb",
+        "tolerance": {
+          "relative": 0.01
+        }
+      },
+      "hints": [
+        "When the field is perpendicular to the loop plane, θ = 0° so cos θ = 1 and Φ = B × A."
+      ],
+      "solution": [
+        "Φ = B × A × cos 0° = 0.35 × 0.040 × 1 = 0.014 Wb."
+      ]
+    },
+    {
+      "id": "q-mag-07",
+      "version": 1,
+      "objectives": [
+        "obj-mag-3"
+      ],
+      "category": "CALCULATION",
+      "answerFormat": "NUMERIC",
+      "difficulty": "medium",
+      "marks": 1,
+      "uses": [
+        "PRACTICE",
+        "CHAPTER"
+      ],
+      "prompt": "A circular loop of area 0.050 m² is placed in a uniform 0.80 T magnetic field such that the normal to the loop makes an angle of 60° with the field. Calculate the magnetic flux through the loop.",
+      "params": {
+        "b": 0.8,
+        "a": 0.05,
+        "pi": 3.14159265
+      },
+      "answer": {
+        "valueExpression": "b * a * cos(60 * pi / 180)",
+        "unit": "Wb",
+        "tolerance": {
+          "relative": 0.01
+        }
+      },
+      "hints": [
+        "Use Φ = B × A × cos θ with θ = 60° (cos 60° = 0.5)."
+      ],
+      "solution": [
+        "Φ = 0.80 × 0.050 × cos 60° = 0.040 × 0.5 = 0.020 Wb."
+      ]
+    },
+    {
+      "id": "q-mag-08",
+      "version": 1,
+      "objectives": [
+        "obj-mag-3"
+      ],
+      "category": "CALCULATION",
+      "answerFormat": "NUMERIC",
+      "difficulty": "medium",
+      "marks": 1,
+      "uses": [
+        "PRACTICE",
+        "CHAPTER"
+      ],
+      "prompt": "The magnetic flux through a 50-turn coil increases uniformly from 0.010 Wb to 0.070 Wb in 0.25 s. Calculate the magnitude of the average induced EMF.",
+      "params": {
+        "n": 50.0,
+        "phi1": 0.01,
+        "phi2": 0.07,
+        "dt": 0.25
+      },
+      "answer": {
+        "valueExpression": "n * (phi2 - phi1) / dt",
+        "unit": "V",
+        "tolerance": {
+          "relative": 0.01
+        }
+      },
+      "hints": [
+        "Use |ε| = N × |ΔΦ| / Δt."
+      ],
+      "solution": [
+        "ΔΦ = 0.070 - 0.010 = 0.060 Wb.",
+        "|ε| = 50 × 0.060 / 0.25 = 12 V."
+      ]
+    },
+    {
+      "id": "q-mag-09",
+      "version": 1,
+      "objectives": [
+        "obj-mag-3"
+      ],
+      "category": "CALCULATION",
+      "answerFormat": "NUMERIC",
+      "difficulty": "hard",
+      "marks": 1,
+      "uses": [
+        "PRACTICE",
+        "CHAPTER"
+      ],
+      "prompt": "A 200-turn square coil of area 0.015 m² is pulled completely out of a uniform 0.40 T perpendicular magnetic field in 0.12 s. What is the magnitude of the average induced EMF?",
+      "params": {
+        "n": 200.0,
+        "b": 0.4,
+        "a": 0.015,
+        "dt": 0.12
+      },
+      "answer": {
+        "valueExpression": "n * (b * a) / dt",
+        "unit": "V",
+        "tolerance": {
+          "relative": 0.01
+        }
+      },
+      "hints": [
+        "Flux drops from B × A to 0, so |ΔΦ| = B × A."
+      ],
+      "solution": [
+        "|ΔΦ| = 0.40 × 0.015 = 0.0060 Wb.",
+        "|ε| = 200 × 0.0060 / 0.12 = 10 V."
+      ]
+    },
+    {
+      "id": "q-mag-10",
+      "version": 1,
+      "objectives": [
+        "obj-mag-4"
+      ],
+      "category": "CALCULATION",
+      "answerFormat": "NUMERIC",
+      "difficulty": "easy",
+      "marks": 1,
+      "uses": [
+        "PRACTICE",
+        "CHAPTER"
+      ],
+      "prompt": "An ideal step-down transformer has 1200 turns on its primary coil and 60 turns on its secondary coil. If the primary is connected to 240 V AC, what is the secondary voltage?",
+      "params": {
+        "vp": 240.0,
+        "np": 1200.0,
+        "ns": 60.0
+      },
+      "answer": {
+        "valueExpression": "vp * ns / np",
+        "unit": "V",
+        "tolerance": {
+          "relative": 0.01
+        }
+      },
+      "hints": [
+        "Use V_s / V_p = N_s / N_p."
+      ],
+      "solution": [
+        "V_s = 240 × (60 / 1200) = 12 V."
+      ]
+    },
+    {
+      "id": "q-mag-11",
+      "version": 1,
+      "objectives": [
+        "obj-mag-4"
+      ],
+      "category": "CALCULATION",
+      "answerFormat": "NUMERIC",
+      "difficulty": "medium",
+      "marks": 1,
+      "uses": [
+        "PRACTICE",
+        "CHAPTER"
+      ],
+      "prompt": "An ideal step-up transformer increases AC voltage from 110 V to 550 V. If the secondary coil supplies a current of 0.80 A, what current is drawn by the primary coil?",
+      "params": {
+        "vp": 110.0,
+        "vs": 550.0,
+        "is_amp": 0.8
+      },
+      "answer": {
+        "valueExpression": "vs * is_amp / vp",
+        "unit": "A",
+        "tolerance": {
+          "relative": 0.01
+        }
+      },
+      "hints": [
+        "For an ideal transformer, input power equals output power: V_p × I_p = V_s × I_s."
+      ],
+      "solution": [
+        "I_p = (V_s × I_s) / V_p = (550 × 0.80) / 110 = 4.0 A."
+      ]
+    },
+    {
+      "id": "q-mag-12",
+      "version": 1,
+      "objectives": [
+        "obj-mag-4"
+      ],
+      "category": "CALCULATION",
+      "answerFormat": "NUMERIC",
+      "difficulty": "medium",
+      "marks": 1,
+      "uses": [
+        "PRACTICE",
+        "CHAPTER"
+      ],
+      "prompt": "A transformer needs to step down 230 V AC to 11.5 V AC. If the secondary winding has 45 turns, how many turns must the primary winding have?",
+      "params": {
+        "vp": 230.0,
+        "vs": 11.5,
+        "ns": 45.0
+      },
+      "answer": {
+        "valueExpression": "ns * vp / vs",
+        "unit": "turns",
+        "tolerance": {
+          "relative": 0.01
+        }
+      },
+      "hints": [
+        "Rearrange N_p / N_s = V_p / V_s."
+      ],
+      "solution": [
+        "N_p = 45 × (230 / 11.5) = 45 × 20 = 900 turns."
+      ]
+    },
+    {
+      "id": "q-magnetic-force-1",
+      "version": 1,
+      "objectives": [
+        "obj-mag-2"
+      ],
+      "category": "CALCULATION",
+      "answerFormat": "NUMERIC",
+      "difficulty": "easy",
+      "marks": 1,
+      "uses": [
+        "PRACTICE",
+        "CHAPTER"
+      ],
+      "prompt": "A wire 0.4 m long carries 5 A at right angles to a 0.2 T field. Find the force.",
+      "params": {
+        "L": 0.4,
+        "I": 5.0,
+        "B": 0.2
+      },
+      "answer": {
+        "valueExpression": "B*I*L",
+        "unit": "N",
+        "tolerance": {
+          "relative": 0.01
+        }
+      },
+      "hints": [
+        "Review the lesson formula and check your units."
+      ],
+      "solution": [
+        "B*I*L with the given values = 0.4 N"
+      ]
+    },
+    {
+      "id": "q-magnetic-force-2",
+      "version": 1,
+      "objectives": [
+        "obj-mag-2"
+      ],
+      "category": "CALCULATION",
+      "answerFormat": "NUMERIC",
+      "difficulty": "medium",
+      "marks": 1,
+      "uses": [
+        "PRACTICE",
+        "CHAPTER"
+      ],
+      "prompt": "A wire 0.5 m long carries 4 A at 30° to a 0.3 T field. Find the force.",
+      "params": {
+        "L": 0.5,
+        "I": 4.0,
+        "B": 0.3,
+        "a": 30.0
+      },
+      "answer": {
+        "valueExpression": "B*I*L*sin(a*3.14159265/180)",
+        "unit": "N",
+        "tolerance": {
+          "relative": 0.01
+        }
+      },
+      "hints": [
+        "Review the lesson formula and check your units."
+      ],
+      "solution": [
+        "B*I*L*sin(a*3.14159265/180) with the given values = 0.3 N"
+      ]
+    },
+    {
+      "id": "q-lenz-law-and-motional-emf-1",
+      "version": 1,
+      "objectives": [
+        "obj-mag-3"
+      ],
+      "category": "CALCULATION",
+      "answerFormat": "NUMERIC",
+      "difficulty": "easy",
+      "marks": 1,
+      "uses": [
+        "PRACTICE",
+        "CHAPTER"
+      ],
+      "prompt": "A 0.25 m rod moves at 8 m·s⁻¹ at right angles to a 0.6 T field. Find the emf.",
+      "params": {
+        "L": 0.25,
+        "v": 8.0,
+        "B": 0.6
+      },
+      "answer": {
+        "valueExpression": "B*L*v",
+        "unit": "V",
+        "tolerance": {
+          "relative": 0.01
+        }
+      },
+      "hints": [
+        "Review the lesson formula and check your units."
+      ],
+      "solution": [
+        "B*L*v with the given values = 1.2 V"
+      ]
+    },
+    {
+      "id": "q-lenz-law-and-motional-emf-2",
+      "version": 1,
+      "objectives": [
+        "obj-mag-3"
+      ],
+      "category": "CALCULATION",
+      "answerFormat": "NUMERIC",
+      "difficulty": "medium",
+      "marks": 1,
+      "uses": [
+        "PRACTICE",
+        "CHAPTER"
+      ],
+      "prompt": "A 0.5 m rod in a 0.4 T field must produce 1.2 V. Find the speed needed.",
+      "params": {
+        "L": 0.5,
+        "B": 0.4,
+        "e": 1.2
+      },
+      "answer": {
+        "valueExpression": "e/(B*L)",
+        "unit": "m·s⁻¹",
+        "tolerance": {
+          "relative": 0.01
+        }
+      },
+      "hints": [
+        "Review the lesson formula and check your units."
+      ],
+      "solution": [
+        "e/(B*L) with the given values = 6 m·s⁻¹"
+      ]
+    },
+    {
+      "id": "q-alternating-current-and-rms-1",
+      "version": 1,
+      "objectives": [
+        "obj-mag-4"
+      ],
+      "category": "CALCULATION",
+      "answerFormat": "NUMERIC",
+      "difficulty": "easy",
+      "marks": 1,
+      "uses": [
+        "PRACTICE",
+        "CHAPTER"
+      ],
+      "prompt": "A sine supply has a peak of 170 V. Find the RMS voltage.",
+      "params": {
+        "p": 170.0
+      },
+      "answer": {
+        "valueExpression": "p/sqrt(2)",
+        "unit": "V",
+        "tolerance": {
+          "relative": 0.01
+        }
+      },
+      "hints": [
+        "Review the lesson formula and check your units."
+      ],
+      "solution": [
+        "p/sqrt(2) with the given values = 120.2 V"
+      ]
+    },
+    {
+      "id": "q-alternating-current-and-rms-2",
+      "version": 1,
+      "objectives": [
+        "obj-mag-4"
+      ],
+      "category": "CALCULATION",
+      "answerFormat": "NUMERIC",
+      "difficulty": "medium",
+      "marks": 1,
+      "uses": [
+        "PRACTICE",
+        "CHAPTER"
+      ],
+      "prompt": "A heater of 48 Ω is connected to 240 V RMS. Find the average power.",
+      "params": {
+        "R": 48.0,
+        "V": 240.0
+      },
+      "answer": {
+        "valueExpression": "V^2/R",
+        "unit": "W",
+        "tolerance": {
+          "relative": 0.01
+        }
+      },
+      "hints": [
+        "Review the lesson formula and check your units."
+      ],
+      "solution": [
+        "V^2/R with the given values = 1200 W"
+      ]
+    }
+  ]
+}

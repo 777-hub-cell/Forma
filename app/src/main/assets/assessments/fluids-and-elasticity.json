@@ -1,0 +1,589 @@
+{
+  "blueprint": {
+    "id": "bp-fluids-and-elasticity",
+    "scopeType": "chapter",
+    "scopeId": "fluids-and-elasticity",
+    "questionCount": 12,
+    "timeLimitMinutes": null,
+    "passMark": 9,
+    "sections": [
+      {
+        "title": "Conceptual Understanding",
+        "category": "CONCEPTUAL_UNDERSTANDING",
+        "count": 5,
+        "marksEach": 1
+      },
+      {
+        "title": "Calculations & Applications",
+        "category": "CALCULATION",
+        "count": 7,
+        "marksEach": 1
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "q-fld-01",
+      "version": 1,
+      "objectives": [
+        "obj-fld-1"
+      ],
+      "category": "CONCEPTUAL_UNDERSTANDING",
+      "answerFormat": "MULTIPLE_CHOICE",
+      "difficulty": "easy",
+      "marks": 1,
+      "uses": [
+        "PRACTICE",
+        "CHAPTER"
+      ],
+      "prompt": "Three containers of very different shapes (a narrow cylinder, a wide tank, and a tilted cone) are filled to the exact same vertical depth h with pure water. Where is the hydrostatic gauge pressure at the bottom greatest?",
+      "answer": {
+        "options": [
+          {
+            "id": "a",
+            "text": "It is equal at the bottom of all three containers because P = ρ × g × h depends only on fluid density, g, and vertical depth"
+          },
+          {
+            "id": "b",
+            "text": "In the wide tank because it holds the greatest total weight of water"
+          },
+          {
+            "id": "c",
+            "text": "In the narrow cylinder because the walls squeeze the water"
+          }
+        ],
+        "correctOptionId": "a"
+      },
+      "hints": [
+        "Hydrostatic pressure depends on vertical depth h, not container width or shape."
+      ],
+      "solution": [
+        "By P = ρ × g × h, identical fluid density ρ and equal vertical depth h produce identical bottom pressure."
+      ]
+    },
+    {
+      "id": "q-fld-02",
+      "version": 1,
+      "objectives": [
+        "obj-fld-2"
+      ],
+      "category": "CONCEPTUAL_UNDERSTANDING",
+      "answerFormat": "MULTIPLE_CHOICE",
+      "difficulty": "easy",
+      "marks": 1,
+      "uses": [
+        "PRACTICE",
+        "CHAPTER"
+      ],
+      "prompt": "How does a hydraulic car lift multiply a small input force into a large lifting force?",
+      "answer": {
+        "options": [
+          {
+            "id": "a",
+            "text": "Pressure applied to an enclosed incompressible fluid transmits undiminished, so F₂ = F₁ × (A₂ / A₁)"
+          },
+          {
+            "id": "b",
+            "text": "The fluid creates extra mechanical energy inside the connecting pipe"
+          },
+          {
+            "id": "c",
+            "text": "The smaller piston travels a shorter distance than the larger piston"
+          }
+        ],
+        "correctOptionId": "a"
+      },
+      "hints": [
+        "Apply Pascal's principle: P₁ = P₂ ⇒ F₁ / A₁ = F₂ / A₂."
+      ],
+      "solution": [
+        "Equal fluid pressure P on a larger output piston area A₂ produces a proportionally larger upward force F₂."
+      ]
+    },
+    {
+      "id": "q-fld-03",
+      "version": 1,
+      "objectives": [
+        "obj-fld-2"
+      ],
+      "category": "CONCEPTUAL_UNDERSTANDING",
+      "answerFormat": "MULTIPLE_CHOICE",
+      "difficulty": "medium",
+      "marks": 1,
+      "uses": [
+        "PRACTICE",
+        "CHAPTER"
+      ],
+      "prompt": "A solid wooden block floats motionless on calm water with 60% of its volume submerged. How does the upward buoyant force compare to the weight of the block?",
+      "answer": {
+        "options": [
+          {
+            "id": "a",
+            "text": "The buoyant force equals the total weight of the wooden block"
+          },
+          {
+            "id": "b",
+            "text": "The buoyant force equals 60% of the weight of the wooden block"
+          },
+          {
+            "id": "c",
+            "text": "The buoyant force is greater than the weight of the block"
+          }
+        ],
+        "correctOptionId": "a"
+      },
+      "hints": [
+        "For any floating object in static equilibrium, net vertical force is zero."
+      ],
+      "solution": [
+        "Since the block is at rest, upward buoyant force balances downward weight: F_b = W = weight of displaced water."
+      ]
+    },
+    {
+      "id": "q-fld-04",
+      "version": 1,
+      "objectives": [
+        "obj-fld-3"
+      ],
+      "category": "CONCEPTUAL_UNDERSTANDING",
+      "answerFormat": "MULTIPLE_CHOICE",
+      "difficulty": "easy",
+      "marks": 1,
+      "uses": [
+        "PRACTICE",
+        "CHAPTER"
+      ],
+      "prompt": "What happens to a helical metal spring if it is stretched beyond its elastic limit?",
+      "answer": {
+        "options": [
+          {
+            "id": "a",
+            "text": "It undergoes permanent (plastic) deformation and does not return to its original length when unloaded"
+          },
+          {
+            "id": "b",
+            "text": "Its spring constant doubles permanently"
+          },
+          {
+            "id": "c",
+            "text": "It obeys Hooke's law F = k × x with even greater accuracy"
+          }
+        ],
+        "correctOptionId": "a"
+      },
+      "hints": [
+        "Hooke's law holds only up to the proportional/elastic limit."
+      ],
+      "solution": [
+        "Beyond the elastic limit, atomic planes slip permanently, leaving permanent extension after the load is removed."
+      ]
+    },
+    {
+      "id": "q-fld-05",
+      "version": 1,
+      "objectives": [
+        "obj-fld-3"
+      ],
+      "category": "CONCEPTUAL_UNDERSTANDING",
+      "answerFormat": "MULTIPLE_CHOICE",
+      "difficulty": "medium",
+      "marks": 1,
+      "uses": [
+        "PRACTICE",
+        "CHAPTER"
+      ],
+      "prompt": "Two wires are made of the exact same steel alloy (identical Young's modulus Y), but Wire B has twice the cross-sectional area and the same length as Wire A. Under the same tensile force F, how does Wire B's extension compare to Wire A's?",
+      "answer": {
+        "options": [
+          {
+            "id": "a",
+            "text": "Wire B stretches half as much because tensile stress σ = F / A is halved"
+          },
+          {
+            "id": "b",
+            "text": "Wire B stretches twice as much because it contains more steel"
+          },
+          {
+            "id": "c",
+            "text": "Both wires stretch by the exact same amount"
+          }
+        ],
+        "correctOptionId": "a"
+      },
+      "hints": [
+        "Use ΔL = (F × L) / (A × Y)."
+      ],
+      "solution": [
+        "Doubling area A halves the stress σ = F / A and therefore halves the strain and extension ΔL."
+      ]
+    },
+    {
+      "id": "q-fld-06",
+      "version": 1,
+      "objectives": [
+        "obj-fld-1"
+      ],
+      "category": "CALCULATION",
+      "answerFormat": "NUMERIC",
+      "difficulty": "easy",
+      "marks": 1,
+      "uses": [
+        "PRACTICE",
+        "CHAPTER"
+      ],
+      "prompt": "A metal block has a mass of 5.4 kg and a volume of 0.0020 m³. Calculate its density.",
+      "params": {
+        "m": 5.4,
+        "v": 0.002
+      },
+      "answer": {
+        "valueExpression": "m / v",
+        "unit": "kg·m⁻³",
+        "tolerance": {
+          "relative": 0.01
+        }
+      },
+      "hints": [
+        "Use ρ = m / V."
+      ],
+      "solution": [
+        "ρ = 5.4 / 0.0020 = 2700 kg·m⁻³."
+      ]
+    },
+    {
+      "id": "q-fld-07",
+      "version": 1,
+      "objectives": [
+        "obj-fld-1"
+      ],
+      "category": "CALCULATION",
+      "answerFormat": "NUMERIC",
+      "difficulty": "medium",
+      "marks": 1,
+      "uses": [
+        "PRACTICE",
+        "CHAPTER"
+      ],
+      "prompt": "Calculate the hydrostatic gauge pressure at a depth of 15 m in freshwater of density 1000 kg·m⁻³. Use g = 9.8 m·s⁻² and give your answer in kPa.",
+      "params": {
+        "rho": 1000.0,
+        "g": 9.8,
+        "h": 15.0
+      },
+      "answer": {
+        "valueExpression": "(rho * g * h) / 1000",
+        "unit": "kPa",
+        "tolerance": {
+          "relative": 0.01
+        }
+      },
+      "hints": [
+        "Use P = ρ × g × h and divide by 1000 to convert Pa to kPa."
+      ],
+      "solution": [
+        "P = 1000 × 9.8 × 15 = 147 000 Pa = 147 kPa."
+      ]
+    },
+    {
+      "id": "q-fld-08",
+      "version": 1,
+      "objectives": [
+        "obj-fld-2"
+      ],
+      "category": "CALCULATION",
+      "answerFormat": "NUMERIC",
+      "difficulty": "medium",
+      "marks": 1,
+      "uses": [
+        "PRACTICE",
+        "CHAPTER"
+      ],
+      "prompt": "In a hydraulic lift, an input force of 150 N is applied to a piston of area 0.020 m². What upward force can the output piston of area 0.50 m² support?",
+      "params": {
+        "f1": 150.0,
+        "a1": 0.02,
+        "a2": 0.5
+      },
+      "answer": {
+        "valueExpression": "f1 * a2 / a1",
+        "unit": "N",
+        "tolerance": {
+          "relative": 0.01
+        }
+      },
+      "hints": [
+        "Use F₂ = F₁ × (A₂ / A₁)."
+      ],
+      "solution": [
+        "F₂ = 150 × (0.50 / 0.020) = 150 × 25 = 3750 N."
+      ]
+    },
+    {
+      "id": "q-fld-09",
+      "version": 1,
+      "objectives": [
+        "obj-fld-2"
+      ],
+      "category": "CALCULATION",
+      "answerFormat": "NUMERIC",
+      "difficulty": "medium",
+      "marks": 1,
+      "uses": [
+        "PRACTICE",
+        "CHAPTER"
+      ],
+      "prompt": "A stone of volume 0.0040 m³ is completely submerged in water of density 1000 kg·m⁻³. Taking g = 9.8 m·s⁻², calculate the upward buoyant force acting on the stone.",
+      "params": {
+        "rho": 1000.0,
+        "g": 9.8,
+        "v": 0.004
+      },
+      "answer": {
+        "valueExpression": "rho * g * v",
+        "unit": "N",
+        "tolerance": {
+          "relative": 0.01
+        }
+      },
+      "hints": [
+        "By Archimedes' principle, F_b = ρ_fluid × g × V_sub."
+      ],
+      "solution": [
+        "F_b = 1000 × 9.8 × 0.0040 = 39.2 N."
+      ]
+    },
+    {
+      "id": "q-fld-10",
+      "version": 1,
+      "objectives": [
+        "obj-fld-3"
+      ],
+      "category": "CALCULATION",
+      "answerFormat": "NUMERIC",
+      "difficulty": "easy",
+      "marks": 1,
+      "uses": [
+        "PRACTICE",
+        "CHAPTER"
+      ],
+      "prompt": "A spring with spring constant k = 250 N·m⁻¹ stretches by 0.060 m within its elastic limit. What pulling force is applied to the spring?",
+      "params": {
+        "k": 250.0,
+        "x": 0.06
+      },
+      "answer": {
+        "valueExpression": "k * x",
+        "unit": "N",
+        "tolerance": {
+          "relative": 0.01
+        }
+      },
+      "hints": [
+        "Use Hooke's law: F = k × x."
+      ],
+      "solution": [
+        "F = 250 × 0.060 = 15 N."
+      ]
+    },
+    {
+      "id": "q-fld-11",
+      "version": 1,
+      "objectives": [
+        "obj-fld-3"
+      ],
+      "category": "CALCULATION",
+      "answerFormat": "NUMERIC",
+      "difficulty": "medium",
+      "marks": 1,
+      "uses": [
+        "PRACTICE",
+        "CHAPTER"
+      ],
+      "prompt": "A steel rod of cross-sectional area 2.0 × 10⁻⁴ m² supports a tensile load of 16 000 N. Calculate the tensile stress in MPa (divide Pa by 10⁶).",
+      "params": {
+        "f": 16000.0,
+        "a": 0.0002
+      },
+      "answer": {
+        "valueExpression": "(f / a) / (10 ^ 6)",
+        "unit": "MPa",
+        "tolerance": {
+          "relative": 0.01
+        }
+      },
+      "hints": [
+        "Tensile stress σ = F / A; 1 MPa = 10⁶ Pa."
+      ],
+      "solution": [
+        "σ = 16 000 / (2.0 × 10⁻⁴) = 8.0 × 10⁷ Pa = 80 MPa."
+      ]
+    },
+    {
+      "id": "q-fld-12",
+      "version": 1,
+      "objectives": [
+        "obj-fld-3"
+      ],
+      "category": "CALCULATION",
+      "answerFormat": "NUMERIC",
+      "difficulty": "hard",
+      "marks": 1,
+      "uses": [
+        "PRACTICE",
+        "CHAPTER"
+      ],
+      "prompt": "A 2.5 m long wire stretches by 1.5 mm (0.0015 m) when subjected to a tensile stress of 1.2 × 10⁸ Pa. Calculate the Young's modulus of the wire in GPa (divide Pa by 10⁹).",
+      "params": {
+        "stress": 120000000.0,
+        "dl": 0.0015,
+        "l": 2.5
+      },
+      "answer": {
+        "valueExpression": "(stress / (dl / l)) / (10 ^ 9)",
+        "unit": "GPa",
+        "tolerance": {
+          "relative": 0.01
+        }
+      },
+      "hints": [
+        "Strain ε = ΔL / L and Young's modulus Y = σ / ε."
+      ],
+      "solution": [
+        "ε = 0.0015 / 2.5 = 6.0 × 10⁻⁴.",
+        "Y = (1.2 × 10⁸) / (6.0 × 10⁻⁴) = 2.0 × 10¹¹ Pa = 200 GPa."
+      ]
+    },
+    {
+      "id": "q-elastic-energy-and-combined-springs-1",
+      "version": 1,
+      "objectives": [
+        "obj-fld-3"
+      ],
+      "category": "CALCULATION",
+      "answerFormat": "NUMERIC",
+      "difficulty": "easy",
+      "marks": 1,
+      "uses": [
+        "PRACTICE",
+        "CHAPTER"
+      ],
+      "prompt": "Find the energy stored in a 800 N·m⁻¹ spring compressed by 0.05 m.",
+      "params": {
+        "k": 800.0,
+        "x": 0.05
+      },
+      "answer": {
+        "valueExpression": "0.5*k*x^2",
+        "unit": "J",
+        "tolerance": {
+          "relative": 0.01
+        }
+      },
+      "hints": [
+        "Review the lesson formula and check your units."
+      ],
+      "solution": [
+        "0.5*k*x^2 with the given values = 1 J"
+      ]
+    },
+    {
+      "id": "q-elastic-energy-and-combined-springs-2",
+      "version": 1,
+      "objectives": [
+        "obj-fld-3"
+      ],
+      "category": "CALCULATION",
+      "answerFormat": "NUMERIC",
+      "difficulty": "medium",
+      "marks": 1,
+      "uses": [
+        "PRACTICE",
+        "CHAPTER"
+      ],
+      "prompt": "Springs of 300 N·m⁻¹ and 600 N·m⁻¹ are joined in series. Find the combined constant.",
+      "params": {
+        "a": 300.0,
+        "b": 600.0
+      },
+      "answer": {
+        "valueExpression": "a*b/(a+b)",
+        "unit": "N·m⁻¹",
+        "tolerance": {
+          "relative": 0.01
+        }
+      },
+      "hints": [
+        "Review the lesson formula and check your units."
+      ],
+      "solution": [
+        "a*b/(a+b) with the given values = 200 N·m⁻¹"
+      ]
+    },
+    {
+      "id": "q-youngs-modulus-and-stress-strain-graphs-1",
+      "version": 1,
+      "objectives": [
+        "obj-fld-3"
+      ],
+      "category": "CALCULATION",
+      "answerFormat": "NUMERIC",
+      "difficulty": "easy",
+      "marks": 1,
+      "uses": [
+        "PRACTICE",
+        "CHAPTER"
+      ],
+      "prompt": "A force of 450 N acts on a wire of cross-section 1.5 mm². Find the stress in MPa.",
+      "params": {
+        "F": 450.0,
+        "A": 1.5
+      },
+      "answer": {
+        "valueExpression": "F/A",
+        "unit": "MPa",
+        "tolerance": {
+          "relative": 0.01
+        }
+      },
+      "hints": [
+        "Review the lesson formula and check your units."
+      ],
+      "solution": [
+        "F/A with the given values = 300 MPa"
+      ]
+    },
+    {
+      "id": "q-youngs-modulus-and-stress-strain-graphs-2",
+      "version": 1,
+      "objectives": [
+        "obj-fld-3"
+      ],
+      "category": "CALCULATION",
+      "answerFormat": "NUMERIC",
+      "difficulty": "medium",
+      "marks": 1,
+      "uses": [
+        "PRACTICE",
+        "CHAPTER"
+      ],
+      "prompt": "A stress of 140 MPa gives a strain of 0.002. Find Young’s modulus in GPa.",
+      "params": {
+        "s": 140.0,
+        "e": 0.002
+      },
+      "answer": {
+        "valueExpression": "s/e/1000",
+        "unit": "GPa",
+        "tolerance": {
+          "relative": 0.01
+        }
+      },
+      "hints": [
+        "Review the lesson formula and check your units."
+      ],
+      "solution": [
+        "s/e/1000 with the given values = 70 GPa"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,120 @@
+{
+  "id": "longitudinal-waves",
+  "title": "Longitudinal Waves: Compressions and Rarefactions",
+  "stage": "Waves, Sound & Optics",
+  "blocks": [
+    {
+      "id": "wv4.s1",
+      "type": "section",
+      "text": "Particle motion parallel to wave propagation"
+    },
+    {
+      "id": "wv4.s1.p1",
+      "type": "text",
+      "text": "Not all waves vibrate sideways. Lay a long Slinky spring flat on a smooth floor, hold one end steady, and push and pull the other end rhythmically back and forth along the length of the spring. You will see crowded bunches of coils and stretched-out gaps travelling down the spring from end to end. This is a longitudinal wave: a wave in which the particles of the medium vibrate parallel to (back and forth along) the direction in which the wave travels."
+    },
+    {
+      "id": "wv4.s1.p2",
+      "type": "text",
+      "text": "Instead of crests and troughs, a longitudinal wave consists of alternating regions of high and low particle density and pressure: (1) A compression is a region where the particles of the medium are pushed closer together than normal, creating higher local density and pressure. (2) A rarefaction is a region where the particles of the medium are spread farther apart than normal, creating lower local density and pressure. Just like transverse waves, longitudinal waves transfer energy from source to receiver while individual particles merely oscillate back and forth around their fixed equilibrium positions."
+    },
+    {
+      "id": "wv4.s1.e1",
+      "type": "equation",
+      "latex": "v = f \\times λ",
+      "caption": "Longitudinal waves obey the exact same wave speed equation as transverse waves."
+    },
+    {
+      "id": "wv4.s1.q1",
+      "type": "exercise",
+      "question": "How does particle motion in a longitudinal wave differ from particle motion in a transverse wave?",
+      "options": [
+        "Particles oscillate parallel to the wave direction in longitudinal waves, and perpendicular in transverse waves",
+        "Particles travel permanently with the wave in longitudinal waves, but stay in place in transverse waves",
+        "Longitudinal waves have crests and troughs, whereas transverse waves have compressions"
+      ],
+      "answer": 0,
+      "right": "Correct. Longitudinal means parallel oscillation (back and forth along the propagation axis), while transverse means perpendicular oscillation.",
+      "wrong": "Not quite. In both wave types particles oscillate around equilibrium without net transport; the difference is parallel versus perpendicular vibration."
+    },
+    {
+      "id": "wv4.s2",
+      "type": "section",
+      "text": "Measuring wavelength and amplitude in longitudinal waves"
+    },
+    {
+      "id": "wv4.s2.p1",
+      "type": "text",
+      "text": "In a longitudinal wave, one wavelength λ is the distance between the centres of two consecutive compressions, or the distance between the centres of two consecutive rarefactions. Consequently, the distance from the centre of a compression to the centre of the immediately adjacent rarefaction is half a wavelength (0.5λ). Amplitude A is the maximum displacement of any particle from its undisturbed equilibrium position along the line of travel—larger amplitude means tighter compressions, emptier rarefactions, and greater energy transfer."
+    },
+    {
+      "id": "wv4.s2.p2",
+      "type": "text",
+      "text": "Worked example 1 (finding wavelength and speed of a longitudinal wave): A longitudinal wave travels along a metal rod. The distance between the centre of one compression and the centre of the adjacent rarefaction is 0.25 m, and the source vibrates at 1000 Hz. First, since compression-to-adjacent-rarefaction is half a wavelength, the full wavelength is λ = 2 × 0.25 m = 0.50 m. Next, applying v = f × λ gives v = 1000 Hz × 0.50 m = 500 m·s⁻¹."
+    },
+    {
+      "id": "wv4.s2.p3",
+      "type": "text",
+      "text": "Worked example 2 (counting compressions): On a Slinky spring, the distance from the centre of the 1st compression to the centre of the 6th compression is 1.50 m. Between the 1st and 6th compressions there are 6 - 1 = 5 complete wavelengths, so λ = 1.50 m / 5 = 0.30 m. If 4.0 compressions pass a marker every second, the frequency is 4.0 Hz and the wave speed is v = 4.0 × 0.30 = 1.2 m·s⁻¹."
+    },
+    {
+      "id": "wv4.s2.q1",
+      "type": "exercise",
+      "question": "On a longitudinal wave, the distance from the centre of a compression to the centre of the next rarefaction is 0.18 m. What is the wavelength λ of the wave?",
+      "options": [
+        "0.36 m",
+        "0.18 m",
+        "0.09 m"
+      ],
+      "answer": 0,
+      "right": "Correct. Compression-to-adjacent-rarefaction is half a wavelength (0.5λ), so λ = 2 × 0.18 m = 0.36 m.",
+      "wrong": "Not quite. One full wavelength spans from compression to the NEXT compression; compression to adjacent rarefaction is only 0.5λ."
+    },
+    {
+      "id": "wv4.s3",
+      "type": "section",
+      "text": "Why fluids transmit longitudinal waves"
+    },
+    {
+      "id": "wv4.s3.p1",
+      "type": "text",
+      "text": "Sound waves in air and water, as well as primary (P) seismic waves inside Earth, are longitudinal waves. Why can longitudinal waves travel through gases and liquids while transverse waves cannot travel inside bulk fluids? Because fluids resist compression (pushing molecules closer together creates a restoring pressure), whereas fluids have no shear stiffness to pull sideways neighbouring layers back into line. Solids resist both compression and shear, so solids can transmit both longitudinal and transverse waves."
+    },
+    {
+      "id": "wv4.s3b",
+      "type": "section",
+      "text": "Worked example: Pressure variations along a longitudinal wave"
+    },
+    {
+      "id": "wv4.s3b.p1",
+      "type": "text",
+      "text": "Consider a longitudinal sound wave travelling through air at 340 m·s⁻¹ with a frequency of 850 Hz. First, calculate its wavelength: λ = v / f = 340 m·s⁻¹ / 850 Hz = 0.40 m. This means consecutive high-pressure compressions are spaced 0.40 m apart, consecutive low-pressure rarefactions are also spaced 0.40 m apart, and the distance from the centre of any compression to the centre of the immediately adjacent rarefaction is half a wavelength: 0.40 m / 2 = 0.20 m. At any fixed point in the air, the pressure fluctuates smoothly from compression maximum to rarefaction minimum and back to compression maximum 850 times every second, with period T = 1 / 850 ≈ 0.00118 s."
+    },
+    {
+      "id": "wv4.s3.q1",
+      "type": "exercise",
+      "question": "What is the distance between the centre of the 1st compression and the centre of the 4th compression on a longitudinal wave of wavelength 0.40 m?",
+      "options": [
+        "1.20 m",
+        "1.60 m",
+        "0.80 m"
+      ],
+      "answer": 0,
+      "right": "Correct. From the 1st to the 4th compression spans 4 - 1 = 3 wavelengths, giving 3 × 0.40 m = 1.20 m.",
+      "wrong": "Not quite. Count the intervals between the 1st and 4th compressions: 4 - 1 = 3 wavelengths."
+    },
+    {
+      "id": "wv4.s3.q2",
+      "type": "exercise",
+      "question": "Which statement correctly describes a rarefaction in a longitudinal wave?",
+      "options": [
+        "A region where particles are spread farther apart and pressure is lower than normal",
+        "A region where particles are crowded tightly together and pressure is highest",
+        "A point where particles move perpendicular to the wave direction"
+      ],
+      "answer": 0,
+      "right": "Correct. Rarefactions are low-density, low-pressure zones alternating with high-density compressions.",
+      "wrong": "Not quite. Crowded high-pressure zones are compressions; stretched-out low-pressure zones are rarefactions."
+    }
+  ]
+}

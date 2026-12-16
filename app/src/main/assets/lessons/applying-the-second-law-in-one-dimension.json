@@ -1,0 +1,225 @@
+{
+  "id": "applying-the-second-law-in-one-dimension",
+  "title": "Applying the second law along a line",
+  "stage": "Classical Mechanics",
+  "blocks": [
+    {
+      "id": "nl7.s0",
+      "type": "section",
+      "text": "A method for force problems"
+    },
+    {
+      "id": "nl7.s0.p1",
+      "type": "text",
+      "text": "Most force problems on a line can be solved with the same four steps. First, draw a free-body diagram of the object. Second, choose a positive direction. Third, write the net force as the sum of the signed forces. Fourth, set it equal to m × a and solve."
+    },
+    {
+      "id": "nl7.s0.e1",
+      "type": "equation",
+      "latex": "F_{net} = m \\times a",
+      "caption": "Apply along the chosen axis, using signed forces."
+    },
+    {
+      "id": "nl7.s0.q1",
+      "type": "exercise",
+      "question": "What should you do after drawing the free-body diagram?",
+      "options": [
+        "Choose a positive direction and write the net force with signs",
+        "Add the forces without signs",
+        "Replace each force with the object weight"
+      ],
+      "answer": 0,
+      "right": "Correct. Signs make the sum of the forces meaningful.",
+      "wrong": "Not quite. Pick a positive direction and give each force its sign before applying F_net = m × a."
+    },
+    {
+      "id": "nl7.s1",
+      "type": "section",
+      "text": "Objects in lifts"
+    },
+    {
+      "id": "nl7.s1.p1",
+      "type": "text",
+      "text": "A person standing on a scale in a lift feels a normal force N from the scale, which is what the scale reads. When the lift accelerates, N differs from the weight W."
+    },
+    {
+      "id": "nl7.s1.q1",
+      "type": "exercise",
+      "question": "A lift accelerates upward. Compared with the weight of a passenger, how does the normal force from the floor compare?",
+      "options": [
+        "It is greater than the weight",
+        "It is less than the weight",
+        "It equals the weight"
+      ],
+      "answer": 0,
+      "right": "Correct. The net force must point up, so N > W.",
+      "wrong": "Not quite. For an upward acceleration the floor must push up harder than gravity pulls down."
+    },
+    {
+      "id": "nl7.s2",
+      "type": "section",
+      "text": "Worked examples"
+    },
+    {
+      "id": "nl7.s2.p1",
+      "type": "text",
+      "text": "Worked example 1 (lift accelerating upward): A 60 kg person is in a lift accelerating at +2.0 m·s⁻² upward. Weight W = (60)(9.8) = 588 N. Taking up as positive: N - 588 N = (60 kg)(+2.0 m·s⁻²) = +120 N, so N = +708 N."
+    },
+    {
+      "id": "nl7.s2.q1",
+      "type": "exercise",
+      "question": "A 60 kg person is in a lift accelerating upward at 2.0 m·s⁻². What does the scale read?",
+      "options": [
+        "708 N",
+        "588 N",
+        "468 N"
+      ],
+      "answer": 0,
+      "right": "Correct. N = 588 N + 120 N = 708 N.",
+      "wrong": "Not quite. N - 588 = 60 × 2.0 = 120, so N = 708 N."
+    },
+    {
+      "id": "nl7.s2.p2",
+      "type": "text",
+      "text": "Worked example 2 (lift accelerating downward): With the same person and the lift accelerating downward at 2.0 m·s⁻², a = -2.0 m·s⁻². Then N - 588 N = (60)(-2.0) = -120 N, so N = +468 N. The person feels lighter."
+    },
+    {
+      "id": "nl7.s2.q2",
+      "type": "exercise",
+      "question": "The same 60 kg person is in a lift accelerating downward at 2.0 m·s⁻². What does the scale read?",
+      "options": [
+        "468 N",
+        "708 N",
+        "588 N"
+      ],
+      "answer": 0,
+      "right": "Correct. N = 588 N - 120 N = 468 N.",
+      "wrong": "Not quite. With a = -2.0 m·s⁻², N - 588 = -120, so N = 468 N."
+    },
+    {
+      "id": "nl7.s2.p3",
+      "type": "text",
+      "text": "Worked example 3 (pulling a crate with friction): A 10 kg crate is pulled with +50 N while friction is -20 N. F_net = +50 N - 20 N = +30 N, so a = F_net / m = +30 N / 10 kg = +3.0 m·s⁻²."
+    },
+    {
+      "id": "nl7.s2.q3",
+      "type": "exercise",
+      "question": "A 10 kg crate is pulled with 50 N and opposed by 20 N of friction. What is its acceleration?",
+      "options": [
+        "+3.0 m·s⁻²",
+        "+5.0 m·s⁻²",
+        "+7.0 m·s⁻²"
+      ],
+      "answer": 0,
+      "right": "Correct. (50 - 20) / 10 = +3.0 m·s⁻².",
+      "wrong": "Not quite. Use the net force: 50 N - 20 N = 30 N, then divide by 10 kg."
+    },
+    {
+      "id": "nl7.s2.p4",
+      "type": "text",
+      "text": "Worked example 4 (rope tension): A 4.0 kg load is lifted by a rope with an upward acceleration of +1.5 m·s⁻². Weight W = (4.0)(9.8) = 39.2 N. Taking up as positive: T - 39.2 N = (4.0)(+1.5) = +6.0 N, so T = +45.2 N."
+    },
+    {
+      "id": "nl7.s2.q4",
+      "type": "exercise",
+      "question": "A 4.0 kg load is lifted with an upward acceleration of 1.5 m·s⁻². What is the rope tension?",
+      "options": [
+        "45.2 N",
+        "39.2 N",
+        "33.2 N"
+      ],
+      "answer": 0,
+      "right": "Correct. T = 39.2 N + 6.0 N = 45.2 N.",
+      "wrong": "Not quite. The rope must support the weight and also provide the net upward force of 6.0 N."
+    },
+    {
+      "id": "nl7.s2.p5",
+      "type": "text",
+      "text": "Worked example 5 (two blocks pushed together): Blocks of 2.0 kg and 3.0 kg touch on a frictionless table. A 10 N force pushes the 2.0 kg block toward the 3.0 kg block. Treat both as one system of 5.0 kg: a = 10 / 5.0 = +2.0 m·s⁻². The 3.0 kg block is accelerated by the contact force from the 2.0 kg block: F = (3.0 kg)(2.0 m·s⁻²) = 6.0 N."
+    },
+    {
+      "id": "nl7.s2.q5",
+      "type": "exercise",
+      "question": "In the 2.0 kg and 3.0 kg block example pushed by 10 N, how large is the contact force on the 3.0 kg block?",
+      "options": [
+        "6.0 N",
+        "10 N",
+        "4.0 N"
+      ],
+      "answer": 0,
+      "right": "Correct. The 3.0 kg block accelerates at 2.0 m·s⁻², so F = 6.0 N.",
+      "wrong": "Not quite. Apply F = m × a to the 3.0 kg block alone: 3.0 × 2.0 = 6.0 N."
+    },
+    {
+      "id": "nl7.s2.p6",
+      "type": "text",
+      "text": "Worked example 6 (blocks joined by a rope): A 4.0 kg block is pulled by a 12 N force on a frictionless table and drags a 2.0 kg block behind it on a light rope. The system has mass 6.0 kg, so a = 12 / 6.0 = +2.0 m·s⁻². The rope pulls only the 2.0 kg block, so T = (2.0 kg)(+2.0 m·s⁻²) = +4.0 N."
+    },
+    {
+      "id": "nl7.s2.q6",
+      "type": "exercise",
+      "question": "A 4.0 kg block pulled by 12 N drags a 2.0 kg block on a light rope across a frictionless table. What is the rope tension?",
+      "options": [
+        "4.0 N",
+        "12 N",
+        "8.0 N"
+      ],
+      "answer": 0,
+      "right": "Correct. The rope alone accelerates the 2.0 kg block: T = 2.0 × 2.0 = 4.0 N.",
+      "wrong": "Not quite. Find a = 12 / 6.0 = 2.0 m·s⁻², then apply F = m × a to the 2.0 kg block."
+    },
+    {
+      "id": "nl7.s3",
+      "type": "section",
+      "text": "Common mistakes"
+    },
+    {
+      "id": "nl7.s3.p1",
+      "type": "text",
+      "text": "Using the weight as the lift reading, even when the lift accelerates, is a typical error. The scale reads N, which depends on the acceleration."
+    },
+    {
+      "id": "nl7.s3.p2",
+      "type": "text",
+      "text": "Mixing signs between forces and acceleration breaks the equation. If up is positive, upward forces and upward acceleration are positive."
+    },
+    {
+      "id": "nl7.s3.p3",
+      "type": "text",
+      "text": "Using a single block force instead of the net force on that block gives the wrong acceleration. Identify exactly which object you are analysing."
+    },
+    {
+      "id": "nl7.s3.q1",
+      "type": "exercise",
+      "question": "A lift moves upward at a constant velocity. What does a passenger scale read?",
+      "options": [
+        "The normal weight W",
+        "More than W",
+        "Less than W"
+      ],
+      "answer": 0,
+      "right": "Correct. Constant velocity means a = 0, so N = W.",
+      "wrong": "Not quite. With zero acceleration, the net force is zero and N equals the weight."
+    },
+    {
+      "id": "nl7.s4",
+      "type": "section",
+      "text": "Summary"
+    },
+    {
+      "id": "nl7.s4.p1",
+      "type": "text",
+      "text": "Draw the free-body diagram, choose a positive direction, write F_net with signs, and apply F_net = m × a."
+    },
+    {
+      "id": "nl7.s4.p2",
+      "type": "text",
+      "text": "The normal force in a lift changes with acceleration: N = m × (g + a) when up is positive."
+    },
+    {
+      "id": "nl7.s4.p3",
+      "type": "text",
+      "text": "For connected objects, treat them as one system to find the common acceleration, then analyse each object separately for contact forces."
+    }
+  ]
+}

@@ -157,3 +157,75 @@ Languages, Drawing, Practice. Biology opens the same subject screen as Mathemati
 Its stages, chapters and lessons are not designed yet, so none are invented: the Learning path is
 empty, progress says "Coming soon", and there is no Begin button. Biology isn't in the Practice
 subject list yet because it has no lessons to practise.
+
+---
+
+# Momentum & Collisions chapter (16 December 2026)
+
+Six new lessons in `assets/lessons/` (all `AVAILABLE` in `curriculum/physics.json`, objectives `obj-mom-1` to `obj-mom-6`):
+
+| Lesson id | Title | Prose words | Quiz questions |
+|---|---|---|---|
+| `what-is-momentum` | What is momentum? | 488 | 9 |
+| `change-in-momentum` | Change in momentum | 483 | 7 |
+| `impulse-and-force` | Impulse and force | 478 | 7 |
+| `conservation-of-momentum` | Conservation of momentum | 525 | 6 |
+| `collisions-in-one-dimension` | Collisions in one dimension | 493 | 7 |
+| `explosions-and-recoil` | Explosions and recoil | 497 | 7 |
+
+New chapter assessment: `assets/assessments/momentum.json` (12 questions, pass mark 9, same layout as `work-energy.json`).
+The chapter's `assessment.status` stays `PLANNED`, matching the other chapters.
+
+Checked with a script (curriculum rules, equation grammar, block ids, answer indexes, every numeric
+answer re-computed). Not compiled or run in the app: please run the CI build.
+
+---
+
+# Circular & Rotational Motion chapter, and a longer efficiency lesson (16 December 2026)
+
+Eight new lessons in `assets/lessons/` (all `AVAILABLE` in `curriculum/physics.json`, objectives `obj-rot-1` to `obj-rot-8`):
+
+| Lesson id | Title | Prose words | Quiz questions |
+|---|---|---|---|
+| `angular-displacement-and-velocity` | Angles and angular velocity | 457 | 7 |
+| `period-frequency-and-speed-in-a-circle` | Period, frequency and speed in a circle | 491 | 7 |
+| `centripetal-acceleration` | Centripetal acceleration | 456 | 7 |
+| `centripetal-force` | Centripetal force | 481 | 8 |
+| `angular-acceleration` | Angular acceleration | 471 | 8 |
+| `torque` | Torque | 463 | 7 |
+| `moment-of-inertia` | Moment of inertia and rotational dynamics | 464 | 7 |
+| `angular-momentum-and-rotational-energy` | Angular momentum and rotational energy | 457 | 7 |
+
+New chapter assessment: `assets/assessments/rotation.json` (12 questions, pass mark 9). Chapter assessment status stays `PLANNED`.
+
+Equation cards use the Unicode symbols ω, α, θ and τ directly, because `\omega`, `\alpha` and `\tau` are not in the `simpleMath` allowlist.
+Please check on the phone that they render in the serif equation font.
+
+`energy-losses-and-efficiency` now has two new sections (finding the friction force; efficiency from power, with a lamp and a lift motor),
+about 600 words of prose and 10 quiz questions. Its later section ids were renumbered (`we7.s3`/`we7.s4` are now `we7.s5`/`we7.s6`).
+
+Checked with a script (curriculum rules, equation grammar, block ids, answer indexes, numeric answers re-computed). Not compiled: please run the CI build.
+
+---
+
+# Gravitation chapter (16 December 2026)
+
+Seven new lessons in `assets/lessons/` (all `AVAILABLE` in `curriculum/physics.json`, objectives `obj-grav-1` to `obj-grav-7`):
+
+| Lesson id | Title | Prose words | Quiz questions |
+|---|---|---|---|
+| `universal-gravitation` | Newton's law of universal gravitation | 484 | 6 |
+| `inverse-square-law` | The inverse-square law | 469 | 7 |
+| `gravitational-field-strength` | Gravitational field strength | 474 | 7 |
+| `gravity-with-height-and-weightlessness` | Gravity with height and weightlessness | 491 | 6 |
+| `circular-orbits` | Circular orbits and orbital speed | 456 | 7 |
+| `orbital-period-and-keplers-third-law` | Orbital period and Kepler's third law | 451 | 7 |
+| `gravitational-potential-energy-and-escape-speed` | Gravitational potential energy and escape speed | 482 | 6 |
+
+New chapter assessment: `assets/assessments/gravitation.json` (12 questions, pass mark 9). Chapter assessment status stays `PLANNED`.
+
+Constants used throughout: G = 6.67 × 10⁻¹¹ N·m²·kg⁻², Earth M = 5.97 × 10²⁴ kg and R = 6.37 × 10⁶ m.
+Equation cards avoid `\sqrt` (squared forms such as v² = G × M / r are used instead) so nothing depends on how `\sqrt` renders.
+All Physics chapters now have lessons; Biology is still empty.
+
+Checked with a script (curriculum rules, equation grammar, block ids, answer indexes, numeric answers re-computed). Not compiled: please run the CI build.

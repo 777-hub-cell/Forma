@@ -74,6 +74,68 @@
       "answer": 0,
       "right": "Correct. 18 km = 18 000 m and 30 min = 1800 s, so 18 000 / 1800 = 10 m·s⁻¹.",
       "wrong": "Not quite. Convert kilometres to metres (× 1000) and minutes to seconds (× 60) first."
+    },
+    {
+      "id": "ext.s1",
+      "type": "section",
+      "text": "Average speed versus instantaneous speed"
+    },
+    {
+      "id": "ext.s1.p1",
+      "type": "text",
+      "text": "When a bus travels from Johannesburg to Pretoria, it does not move at one unchanging pace the entire way. It slows down at toll plazas, stops at traffic lights, accelerates on open highway stretches, and cruises near the speed limit. If the 60 km journey takes 0.75 h (45 minutes), the bus's average speed is v_av = D / Δt = 60 km / 0.75 h = 80 km·h⁻¹ (or 22.2 m·s⁻¹). Average speed summarizes the entire trip as a single rate, telling us what constant speed would cover the same total distance in the same elapsed time. By contrast, the number displayed by the bus's speedometer at a single instant—say 100 km·h⁻¹ while overtaking on the highway or 0 km·h⁻¹ while waiting at a red light—is the instantaneous speed at that exact moment."
+    },
+    {
+      "id": "ext.s1.e1",
+      "type": "equation",
+      "latex": "D = v_{av} \\times \\Delta t     and     \\Delta t = D / v_{av}",
+      "caption": "Rearranging the average speed formula to find distance or travel time."
+    },
+    {
+      "id": "ext.s1.p2",
+      "type": "text",
+      "text": "Worked example (multi-stage journey): A common mistake in physics problems is averaging two speeds by simply taking their arithmetic mean without accounting for how much time was spent at each speed. Suppose a cyclist rides 12 km uphill at 12 km·h⁻¹ and then rides 12 km downhill along the same road at 36 km·h⁻¹. What is the average speed for the entire 24 km ride? First, find the time for each leg: uphill takes Δt_1 = 12 km / 12 km·h⁻¹ = 1.0 h, while downhill takes Δt_2 = 12 km / 36 km·h⁻¹ = 1/3 h (20 minutes). The total distance is 12 + 12 = 24 km, and the total time is 1.0 + 1/3 = 4/3 h. Dividing total distance by total time gives v_av = 24 / (4/3) = 18 km·h⁻¹—noticeably lower than the naive midpoint of 24 km·h⁻¹, because the cyclist spent three times longer climbing slowly than descending quickly!"
+    },
+    {
+      "id": "ext.s1.p3",
+      "type": "text",
+      "text": "Converting cleanly between kilometres per hour (km·h⁻¹) and the SI unit metres per second (m·s⁻¹) is a vital everyday skill. Since 1 km = 1000 m and 1 h = 3600 s, dividing by 3.6 converts km·h⁻¹ into m·s⁻¹, and multiplying by 3.6 converts m·s⁻¹ back into km·h⁻¹. For example, a sprinter running at 10 m·s⁻¹ is moving at 10 × 3.6 = 36 km·h⁻¹, while an urban speed limit of 54 km·h⁻¹ equals 54 / 3.6 = 15 m·s⁻¹."
+    },
+    {
+      "id": "ext.s1.q1",
+      "type": "exercise",
+      "question": "A runner jogs 600 m in 200 s and then sprints 400 m in 50 s. What is the runner's average speed over the entire 1000 m?",
+      "options": [
+        "4.0 m·s⁻¹",
+        "5.5 m·s⁻¹",
+        "2.5 m·s⁻¹"
+      ],
+      "answer": 0,
+      "right": "Correct. Total distance is 600 + 400 = 1000 m and total time is 200 + 50 = 250 s, giving v_av = 1000 / 250 = 4.0 m·s⁻¹.",
+      "wrong": "Not quite. Always divide total distance (1000 m) by total elapsed time (250 s) rather than averaging the two leg speeds."
+    },
+    {
+      "id": "ext.s2",
+      "type": "section",
+      "text": "Common mistakes in average speed calculations"
+    },
+    {
+      "id": "ext.s2.p1",
+      "type": "text",
+      "text": "A frequent trap in Siyavula kinematics problems is forgetting to include rest stops in the total elapsed time, or mixing minutes and hours without converting units first. Suppose a delivery van drives 30 km in 20 minutes, stops for 10 minutes to unload boxes, and then drives another 30 km in 30 minutes. Even though the van was stationary during the 10-minute stop, that time still elapsed during the trip, so total time is 20 + 10 + 30 = 60 minutes = 1.0 hour, giving an average speed of 60 km / 1.0 h = 60 km·h⁻¹."
+    },
+    {
+      "id": "ext.s2.q1",
+      "type": "exercise",
+      "question": "A courier cycles 6.0 km in 15 minutes, waits 5 minutes at a gate, and cycles another 6.0 km in 10 minutes. What is the courier's average speed in km·h⁻¹?",
+      "options": [
+        "24 km·h⁻¹",
+        "28.8 km·h⁻¹",
+        "0.40 km·h⁻¹"
+      ],
+      "answer": 0,
+      "right": "Correct. Total distance is 12 km and total time is 15 + 5 + 10 = 30 minutes = 0.50 h, so v_av = 12 / 0.50 = 24 km·h⁻¹.",
+      "wrong": "Not quite. Include the 5-minute wait in the total time (30 min = 0.50 h), then divide total distance (12 km) by 0.50 h."
     }
   ]
 }

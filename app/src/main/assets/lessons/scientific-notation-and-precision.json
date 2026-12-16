@@ -1,0 +1,275 @@
+{
+  "id": "scientific-notation-and-precision",
+  "title": "Scientific notation and precision",
+  "stage": "Foundations of Physics",
+  "blocks": [
+    {
+      "id": "sn.s0",
+      "type": "section",
+      "text": "Numbers that are hard to read at a glance"
+    },
+    {
+      "id": "sn.s0.p1",
+      "type": "text",
+      "text": "In physics, measurements often span huge and tiny scales at the same time. The average distance from Earth to the Sun is about 149 600 000 000 m, the diameter of a small atom is around 0.0000000001 m, and the mass of a tiny grain of sand might be 0.000004 g."
+    },
+    {
+      "id": "sn.s0.p2",
+      "type": "text",
+      "text": "Writing long strings of zeros makes numbers easy to misread, miscount, or compare incorrectly. Scientific notation gives a compact way to write both very large and very small values cleanly."
+    },
+    {
+      "id": "sn.s0.q1",
+      "type": "exercise",
+      "question": "Why do physicists use scientific notation for very large and very small measurements?",
+      "options": [
+        "It changes the physical size of the measurement",
+        "It makes long numbers easier to read, write, and compare without losing track of zeros",
+        "It removes the need to include a unit"
+      ],
+      "answer": 1,
+      "right": "Correct. Scientific notation keeps large and small numbers compact and easier to compare.",
+      "wrong": "Not quite. Scientific notation is a way of writing numbers clearly, not changing their size or dropping units."
+    },
+    {
+      "id": "sn.s1",
+      "type": "section",
+      "text": "What scientific notation looks like"
+    },
+    {
+      "id": "sn.s1.p1",
+      "type": "text",
+      "text": "In scientific notation, a number is written as a product of a coefficient and a power of ten. The standard form is a × 10ⁿ, where the coefficient is at least 1 and less than 10 (1 ≤ a < 10), and the exponent n is an integer."
+    },
+    {
+      "id": "sn.s1.e1",
+      "type": "equation",
+      "latex": "a \\times 10^{n}",
+      "caption": "Standard scientific notation form with 1 ≤ a < 10 and integer exponent n."
+    },
+    {
+      "id": "sn.s1.p2",
+      "type": "text",
+      "text": "The coefficient sets the leading digits with just one non-zero digit before the decimal point. The power of ten tells how many places the decimal point shifts from standard form."
+    },
+    {
+      "id": "sn.s1.q1",
+      "type": "exercise",
+      "question": "Which expression is written in standard scientific notation (1 ≤ a < 10)?",
+      "options": [
+        "45 × 10⁶",
+        "0.45 × 10⁸",
+        "4.5 × 10⁷"
+      ],
+      "answer": 2,
+      "right": "Correct. The coefficient 4.5 is between 1 and 10, and 7 is an integer.",
+      "wrong": "Not quite. Standard form requires a coefficient at least 1 and strictly less than 10."
+    },
+    {
+      "id": "sn.s2",
+      "type": "section",
+      "text": "Converting between ordinary numbers and scientific notation"
+    },
+    {
+      "id": "sn.s2.p1",
+      "type": "text",
+      "text": "A helpful rule of thumb is to move the decimal point until one non-zero digit sits in front of it, and count how many places you moved. Moving the decimal point to make a large number fit standard form gives a positive exponent n, while moving it for a number smaller than 1 gives a negative exponent n."
+    },
+    {
+      "id": "sn.s2.p2",
+      "type": "text",
+      "text": "Worked example 1 (large number to scientific notation): Take 45 000 000. The decimal point starts at the end of 45 000 000 and moves 7 places to the left to sit between 4 and 5, giving 4.5. Because 45 000 000 is greater than 1 and we moved 7 places left, the exponent is +7, so 45 000 000 = 4.5 × 10⁷."
+    },
+    {
+      "id": "sn.s2.p3",
+      "type": "text",
+      "text": "Worked example 2 (small number to scientific notation): Take 0.00032. Move the decimal point 4 places to the right past the leading zeros and the 3 so it sits between 3 and 2, giving 3.2. Because we started with a small number less than 1 and moved 4 places right, the exponent is -4, so 0.00032 = 3.2 × 10⁻⁴."
+    },
+    {
+      "id": "sn.s2.q1",
+      "type": "exercise",
+      "question": "What is 0.00032 written in scientific notation?",
+      "options": [
+        "3.2 × 10⁻⁴",
+        "3.2 × 10⁴",
+        "32 × 10⁻⁵"
+      ],
+      "answer": 0,
+      "right": "Correct. Moving the decimal point 4 places to the right gives 3.2 × 10⁻⁴.",
+      "wrong": "Not quite. Count the places from the starting decimal point to after the 3, and use a negative power for a number less than 1."
+    },
+    {
+      "id": "sn.s2.p4",
+      "type": "text",
+      "text": "Worked example 3 (scientific notation back to ordinary form): Take 6.4 × 10⁵. A positive exponent of 5 means move the decimal point 5 places to the right from after the 6: one place gives 64, and four more zeros give 640 000. For 1.8 × 10⁻³, a negative exponent of -3 means move the decimal point 3 places to the left from after the 1, giving 0.0018."
+    },
+    {
+      "id": "sn.s2.q2",
+      "type": "exercise",
+      "question": "What is 6.4 × 10⁵ written as an ordinary number?",
+      "options": [
+        "64 000",
+        "640 000",
+        "0.000064"
+      ],
+      "answer": 1,
+      "right": "Correct. Moving the decimal point 5 places to the right from 6.4 gives 640 000.",
+      "wrong": "Not quite. Shift the decimal point 5 places to the right to make a positive power of ten larger."
+    },
+    {
+      "id": "sn.s3",
+      "type": "section",
+      "text": "Precision of instruments and significant figures"
+    },
+    {
+      "id": "sn.s3.p1",
+      "type": "text",
+      "text": "Physical measurements are never infinitely exact because every measuring instrument has limits. A ruler marked in millimetres can be read to the nearest 1 mm, so a length read on it has limited precision rather than an exact mathematical value."
+    },
+    {
+      "id": "sn.s3.p2",
+      "type": "text",
+      "text": "Significant figures show which digits in a measurement are known reliably plus the first estimated digit. Non-zero digits (1 through 9) are always significant."
+    },
+    {
+      "id": "sn.s3.p3",
+      "type": "text",
+      "text": "Zeros between non-zero digits (captive zeros) are always significant because they sit between reliable digits. Leading zeros—zeros to the left of the first non-zero digit, such as the zeros in 0.00032—are never significant; they only locate the decimal point."
+    },
+    {
+      "id": "sn.s3.p4",
+      "type": "text",
+      "text": "Trailing zeros (zeros at the end of a number) are significant when a decimal point is present, as in 2.50, because they show the measurement was recorded to that decimal place. Without a decimal point, trailing zeros in a whole number like 45 000 000 can be ambiguous unless scientific notation makes the precision clear."
+    },
+    {
+      "id": "sn.s3.p5",
+      "type": "text",
+      "text": "Scientific notation removes ambiguity in trailing zeros: writing 2.50 × 10³ m shows 3 significant figures (2, 5, and the trailing 0), whereas 2.5 × 10³ m shows 2 significant figures."
+    },
+    {
+      "id": "sn.s3.q1",
+      "type": "exercise",
+      "question": "How many significant figures are in 2.50 × 10³ m?",
+      "options": [
+        "2 significant figures",
+        "4 significant figures",
+        "3 significant figures"
+      ],
+      "answer": 2,
+      "right": "Correct. The digits 2, 5, and the trailing zero after the decimal point give 3 significant figures.",
+      "wrong": "Not quite. The power of 10³ does not add extra significant digits; count the significant digits in 2.50."
+    },
+    {
+      "id": "sn.s3.q2",
+      "type": "exercise",
+      "question": "Which zeros are never counted as significant figures?",
+      "options": [
+        "Leading zeros before the first non-zero digit",
+        "Zeros between two non-zero digits",
+        "Trailing zeros after a decimal point"
+      ],
+      "answer": 0,
+      "right": "Correct. Leading zeros only position the decimal point and are not significant figures.",
+      "wrong": "Not quite. Captive zeros and trailing zeros after a decimal point are significant; leading zeros are not."
+    },
+    {
+      "id": "sn.s4",
+      "type": "section",
+      "text": "Rounding to a given number of significant figures"
+    },
+    {
+      "id": "sn.s4.p1",
+      "type": "text",
+      "text": "To round a measurement to a chosen number of significant figures, keep the first k significant digits and look at the next digit to the right. If that next digit is 5 or greater, round the last kept digit up; if it is less than 5, leave the last kept digit as it is."
+    },
+    {
+      "id": "sn.s4.p2",
+      "type": "text",
+      "text": "Worked example 4 (rounding to 2 significant figures): Round 0.0467 m to 2 significant figures. The leading zeros (0.0) are not significant; the first two significant figures are 4 and 6, and the next digit is 7 (7 ≥ 5). Rounding 6 up to 7 gives 0.047 m, which has 2 significant figures."
+    },
+    {
+      "id": "sn.s4.p3",
+      "type": "text",
+      "text": "Worked example 5 (rounding to 3 significant figures): Round 12 830 s to 3 significant figures. The first three significant figures are 1, 2, and 8, and the next digit is 3 (3 < 5). Keeping 128 and filling the remaining place with a zero gives 12 800 s (or 1.28 × 10⁴ s)."
+    },
+    {
+      "id": "sn.s4.q1",
+      "type": "exercise",
+      "question": "What is 0.0467 m rounded to 2 significant figures?",
+      "options": [
+        "0.05 m",
+        "0.047 m",
+        "0.046 m"
+      ],
+      "answer": 1,
+      "right": "Correct. The first two significant digits are 4 and 6, followed by 7, so 6 rounds up to 0.047 m.",
+      "wrong": "Not quite. Ignore the leading zeros when counting significant figures, and round up because the digit after 6 is 7."
+    },
+    {
+      "id": "sn.s4.q2",
+      "type": "exercise",
+      "question": "What is 12 830 s rounded to 3 significant figures?",
+      "options": [
+        "12 800 s",
+        "12 900 s",
+        "13 000 s"
+      ],
+      "answer": 0,
+      "right": "Correct. The third significant digit is 8, followed by 3, so it stays 12 800 s.",
+      "wrong": "Not quite. Because the digit after 8 is 3 (less than 5), round down to 12 800 s."
+    },
+    {
+      "id": "sn.s5",
+      "type": "section",
+      "text": "Common mistakes"
+    },
+    {
+      "id": "sn.s5.p1",
+      "type": "text",
+      "text": "Writing a coefficient outside 1 ≤ a < 10—such as 12 × 10³ instead of 1.2 × 10⁴—is not standard scientific notation. Adjust the coefficient and change the power of ten so the value stays the same."
+    },
+    {
+      "id": "sn.s5.p2",
+      "type": "text",
+      "text": "Counting leading zeros as significant figures overstates precision. In 0.0042 kg, only the 4 and 2 are significant (2 significant figures), not the zeros in front of them."
+    },
+    {
+      "id": "sn.s5.p3",
+      "type": "text",
+      "text": "Using the wrong sign on the exponent—such as writing 10⁴ instead of 10⁻⁴ for a number smaller than 1—changes the magnitude dramatically. Check whether the original number is larger than 1 (positive power) or smaller than 1 (negative power)."
+    },
+    {
+      "id": "sn.s5.q1",
+      "type": "exercise",
+      "question": "Why is 12 × 10³ not in standard scientific notation?",
+      "options": [
+        "The exponent must be negative",
+        "The coefficient 12 is not less than 10",
+        "Powers of ten cannot be used with 12"
+      ],
+      "answer": 1,
+      "right": "Correct. Standard scientific notation requires 1 ≤ a < 10, so 12 × 10³ should be written as 1.2 × 10⁴.",
+      "wrong": "Not quite. The issue is that 12 is 10 or greater; standard form keeps the coefficient below 10."
+    },
+    {
+      "id": "sn.s6",
+      "type": "section",
+      "text": "Summary"
+    },
+    {
+      "id": "sn.s6.p1",
+      "type": "text",
+      "text": "Scientific notation writes measurements in the form a × 10ⁿ with 1 ≤ a < 10 and integer n, making very large and very small numbers easy to read and convert."
+    },
+    {
+      "id": "sn.s6.p2",
+      "type": "text",
+      "text": "Move the decimal point and count the places: large numbers above 1 give a positive exponent, numbers below 1 give a negative exponent, and reversing the shift returns ordinary form."
+    },
+    {
+      "id": "sn.s6.p3",
+      "type": "text",
+      "text": "Every measurement has limited precision set by the instrument and shown by significant figures, which scientific notation can display clearly."
+    }
+  ]
+}

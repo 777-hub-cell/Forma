@@ -1,0 +1,475 @@
+{
+  "blueprint": {
+    "id": "bp-gravitation",
+    "scopeType": "chapter",
+    "scopeId": "gravitation",
+    "questionCount": 12,
+    "timeLimitMinutes": null,
+    "passMark": 9,
+    "sections": [
+      {
+        "title": "Conceptual Understanding",
+        "category": "CONCEPTUAL_UNDERSTANDING",
+        "count": 5,
+        "marksEach": 1
+      },
+      {
+        "title": "Calculations & Applications",
+        "category": "CALCULATION",
+        "count": 7,
+        "marksEach": 1
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "q-grav-01",
+      "version": 1,
+      "objectives": [
+        "obj-grav-2"
+      ],
+      "category": "CONCEPTUAL_UNDERSTANDING",
+      "answerFormat": "MULTIPLE_CHOICE",
+      "difficulty": "easy",
+      "marks": 1,
+      "uses": [
+        "PRACTICE",
+        "CHAPTER"
+      ],
+      "prompt": "The distance between two masses is doubled. What happens to the gravitational force between them?",
+      "answer": {
+        "options": [
+          {
+            "id": "a",
+            "text": "It becomes one quarter of its value"
+          },
+          {
+            "id": "b",
+            "text": "It is halved"
+          },
+          {
+            "id": "c",
+            "text": "It becomes four times larger"
+          }
+        ],
+        "correctOptionId": "a"
+      },
+      "hints": [
+        "Gravity follows an inverse-square law."
+      ],
+      "solution": [
+        "F is proportional to 1 / r².",
+        "Doubling r divides F by 2² = 4."
+      ]
+    },
+    {
+      "id": "q-grav-02",
+      "version": 1,
+      "objectives": [
+        "obj-grav-1"
+      ],
+      "category": "CONCEPTUAL_UNDERSTANDING",
+      "answerFormat": "MULTIPLE_CHOICE",
+      "difficulty": "medium",
+      "marks": 1,
+      "uses": [
+        "PRACTICE",
+        "CHAPTER"
+      ],
+      "prompt": "The Earth pulls the Moon with a gravitational force. How does the force of the Moon on the Earth compare?",
+      "answer": {
+        "options": [
+          {
+            "id": "a",
+            "text": "It is equal in size and opposite in direction"
+          },
+          {
+            "id": "b",
+            "text": "It is much smaller because the Moon is lighter"
+          },
+          {
+            "id": "c",
+            "text": "It is much larger because the Moon is closer to the Earth"
+          }
+        ],
+        "correctOptionId": "a"
+      },
+      "hints": [
+        "Think about Newton's third law."
+      ],
+      "solution": [
+        "Gravitational forces come in third-law pairs.",
+        "The two forces have equal size and opposite directions."
+      ]
+    },
+    {
+      "id": "q-grav-03",
+      "version": 1,
+      "objectives": [
+        "obj-grav-4"
+      ],
+      "category": "CONCEPTUAL_UNDERSTANDING",
+      "answerFormat": "MULTIPLE_CHOICE",
+      "difficulty": "medium",
+      "marks": 1,
+      "uses": [
+        "PRACTICE",
+        "CHAPTER"
+      ],
+      "prompt": "Why do astronauts on the space station appear weightless?",
+      "answer": {
+        "options": [
+          {
+            "id": "a",
+            "text": "They and the station are in free fall together"
+          },
+          {
+            "id": "b",
+            "text": "There is no gravity at that height"
+          },
+          {
+            "id": "c",
+            "text": "The Moon cancels the Earth's gravity"
+          }
+        ],
+        "correctOptionId": "a"
+      },
+      "hints": [
+        "Compare g at 400 km with g on the ground."
+      ],
+      "solution": [
+        "At 400 km, g is still about 8.7 N·kg⁻¹.",
+        "The astronauts and the station fall together, so there is no contact force pushing them against the floor."
+      ]
+    },
+    {
+      "id": "q-grav-04",
+      "version": 1,
+      "objectives": [
+        "obj-grav-5"
+      ],
+      "category": "CONCEPTUAL_UNDERSTANDING",
+      "answerFormat": "MULTIPLE_CHOICE",
+      "difficulty": "medium",
+      "marks": 1,
+      "uses": [
+        "PRACTICE",
+        "CHAPTER"
+      ],
+      "prompt": "Two satellites of different mass move in circular orbits of the same radius around the Earth. How do their orbital speeds compare?",
+      "answer": {
+        "options": [
+          {
+            "id": "a",
+            "text": "They are equal"
+          },
+          {
+            "id": "b",
+            "text": "The heavier one is faster"
+          },
+          {
+            "id": "c",
+            "text": "The lighter one is faster"
+          }
+        ],
+        "correctOptionId": "a"
+      },
+      "hints": [
+        "In v² = G M / r, which masses appear?"
+      ],
+      "solution": [
+        "The satellite's mass cancels from the equation.",
+        "v² = G × M / r depends only on the Earth's mass and the radius."
+      ]
+    },
+    {
+      "id": "q-grav-05",
+      "version": 1,
+      "objectives": [
+        "obj-grav-7"
+      ],
+      "category": "CONCEPTUAL_UNDERSTANDING",
+      "answerFormat": "MULTIPLE_CHOICE",
+      "difficulty": "medium",
+      "marks": 1,
+      "uses": [
+        "PRACTICE",
+        "CHAPTER"
+      ],
+      "prompt": "What does a negative gravitational potential energy mean?",
+      "answer": {
+        "options": [
+          {
+            "id": "a",
+            "text": "The object has less energy than if it were infinitely far away"
+          },
+          {
+            "id": "b",
+            "text": "The force of gravity is repulsive"
+          },
+          {
+            "id": "c",
+            "text": "The object has negative mass"
+          }
+        ],
+        "correctOptionId": "a"
+      },
+      "hints": [
+        "Zero is defined at an infinite distance."
+      ],
+      "solution": [
+        "E_p = -G × M × m / r is zero at infinite distance.",
+        "Closer to the planet it is lower, so it is negative."
+      ]
+    },
+    {
+      "id": "q-grav-06",
+      "version": 1,
+      "objectives": [
+        "obj-grav-1"
+      ],
+      "category": "CALCULATION",
+      "answerFormat": "NUMERIC",
+      "difficulty": "easy",
+      "marks": 1,
+      "uses": [
+        "PRACTICE",
+        "CHAPTER"
+      ],
+      "prompt": "Two masses of 800 kg and 1200 kg are 2.0 m apart. What is the gravitational force between them in newtons? (G = 6.67 × 10⁻¹¹ N·m²·kg⁻²)",
+      "params": {
+        "G": 6.67e-11,
+        "m1": 800.0,
+        "m2": 1200.0,
+        "r": 2.0
+      },
+      "answer": {
+        "valueExpression": "G * m1 * m2 / r^2",
+        "unit": "N",
+        "tolerance": {
+          "relative": 0.01
+        }
+      },
+      "hints": [
+        "Use F = G × m₁ × m₂ / r²."
+      ],
+      "solution": [
+        "F = 6.67 × 10⁻¹¹ × 800 × 1200 / 2.0².",
+        "F ≈ 1.6 × 10⁻⁵ N."
+      ]
+    },
+    {
+      "id": "q-grav-07",
+      "version": 1,
+      "objectives": [
+        "obj-grav-2"
+      ],
+      "category": "CALCULATION",
+      "answerFormat": "NUMERIC",
+      "difficulty": "easy",
+      "marks": 1,
+      "uses": [
+        "PRACTICE",
+        "CHAPTER"
+      ],
+      "prompt": "Two objects attract each other with a force of 24 N when they are 3.0 m apart. What is the force when they are 6.0 m apart, in newtons?",
+      "params": {
+        "f1": 24.0,
+        "r1": 3.0,
+        "r2": 6.0
+      },
+      "answer": {
+        "valueExpression": "f1 * (r1 / r2)^2",
+        "unit": "N",
+        "tolerance": {
+          "relative": 0.01
+        }
+      },
+      "hints": [
+        "The distance doubles, so use the inverse-square law."
+      ],
+      "solution": [
+        "F₂ = F₁ × (r₁ / r₂)² = 24 × (3.0 / 6.0)².",
+        "F₂ = 6.0 N."
+      ]
+    },
+    {
+      "id": "q-grav-08",
+      "version": 1,
+      "objectives": [
+        "obj-grav-3"
+      ],
+      "category": "CALCULATION",
+      "answerFormat": "NUMERIC",
+      "difficulty": "medium",
+      "marks": 1,
+      "uses": [
+        "PRACTICE",
+        "CHAPTER"
+      ],
+      "prompt": "Mars has a mass of 6.42 × 10²³ kg and a radius of 3.39 × 10⁶ m. What is the gravitational field strength at its surface in N·kg⁻¹? (G = 6.67 × 10⁻¹¹ N·m²·kg⁻²)",
+      "params": {
+        "G": 6.67e-11,
+        "m": 6.42e+23,
+        "r": 3390000.0
+      },
+      "answer": {
+        "valueExpression": "G * m / r^2",
+        "unit": "N·kg⁻¹",
+        "tolerance": {
+          "relative": 0.01
+        }
+      },
+      "hints": [
+        "Use g = G × M / r²."
+      ],
+      "solution": [
+        "g = 6.67 × 10⁻¹¹ × 6.42 × 10²³ / (3.39 × 10⁶)².",
+        "g ≈ 3.7 N·kg⁻¹."
+      ]
+    },
+    {
+      "id": "q-grav-09",
+      "version": 1,
+      "objectives": [
+        "obj-grav-4"
+      ],
+      "category": "CALCULATION",
+      "answerFormat": "NUMERIC",
+      "difficulty": "medium",
+      "marks": 1,
+      "uses": [
+        "PRACTICE",
+        "CHAPTER"
+      ],
+      "prompt": "A 2.0 kg instrument is 400 km above the Earth's surface. What is the gravitational force on it in newtons? (G = 6.67 × 10⁻¹¹ N·m²·kg⁻², M = 5.97 × 10²⁴ kg, R = 6.37 × 10⁶ m)",
+      "params": {
+        "G": 6.67e-11,
+        "M": 5.97e+24,
+        "R": 6370000.0,
+        "h": 400000.0,
+        "m": 2.0
+      },
+      "answer": {
+        "valueExpression": "m * G * M / (R + h)^2",
+        "unit": "N",
+        "tolerance": {
+          "relative": 0.01
+        }
+      },
+      "hints": [
+        "The distance from the centre is R + h."
+      ],
+      "solution": [
+        "r = 6.37 × 10⁶ + 4.0 × 10⁵ = 6.77 × 10⁶ m.",
+        "F = 2.0 × 6.67 × 10⁻¹¹ × 5.97 × 10²⁴ / (6.77 × 10⁶)² ≈ 17 N."
+      ]
+    },
+    {
+      "id": "q-grav-10",
+      "version": 1,
+      "objectives": [
+        "obj-grav-5"
+      ],
+      "category": "CALCULATION",
+      "answerFormat": "NUMERIC",
+      "difficulty": "medium",
+      "marks": 1,
+      "uses": [
+        "PRACTICE",
+        "CHAPTER"
+      ],
+      "prompt": "What is the orbital speed of a satellite in a circular orbit of radius 6.77 × 10⁶ m around the Earth, in m·s⁻¹? (G = 6.67 × 10⁻¹¹ N·m²·kg⁻², M = 5.97 × 10²⁴ kg)",
+      "params": {
+        "G": 6.67e-11,
+        "M": 5.97e+24,
+        "r": 6770000.0
+      },
+      "answer": {
+        "valueExpression": "sqrt(G * M / r)",
+        "unit": "m·s⁻¹",
+        "tolerance": {
+          "relative": 0.01
+        }
+      },
+      "hints": [
+        "Gravity supplies the centripetal force, so v² = G × M / r."
+      ],
+      "solution": [
+        "v² = 6.67 × 10⁻¹¹ × 5.97 × 10²⁴ / 6.77 × 10⁶ ≈ 5.88 × 10⁷.",
+        "v ≈ 7.7 × 10³ m·s⁻¹."
+      ]
+    },
+    {
+      "id": "q-grav-11",
+      "version": 1,
+      "objectives": [
+        "obj-grav-6"
+      ],
+      "category": "CALCULATION",
+      "answerFormat": "NUMERIC",
+      "difficulty": "medium",
+      "marks": 1,
+      "uses": [
+        "PRACTICE",
+        "CHAPTER"
+      ],
+      "prompt": "What is the orbital period, in seconds, of a satellite in a circular orbit of radius 4.22 × 10⁷ m around the Earth? (G = 6.67 × 10⁻¹¹ N·m²·kg⁻², M = 5.97 × 10²⁴ kg, π = 3.1416)",
+      "params": {
+        "G": 6.67e-11,
+        "M": 5.97e+24,
+        "r": 42200000.0,
+        "pi": 3.1416
+      },
+      "answer": {
+        "valueExpression": "2 * pi * sqrt(r^3 / (G * M))",
+        "unit": "s",
+        "tolerance": {
+          "relative": 0.01
+        }
+      },
+      "hints": [
+        "Use T² = 4π² × r³ / (G × M) and take the square root."
+      ],
+      "solution": [
+        "T² = 4π² × (4.22 × 10⁷)³ / (6.67 × 10⁻¹¹ × 5.97 × 10²⁴).",
+        "T ≈ 8.6 × 10⁴ s, about 24 hours."
+      ]
+    },
+    {
+      "id": "q-grav-12",
+      "version": 1,
+      "objectives": [
+        "obj-grav-7"
+      ],
+      "category": "CALCULATION",
+      "answerFormat": "NUMERIC",
+      "difficulty": "hard",
+      "marks": 1,
+      "uses": [
+        "PRACTICE",
+        "CHAPTER"
+      ],
+      "prompt": "What is the escape speed from the Moon's surface in m·s⁻¹? (M = 7.35 × 10²² kg, R = 1.74 × 10⁶ m, G = 6.67 × 10⁻¹¹ N·m²·kg⁻²)",
+      "params": {
+        "G": 6.67e-11,
+        "M": 7.35e+22,
+        "R": 1740000.0
+      },
+      "answer": {
+        "valueExpression": "sqrt(2 * G * M / R)",
+        "unit": "m·s⁻¹",
+        "tolerance": {
+          "relative": 0.01
+        }
+      },
+      "hints": [
+        "Use v² = 2 × G × M / R."
+      ],
+      "solution": [
+        "v² = 2 × 6.67 × 10⁻¹¹ × 7.35 × 10²² / (1.74 × 10⁶) ≈ 5.6 × 10⁶.",
+        "v ≈ 2.4 × 10³ m·s⁻¹."
+      ]
+    }
+  ]
+}

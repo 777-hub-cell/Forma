@@ -1,0 +1,120 @@
+{
+  "id": "diffraction-and-huygens-principle",
+  "title": "Huygens' Principle and Single-Slit Diffraction",
+  "stage": "Waves, Sound & Optics",
+  "blocks": [
+    {
+      "id": "po1.s1",
+      "type": "section",
+      "text": "Huygens' Principle and wave spreading"
+    },
+    {
+      "id": "po1.s1.p1",
+      "type": "text",
+      "text": "Why can you hear someone speaking around the corner of a brick corridor even when you cannot see them? Because waves bend and spread out as they pass through narrow openings or sweep past sharp obstacles—a defining wave behaviour called diffraction. In 1678, the Dutch physicist Christiaan Huygens explained how wavefronts advance and diffract using a simple geometric rule now known as Huygens' principle."
+    },
+    {
+      "id": "po1.s1.p2",
+      "type": "text",
+      "text": "Huygens' principle states that every point on an advancing wavefront acts as a point source of tiny secondary circular (or spherical) wavelets that spread forward at the same speed as the main wave. The new position of the wavefront a moment later is the tangent surface (envelope) touching all of these secondary wavelets. When a straight plane wave strikes a barrier with a gap, the barrier blocks the outer wavelets while the wavelets inside the gap continue spreading semicircularly into the shadow region behind the edges of the barrier."
+    },
+    {
+      "id": "po1.s1.q1",
+      "type": "exercise",
+      "question": "According to Huygens' principle, how does a wavefront propagate forward?",
+      "options": [
+        "Every point on the wavefront acts as a source of secondary wavelets whose tangent envelope forms the new wavefront",
+        "Only the centre of the wavefront emits new waves while the edges remain fixed",
+        "Wavefronts travel purely as straight particle beams without spreading"
+      ],
+      "answer": 0,
+      "right": "Correct. Huygens treated each point on a wavefront as a secondary wavelet source, explaining both straight propagation and edge spreading (diffraction).",
+      "wrong": "Not quite. Every unobstructed point on a wavefront generates secondary circular wavelets that build the next wavefront."
+    },
+    {
+      "id": "po1.s2",
+      "type": "section",
+      "text": "How wavelength and slit width control diffraction"
+    },
+    {
+      "id": "po1.s2.p1",
+      "type": "text",
+      "text": "In Siyavula Physical Sciences, the degree of diffraction—how widely a wave spreads out after passing through an opening of width w—depends directly on the ratio of the wavelength λ to the slit width w:"
+    },
+    {
+      "id": "po1.s2.e1",
+      "type": "equation",
+      "latex": "Diffraction ∝ λ / w",
+      "caption": "Diffraction increases when wavelength λ is larger or slit width w is narrower."
+    },
+    {
+      "id": "po1.s2.p2",
+      "type": "text",
+      "text": "Two clear comparisons illustrate this proportionality: (1) Keeping slit width w fixed and increasing wavelength λ increases spreading: long-wavelength bass notes (λ ≈ 1–2 m) diffract easily around doorways, whereas short-wavelength visible light (λ ≈ 5 × 10⁻⁷ m) barely bends at all around a 1 m doorway, casting sharp geometric shadows. (2) Keeping wavelength λ fixed and narrowing the slit width w also increases spreading: when a gap is much wider than the wavelength (w >> λ), waves pass through mostly straight with slight curving only at the edges; when the gap is narrowed until w ≈ λ, the emerging waves spread out in wide semicircles filling the entire space behind the barrier."
+    },
+    {
+      "id": "po1.s2.p3",
+      "type": "text",
+      "text": "Worked example (single-slit diffraction pattern of light): When monochromatic red laser light (λ = 650 nm) shines through a very narrow vertical slit (w ≈ 0.05 mm) onto a distant screen, Huygens wavelets from different parts of the slit interfere constructively and destructively. This produces a diffraction pattern consisting of a wide, bright central maximum flanked on both sides by narrower, dimmer bright fringes separated by dark nodal bands where wavelets cancel out. Replacing red light (650 nm) with shorter-wavelength blue light (450 nm) makes the central bright band narrower because λ / w is smaller."
+    },
+    {
+      "id": "po1.s2.q1",
+      "type": "exercise",
+      "question": "Water waves of wavelength 4.0 cm pass through a gap in a harbour wall. Which gap width will produce the strongest diffraction (widest spreading)?",
+      "options": [
+        "4.0 cm",
+        "40 cm",
+        "4.0 m"
+      ],
+      "answer": 0,
+      "right": "Correct. Diffraction is strongest when the opening width w is comparable to or smaller than the wavelength λ (4.0 cm).",
+      "wrong": "Not quite. Narrowing the gap increases the ratio λ / w, producing much wider wave spreading."
+    },
+    {
+      "id": "po1.s3",
+      "type": "section",
+      "text": "Why diffraction proves wave nature"
+    },
+    {
+      "id": "po1.s3.p1",
+      "type": "text",
+      "text": "Particles moving in straight lines cannot bend into the geometric shadow behind a slit and create alternating bright and dark bands. Observing single-slit diffraction with light, electrons, or water waves is therefore direct experimental proof of wave behaviour."
+    },
+    {
+      "id": "po1.s3b",
+      "type": "section",
+      "text": "Worked example: Comparing diffraction of red light, blue light, and sound"
+    },
+    {
+      "id": "po1.s3b.p1",
+      "type": "text",
+      "text": "To see how dramatically the ratio λ / w governs diffraction, compare three waves passing through a 0.10 mm (1.0 × 10⁻⁴ m) slit: (1) Blue light (λ = 4.5 × 10⁻⁷ m) has λ / w = 0.0045, producing a narrow central bright fringe with closely spaced side fringes. (2) Red light (λ = 6.5 × 10⁻⁷ m) has λ / w = 0.0065—about 1.44 times larger—so its central bright fringe is 1.44 times wider than blue light's! (3) Now consider a 1000 Hz sound wave in air (λ = 340 / 1000 = 0.34 m) passing through a 0.34 m ventilation opening: here λ / w = 0.34 / 0.34 = 1.0, so the sound spreads completely across the room behind the opening."
+    },
+    {
+      "id": "po1.s3.q1",
+      "type": "exercise",
+      "question": "In a single-slit light diffraction experiment, what happens to the width of the central bright band if the slit is made narrower?",
+      "options": [
+        "The central bright band becomes wider",
+        "The central bright band becomes narrower",
+        "The central bright band disappears completely"
+      ],
+      "answer": 0,
+      "right": "Correct. Narrowing the slit width w increases the ratio λ / w, causing the light to diffract through a larger angle and widen the central maximum.",
+      "wrong": "Not quite. Because diffraction spreading is proportional to λ / w, making w smaller makes the diffraction pattern wider."
+    },
+    {
+      "id": "po1.s3.q2",
+      "type": "exercise",
+      "question": "Why do sound waves diffract easily around an open 0.90 m classroom door while visible light does not?",
+      "options": [
+        "Sound wavelengths (~0.5–1 m) are comparable to the door width, whereas light wavelengths (~5 × 10⁻⁷ m) are millions of times smaller",
+        "Sound waves are transverse while light waves are longitudinal",
+        "Light travels too fast to bend around corners"
+      ],
+      "answer": 0,
+      "right": "Correct. Significant diffraction requires λ to be comparable to the obstacle or aperture width w.",
+      "wrong": "Not quite. Compare λ / w: for sound λ ≈ w, whereas for visible light λ / w is tiny (~10⁻⁶)."
+    }
+  ]
+}

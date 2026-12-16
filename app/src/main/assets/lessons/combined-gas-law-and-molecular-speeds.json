@@ -1,0 +1,166 @@
+{
+  "id": "combined-gas-law-and-molecular-speeds",
+  "title": "Combined gas law and molecular speeds",
+  "stage": "Matter & Materials",
+  "blocks": [
+    {
+      "id": "combined-gas-law-and-molecular-speeds.s1",
+      "type": "section",
+      "text": "Combined gas law"
+    },
+    {
+      "id": "combined-gas-law-and-molecular-speeds.s1.p1",
+      "type": "text",
+      "text": "For a fixed amount of gas, p₁V₁/T₁ = p₂V₂/T₂, with temperature in kelvin."
+    },
+    {
+      "id": "combined-gas-law-and-molecular-speeds.s2",
+      "type": "section",
+      "text": "Molecular speeds"
+    },
+    {
+      "id": "combined-gas-law-and-molecular-speeds.s2.p1",
+      "type": "text",
+      "text": "Average molecular kinetic energy is proportional to kelvin temperature. The RMS speed is √(3RT/M), with M the molar mass in kg·mol⁻¹."
+    },
+    {
+      "id": "combined-gas-law-and-molecular-speeds.more1",
+      "type": "section",
+      "text": "Building the combined law"
+    },
+    {
+      "id": "combined-gas-law-and-molecular-speeds.more1.p1",
+      "type": "text",
+      "text": "Boyle’s law says pressure times volume is constant at fixed temperature. Charles’s law says volume is proportional to kelvin temperature at fixed pressure. The pressure law says pressure is proportional to kelvin temperature at fixed volume. Together they give pV/T = constant for a fixed amount of gas."
+    },
+    {
+      "id": "combined-gas-law-and-molecular-speeds.more1.p2",
+      "type": "text",
+      "text": "If one quantity stays the same, cancel it from both sides and you recover the simpler law."
+    },
+    {
+      "id": "combined-gas-law-and-molecular-speeds.more2",
+      "type": "section",
+      "text": "Kelvin is essential"
+    },
+    {
+      "id": "combined-gas-law-and-molecular-speeds.more2.p1",
+      "type": "text",
+      "text": "Convert Celsius to kelvin by adding 273. A gas warmed from 20 °C to 40 °C has not doubled in temperature: it has gone from 293 K to 313 K, a rise of about 7 %. Pressure and volume units may be anything, provided they match on both sides. Pressure must be absolute, not the reading above atmospheric pressure."
+    },
+    {
+      "id": "combined-gas-law-and-molecular-speeds.more3",
+      "type": "section",
+      "text": "Worked example: a weather balloon"
+    },
+    {
+      "id": "combined-gas-law-and-molecular-speeds.more3.p1",
+      "type": "text",
+      "text": "A balloon holds 2.0 m³ of gas at 100 kPa and 290 K. High up, the pressure is 40 kPa and the temperature 250 K. Then V₂ = p₁V₁T₂ / (T₁p₂) = 100 × 2.0 × 250 / (290 × 40), which is about 4.3 m³. The falling pressure expands the balloon more than the cooling shrinks it."
+    },
+    {
+      "id": "combined-gas-law-and-molecular-speeds.more4",
+      "type": "section",
+      "text": "What temperature means for molecules"
+    },
+    {
+      "id": "combined-gas-law-and-molecular-speeds.more4.p1",
+      "type": "text",
+      "text": "Gas molecules move randomly and collide with each other and the walls. Pressure comes from the wall collisions. They do not all have the same speed: there is a wide spread, and collisions keep changing each molecule’s speed."
+    },
+    {
+      "id": "combined-gas-law-and-molecular-speeds.more4.p2",
+      "type": "text",
+      "text": "The average translational kinetic energy of a molecule is (3/2)kT, where k = 1.38 × 10⁻²³ J·K⁻¹ is Boltzmann’s constant. It depends only on temperature, so all gases at the same temperature have the same average kinetic energy."
+    },
+    {
+      "id": "combined-gas-law-and-molecular-speeds.more5",
+      "type": "section",
+      "text": "Speed and mass"
+    },
+    {
+      "id": "combined-gas-law-and-molecular-speeds.more5.p1",
+      "type": "text",
+      "text": "Equal kinetic energy does not mean equal speed. Since KE = ½mv², lighter molecules must move faster. The root mean square speed is found by squaring every speed, averaging the squares, then taking the square root. It equals √(3RT/M)."
+    },
+    {
+      "id": "combined-gas-law-and-molecular-speeds.more5.p2",
+      "type": "text",
+      "text": "The molar mass M must be in kg·mol⁻¹, so oxygen is 0.032 and not 32."
+    },
+    {
+      "id": "combined-gas-law-and-molecular-speeds.more6",
+      "type": "section",
+      "text": "Worked example: oxygen"
+    },
+    {
+      "id": "combined-gas-law-and-molecular-speeds.more6.p1",
+      "type": "text",
+      "text": "At 300 K, the RMS speed of oxygen is √(3 × 8.31 × 300 / 0.032), about 480 m·s⁻¹. At 600 K it is larger by a factor of √2, about 680 m·s⁻¹."
+    },
+    {
+      "id": "combined-gas-law-and-molecular-speeds.more7",
+      "type": "section",
+      "text": "Common mistakes"
+    },
+    {
+      "id": "combined-gas-law-and-molecular-speeds.more7.p1",
+      "type": "text",
+      "text": "Using Celsius is the most common error. Another is assuming that doubling temperature doubles molecular speed. Kinetic energy doubles, but speed rises only by √2. Also check that no gas has leaked: the combined law applies only when the amount of gas is unchanged. It describes an ideal gas, and real gases depart from it at high pressure or low temperature."
+    },
+    {
+      "id": "combined-gas-law-and-molecular-speeds.extra",
+      "type": "section",
+      "text": "A method for gas problems"
+    },
+    {
+      "id": "combined-gas-law-and-molecular-speeds.extra.p1",
+      "type": "text",
+      "text": "Start by listing p₁, V₁ and T₁ beside p₂, V₂ and T₂. Mark the unknown and anything that stays constant. Convert temperatures to kelvin before doing anything else, then rearrange the equation and substitute."
+    },
+    {
+      "id": "combined-gas-law-and-molecular-speeds.extra.p2",
+      "type": "text",
+      "text": "Finally, sense-check the answer. Compressing a gas at fixed temperature must raise its pressure. Heating it at fixed pressure must increase its volume. If your answer moves the wrong way, a ratio has probably been written upside down. Writing units beside each value also exposes mismatched pressure or volume units early, before they spoil the result."
+    },
+    {
+      "id": "combined-gas-law-and-molecular-speeds.q1",
+      "type": "exercise",
+      "question": "2.0 L at 100 kPa and 300 K is taken to 200 kPa and 450 K. What is the new volume?",
+      "options": [
+        "3.0 L",
+        "1.5 L",
+        "6.0 L"
+      ],
+      "answer": 1,
+      "right": "Correct. V₂ = 100 × 2.0 × 450 / (300 × 200).",
+      "wrong": "Not quite. V₂ = 100 × 2.0 × 450 / (300 × 200)."
+    },
+    {
+      "id": "combined-gas-law-and-molecular-speeds.q2",
+      "type": "exercise",
+      "question": "Kelvin temperature is quadrupled. What happens to RMS speed?",
+      "options": [
+        "It quadruples",
+        "It halves",
+        "It doubles"
+      ],
+      "answer": 2,
+      "right": "Correct. Speed goes as √T.",
+      "wrong": "Not quite. Speed goes as √T."
+    },
+    {
+      "id": "combined-gas-law-and-molecular-speeds.q3",
+      "type": "exercise",
+      "question": "At one temperature, how much faster is H₂ (2 g·mol⁻¹) than O₂ (32 g·mol⁻¹)?",
+      "options": [
+        "4 times",
+        "16 times",
+        "The same speed"
+      ],
+      "answer": 0,
+      "right": "Correct. √(32/2) = 4.",
+      "wrong": "Not quite. √(32/2) = 4."
+    }
+  ]
+}

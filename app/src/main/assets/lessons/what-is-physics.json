@@ -1,0 +1,230 @@
+{
+  "id": "what-is-physics",
+  "title": "What is physics?",
+  "stage": "Foundations of Physics",
+  "blocks": [
+    {
+      "id": "s0",
+      "type": "section",
+      "text": "A morning on the move"
+    },
+    {
+      "id": "s0.p1",
+      "type": "text",
+      "text": "Imagine stepping into a kitchen in the morning. You flip a switch, and a kettle begins to heat water while a light turns on across the room. A few minutes later, a spoon slips from the counter, clatters to the floor, and comes to rest."
+    },
+    {
+      "id": "s0.p2",
+      "type": "text",
+      "text": "Each of those everyday moments raises clear questions. How fast does the falling spoon speed up before hitting the floor? Why does the water warm up when energy enters the kettle? How does a signal travel along a wire or through the air so quickly?"
+    },
+    {
+      "id": "s0.q1",
+      "type": "exercise",
+      "question": "Which question is best answered by investigating how objects move and interact?",
+      "options": [
+        "Which paint colour looks nicest on the kitchen wall?",
+        "How does a falling spoon change speed before hitting the floor?",
+        "What recipe makes the sweetest breakfast toast?"
+      ],
+      "answer": 1,
+      "right": "Correct. Tracking how a falling object moves and what acts on it is a classic question in physics.",
+      "wrong": "Not quite. Look for the question about motion and physical behaviour rather than taste or decoration."
+    },
+    {
+      "id": "s1",
+      "type": "section",
+      "text": "Understanding nature through inquiry"
+    },
+    {
+      "id": "s1.p1",
+      "type": "text",
+      "text": "Physics is the study of matter, energy, space, and time, and how they interact. From a raindrop falling to a planet orbiting a star, physicists look for patterns and rules that explain how the physical world behaves."
+    },
+    {
+      "id": "s1.p2",
+      "type": "text",
+      "text": "Physicists build models—simplified representations of real systems—and test their predictions against careful observations and experiments. If a measurement disagrees with a model, the model is revised or replaced."
+    },
+    {
+      "id": "s1.q1",
+      "type": "exercise",
+      "question": "What happens when careful measurements conflict with a scientific model?",
+      "options": [
+        "The measurements are ignored because theory comes first",
+        "The model is tested, revised, or replaced to match reality",
+        "The experiment is stopped and never repeated"
+      ],
+      "answer": 1,
+      "right": "Correct. Models are judged by how well they match observed and measured evidence.",
+      "wrong": "Not quite. In physics, experimental evidence guides whether a model holds up or needs change."
+    },
+    {
+      "id": "s3",
+      "type": "section",
+      "text": "From observation to model, prediction, and test"
+    },
+    {
+      "id": "s3.p1",
+      "type": "text",
+      "text": "Step 1: Observation. A physicist notices a repeatable pattern in nature, such as a ball rolling down a smooth ramp and gaining speed as it goes."
+    },
+    {
+      "id": "s3.p2",
+      "type": "text",
+      "text": "Step 2: Model. The physicist forms a simplified model of the situation—treating the ball as a single point moving along a straight incline with steady acceleration while ignoring tiny air effects at first."
+    },
+    {
+      "id": "s3.p3",
+      "type": "text",
+      "text": "Step 3: Prediction. Using the model, the physicist predicts how far the ball should travel or how fast it should move after a chosen time interval."
+    },
+    {
+      "id": "s3.p4",
+      "type": "text",
+      "text": "Step 4: Test. The physicist runs a controlled experiment with a timer and a ruler, comparing the measured result against the prediction. Agreement supports the model over that range; a clear mismatch leads to refining the model."
+    },
+    {
+      "id": "s3.q1",
+      "type": "exercise",
+      "question": "In the sequence observation, model, prediction, and test, what comes right after building a model?",
+      "options": [
+        "Making a testable prediction from the model",
+        "Declaring the model final without checking data",
+        "Starting over with a new kitchen appliance"
+      ],
+      "answer": 0,
+      "right": "Correct. A model is useful because it lets you predict what should happen in a test.",
+      "wrong": "Not quite. Once a model is set up, the next step is to state what it predicts before testing it."
+    },
+    {
+      "id": "s4",
+      "type": "section",
+      "text": "What physics studies"
+    },
+    {
+      "id": "s4.p1",
+      "type": "text",
+      "text": "Motion: how objects change position over time, including path length, speed, velocity, and acceleration."
+    },
+    {
+      "id": "s4.p2",
+      "type": "text",
+      "text": "Forces: pushes, pulls, and interactions that can start motion, stop motion, change direction, or deform an object."
+    },
+    {
+      "id": "s4.p3",
+      "type": "text",
+      "text": "Energy: the capacity to do work or transfer heat, tracked as it shifts from one form or system to another."
+    },
+    {
+      "id": "s4.p4",
+      "type": "text",
+      "text": "Waves: disturbances that carry energy and information through matter or fields, such as sound waves and light waves."
+    },
+    {
+      "id": "s4.p5",
+      "type": "text",
+      "text": "Electricity: electric charge, electric fields, currents, and how charges interact in circuits and materials."
+    },
+    {
+      "id": "s4.p6",
+      "type": "text",
+      "text": "Matter: the substance that makes up physical objects, examined from everyday solids, liquids, and gases down to atoms and subatomic particles."
+    },
+    {
+      "id": "s4.q1",
+      "type": "exercise",
+      "question": "Studying how sound travels through air or how light bends in a lens belongs mainly to which area?",
+      "options": [
+        "Forces",
+        "Waves",
+        "Matter"
+      ],
+      "answer": 1,
+      "right": "Correct. Sound and light are wave phenomena that transfer energy and behave according to wave rules.",
+      "wrong": "Not quite. Look for the area focused on disturbances such as sound and light."
+    },
+    {
+      "id": "s2",
+      "type": "section",
+      "text": "Why measurement matters"
+    },
+    {
+      "id": "s2.p1",
+      "type": "text",
+      "text": "Everyday words like fast, heavy, or warm are qualitative: they give a general impression, but different people can judge them differently. A measurement turns an observation into a number paired with a standard unit."
+    },
+    {
+      "id": "s2.p2",
+      "type": "text",
+      "text": "Saying a runner is fast is a qualitative statement. Saying a runner covers 100 m in 10.0 s is quantitative—anyone with a tape measure and a stopwatch can check it and agree on the result."
+    },
+    {
+      "id": "s5",
+      "type": "section",
+      "text": "Qualitative vs quantitative"
+    },
+    {
+      "id": "s5.p1",
+      "type": "text",
+      "text": "Qualitative descriptions rely on words and sensory impressions, making them helpful for initial observations but easy to interpret differently. Quantitative measurements specify a numerical value and a unit, allowing clear comparison and independent checking."
+    },
+    {
+      "id": "s5.p2",
+      "type": "text",
+      "text": "Worked example—turning three qualitative statements into measurable ones: (1) \"The tabletop is long\" can be measured with a tape measure as 1.80 m (unit: metre, m). (2) \"The bag of flour is heavy\" can be measured with a digital balance or scale as 2.5 kg (unit: kilogram, kg). (3) \"The bathwater is warm\" can be measured with a thermometer as 38 °C (unit: degree Celsius, °C)."
+    },
+    {
+      "id": "s2.q1",
+      "type": "exercise",
+      "question": "Which statement is a quantitative measurement rather than a qualitative description?",
+      "options": [
+        "The soup tastes very hot",
+        "The breeze feels gentle",
+        "The metal rod has a length of 2.50 m"
+      ],
+      "answer": 2,
+      "right": "Correct. A numerical value (2.50) together with a unit (m) makes the statement quantitative.",
+      "wrong": "Not quite. Look for a numerical value paired with a measurement unit."
+    },
+    {
+      "id": "s6",
+      "type": "section",
+      "text": "Common mistakes"
+    },
+    {
+      "id": "s6.p1",
+      "type": "text",
+      "text": "A bare number without a unit is an incomplete measurement. Writing \"12\" for a time or distance leaves out what scale was used, so always pair the number with its unit."
+    },
+    {
+      "id": "s6.p2",
+      "type": "text",
+      "text": "Scientific models are simplifications, not lies. Leaving out minor details helps isolate the main physical relationship, and a model is simply updated if experiments show those details matter."
+    },
+    {
+      "id": "s6.q1",
+      "type": "exercise",
+      "question": "Why is a model that ignores minor friction still useful in physics?",
+      "options": [
+        "Because models simplify reality to highlight key patterns and are refined when needed",
+        "Because friction never exists anywhere in the physical world",
+        "Because a model with mistakes never needs to be tested"
+      ],
+      "answer": 0,
+      "right": "Correct. Useful models simplify complex systems and get revised whenever measurements call for more detail.",
+      "wrong": "Not quite. Simplification helps focus on main effects, while testing shows when a model needs refinement."
+    },
+    {
+      "id": "s7",
+      "type": "section",
+      "text": "Lesson summary"
+    },
+    {
+      "id": "s7.p1",
+      "type": "text",
+      "text": "Physics investigates how matter, energy, space, and time interact across branches including motion, forces, energy, waves, electricity, and matter. Physicists move from observation to model, prediction, and experimental test, using quantitative measurements—a number with a unit—so findings can be checked reliably."
+    }
+  ]
+}

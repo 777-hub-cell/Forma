@@ -1,0 +1,181 @@
+{
+  "id": "work-energy-theorem",
+  "title": "The work-energy theorem",
+  "stage": "Classical Mechanics",
+  "blocks": [
+    {
+      "id": "we3.s0",
+      "type": "section",
+      "text": "Work changes kinetic energy"
+    },
+    {
+      "id": "we3.s0.p1",
+      "type": "text",
+      "text": "Pushing a stationary trolley transfers energy to it, and it begins to move. Applying a brake takes energy away, and the car slows. The link between the work done on an object and its motion is the work-energy theorem."
+    },
+    {
+      "id": "we3.s0.e1",
+      "type": "equation",
+      "latex": "W_{net} = \\Delta E_k",
+      "caption": "The net work done on an object equals its change in kinetic energy."
+    },
+    {
+      "id": "we3.s0.p2",
+      "type": "text",
+      "text": "Here W_net is the total work done by all forces, and ΔE_k = E_k,final - E_k,initial. Positive net work increases the kinetic energy; negative net work decreases it; zero net work leaves it unchanged."
+    },
+    {
+      "id": "we3.s0.q1",
+      "type": "exercise",
+      "question": "The net work done on an object is negative. What happens to its kinetic energy?",
+      "options": [
+        "It decreases",
+        "It increases",
+        "It stays the same"
+      ],
+      "answer": 0,
+      "right": "Correct. Negative net work reduces the kinetic energy.",
+      "wrong": "Not quite. W_net = ΔE_k, so negative net work means E_k decreases."
+    },
+    {
+      "id": "we3.s1",
+      "type": "section",
+      "text": "Using the theorem"
+    },
+    {
+      "id": "we3.s1.p1",
+      "type": "text",
+      "text": "The theorem is useful when time is not given, much as v_f² = v_i² + 2aΔx is. Write W_net as the sum of the work done by each force, set it equal to the change in kinetic energy, and solve for the unknown."
+    },
+    {
+      "id": "we3.s2",
+      "type": "section",
+      "text": "Worked examples"
+    },
+    {
+      "id": "we3.s2.p1",
+      "type": "text",
+      "text": "Worked example 1 (speeding up): A net force of 16 N acts on a 2.0 kg trolley, initially at rest, through 4.0 m. W_net = (16 N)(4.0 m) = 64 J. Since E_k,initial = 0, E_k,final = 64 J, so (1/2)(2.0)v² = 64 and v = 8.0 m·s⁻¹."
+    },
+    {
+      "id": "we3.s2.q1",
+      "type": "exercise",
+      "question": "A 16 N net force acts on a 2.0 kg trolley from rest through 4.0 m. What is its final speed?",
+      "options": [
+        "8.0 m·s⁻¹",
+        "64 m·s⁻¹",
+        "16 m·s⁻¹"
+      ],
+      "answer": 0,
+      "right": "Correct. W_net = 64 J and (1/2)(2.0)v² = 64 give v = 8.0 m·s⁻¹.",
+      "wrong": "Not quite. Find W_net = 64 J first, then solve (1/2)(2.0)v² = 64."
+    },
+    {
+      "id": "we3.s2.p2",
+      "type": "text",
+      "text": "Worked example 2 (braking): A 1000 kg car moving at 20 m·s⁻¹ brakes to rest over 40 m. The change in kinetic energy is 0 - 200 000 J = -200 000 J. The braking force opposes the motion, so W_net = -F × (40 m) = -200 000 J, giving F = 5000 N."
+    },
+    {
+      "id": "we3.s2.q2",
+      "type": "exercise",
+      "question": "A 1000 kg car at 20 m·s⁻¹ stops over 40 m. What is the average braking force?",
+      "options": [
+        "5000 N",
+        "500 N",
+        "8000 N"
+      ],
+      "answer": 0,
+      "right": "Correct. F = 200 000 J / 40 m = 5000 N.",
+      "wrong": "Not quite. The work done by the brakes is -200 000 J, so F × 40 m = 200 000 J."
+    },
+    {
+      "id": "we3.s2.p3",
+      "type": "text",
+      "text": "Worked example 3 (starting with motion): A 3.0 kg object moving at 2.0 m·s⁻¹ is pushed by a net force of 6.0 N through 5.0 m in its direction of motion. E_k,initial = (1/2)(3.0)(2.0)² = 6.0 J, and W_net = (6.0)(5.0) = 30 J. So E_k,final = 36 J, and v² = 2(36)/3.0 = 24, giving v ≈ 4.9 m·s⁻¹."
+    },
+    {
+      "id": "we3.s2.q3",
+      "type": "exercise",
+      "question": "A 3.0 kg object moving at 2.0 m·s⁻¹ receives 30 J of net work. What is its final kinetic energy?",
+      "options": [
+        "36 J",
+        "30 J",
+        "24 J"
+      ],
+      "answer": 0,
+      "right": "Correct. 6.0 J + 30 J = 36 J.",
+      "wrong": "Not quite. Add the net work to the initial kinetic energy: 6.0 + 30 = 36 J."
+    },
+    {
+      "id": "we3.s2.p4",
+      "type": "text",
+      "text": "Worked example 4 (friction stops a block): A 4.0 kg block slides at 5.0 m·s⁻¹ and is brought to rest by friction over 5.0 m. E_k,initial = (1/2)(4.0)(5.0)² = 50 J. W_friction = -f × (5.0 m) = -50 J, so f = 10 N."
+    },
+    {
+      "id": "we3.s2.q4",
+      "type": "exercise",
+      "question": "A 4.0 kg block sliding at 5.0 m·s⁻¹ stops over 5.0 m. What is the friction force?",
+      "options": [
+        "10 N",
+        "50 N",
+        "250 N"
+      ],
+      "answer": 0,
+      "right": "Correct. f × 5.0 m = 50 J, so f = 10 N.",
+      "wrong": "Not quite. The initial kinetic energy is 50 J, and friction must remove it over 5.0 m: f = 50 / 5.0 = 10 N."
+    },
+    {
+      "id": "we3.s3",
+      "type": "section",
+      "text": "Common mistakes"
+    },
+    {
+      "id": "we3.s3.p1",
+      "type": "text",
+      "text": "Using the work of only one force when several act is a common error. The theorem uses the net work, the sum of the work done by all forces."
+    },
+    {
+      "id": "we3.s3.p2",
+      "type": "text",
+      "text": "Forgetting the initial kinetic energy when the object is already moving leaves out part of the energy. Always compute ΔE_k = E_k,final - E_k,initial."
+    },
+    {
+      "id": "we3.s3.p3",
+      "type": "text",
+      "text": "Giving friction positive work gives the wrong sign. Friction opposes the motion, so its work is negative."
+    },
+    {
+      "id": "we3.s3.q1",
+      "type": "exercise",
+      "question": "The work-energy theorem states that the net work done on an object equals",
+      "options": [
+        "its change in kinetic energy",
+        "its final kinetic energy only",
+        "its change in speed"
+      ],
+      "answer": 0,
+      "right": "Correct. W_net = ΔE_k.",
+      "wrong": "Not quite. The net work equals the change in kinetic energy, not just the final value."
+    },
+    {
+      "id": "we3.s4",
+      "type": "section",
+      "text": "Summary"
+    },
+    {
+      "id": "we3.s4.p1",
+      "type": "text",
+      "text": "The work-energy theorem is W_net = ΔE_k = E_k,final - E_k,initial."
+    },
+    {
+      "id": "we3.s4.p2",
+      "type": "text",
+      "text": "Positive net work speeds an object up; negative net work slows it down."
+    },
+    {
+      "id": "we3.s4.p3",
+      "type": "text",
+      "text": "The theorem links force, distance, mass, and speed without needing the time."
+    }
+  ]
+}

@@ -1,0 +1,131 @@
+{
+  "id": "total-internal-reflection",
+  "title": "Total Internal Reflection and Critical Angle",
+  "stage": "Waves, Sound & Optics",
+  "blocks": [
+    {
+      "id": "op3.s1",
+      "type": "section",
+      "text": "The critical angle"
+    },
+    {
+      "id": "op3.s1.p1",
+      "type": "text",
+      "text": "Whenever light travels from an optically denser medium (higher refractive index n_1) into an optically less dense medium (lower refractive index n_2, so n_1 > n_2)—such as from glass or water into air—the refracted ray bends AWAY from the normal (θ_2 > θ_1). As you gradually increase the angle of incidence θ_1 inside the denser medium, the refracted ray bends closer and closer to the boundary surface until, at one specific angle of incidence, the refracted ray skims right along the surface at θ_2 = 90°."
+    },
+    {
+      "id": "total-internal-reflection.dia",
+      "type": "diagram",
+      "shapes": "L 5 30 95 30;D 50 5 50 55;A 15 52 50 30;A 50 30 85 52;T 15 24 air;T 15 36 glass;T 50 58 angle above critical",
+      "caption": "Beyond the critical angle, no light leaves the glass. All of it reflects back inside."
+    },
+    {
+      "id": "op3.s1.p2",
+      "type": "text",
+      "text": "This special angle of incidence in the optically denser medium for which the angle of refraction in the less dense medium equals 90° is called the critical angle θ_c. Setting θ_1 = θ_c and θ_2 = 90° (where sin 90° = 1) in Snell's law n_1 × sin θ_c = n_2 × sin 90° gives the exact critical angle equation:"
+    },
+    {
+      "id": "op3.s1.e1",
+      "type": "equation",
+      "latex": "\\sin θ_c = n_2 / n_1     (n_1 > n_2)",
+      "caption": "Critical angle formula: light must travel from higher refractive index n_1 toward lower n_2."
+    },
+    {
+      "id": "op3.s1.p3",
+      "type": "text",
+      "text": "Worked example 1 (critical angle of crown glass in air): For crown glass (n_1 = 1.50) surrounded by air (n_2 = 1.00), sin θ_c = 1.00 / 1.50 = 0.6667, which gives θ_c = 41.8°. For water (n_1 = 1.33) in air (n_2 = 1.00), sin θ_c = 1.00 / 1.33 = 0.7519, so θ_c = 48.8°. For diamond (n_1 = 2.42) in air, sin θ_c = 1.00 / 2.42 = 0.4132, giving a tiny critical angle of θ_c = 24.4°—which traps light inside a cut diamond and produces its famous sparkle!"
+    },
+    {
+      "id": "op3.s1.q1",
+      "type": "exercise",
+      "question": "What are the two mandatory conditions for total internal reflection (TIR) to occur at a boundary?",
+      "options": [
+        "Light travels from a higher-n medium toward a lower-n medium, and θ_i > θ_c",
+        "Light travels from air into glass, and θ_i < θ_c",
+        "Light strikes the boundary perpendicularly along the normal (θ_i = 0°)"
+      ],
+      "answer": 0,
+      "right": "Correct. TIR occurs only when moving from optically denser to optically less dense medium (n_1 > n_2) at an angle of incidence exceeding the critical angle (θ_i > θ_c).",
+      "wrong": "Not quite. Light cannot undergo TIR when going from air into glass (n_1 < n_2); it must go from higher n_1 to lower n_2 with θ_i > θ_c."
+    },
+    {
+      "id": "op3.s2",
+      "type": "section",
+      "text": "Total internal reflection and optical fibres"
+    },
+    {
+      "id": "op3.s2.p1",
+      "type": "text",
+      "text": "What happens when the angle of incidence θ_i inside the denser medium is greater than the critical angle θ_c? Since sin θ_2 cannot exceed 1, no light can refract out into the second medium at all! Instead, 100% of the light is reflected back inside the denser medium according to the law of reflection (θ_r = θ_i). Because zero energy leaks across the boundary—unlike metallic mirrors, which absorb 5–10% of light at every bounce—this phenomenon is called total internal reflection (TIR)."
+    },
+    {
+      "id": "op3.s2.p2",
+      "type": "text",
+      "text": "Worked example 2 (glass-water boundary): Suppose crown glass (n_1 = 1.52) is submerged under water (n_2 = 1.33). What is the critical angle at the glass-water interface? Using sin θ_c = n_2 / n_1 = 1.33 / 1.52 = 0.875, we find θ_c = 61.0°. Any ray inside the glass striking the water interface at θ_i > 61.0° undergoes total internal reflection back into the glass."
+    },
+    {
+      "id": "op3.s2.p3",
+      "type": "text",
+      "text": "Optical fibres harness total internal reflection to transmit high-speed internet data and medical endoscopic images over kilometres of hair-thin flexible glass. Each fibre has an inner glass core of higher refractive index (for example, n_core = 1.48) surrounded by an outer glass cladding of slightly lower refractive index (n_clad = 1.46). Light pulses launched into the core strike the core-cladding wall at shallow grazing angles well above θ_c, bouncing along the fibre thousands of times per metre with virtually zero signal loss. Right-angled glass prisms (θ_c = 41.8°) also use TIR at 45° incidence in binoculars and periscopes to turn light by 90° or 180° cleanly."
+    },
+    {
+      "id": "op3.s2.q1",
+      "type": "exercise",
+      "question": "An optical fibre has a glass core with n_1 = 1.50 surrounded by cladding with n_2 = 1.44. What is sin θ_c at the core-cladding boundary?",
+      "options": [
+        "0.96 (giving θ_c ≈ 73.7°)",
+        "1.04 (impossible)",
+        "0.67 (giving θ_c ≈ 41.8°)"
+      ],
+      "answer": 0,
+      "right": "Correct. sin θ_c = n_2 / n_1 = 1.44 / 1.50 = 0.96, corresponding to θ_c ≈ 73.7°.",
+      "wrong": "Not quite. Divide the lower cladding index (1.44) by the higher core index (1.50): 1.44 / 1.50 = 0.96."
+    },
+    {
+      "id": "op3.s3",
+      "type": "section",
+      "text": "Summary of critical angle checks"
+    },
+    {
+      "id": "op3.s3.p1",
+      "type": "text",
+      "text": "Whenever you compute sin θ_c = n_2 / n_1, verify immediately that the numerator is the SMALLER refractive index so that sin θ_c ≤ 1. If your ratio exceeds 1, you have swapped n_1 and n_2."
+    },
+    {
+      "id": "op3.s3b",
+      "type": "section",
+      "text": "Worked example: Finding refractive index from a measured critical angle"
+    },
+    {
+      "id": "op3.s3b.p1",
+      "type": "text",
+      "text": "Refractometers used in food science and gemology determine an unknown liquid's refractive index by measuring its critical angle against air (n_2 = 1.00). Suppose a laser beam inside a clear liquid strikes the flat liquid-air surface and just begins to undergo total internal reflection when the angle of incidence reaches θ_c = 45.0°. Using sin θ_c = n_2 / n_1 gives sin 45.0° = 1.00 / n_1, so n_1 = 1.00 / sin 45.0° = 1.00 / 0.7071 = 1.41. Any ray inside that liquid striking the air boundary at 46° or 50° reflects 100% internally, whereas a ray striking at 30° refracts out into the air at sin θ_2 = 1.41 × sin 30° = 0.705 (θ_2 = 44.8°)."
+    },
+    {
+      "id": "op3.s3.q1",
+      "type": "exercise",
+      "question": "A glass prism (n = 1.50, θ_c = 41.8°) is surrounded by air. A ray inside the glass strikes a face at an angle of incidence of 45.0°. What happens?",
+      "options": [
+        "It undergoes total internal reflection at an angle of reflection of 45.0°",
+        "It refracts out into the air at 45.0°",
+        "It refracts out into the air at 28.1°"
+      ],
+      "answer": 0,
+      "right": "Correct. Because θ_i = 45.0° exceeds θ_c = 41.8° inside the denser glass, 100% of the light reflects internally at θ_r = 45.0°.",
+      "wrong": "Not quite. Compare θ_i (45.0°) with the critical angle (41.8°): since 45.0° > 41.8°, total internal reflection occurs."
+    },
+    {
+      "id": "op3.s3.q2",
+      "type": "exercise",
+      "question": "Why are reflecting prisms preferred over silvered plane mirrors in high-precision binoculars?",
+      "options": [
+        "Total internal reflection reflects 100% of the light without tarnishing or double ghost images",
+        "Prisms increase the speed of light passing through the binoculars",
+        "Silvered mirrors cannot obey the law of reflection"
+      ],
+      "answer": 0,
+      "right": "Correct. TIR reflects virtually 100% of incident light with no metallic coating to tarnish or absorb brightness.",
+      "wrong": "Not quite. Metallic coatings absorb a fraction of light at every reflection, whereas TIR reflects 100% of the light."
+    }
+  ]
+}

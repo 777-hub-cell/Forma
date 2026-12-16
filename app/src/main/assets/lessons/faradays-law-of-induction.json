@@ -1,0 +1,121 @@
+{
+  "id": "faradays-law-of-induction",
+  "title": "Magnetic Flux and Faraday's Law of Electromagnetic Induction",
+  "stage": "Electricity & Magnetism",
+  "blocks": [
+    {
+      "id": "mg3.s1",
+      "type": "section",
+      "text": "Magnetic flux through a loop"
+    },
+    {
+      "id": "mg3.s1.p1",
+      "type": "text",
+      "text": "After Oersted showed that an electric current creates a magnetic field, Michael Faraday asked the reverse question in 1831: can a magnetic field generate an electric current? Faraday discovered that simply holding a magnet stationary inside a wire coil produces ZERO current—an electric current is induced ONLY when the magnetic field passing through the coil CHANGES! To measure how much magnetic field passes through a loop of area A, physics defines magnetic flux (symbol Φ, measured in webers, Wb, where 1 Wb = 1 T·m²):"
+    },
+    {
+      "id": "mg3.s1.e1",
+      "latex": "Φ = B \\times A \\times \\cos θ",
+      "caption": "Magnetic flux Φ through area A in magnetic field B (θ is the angle between B and the normal to the loop).",
+      "type": "equation"
+    },
+    {
+      "id": "mg3.s1.p2",
+      "type": "text",
+      "text": "Pay special attention to the angle θ in Φ = B × A × cos θ: θ is measured between the magnetic field vector B and the NORMAL (perpendicular) to the plane of the coil! When the coil's face is perpendicular to the magnetic field lines (maximum field lines piercing the loop), the normal is parallel to B, so θ = 0° and cos 0° = 1, giving maximum magnetic flux Φ_max = B × A. When the coil lies flat parallel to the magnetic field lines (no field lines pass through the opening), the normal is at θ = 90° to B, and cos 90° = 0, giving Φ = 0 Wb!"
+    },
+    {
+      "id": "mg3.s1.p3",
+      "type": "text",
+      "text": "Worked example 1 (calculating magnetic flux): A square wire loop of side 0.20 m (so area A = 0.20 × 0.20 = 0.040 m²) sits in a uniform magnetic field B = 0.50 T with the normal to the loop at θ = 60° to the field (cos 60° = 0.50). The magnetic flux through the loop is Φ = 0.50 T × 0.040 m² × 0.50 = 0.010 Wb."
+    },
+    {
+      "id": "mg3.s1.q1",
+      "type": "exercise",
+      "question": "A flat circular coil of area 0.050 m² is placed in a uniform magnetic field of 0.40 T so that the plane of the coil is perpendicular to the field lines (normal parallel to B, θ = 0°). What is the magnetic flux through the coil?",
+      "options": [
+        "0.020 Wb",
+        "0 Wb",
+        "8.0 Wb"
+      ],
+      "answer": 0,
+      "right": "Correct. With θ = 0° (cos 0° = 1), Φ = B × A × cos 0° = 0.40 T × 0.050 m² × 1 = 0.020 Wb.",
+      "wrong": "Not quite. When the coil's plane is perpendicular to the field lines, the normal is parallel to B (θ = 0°, cos 0° = 1), giving maximum flux B × A."
+    },
+    {
+      "id": "mg3.s2",
+      "type": "section",
+      "text": "Faraday's Law and Lenz's Law"
+    },
+    {
+      "id": "mg3.s2.p1",
+      "type": "text",
+      "text": "Faraday's law of electromagnetic induction states that the magnitude of the induced EMF ε in a coil is directly proportional to the rate of change of magnetic flux through the coil multiplied by the number of turns N:"
+    },
+    {
+      "id": "mg3.s2.e1",
+      "latex": "ε = -N \\times (\\Delta Φ / \\Delta t)",
+      "caption": "Faraday's law: induced EMF equals minus the number of turns times rate of change of magnetic flux.",
+      "type": "equation"
+    },
+    {
+      "id": "mg3.s2.p2",
+      "type": "text",
+      "text": "What does the minus sign in Faraday's law represent? It expresses Lenz's law: the induced current always flows in a direction such that its own magnetic field OPPOSES the change in magnetic flux that produced it! For example, if you push the north pole of a bar magnet rapidly into a solenoid, the magnetic flux inside increases; by Lenz's law, the induced current turns the near end of the solenoid into a NORTH pole to repel the incoming magnet. If you pull the north pole back out, the near end becomes a SOUTH pole to attract and oppose its removal. Lenz's law is a direct consequence of conservation of energy—you must do mechanical work against the opposing magnetic force to generate electrical energy!"
+    },
+    {
+      "id": "mg3.s2.p3",
+      "type": "text",
+      "text": "Worked example 2 (induced EMF in a multi-turn coil): A coil of N = 200 turns has an initial magnetic flux of Φ_i = 0.0040 Wb. Over a time interval Δt = 0.050 s, the magnet is pulled away so the flux drops to Φ_f = 0.0010 Wb. First, compute ΔΦ = Φ_f - Φ_i = 0.0010 - 0.0040 = -0.0030 Wb. Next, apply Faraday's law: ε = -200 × (-0.0030 Wb / 0.050 s) = -200 × (-0.060) = +12 V. If the coil forms a closed circuit of total resistance R = 4.0 Ω, the induced current is I = ε / R = 12 V / 4.0 Ω = 3.0 A."
+    },
+    {
+      "id": "mg3.s2.q1",
+      "type": "exercise",
+      "question": "The magnetic flux through a 150-turn coil increases uniformly from 0.010 Wb to 0.050 Wb in 0.20 s. What is the magnitude of the induced EMF?",
+      "options": [
+        "30 V",
+        "0.20 V",
+        "1.2 V"
+      ],
+      "answer": 0,
+      "right": "Correct. ΔΦ = 0.050 - 0.010 = 0.040 Wb, so |ε| = N × ΔΦ / Δt = 150 × (0.040 / 0.20) = 150 × 0.20 = 30 V.",
+      "wrong": "Not quite. Compute ΔΦ = 0.040 Wb, divide by Δt = 0.20 s (giving 0.20 Wb·s⁻¹), and multiply by N = 150 turns."
+    },
+    {
+      "id": "mg3.s3",
+      "type": "section",
+      "text": "Three ways to induce a larger EMF"
+    },
+    {
+      "id": "mg3.s3.p1",
+      "type": "text",
+      "text": "From ε = -N × (ΔΦ / Δt), you can increase the induced EMF by: (1) moving the magnet or coil faster (reducing Δt), (2) using a stronger magnet or larger coil area (increasing ΔΦ), or (3) winding more turns N on the coil."
+    },
+    {
+      "id": "mg3.s3.q1",
+      "type": "exercise",
+      "question": "A bar magnet is held completely stationary inside the centre of a 500-turn wire coil connected to a sensitive galvanometer. What is the induced EMF?",
+      "options": [
+        "0 V, because the magnetic flux through the coil is not changing",
+        "500 V, because there are 500 turns",
+        "Maximum constant EMF as long as the magnet stays inside"
+      ],
+      "answer": 0,
+      "right": "Correct. Faraday's law depends on the RATE OF CHANGE of flux (ΔΦ / Δt); a stationary magnet gives ΔΦ = 0 and zero induced EMF.",
+      "wrong": "Not quite. A strong static magnetic field induces zero EMF unless the flux changes with time."
+    },
+    {
+      "id": "mg3.s3.q2",
+      "type": "exercise",
+      "question": "As you push the north pole of a bar magnet toward the right-hand face of a wire loop, which magnetic pole does the induced current create on that right-hand face?",
+      "options": [
+        "A north pole, to oppose the approaching north pole of the magnet",
+        "A south pole, to pull the magnet faster into the loop",
+        "No magnetic pole is created by induced current"
+      ],
+      "answer": 0,
+      "right": "Correct. By Lenz's law, the induced current creates a north pole on the facing side to repel and oppose the incoming north pole.",
+      "wrong": "Not quite. Lenz's law states that induced current always opposes the change causing it—repelling an approaching north pole requires a north pole."
+    }
+  ]
+}

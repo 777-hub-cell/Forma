@@ -1,0 +1,135 @@
+{
+  "id": "springs-and-pendulums",
+  "title": "Oscillating springs and pendulums",
+  "stage": "Waves, Sound & Optics",
+  "blocks": [
+    {
+      "id": "springs-and-pendulums.s1",
+      "type": "section",
+      "text": "Simple harmonic motion"
+    },
+    {
+      "id": "springs-and-pendulums.s1.p1",
+      "type": "text",
+      "text": "If the restoring force is proportional to displacement and points back to equilibrium, the motion is simple harmonic. Speed is greatest at the centre and zero at the ends."
+    },
+    {
+      "id": "springs-and-pendulums.dia",
+      "type": "diagram",
+      "shapes": "L 30 5 70 5;L 50 5 50 45;C 50 48 3;D 50 5 30 40;D 50 5 70 40;A 52 56 68 52;A 48 56 32 52;T 57 25 L;T 20 46 end: all PE;T 80 46 end: all PE;T 50 57 centre",
+      "caption": "A pendulum swings between two ends where it stops briefly. It is fastest at the centre."
+    },
+    {
+      "id": "springs-and-pendulums.s2",
+      "type": "section",
+      "text": "Periods"
+    },
+    {
+      "id": "springs-and-pendulums.s2.p1",
+      "type": "text",
+      "text": "A mass on a spring has T = 2π√(m/k)."
+    },
+    {
+      "id": "springs-and-pendulums.s2.p2",
+      "type": "text",
+      "text": "A simple pendulum swinging through a small angle has T = 2π√(L/g). Its period does not depend on the mass."
+    },
+    {
+      "id": "springs-and-pendulums.more1",
+      "type": "section",
+      "text": "The language of oscillations"
+    },
+    {
+      "id": "springs-and-pendulums.more1.p1",
+      "type": "text",
+      "text": "The amplitude is the largest displacement from equilibrium. The period is the time for one complete cycle, there and back again, and frequency is 1/T. In ideal simple harmonic motion the period does not depend on amplitude. For a pendulum this holds well only for small swings."
+    },
+    {
+      "id": "springs-and-pendulums.more2",
+      "type": "section",
+      "text": "Energy moving back and forth"
+    },
+    {
+      "id": "springs-and-pendulums.more2.p1",
+      "type": "text",
+      "text": "At each end the mass is momentarily at rest and all the oscillation energy is potential, ½kA². At the centre it is all kinetic. Friction and air resistance gradually remove energy, so the amplitude dies away."
+    },
+    {
+      "id": "springs-and-pendulums.more3",
+      "type": "section",
+      "text": "Worked problem: a mass on a spring"
+    },
+    {
+      "id": "springs-and-pendulums.more3.p1",
+      "type": "text",
+      "text": "A 0.25 kg mass on a 100 N·m⁻¹ spring is pulled 0.040 m and released. T = 2π√(0.25/100) = 0.31 s, so f is about 3.2 Hz. The energy is ½ × 100 × 0.040² = 0.080 J. Setting ½mv² = 0.080 J gives a greatest speed of 0.80 m·s⁻¹."
+    },
+    {
+      "id": "springs-and-pendulums.more4",
+      "type": "section",
+      "text": "Worked problem: measuring g"
+    },
+    {
+      "id": "springs-and-pendulums.more4.p1",
+      "type": "text",
+      "text": "A 1.00 m pendulum takes 40.2 s for 20 oscillations, so T = 2.01 s. Rearranging the period formula gives g = 4π²L/T², about 9.8 m·s⁻²."
+    },
+    {
+      "id": "springs-and-pendulums.more4.p2",
+      "type": "text",
+      "text": "Timing 20 swings spreads your reaction time error over all of them. Start and stop as the bob passes the centre, where it moves fastest and the moment is easiest to judge. Measure L to the middle of the bob."
+    },
+    {
+      "id": "springs-and-pendulums.q1",
+      "type": "exercise",
+      "question": "A 0.50 kg mass is on a spring with k = 200 N·m⁻¹. What is the period?",
+      "options": [
+        "0.05 s",
+        "0.31 s",
+        "126 s"
+      ],
+      "answer": 1,
+      "right": "Correct. T = 2π√(0.0025) ≈ 0.31 s.",
+      "wrong": "Not quite. T = 2π√(0.0025) ≈ 0.31 s."
+    },
+    {
+      "id": "springs-and-pendulums.q2",
+      "type": "exercise",
+      "question": "What is the period of a 1.0 m pendulum (g = 9.8 m·s⁻²)?",
+      "options": [
+        "0.32 s",
+        "6.3 s",
+        "2.0 s"
+      ],
+      "answer": 2,
+      "right": "Correct. T = 2π√(1.0/9.8) ≈ 2.0 s.",
+      "wrong": "Not quite. T = 2π√(1.0/9.8) ≈ 2.0 s."
+    },
+    {
+      "id": "springs-and-pendulums.q3",
+      "type": "exercise",
+      "question": "Where is an oscillating mass fastest?",
+      "options": [
+        "At the equilibrium position",
+        "At maximum displacement",
+        "Its speed is constant"
+      ],
+      "answer": 0,
+      "right": "Correct. All the elastic energy has become kinetic there.",
+      "wrong": "Not quite. All the elastic energy has become kinetic there."
+    },
+    {
+      "id": "springs-and-pendulums.q4",
+      "type": "exercise",
+      "question": "A pendulum’s length is made four times longer. What happens to its period?",
+      "options": [
+        "It quadruples",
+        "It doubles",
+        "It halves"
+      ],
+      "answer": 1,
+      "right": "Correct. T is proportional to √L.",
+      "wrong": "Not quite. T is proportional to √L."
+    }
+  ]
+}

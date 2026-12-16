@@ -1,0 +1,469 @@
+{
+  "blueprint": {
+    "id": "bp-rotation",
+    "scopeType": "chapter",
+    "scopeId": "rotation",
+    "questionCount": 12,
+    "timeLimitMinutes": null,
+    "passMark": 9,
+    "sections": [
+      {
+        "title": "Conceptual Understanding",
+        "category": "CONCEPTUAL_UNDERSTANDING",
+        "count": 5,
+        "marksEach": 1
+      },
+      {
+        "title": "Calculations & Applications",
+        "category": "CALCULATION",
+        "count": 7,
+        "marksEach": 1
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "q-rot-01",
+      "version": 1,
+      "objectives": [
+        "obj-rot-2"
+      ],
+      "category": "CONCEPTUAL_UNDERSTANDING",
+      "answerFormat": "MULTIPLE_CHOICE",
+      "difficulty": "easy",
+      "marks": 1,
+      "uses": [
+        "PRACTICE",
+        "CHAPTER"
+      ],
+      "prompt": "Two points on a rigid spinning disc are at different distances from the axis. Which statement is correct?",
+      "answer": {
+        "options": [
+          {
+            "id": "a",
+            "text": "The outer point has the greater speed, and both have the same angular velocity"
+          },
+          {
+            "id": "b",
+            "text": "The outer point has the greater angular velocity"
+          },
+          {
+            "id": "c",
+            "text": "The points have the same speed"
+          }
+        ],
+        "correctOptionId": "a"
+      },
+      "hints": [
+        "Use v = ω × r."
+      ],
+      "solution": [
+        "Every point on a rigid disc turns through the same angle in the same time, so ω is the same.",
+        "v = ω × r, so the point farther from the axis moves faster."
+      ]
+    },
+    {
+      "id": "q-rot-02",
+      "version": 1,
+      "objectives": [
+        "obj-rot-3"
+      ],
+      "category": "CONCEPTUAL_UNDERSTANDING",
+      "answerFormat": "MULTIPLE_CHOICE",
+      "difficulty": "medium",
+      "marks": 1,
+      "uses": [
+        "PRACTICE",
+        "CHAPTER"
+      ],
+      "prompt": "A car travels around a circular track at a constant speed. Which statement about its acceleration is correct?",
+      "answer": {
+        "options": [
+          {
+            "id": "a",
+            "text": "It points toward the centre of the circle"
+          },
+          {
+            "id": "b",
+            "text": "It is zero because the speed is constant"
+          },
+          {
+            "id": "c",
+            "text": "It points in the direction of motion"
+          }
+        ],
+        "correctOptionId": "a"
+      },
+      "hints": [
+        "Acceleration depends on the change in velocity, not only on the speed."
+      ],
+      "solution": [
+        "The direction of the velocity keeps changing, so there is an acceleration.",
+        "It is perpendicular to the velocity and points toward the centre."
+      ]
+    },
+    {
+      "id": "q-rot-03",
+      "version": 1,
+      "objectives": [
+        "obj-rot-4"
+      ],
+      "category": "CONCEPTUAL_UNDERSTANDING",
+      "answerFormat": "MULTIPLE_CHOICE",
+      "difficulty": "medium",
+      "marks": 1,
+      "uses": [
+        "PRACTICE",
+        "CHAPTER"
+      ],
+      "prompt": "A ball whirled in a horizontal circle on a string is suddenly released. In which direction does it move?",
+      "answer": {
+        "options": [
+          {
+            "id": "a",
+            "text": "Along the tangent to the circle"
+          },
+          {
+            "id": "b",
+            "text": "Straight outward from the centre"
+          },
+          {
+            "id": "c",
+            "text": "Toward the centre"
+          }
+        ],
+        "correctOptionId": "a"
+      },
+      "hints": [
+        "Think about Newton's first law once the string force is gone."
+      ],
+      "solution": [
+        "With no net force the ball keeps its velocity.",
+        "The velocity is tangent to the circle at the moment of release."
+      ]
+    },
+    {
+      "id": "q-rot-04",
+      "version": 1,
+      "objectives": [
+        "obj-rot-6"
+      ],
+      "category": "CONCEPTUAL_UNDERSTANDING",
+      "answerFormat": "MULTIPLE_CHOICE",
+      "difficulty": "medium",
+      "marks": 1,
+      "uses": [
+        "PRACTICE",
+        "CHAPTER"
+      ],
+      "prompt": "Why does a long-handled spanner loosen a tight nut more easily than a short one?",
+      "answer": {
+        "options": [
+          {
+            "id": "a",
+            "text": "The same force produces a larger torque"
+          },
+          {
+            "id": "b",
+            "text": "It produces a larger force"
+          },
+          {
+            "id": "c",
+            "text": "The nut has less moment of inertia"
+          }
+        ],
+        "correctOptionId": "a"
+      },
+      "hints": [
+        "Torque is r × F × sin θ."
+      ],
+      "solution": [
+        "τ = r × F × sin θ.",
+        "For the same F, a larger r gives a larger torque."
+      ]
+    },
+    {
+      "id": "q-rot-05",
+      "version": 1,
+      "objectives": [
+        "obj-rot-7"
+      ],
+      "category": "CONCEPTUAL_UNDERSTANDING",
+      "answerFormat": "MULTIPLE_CHOICE",
+      "difficulty": "medium",
+      "marks": 1,
+      "uses": [
+        "PRACTICE",
+        "CHAPTER"
+      ],
+      "prompt": "The masses of a rotating object are moved to three times their distance from the axis. What happens to the moment of inertia?",
+      "answer": {
+        "options": [
+          {
+            "id": "a",
+            "text": "It becomes nine times larger"
+          },
+          {
+            "id": "b",
+            "text": "It triples"
+          },
+          {
+            "id": "c",
+            "text": "It is unchanged"
+          }
+        ],
+        "correctOptionId": "a"
+      },
+      "hints": [
+        "I is proportional to r²."
+      ],
+      "solution": [
+        "I = Σ m × r².",
+        "Tripling r multiplies I by 3² = 9."
+      ]
+    },
+    {
+      "id": "q-rot-06",
+      "version": 1,
+      "objectives": [
+        "obj-rot-1"
+      ],
+      "category": "CALCULATION",
+      "answerFormat": "NUMERIC",
+      "difficulty": "easy",
+      "marks": 1,
+      "uses": [
+        "PRACTICE",
+        "CHAPTER"
+      ],
+      "prompt": "A drill spins at 300 rpm. What is its angular velocity in rad·s⁻¹? (Use π = 3.1416.)",
+      "params": {
+        "rpm": 300.0,
+        "pi": 3.1416
+      },
+      "answer": {
+        "valueExpression": "rpm * 2 * pi / 60",
+        "unit": "rad·s⁻¹",
+        "tolerance": {
+          "relative": 0.01
+        }
+      },
+      "hints": [
+        "Multiply by 2π for each revolution and divide by 60 for the seconds in a minute."
+      ],
+      "solution": [
+        "ω = 300 × 2π / 60.",
+        "ω ≈ 31.4 rad·s⁻¹."
+      ]
+    },
+    {
+      "id": "q-rot-07",
+      "version": 1,
+      "objectives": [
+        "obj-rot-2"
+      ],
+      "category": "CALCULATION",
+      "answerFormat": "NUMERIC",
+      "difficulty": "easy",
+      "marks": 1,
+      "uses": [
+        "PRACTICE",
+        "CHAPTER"
+      ],
+      "prompt": "A ball on a string moves in a circle of radius 0.80 m with a period of 0.50 s. What is its speed in m·s⁻¹? (Use π = 3.1416.)",
+      "params": {
+        "r": 0.8,
+        "T": 0.5,
+        "pi": 3.1416
+      },
+      "answer": {
+        "valueExpression": "2 * pi * r / T",
+        "unit": "m·s⁻¹",
+        "tolerance": {
+          "relative": 0.01
+        }
+      },
+      "hints": [
+        "Use v = 2πr / T."
+      ],
+      "solution": [
+        "v = 2π × 0.80 / 0.50.",
+        "v ≈ 10 m·s⁻¹."
+      ]
+    },
+    {
+      "id": "q-rot-08",
+      "version": 1,
+      "objectives": [
+        "obj-rot-4"
+      ],
+      "category": "CALCULATION",
+      "answerFormat": "NUMERIC",
+      "difficulty": "medium",
+      "marks": 1,
+      "uses": [
+        "PRACTICE",
+        "CHAPTER"
+      ],
+      "prompt": "A 1200 kg car moves at 15 m·s⁻¹ around a bend of radius 60 m. What centripetal force, in newtons, is needed?",
+      "params": {
+        "m": 1200.0,
+        "v": 15.0,
+        "r": 60.0
+      },
+      "answer": {
+        "valueExpression": "m * v^2 / r",
+        "unit": "N",
+        "tolerance": {
+          "relative": 0.01
+        }
+      },
+      "hints": [
+        "Use F = m × v² / r."
+      ],
+      "solution": [
+        "F = 1200 × 15² / 60.",
+        "F = 4500 N."
+      ]
+    },
+    {
+      "id": "q-rot-09",
+      "version": 1,
+      "objectives": [
+        "obj-rot-5"
+      ],
+      "category": "CALCULATION",
+      "answerFormat": "NUMERIC",
+      "difficulty": "medium",
+      "marks": 1,
+      "uses": [
+        "PRACTICE",
+        "CHAPTER"
+      ],
+      "prompt": "A wheel has ω_i = 4.0 rad·s⁻¹ and a constant angular acceleration of 3.0 rad·s⁻² for 5.0 s. Through what angle, in radians, does it turn?",
+      "params": {
+        "wi": 4.0,
+        "alpha": 3.0,
+        "t": 5.0
+      },
+      "answer": {
+        "valueExpression": "wi * t + 0.5 * alpha * t^2",
+        "unit": "rad",
+        "tolerance": {
+          "relative": 0.01
+        }
+      },
+      "hints": [
+        "Use θ = ω_i × t + (1/2) × α × t²."
+      ],
+      "solution": [
+        "θ = 4.0 × 5.0 + 0.5 × 3.0 × 25.",
+        "θ = 20 + 37.5 = 57.5 rad."
+      ]
+    },
+    {
+      "id": "q-rot-10",
+      "version": 1,
+      "objectives": [
+        "obj-rot-6"
+      ],
+      "category": "CALCULATION",
+      "answerFormat": "NUMERIC",
+      "difficulty": "medium",
+      "marks": 1,
+      "uses": [
+        "PRACTICE",
+        "CHAPTER"
+      ],
+      "prompt": "A 40 N force acts at 30° to a 0.35 m spanner (sin 30° = 0.50). What is the torque in N·m?",
+      "params": {
+        "F": 40.0,
+        "r": 0.35,
+        "s": 0.5
+      },
+      "answer": {
+        "valueExpression": "F * r * s",
+        "unit": "N·m",
+        "tolerance": {
+          "relative": 0.01
+        }
+      },
+      "hints": [
+        "Use τ = r × F × sin θ."
+      ],
+      "solution": [
+        "τ = 0.35 × 40 × 0.50.",
+        "τ = 7.0 N·m."
+      ]
+    },
+    {
+      "id": "q-rot-11",
+      "version": 1,
+      "objectives": [
+        "obj-rot-7"
+      ],
+      "category": "CALCULATION",
+      "answerFormat": "NUMERIC",
+      "difficulty": "medium",
+      "marks": 1,
+      "uses": [
+        "PRACTICE",
+        "CHAPTER"
+      ],
+      "prompt": "A net torque of 6.0 N·m acts on an object with a moment of inertia of 1.5 kg·m². What is its angular acceleration in rad·s⁻²?",
+      "params": {
+        "tau": 6.0,
+        "I": 1.5
+      },
+      "answer": {
+        "valueExpression": "tau / I",
+        "unit": "rad·s⁻²",
+        "tolerance": {
+          "relative": 0.01
+        }
+      },
+      "hints": [
+        "Use τ = I × α."
+      ],
+      "solution": [
+        "α = τ / I = 6.0 / 1.5.",
+        "α = 4.0 rad·s⁻²."
+      ]
+    },
+    {
+      "id": "q-rot-12",
+      "version": 1,
+      "objectives": [
+        "obj-rot-8"
+      ],
+      "category": "CALCULATION",
+      "answerFormat": "NUMERIC",
+      "difficulty": "hard",
+      "marks": 1,
+      "uses": [
+        "PRACTICE",
+        "CHAPTER"
+      ],
+      "prompt": "A skater spinning at 2.0 rad·s⁻¹ with I = 4.0 kg·m² pulls in her arms so that I becomes 1.0 kg·m². What is her new angular velocity in rad·s⁻¹?",
+      "params": {
+        "Ii": 4.0,
+        "wi": 2.0,
+        "If": 1.0
+      },
+      "answer": {
+        "valueExpression": "Ii * wi / If",
+        "unit": "rad·s⁻¹",
+        "tolerance": {
+          "relative": 0.01
+        }
+      },
+      "hints": [
+        "Angular momentum is conserved."
+      ],
+      "solution": [
+        "I_i × ω_i = I_f × ω_f.",
+        "ω_f = 4.0 × 2.0 / 1.0 = 8.0 rad·s⁻¹."
+      ]
+    }
+  ]
+}

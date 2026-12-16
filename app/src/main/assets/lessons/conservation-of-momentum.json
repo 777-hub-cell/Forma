@@ -1,0 +1,197 @@
+{
+  "id": "conservation-of-momentum",
+  "title": "Conservation of momentum",
+  "stage": "Classical Mechanics",
+  "blocks": [
+    {
+      "id": "mo4.s0",
+      "type": "section",
+      "text": "Interactions inside a system"
+    },
+    {
+      "id": "mo4.s0.p1",
+      "type": "text",
+      "text": "When two objects interact, for example in a collision, each exerts a force on the other. By Newton's third law the two forces are equal in size and opposite in direction, and they act for exactly the same time. So the two impulses are equal and opposite, and the momentum gained by one object is the momentum lost by the other."
+    },
+    {
+      "id": "mo4.s0.p2",
+      "type": "text",
+      "text": "A system is a group of objects we choose to study. It is isolated when no net external force acts on it. The forces between objects inside the system are internal forces and cannot change the total momentum."
+    },
+    {
+      "id": "mo4.s0.p3",
+      "type": "text",
+      "text": "The principle of conservation of momentum states that the total momentum of an isolated system stays constant."
+    },
+    {
+      "id": "mo4.s0.e1",
+      "type": "equation",
+      "latex": "p_{before} = p_{after}",
+      "caption": "Total momentum before equals total momentum after."
+    },
+    {
+      "id": "mo4.s0.q1",
+      "type": "exercise",
+      "question": "When is the total momentum of a system conserved?",
+      "options": [
+        "When no net external force acts on it",
+        "When the objects all have the same mass",
+        "When the objects move at the same speed"
+      ],
+      "answer": 0,
+      "right": "Correct. Only an external net force can change the total momentum of a system.",
+      "wrong": "Not quite. Total momentum is conserved when the net external force on the system is zero."
+    },
+    {
+      "id": "mo4.s1",
+      "type": "section",
+      "text": "Adding momenta"
+    },
+    {
+      "id": "mo4.s1.p1",
+      "type": "text",
+      "text": "The total momentum is the vector sum of the momenta of all the objects. In one dimension we add them with their signs. For two objects, m₁v₁ + m₂v₂ is the total."
+    },
+    {
+      "id": "mo4.s1.e1",
+      "type": "equation",
+      "latex": "m_1 v_{1i} + m_2 v_{2i} = m_1 v_{1f} + m_2 v_{2f}",
+      "caption": "Conservation of momentum for two objects."
+    },
+    {
+      "id": "mo4.s1.p2",
+      "type": "text",
+      "text": "Worked example 1 (two carts): A 2.0 kg cart moves at +4.0 m·s⁻¹ and a 3.0 kg cart moves at -2.0 m·s⁻¹. The total momentum is 2.0 × 4.0 + 3.0 × (-2.0) = 8.0 - 6.0 = +2.0 kg·m·s⁻¹. After they interact, the total is still +2.0 kg·m·s⁻¹."
+    },
+    {
+      "id": "mo4.s1.q1",
+      "type": "exercise",
+      "question": "A 2.0 kg cart moves at +4.0 m·s⁻¹ and a 3.0 kg cart at -2.0 m·s⁻¹. What is the total momentum?",
+      "options": [
+        "+2.0 kg·m·s⁻¹",
+        "+14 kg·m·s⁻¹",
+        "-2.0 kg·m·s⁻¹"
+      ],
+      "answer": 0,
+      "right": "Correct. 8.0 + (-6.0) = +2.0 kg·m·s⁻¹.",
+      "wrong": "Not quite. Add the momenta with signs: 2.0 × 4.0 + 3.0 × (-2.0) = +2.0 kg·m·s⁻¹."
+    },
+    {
+      "id": "mo4.s2",
+      "type": "section",
+      "text": "Solving for an unknown velocity"
+    },
+    {
+      "id": "mo4.s2.p1",
+      "type": "text",
+      "text": "Conservation of momentum lets us find an unknown velocity after an interaction. Write the total momentum before, write the total after with the unknown, set them equal and solve."
+    },
+    {
+      "id": "mo4.s2.p2",
+      "type": "text",
+      "text": "Worked example 2 (a moving ball hits a ball at rest): A 0.20 kg ball moves at +5.0 m·s⁻¹ and hits a 0.30 kg ball at rest. The first ball stops. The total before is 0.20 × 5.0 = 1.0 kg·m·s⁻¹. After the collision 1.0 = 0.30 × v, so v = 1.0 / 0.30 ≈ 3.3 m·s⁻¹ in the positive direction."
+    },
+    {
+      "id": "mo4.s2.q1",
+      "type": "exercise",
+      "question": "A 0.20 kg ball at +5.0 m·s⁻¹ hits a 0.30 kg ball at rest and stops. What is the speed of the second ball afterward?",
+      "options": [
+        "3.3 m·s⁻¹",
+        "5.0 m·s⁻¹",
+        "1.7 m·s⁻¹"
+      ],
+      "answer": 0,
+      "right": "Correct. 1.0 = 0.30 × v gives v ≈ 3.3 m·s⁻¹.",
+      "wrong": "Not quite. The total momentum 1.0 kg·m·s⁻¹ passes entirely to the 0.30 kg ball, so v = 1.0 / 0.30 ≈ 3.3 m·s⁻¹."
+    },
+    {
+      "id": "mo4.s2.p3",
+      "type": "text",
+      "text": "Worked example 3 (a pass on the ice): A 50 kg skater moving at +4.0 m·s⁻¹ catches a 10 kg bag at rest and keeps hold of it. The total before is 50 × 4.0 = 200 kg·m·s⁻¹. After, the combined mass is 60 kg, so v = 200 / 60 ≈ 3.3 m·s⁻¹."
+    },
+    {
+      "id": "mo4.s2.q2",
+      "type": "exercise",
+      "question": "A 50 kg skater at +4.0 m·s⁻¹ catches a 10 kg bag at rest and holds on. What is the speed afterward?",
+      "options": [
+        "3.3 m·s⁻¹",
+        "4.0 m·s⁻¹",
+        "2.0 m·s⁻¹"
+      ],
+      "answer": 0,
+      "right": "Correct. 200 = 60 × v gives v ≈ 3.3 m·s⁻¹.",
+      "wrong": "Not quite. The total momentum is 200 kg·m·s⁻¹ and the combined mass is 60 kg, so v ≈ 3.3 m·s⁻¹."
+    },
+    {
+      "id": "mo4.s3",
+      "type": "section",
+      "text": "What counts as isolated"
+    },
+    {
+      "id": "mo4.s3.p1",
+      "type": "text",
+      "text": "Real systems are rarely perfectly isolated. A rolling cart on a rough floor feels friction, which is an external force, so its momentum falls. For a very short collision, though, the internal forces are enormous compared with friction, so the total momentum just before and just after is almost unchanged."
+    },
+    {
+      "id": "mo4.s3.p2",
+      "type": "text",
+      "text": "Choosing the system wisely helps. A falling ball alone is not isolated, because gravity acts on it. But the ball and Earth together form an isolated system, and Earth's tiny momentum change is the equal and opposite partner of the ball's."
+    },
+    {
+      "id": "mo4.s3.q1",
+      "type": "exercise",
+      "question": "A cart rolls along a rough floor and slows down. Why is its momentum not conserved?",
+      "options": [
+        "Friction is an external force on the cart",
+        "Momentum is never conserved",
+        "The cart has lost mass"
+      ],
+      "answer": 0,
+      "right": "Correct. An external net force changes the momentum of the cart.",
+      "wrong": "Not quite. Friction from the floor is an external force, so the system of the cart alone is not isolated."
+    },
+    {
+      "id": "mo4.s4",
+      "type": "section",
+      "text": "Common mistakes"
+    },
+    {
+      "id": "mo4.s4.p1",
+      "type": "text",
+      "text": "Do not forget the signs. Objects moving toward each other have momenta of opposite sign, and ignoring this gives a wrong total. Also remember that conservation applies to the total momentum of the system, not to the momentum of each object, which usually changes."
+    },
+    {
+      "id": "mo4.s4.q1",
+      "type": "exercise",
+      "question": "Two objects collide in an isolated system. Object A loses 6.0 kg·m·s⁻¹ of momentum. What happens to object B?",
+      "options": [
+        "It gains 6.0 kg·m·s⁻¹",
+        "It loses 6.0 kg·m·s⁻¹",
+        "Its momentum does not change"
+      ],
+      "answer": 0,
+      "right": "Correct. The total must stay constant, so B gains what A loses.",
+      "wrong": "Not quite. The total is conserved, so the momentum A loses is gained by B."
+    },
+    {
+      "id": "mo4.s5",
+      "type": "section",
+      "text": "Summary"
+    },
+    {
+      "id": "mo4.s5.p1",
+      "type": "text",
+      "text": "The total momentum of an isolated system stays constant: p_before = p_after."
+    },
+    {
+      "id": "mo4.s5.p2",
+      "type": "text",
+      "text": "Add the momenta with signs, then set the total before equal to the total after to find an unknown velocity."
+    },
+    {
+      "id": "mo4.s5.p3",
+      "type": "text",
+      "text": "External forces such as friction change the total momentum, so we must choose the system carefully."
+    }
+  ]
+}

@@ -1,0 +1,172 @@
+{
+  "id": "thermal-expansion-and-conduction",
+  "title": "Thermal expansion and conduction",
+  "stage": "Matter & Materials",
+  "blocks": [
+    {
+      "id": "thermal-expansion-and-conduction.s1",
+      "type": "section",
+      "text": "Expansion"
+    },
+    {
+      "id": "thermal-expansion-and-conduction.s1.p1",
+      "type": "text",
+      "text": "Most solids expand when heated: ΔL = αLΔT, where α is the coefficient of linear expansion."
+    },
+    {
+      "id": "thermal-expansion-and-conduction.dia",
+      "type": "diagram",
+      "shapes": "R 40 10 20 40;A 8 30 38 30;A 62 30 92 30;D 40 55 60 55;T 20 20 hot;T 80 20 cold;T 50 57 d;T 50 30 area A",
+      "caption": "Heat flows through the slab from the hot face to the cold face. A thicker slab slows the flow."
+    },
+    {
+      "id": "thermal-expansion-and-conduction.s2",
+      "type": "section",
+      "text": "Conduction"
+    },
+    {
+      "id": "thermal-expansion-and-conduction.s2.p1",
+      "type": "text",
+      "text": "Heat flows from hot to cold at a rate P = kAΔT/d through a slab of thickness d and thermal conductivity k."
+    },
+    {
+      "id": "thermal-expansion-and-conduction.more1",
+      "type": "section",
+      "text": "Why solids expand"
+    },
+    {
+      "id": "thermal-expansion-and-conduction.more1.p1",
+      "type": "text",
+      "text": "Atoms in a solid vibrate about fixed positions. Heating makes them vibrate with more energy, and their average separation increases slightly. The atoms themselves do not get bigger. Every length in the object grows by the same fraction, including the diameter of a hole, which gets larger as though it were filled with the same material."
+    },
+    {
+      "id": "thermal-expansion-and-conduction.more1.p2",
+      "type": "text",
+      "text": "In ΔL = αLΔT, L is the original length and ΔT the change in temperature. A change of one kelvin equals a change of one degree Celsius, so either unit works for a difference."
+    },
+    {
+      "id": "thermal-expansion-and-conduction.more2",
+      "type": "section",
+      "text": "Engineering for expansion"
+    },
+    {
+      "id": "thermal-expansion-and-conduction.more2.p1",
+      "type": "text",
+      "text": "Bridges have expansion joints, long pipes have bends or loops, and overhead cables are hung with some slack. Without room to expand or contract, large forces build up and can buckle or crack a structure."
+    },
+    {
+      "id": "thermal-expansion-and-conduction.more2.p2",
+      "type": "text",
+      "text": "A bimetallic strip joins two metals with different values of α. When heated, it bends towards the metal that expands less. This can open or close a switch in a thermostat."
+    },
+    {
+      "id": "thermal-expansion-and-conduction.more3",
+      "type": "section",
+      "text": "Worked example: a bridge"
+    },
+    {
+      "id": "thermal-expansion-and-conduction.more3.p1",
+      "type": "text",
+      "text": "A steel span of 50 m goes from 15 °C to 45 °C. With α = 1.2 × 10⁻⁵ K⁻¹, ΔL = 1.2 × 10⁻⁵ × 50 × 30 = 0.018 m, or 18 mm. The joint must leave at least this much space."
+    },
+    {
+      "id": "thermal-expansion-and-conduction.more4",
+      "type": "section",
+      "text": "Three ways heat moves"
+    },
+    {
+      "id": "thermal-expansion-and-conduction.more4.p1",
+      "type": "text",
+      "text": "Conduction passes energy through a material by interactions between neighbouring particles. Metals conduct especially well because free electrons carry energy through them. Convection moves energy by the bulk flow of a fluid: warm fluid is less dense and rises. Radiation transfers energy by electromagnetic waves and needs no material."
+    },
+    {
+      "id": "thermal-expansion-and-conduction.more5",
+      "type": "section",
+      "text": "Reading the conduction equation"
+    },
+    {
+      "id": "thermal-expansion-and-conduction.more5.p1",
+      "type": "text",
+      "text": "The rate P is measured in watts. It grows with area A and temperature difference ΔT, and falls as thickness d increases. The thermal conductivity k describes the material. Copper has a high k, while wool, foam and still air have low values and act as insulators."
+    },
+    {
+      "id": "thermal-expansion-and-conduction.more6",
+      "type": "section",
+      "text": "Worked example: a window"
+    },
+    {
+      "id": "thermal-expansion-and-conduction.more6.p1",
+      "type": "text",
+      "text": "A window of area 1.5 m² and thickness 4.0 mm has its surfaces 3.0 K apart. With k = 0.80, P = 0.80 × 1.5 × 3.0 / 0.0040 = 900 W."
+    },
+    {
+      "id": "thermal-expansion-and-conduction.more6.p2",
+      "type": "text",
+      "text": "The surface temperatures differ by much less than the indoor and outdoor air temperatures, because thin layers of still air near the glass also resist the flow. Double glazing uses a trapped gas layer to reduce the loss further."
+    },
+    {
+      "id": "thermal-expansion-and-conduction.more7",
+      "type": "section",
+      "text": "Common mistakes"
+    },
+    {
+      "id": "thermal-expansion-and-conduction.more7.p1",
+      "type": "text",
+      "text": "Convert millimetres to metres in d. Use the temperature difference across the material, not either temperature alone. In expansion questions, the formula gives the change in length, so add it to the original if the new length is asked for. Heat and temperature are also different things: temperature describes how hot something is, while heat is energy transferred because of a temperature difference."
+    },
+    {
+      "id": "thermal-expansion-and-conduction.extra",
+      "type": "section",
+      "text": "Keeping heat in or out"
+    },
+    {
+      "id": "thermal-expansion-and-conduction.extra.p1",
+      "type": "text",
+      "text": "A vacuum flask shows all three processes being limited. The vacuum between its two walls stops conduction and convection across the gap. Shiny surfaces reduce radiation. The stopper reduces losses by convection and evaporation."
+    },
+    {
+      "id": "thermal-expansion-and-conduction.extra.p2",
+      "type": "text",
+      "text": "In a hot climate, the same ideas keep buildings cool. Reflective roofing absorbs less radiation, a ceiling adds a layer of trapped air, and high openings let warm air escape by convection. Thick walls also slow the flow of heat into the rooms during the day."
+    },
+    {
+      "id": "thermal-expansion-and-conduction.q1",
+      "type": "exercise",
+      "question": "A 20 m steel rail warms by 30 K (α = 1.2 × 10⁻⁵ K⁻¹). How much longer is it?",
+      "options": [
+        "0.72 mm",
+        "7.2 mm",
+        "72 mm"
+      ],
+      "answer": 1,
+      "right": "Correct. ΔL = αLΔT.",
+      "wrong": "Not quite. ΔL = αLΔT."
+    },
+    {
+      "id": "thermal-expansion-and-conduction.q2",
+      "type": "exercise",
+      "question": "Glass of area 2.0 m², 5.0 mm thick, has 15 K across it (k = 0.80 W·m⁻¹·K⁻¹). Heat flow rate?",
+      "options": [
+        "24 W",
+        "120 W",
+        "4.8 kW"
+      ],
+      "answer": 2,
+      "right": "Correct. P = 0.80 × 2.0 × 15 / 0.005.",
+      "wrong": "Not quite. P = 0.80 × 2.0 × 15 / 0.005."
+    },
+    {
+      "id": "thermal-expansion-and-conduction.q3",
+      "type": "exercise",
+      "question": "What happens to the rate if the thickness doubles?",
+      "options": [
+        "It halves",
+        "It doubles",
+        "It is unchanged"
+      ],
+      "answer": 0,
+      "right": "Correct. P is inversely proportional to d.",
+      "wrong": "Not quite. P is inversely proportional to d."
+    }
+  ]
+}

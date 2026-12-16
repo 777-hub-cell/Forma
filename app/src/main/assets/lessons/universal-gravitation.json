@@ -1,0 +1,186 @@
+{
+  "id": "universal-gravitation",
+  "title": "Newton's law of universal gravitation",
+  "stage": "Classical Mechanics",
+  "blocks": [
+    {
+      "id": "gr1.s0",
+      "type": "section",
+      "text": "Gravity acts between all masses"
+    },
+    {
+      "id": "gr1.s0.p1",
+      "type": "text",
+      "text": "An apple falls to the ground, the Moon circles the Earth, and the planets circle the Sun. Newton realised that one law explains all of these. Every object with mass attracts every other object with mass. The force is called gravity, and it always pulls the two objects toward each other."
+    },
+    {
+      "id": "gr1.s0.p2",
+      "type": "text",
+      "text": "Newton's law of universal gravitation states that the force is proportional to the product of the two masses and inversely proportional to the square of the distance between their centres."
+    },
+    {
+      "id": "gr1.s0.e1",
+      "type": "equation",
+      "latex": "F = G × m_1 × m_2 / r^2",
+      "caption": "Newton's law of universal gravitation."
+    },
+    {
+      "id": "gr1.s0.p3",
+      "type": "text",
+      "text": "Here m₁ and m₂ are the masses, r is the distance between their centres, and G is the gravitational constant, G = 6.67 × 10⁻¹¹ N·m²·kg⁻². The force is measured in newtons."
+    },
+    {
+      "id": "gr1.s0.q1",
+      "type": "exercise",
+      "question": "In the law of universal gravitation, what does r represent?",
+      "options": [
+        "The distance between the centres of the two masses",
+        "The radius of the smaller object",
+        "The height above the ground"
+      ],
+      "answer": 0,
+      "right": "Correct. r is measured from centre to centre.",
+      "wrong": "Not quite. In F = G m₁ m₂ / r², r is the distance between the centres of the two masses."
+    },
+    {
+      "id": "gr1.s1",
+      "type": "section",
+      "text": "Why we do not notice it"
+    },
+    {
+      "id": "gr1.s1.p1",
+      "type": "text",
+      "text": "The constant G is extremely small, so the force between everyday objects is tiny. Worked example 1: Two 1000 kg masses are 1.0 m apart. Then F = 6.67 × 10⁻¹¹ × 1000 × 1000 / 1.0² = 6.67 × 10⁻⁵ N. This is far too small to notice. Gravity becomes obvious only when at least one object is enormous, such as a planet."
+    },
+    {
+      "id": "gr1.s1.q1",
+      "type": "exercise",
+      "question": "Two 1000 kg masses are 1.0 m apart. What is the gravitational force between them?",
+      "options": [
+        "6.67 × 10⁻⁵ N",
+        "6.67 × 10⁻¹¹ N",
+        "6.67 × 10⁻² N"
+      ],
+      "answer": 0,
+      "right": "Correct. F = G × 1000 × 1000 / 1.0² = 6.67 × 10⁻⁵ N.",
+      "wrong": "Not quite. Multiply G by both masses, 10⁶ kg², and divide by 1.0² to get 6.67 × 10⁻⁵ N."
+    },
+    {
+      "id": "gr1.s2",
+      "type": "section",
+      "text": "A person on the Earth"
+    },
+    {
+      "id": "gr1.s2.p1",
+      "type": "text",
+      "text": "Worked example 2: A 70 kg person stands on the Earth's surface. Take the Earth's mass as 5.97 × 10²⁴ kg and its radius as 6.37 × 10⁶ m. The distance between centres is the Earth's radius, so F = 6.67 × 10⁻¹¹ × 5.97 × 10²⁴ × 70 / (6.37 × 10⁶)² ≈ 687 N. This is the person's weight, close to 70 × 9.8 = 686 N."
+    },
+    {
+      "id": "gr1.s2.q1",
+      "type": "exercise",
+      "question": "A 70 kg person stands on the Earth's surface. What is the approximate gravitational force from the Earth?",
+      "options": [
+        "687 N",
+        "70 N",
+        "6.9 N"
+      ],
+      "answer": 0,
+      "right": "Correct. The result is about 687 N, which is the person's weight.",
+      "wrong": "Not quite. Use r = 6.37 × 10⁶ m for the distance, and the result is about 687 N."
+    },
+    {
+      "id": "gr1.s3",
+      "type": "section",
+      "text": "Action and reaction"
+    },
+    {
+      "id": "gr1.s3.p1",
+      "type": "text",
+      "text": "The Earth pulls the person with 687 N. By Newton's third law, the person pulls the Earth with a force of exactly the same size, 687 N, in the opposite direction. The two forces act on different objects. The Earth barely moves because its mass is enormous, so its acceleration is tiny."
+    },
+    {
+      "id": "gr1.s3.q1",
+      "type": "exercise",
+      "question": "The Earth pulls a person with a force of 687 N. What force does the person exert on the Earth?",
+      "options": [
+        "687 N, toward the person",
+        "0 N, because the Earth is so heavy",
+        "Much less than 687 N"
+      ],
+      "answer": 0,
+      "right": "Correct. The two forces form a third-law pair, equal in size and opposite in direction.",
+      "wrong": "Not quite. Gravitational forces come in third-law pairs, so the person pulls the Earth with 687 N."
+    },
+    {
+      "id": "gr1.s4",
+      "type": "section",
+      "text": "Earth and Moon"
+    },
+    {
+      "id": "gr1.s4.p1",
+      "type": "text",
+      "text": "Worked example 3: The Moon has a mass of 7.35 × 10²² kg and is 3.84 × 10⁸ m from the Earth. The force between them is F = 6.67 × 10⁻¹¹ × 5.97 × 10²⁴ × 7.35 × 10²² / (3.84 × 10⁸)² ≈ 2.0 × 10²⁰ N. This huge force keeps the Moon on its curved path around the Earth."
+    },
+    {
+      "id": "gr1.s4.q1",
+      "type": "exercise",
+      "question": "Roughly how large is the gravitational force between the Earth and the Moon?",
+      "options": [
+        "2.0 × 10²⁰ N",
+        "2.0 × 10¹⁰ N",
+        "2.0 × 10³⁰ N"
+      ],
+      "answer": 0,
+      "right": "Correct. The calculation gives about 2.0 × 10²⁰ N.",
+      "wrong": "Not quite. Substitute the two masses and the distance 3.84 × 10⁸ m, which gives about 2.0 × 10²⁰ N."
+    },
+    {
+      "id": "gr1.s5",
+      "type": "section",
+      "text": "Common mistakes"
+    },
+    {
+      "id": "gr1.s5.p1",
+      "type": "text",
+      "text": "The most common mistake is to use the height above the surface instead of the distance from the centre. Another is to forget to square the distance. Distances must also be in metres, not kilometres, because G is defined in SI units."
+    },
+    {
+      "id": "gr1.s5.p2",
+      "type": "text",
+      "text": "It is also a mistake to think that the heavier object pulls harder. Both objects exert forces of equal size on each other."
+    },
+    {
+      "id": "gr1.s5.q1",
+      "type": "exercise",
+      "question": "A student uses 6370 km directly in F = G m₁ m₂ / r². What should they do first?",
+      "options": [
+        "Convert it to 6.37 × 10⁶ m",
+        "Square it",
+        "Divide it by 2"
+      ],
+      "answer": 0,
+      "right": "Correct. G is in SI units, so the distance must be in metres.",
+      "wrong": "Not quite. Convert kilometres to metres, so 6370 km becomes 6.37 × 10⁶ m."
+    },
+    {
+      "id": "gr1.s6",
+      "type": "section",
+      "text": "Summary"
+    },
+    {
+      "id": "gr1.s6.p1",
+      "type": "text",
+      "text": "Every pair of masses attracts with a force F = G × m₁ × m₂ / r², where r is the distance between centres."
+    },
+    {
+      "id": "gr1.s6.p2",
+      "type": "text",
+      "text": "The constant is G = 6.67 × 10⁻¹¹ N·m²·kg⁻², so the force is noticeable only when a mass is very large."
+    },
+    {
+      "id": "gr1.s6.p3",
+      "type": "text",
+      "text": "The two forces of a pair are equal in size and opposite in direction."
+    }
+  ]
+}

@@ -10,13 +10,22 @@ import androidx.compose.runtime.Composable
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
-import androidx.compose.ui.geometry.Offset
-import androidx.compose.ui.graphics.StrokeCap
-import androidx.compose.ui.graphics.drawscope.DrawScope
 import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
+
+@Composable
+internal fun LevelBadge(text: String, modifier: Modifier = Modifier) {
+    Box(
+        modifier
+            .background(Paper, RoundedCornerShape(999.dp))
+            .border(1.dp, Track, RoundedCornerShape(999.dp))
+            .padding(horizontal = 10.dp, vertical = 4.dp)
+    ) {
+        Label(text, 11, AccentOnPaper, FontWeight.Medium)
+    }
+}
 
 @Composable
 fun SubjectScreen(
@@ -43,6 +52,10 @@ fun SubjectScreen(
             Column(
                 Modifier.fillMaxWidth().background(CardColor, RoundedCornerShape(24.dp)).padding(16.dp)
             ) {
+                subject.level?.let { levelText ->
+                    LevelBadge(levelText)
+                    Spacer(Modifier.height(12.dp))
+                }
                 Label(subject.headline, 22, weight = FontWeight.Medium)
                 Spacer(Modifier.height(14.dp))
                 Label(subject.description, 13, Muted)
@@ -83,7 +96,11 @@ private fun TopicRow(number: Int, topic: Topic, onClick: () -> Unit) {
         ) { SvgIcon(topic.icon.svg(), 24.dp, Coral) }
         Column(Modifier.weight(1f).padding(horizontal = 12.dp)) {
             Label(topic.title, 15, weight = FontWeight.Medium)
-            Spacer(Modifier.height(10.dp))
+            topic.level?.let { levelText ->
+                Spacer(Modifier.height(4.dp))
+                Label(levelText, 11, AccentOnPaper, FontWeight.Medium)
+            }
+            Spacer(Modifier.height(8.dp))
             Label(topic.summary, 12, Muted)
         }
         SvgIcon(Svg.Chevron, 20.dp, Muted)
@@ -109,5 +126,6 @@ private fun TopicIcon.svg() = when (this) {
     TopicIcon.Orbit -> Svg.Orbit
     TopicIcon.Waves -> Svg.Waves
     TopicIcon.Bolt -> Svg.Bolt
+    TopicIcon.Cube -> Svg.Cube
     TopicIcon.Thermometer -> Svg.Thermometer
 }

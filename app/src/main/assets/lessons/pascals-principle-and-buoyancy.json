@@ -1,0 +1,121 @@
+{
+  "id": "pascals-principle-and-buoyancy",
+  "title": "Pascal's Principle and Archimedes' Buoyancy",
+  "stage": "Matter & Materials",
+  "blocks": [
+    {
+      "id": "fl2.s1",
+      "type": "section",
+      "text": "Pascal's Principle and hydraulic lifts"
+    },
+    {
+      "id": "fl2.s1.p1",
+      "type": "text",
+      "text": "Because liquids are nearly incompressible, squeezing an enclosed liquid at one point transmits pressure changes throughout the entire fluid without loss. Pascal's principle states that any external pressure applied to an enclosed, incompressible fluid is transmitted undiminished to every portion of the fluid and to the walls of its container."
+    },
+    {
+      "id": "fl2.s1.p2",
+      "type": "text",
+      "text": "Hydraulic car brakes, garage vehicle lifts, and excavator arms use Pascal's principle to multiply force dramatically. Consider two connected fluid-filled cylinders at the same height: a narrow master piston of small cross-sectional area A_1 and a wide slave piston of large cross-sectional area A_2. Pushing down on the small piston with force F_1 creates an extra fluid pressure ΔP = F_1 / A_1. By Pascal's principle, that exact same pressure ΔP pushes upward on the large piston, generating an output force F_2 = ΔP × A_2:"
+    },
+    {
+      "id": "fl2.s1.e1",
+      "latex": "F_1 / A_1 = F_2 / A_2     so     F_2 = F_1 \\times (A_2 / A_1)",
+      "caption": "Hydraulic force multiplication: force increases in direct proportion to piston area ratio A_2 / A_1.",
+      "type": "equation"
+    },
+    {
+      "id": "fl2.s1.p3",
+      "type": "text",
+      "text": "Worked example 1 (hydraulic garage lift): A mechanic applies a force of F_1 = 250 N to a small input piston of area A_1 = 0.010 m² in order to lift a car resting on a large output piston of area A_2 = 0.60 m². Since the output area is 60 times larger than the input area (A_2 / A_1 = 60), the upward force on the large piston is F_2 = 250 N × (0.60 / 0.010) = 15 000 N (enough to lift a 1500 kg car!). Does this violate conservation of energy? Not at all: because fluid volume is conserved (A_1 × d_1 = A_2 × d_2), the mechanic must push the small piston down 60 cm to raise the car by 1 cm, so input work F_1 × d_1 equals output work F_2 × d_2!"
+    },
+    {
+      "id": "fl2.s1.q1",
+      "type": "exercise",
+      "question": "In a hydraulic lift, the input piston has area 0.020 m² and the output piston has area 0.50 m². If a force of 160 N is pushed onto the input piston, what upward force is exerted by the output piston?",
+      "options": [
+        "4000 N",
+        "6.4 N",
+        "8000 N"
+      ],
+      "answer": 0,
+      "right": "Correct. F_2 = F_1 × (A_2 / A_1) = 160 N × (0.50 / 0.020) = 160 × 25 = 4000 N.",
+      "wrong": "Not quite. Multiply the input force (160 N) by the area ratio A_2 / A_1 = 0.50 / 0.020 = 25."
+    },
+    {
+      "id": "fl2.s2",
+      "type": "section",
+      "text": "Archimedes' Principle and buoyant force"
+    },
+    {
+      "id": "fl2.s2.p1",
+      "type": "text",
+      "text": "Why does a submerged rock feel noticeably lighter underwater than in air? Because fluid pressure increases with depth (P = ρ × g × h), the upward fluid pressure pushing on the bottom of a submerged object is greater than the downward fluid pressure pushing on its top! The net upward force exerted by a fluid on an immersed object is called the buoyant force (or upthrust, F_b). Archimedes' principle states that the buoyant force acting on an object wholly or partially immersed in a fluid is equal in magnitude to the weight of the fluid displaced by the object:"
+    },
+    {
+      "id": "fl2.s2.e1",
+      "latex": "F_b = m_{fluid} \\times g = ρ_{fluid} \\times g \\times V_{submerged}",
+      "caption": "Archimedes' principle: use the density of the FLUID (ρ_fluid) and the submerged volume (V_submerged).",
+      "type": "equation"
+    },
+    {
+      "id": "fl2.s2.p2",
+      "type": "text",
+      "text": "Comparing an object's average density ρ_obj with the fluid's density ρ_fluid immediately predicts floating or sinking: (1) If ρ_obj > ρ_fluid, the object's weight exceeds the maximum buoyant force even when fully submerged, so it sinks (and its apparent weight underwater is W_apparent = W_air - F_b). (2) If ρ_obj < ρ_fluid, the object rises until only enough of its volume remains submerged to displace a weight of fluid equal to the object's entire weight (F_b = W_obj), floating in equilibrium—the fraction submerged equals ρ_obj / ρ_fluid!"
+    },
+    {
+      "id": "fl2.s2.p3",
+      "type": "text",
+      "text": "Worked example 2 (apparent weight underwater): A solid granite block of volume V = 0.040 m³ and weight in air W_air = 1040 N is completely submerged in fresh water (ρ_water = 1000 kg·m⁻³, g = 9.8 m·s⁻²). First, find the buoyant force: F_b = 1000 × 9.8 × 0.040 = 392 N upward. Second, find the apparent weight (spring scale reading) while submerged: W_apparent = 1040 N - 392 N = 648 N."
+    },
+    {
+      "id": "fl2.s2.q1",
+      "type": "exercise",
+      "question": "A solid metal cube of volume 0.0050 m³ is completely submerged in seawater of density 1020 kg·m⁻³ (g = 9.8 m·s⁻²). What is the upward buoyant force acting on the cube?",
+      "options": [
+        "50 N (49.98 N)",
+        "5.1 N",
+        "500 N"
+      ],
+      "answer": 0,
+      "right": "Correct. F_b = ρ_fluid × g × V_sub = 1020 × 9.8 × 0.0050 = 49.98 N ≈ 50 N.",
+      "wrong": "Not quite. Use F_b = ρ_fluid × g × V_submerged = 1020 × 9.8 × 0.0050."
+    },
+    {
+      "id": "fl2.s3",
+      "type": "section",
+      "text": "Why steel ships float"
+    },
+    {
+      "id": "fl2.s3.p1",
+      "type": "text",
+      "text": "Solid steel has a density of 7850 kg·m⁻³, yet a steel cargo ship floats because its hollow hull encloses a huge volume of air, making the ship's AVERAGE density (total mass divided by total displaced hull volume) far less than 1000 kg·m⁻³."
+    },
+    {
+      "id": "fl2.s3.q1",
+      "type": "exercise",
+      "question": "A block of ice of density 920 kg·m⁻³ floats in pure water of density 1000 kg·m⁻³. What percentage of the ice block's volume is submerged below the water surface?",
+      "options": [
+        "92%",
+        "8%",
+        "100%"
+      ],
+      "answer": 0,
+      "right": "Correct. Floating equilibrium requires F_b = W_ice, so V_sub / V_total = ρ_ice / ρ_water = 920 / 1000 = 0.92 (92%).",
+      "wrong": "Not quite. For a floating object, the submerged volume fraction equals ρ_object / ρ_fluid = 920 / 1000 = 92%."
+    },
+    {
+      "id": "fl2.s3.q2",
+      "type": "exercise",
+      "question": "A stone weighs 80 N in air and reads 55 N on a spring scale when completely immersed in water. What is the magnitude of the buoyant force on the stone?",
+      "options": [
+        "25 N",
+        "135 N",
+        "55 N"
+      ],
+      "answer": 0,
+      "right": "Correct. The buoyant force accounts for the apparent weight loss: F_b = W_air - W_submerged = 80 N - 55 N = 25 N.",
+      "wrong": "Not quite. Subtract the submerged reading (55 N) from the weight in air (80 N) to find the upward buoyant force."
+    }
+  ]
+}

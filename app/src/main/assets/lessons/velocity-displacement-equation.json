@@ -1,0 +1,235 @@
+{
+  "id": "velocity-displacement-equation",
+  "title": "The velocity-displacement equation",
+  "stage": "Classical Mechanics",
+  "blocks": [
+    {
+      "id": "eom5.s0",
+      "type": "section",
+      "text": "Solving motion problems without knowing the time"
+    },
+    {
+      "id": "eom5.s0.p1",
+      "type": "text",
+      "text": "Suppose an object accelerates uniformly from v_i to v_f across a displacement Δx with constant acceleration a, and the elapsed time t is not given. How can you relate v_f, v_i, a, and Δx directly?"
+    },
+    {
+      "id": "eom5.s0.p2",
+      "type": "text",
+      "text": "By eliminating time t between the velocity-time and displacement-time equations for constant acceleration, we get an equation linking final velocity squared, initial velocity squared, acceleration, and displacement."
+    },
+    {
+      "id": "eom5.s0.q1",
+      "type": "exercise",
+      "question": "Which equation connects v_f, v_i, a, and Δx without needing time t?",
+      "options": [
+        "v_f² = v_i² + 2 × a × Δx",
+        "v_f = v_i + a × Δx",
+        "Δx = v_i + 2 × a × v_f"
+      ],
+      "answer": 0,
+      "right": "Correct. v_f² = v_i² + 2 × a × Δx relates v_f, v_i, a, and Δx directly.",
+      "wrong": "Not quite. Check the powers and factors: v_f² = v_i² + 2 × a × Δx."
+    },
+    {
+      "id": "eom5.s1",
+      "type": "section",
+      "text": "Deriving the velocity-displacement equation"
+    },
+    {
+      "id": "eom5.s1.p1",
+      "type": "text",
+      "text": "From v_f = v_i + a × t, we can write t = (v_f - v_i) / a (when a is not zero). Substitute this expression for t into Δx = ((v_i + v_f) / 2) × t."
+    },
+    {
+      "id": "eom5.s1.p2",
+      "type": "text",
+      "text": "Multiplying ((v_i + v_f) / 2) by ((v_f - v_i) / a) gives Δx = (v_f² - v_i²) / (2 × a). Multiplying both sides by 2 × a and adding v_i² gives the velocity-displacement equation."
+    },
+    {
+      "id": "eom5.s1.e1",
+      "type": "equation",
+      "latex": "v_f^2 = v_i^2 + 2 \\times a \\times \\Delta x",
+      "caption": "Final velocity squared equals initial velocity squared plus 2 times acceleration times displacement."
+    },
+    {
+      "id": "eom5.s1.p3",
+      "type": "text",
+      "text": "Remember that v_f² is the square of final velocity, so to find v_f you take the square root of v_f² and choose the sign matching the direction of motion."
+    },
+    {
+      "id": "eom5.s1.q1",
+      "type": "exercise",
+      "question": "If v_f² = 100 (m·s⁻¹)² for an object moving in the positive direction, what is v_f?",
+      "options": [
+        "+10 m·s⁻¹",
+        "+50 m·s⁻¹",
+        "+200 m·s⁻¹"
+      ],
+      "answer": 0,
+      "right": "Correct. The positive square root of 100 (m·s⁻¹)² is +10 m·s⁻¹.",
+      "wrong": "Not quite. Take the square root of 100 (not half of 100 or double 100) to get +10 m·s⁻¹."
+    },
+    {
+      "id": "eom5.s2",
+      "type": "section",
+      "text": "Direction and signed displacement"
+    },
+    {
+      "id": "eom5.s2.p1",
+      "type": "text",
+      "text": "In v_f² = v_i² + 2 × a × Δx, both a and Δx carry signs according to your chosen positive direction. Consider a path of {eom5.j1.forward} m forward and {eom5.j1.back} m backward."
+    },
+    {
+      "id": "eom5.j1",
+      "type": "journey",
+      "forward": 12,
+      "back": 4
+    },
+    {
+      "id": "eom5.s2.p2",
+      "type": "text",
+      "text": "The net displacement is +{eom5.j1.finish} m while distance is {eom5.j1.distance} m. When slowing down in the positive direction, a is negative, so 2 × a × Δx is negative and v_f² is smaller than v_i²."
+    },
+    {
+      "id": "eom5.s2.q1",
+      "type": "exercise",
+      "question": "When a car moving in the positive direction slows down with negative acceleration a, how does v_f² compare with v_i²?",
+      "options": [
+        "v_f² is smaller than v_i²",
+        "v_f² is larger than v_i²",
+        "v_f² is always zero"
+      ],
+      "answer": 0,
+      "right": "Correct. With v_i > 0 and a < 0 for positive Δx, 2 × a × Δx is negative, so v_f² < v_i².",
+      "wrong": "Not quite. Slowing down in the positive direction reduces the magnitude of velocity, making v_f² smaller than v_i²."
+    },
+    {
+      "id": "eom5.s3",
+      "type": "section",
+      "text": "Worked examples using v_f² = v_i² + 2 × a × Δx"
+    },
+    {
+      "id": "eom5.s3.p1",
+      "type": "text",
+      "text": "Worked example 1 (finding final velocity from rest): An object starts from rest (v_i = 0 m·s⁻¹) and accelerates uniformly at +4 m·s⁻² across a displacement Δx = +18 m."
+    },
+    {
+      "id": "eom5.s3.p2",
+      "type": "text",
+      "text": "Substitute with units: v_f² = (0 m·s⁻¹)² + 2(+4 m·s⁻²)(+18 m) = 0 + 144 (m·s⁻¹)². Taking the positive square root gives v_f = +12 m·s⁻¹."
+    },
+    {
+      "id": "eom5.s3.q1",
+      "type": "exercise",
+      "question": "Starting from rest (v_i = 0 m·s⁻¹) with a = +4 m·s⁻² and Δx = +18 m, what is v_f?",
+      "options": [
+        "+144 m·s⁻¹",
+        "+12 m·s⁻¹",
+        "+72 m·s⁻¹"
+      ],
+      "answer": 1,
+      "right": "Correct. v_f² = 2(4)(18) = 144 (m·s⁻¹)², so v_f = +12 m·s⁻¹.",
+      "wrong": "Not quite. 144 is v_f²; take its square root to find v_f = +12 m·s⁻¹."
+    },
+    {
+      "id": "eom5.s3.p3",
+      "type": "text",
+      "text": "Worked example 2 (finding acceleration when stopping): A car moving at v_i = +20 m·s⁻¹ brakes uniformly and comes to rest (v_f = 0 m·s⁻¹) over a displacement Δx = +40 m."
+    },
+    {
+      "id": "eom5.s3.p4",
+      "type": "text",
+      "text": "Substitute with units into v_f² = v_i² + 2 × a × Δx: (0 m·s⁻¹)² = (+20 m·s⁻¹)² + 2(a)(+40 m), so 0 = 400 (m·s⁻¹)² + (80 m)a. Subtracting 400 gives (80 m)a = -400 (m·s⁻¹)², so a = -400 / 80 = -5 m·s⁻²."
+    },
+    {
+      "id": "eom5.s3.q2",
+      "type": "exercise",
+      "question": "An object with v_i = +20 m·s⁻¹ stops (v_f = 0 m·s⁻¹) over Δx = +40 m. What is its acceleration?",
+      "options": [
+        "-5 m·s⁻²",
+        "+5 m·s⁻²",
+        "-10 m·s⁻²"
+      ],
+      "answer": 0,
+      "right": "Correct. 0 = 400 + 80a gives 80a = -400, so a = -5 m·s⁻².",
+      "wrong": "Not quite. Use 0 = 20² + 2(a)(40) and solve 80a = -400 to get -5 m·s⁻²."
+    },
+    {
+      "id": "eom5.s3.p5",
+      "type": "text",
+      "text": "Worked example 3 (finding displacement from velocity change): A trolley accelerates uniformly from v_i = +2 m·s⁻¹ to v_f = +6 m·s⁻¹ with acceleration a = +2 m·s⁻²."
+    },
+    {
+      "id": "eom5.s3.p6",
+      "type": "text",
+      "text": "Substitute with units: (+6 m·s⁻¹)² = (+2 m·s⁻¹)² + 2(+2 m·s⁻²)Δx, which gives 36 = 4 + 4Δx. Subtract 4 to get 32 = 4Δx, so Δx = +8 m."
+    },
+    {
+      "id": "eom5.s3.q3",
+      "type": "exercise",
+      "question": "With v_i = +2 m·s⁻¹, v_f = +6 m·s⁻¹, and a = +2 m·s⁻², what is Δx?",
+      "options": [
+        "+16 m",
+        "+4 m",
+        "+8 m"
+      ],
+      "answer": 2,
+      "right": "Correct. 6² - 2² = 36 - 4 = 32, and 32 / (2 × 2) = +8 m.",
+      "wrong": "Not quite. Square both velocities first (36 and 4), subtract to get 32, and divide by 4 to get +8 m."
+    },
+    {
+      "id": "eom5.s4",
+      "type": "section",
+      "text": "Common mistakes"
+    },
+    {
+      "id": "eom5.s4.p1",
+      "type": "text",
+      "text": "Forgetting to take the square root of v_f² at the end leaves v_f² instead of v_f. Always take the square root when solving for v_f or v_i."
+    },
+    {
+      "id": "eom5.s4.p2",
+      "type": "text",
+      "text": "Forgetting the factor of 2 in 2 × a × Δx is another common slip. Check that you divide by 2 × a, not just a, when solving for Δx."
+    },
+    {
+      "id": "eom5.s4.p3",
+      "type": "text",
+      "text": "Squaring (v_f - v_i) as a single quantity instead of squaring v_f and v_i separately violates algebra rules. Use v_f² and v_i² as written in the equation."
+    },
+    {
+      "id": "eom5.s4.q1",
+      "type": "exercise",
+      "question": "If v_f² = 144 (m·s⁻¹)², what mistake is made if you report 144 m·s⁻¹ as the final velocity?",
+      "options": [
+        "Forgetting to take the square root of v_f²",
+        "Multiplying by 2 instead of dividing by 2",
+        "Using a negative sign for displacement"
+      ],
+      "answer": 0,
+      "right": "Correct. 144 is the value of v_f², so you must take its square root to find v_f.",
+      "wrong": "Not quite. You need to take the square root of 144 to get v_f."
+    },
+    {
+      "id": "eom5.s5",
+      "type": "section",
+      "text": "Summary"
+    },
+    {
+      "id": "eom5.s5.p1",
+      "type": "text",
+      "text": "Eliminating time t for uniform acceleration gives v_f² = v_i² + 2 × a × Δx."
+    },
+    {
+      "id": "eom5.s5.p2",
+      "type": "text",
+      "text": "Include the factor of 2 and consistent signs for a and Δx, and remember to take the square root when solving for velocity."
+    },
+    {
+      "id": "eom5.s5.p3",
+      "type": "text",
+      "text": "Carry SI units through every calculation step so your final value has the right unit."
+    }
+  ]
+}

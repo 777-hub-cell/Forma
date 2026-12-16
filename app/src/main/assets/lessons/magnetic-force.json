@@ -1,0 +1,135 @@
+{
+  "id": "magnetic-force",
+  "title": "Magnetic force on wires and charges",
+  "stage": "Electricity & Magnetism",
+  "blocks": [
+    {
+      "id": "magnetic-force.s1",
+      "type": "section",
+      "text": "Force on a wire"
+    },
+    {
+      "id": "magnetic-force.s1.p1",
+      "type": "text",
+      "text": "A wire of length L carrying current I across a field B feels F = BIL sin θ, where θ is the angle between wire and field."
+    },
+    {
+      "id": "magnetic-force.dia",
+      "type": "diagram",
+      "shapes": "C 50 30 22;P 50 30;P 72 30;A 72 30 72 12;A 72 30 56 30;T 80 16 v;T 62 35 F;T 20 8 field out of page;P 34 8",
+      "caption": "A charge moving across a field: the force always points to the centre, at right angles to the velocity, so the path is a circle."
+    },
+    {
+      "id": "magnetic-force.s2",
+      "type": "section",
+      "text": "Force on a charge"
+    },
+    {
+      "id": "magnetic-force.s2.p1",
+      "type": "text",
+      "text": "A moving charge feels F = qvB sin θ. The force is at right angles to the velocity, so it changes direction but not speed. Use the right-hand rule for a positive charge and reverse it for a negative one."
+    },
+    {
+      "id": "magnetic-force.more1",
+      "type": "section",
+      "text": "Getting the direction"
+    },
+    {
+      "id": "magnetic-force.more1.p1",
+      "type": "text",
+      "text": "For conventional current, point the fingers of your right hand along the current, curl them towards the field, and your thumb gives the force. The force is at right angles to both. Reversing either the current or the field reverses the force; reversing both leaves it unchanged."
+    },
+    {
+      "id": "magnetic-force.more2",
+      "type": "section",
+      "text": "Motion in a circle"
+    },
+    {
+      "id": "magnetic-force.more2.p1",
+      "type": "text",
+      "text": "A charge moving at right angles to a uniform field feels a force that stays perpendicular to its velocity, so it moves in a circle. Setting qvB = mv²/r gives r = mv/qB. Faster or heavier particles make larger circles, while stronger fields make tighter ones. Because the force is always perpendicular to the motion, it does no work and the speed stays constant."
+    },
+    {
+      "id": "magnetic-force.more3",
+      "type": "section",
+      "text": "Worked problem: a proton"
+    },
+    {
+      "id": "magnetic-force.more3.p1",
+      "type": "text",
+      "text": "A proton of mass 1.67 × 10⁻²⁷ kg moves at 3.0 × 10⁶ m·s⁻¹ across a 0.20 T field. Then r = (1.67 × 10⁻²⁷ × 3.0 × 10⁶) / (1.6 × 10⁻¹⁹ × 0.20), about 0.16 m."
+    },
+    {
+      "id": "magnetic-force.more4",
+      "type": "section",
+      "text": "Worked problem: a floating wire"
+    },
+    {
+      "id": "magnetic-force.more4.p1",
+      "type": "text",
+      "text": "A 0.20 m rod of mass 0.010 kg lies across a 0.25 T field. For the magnetic force to support it, BIL = mg. So I = (0.010 × 9.8) / (0.25 × 0.20), about 2.0 A, in the direction that gives an upward force."
+    },
+    {
+      "id": "magnetic-force.more5",
+      "type": "section",
+      "text": "Where it matters"
+    },
+    {
+      "id": "magnetic-force.more5.p1",
+      "type": "text",
+      "text": "Electric motors use the force on current carrying coils to produce rotation. Loudspeakers use it to drive a cone back and forth. Mass spectrometers use the radius of the circular path to separate ions."
+    },
+    {
+      "id": "magnetic-force.q1",
+      "type": "exercise",
+      "question": "B = 0.50 T, I = 2.0 A and L = 0.30 m, at right angles. What is the force?",
+      "options": [
+        "3.3 N",
+        "0.30 N",
+        "0 N"
+      ],
+      "answer": 1,
+      "right": "Correct. F = BIL = 0.30 N.",
+      "wrong": "Not quite. F = BIL = 0.30 N."
+    },
+    {
+      "id": "magnetic-force.q2",
+      "type": "exercise",
+      "question": "An electron moves at 2.0 × 10⁶ m·s⁻¹ across a 0.10 T field. What force acts (e = 1.6 × 10⁻¹⁹ C)?",
+      "options": [
+        "3.2 × 10⁻²⁰ N",
+        "2.0 × 10⁵ N",
+        "3.2 × 10⁻¹⁴ N"
+      ],
+      "answer": 2,
+      "right": "Correct. F = qvB.",
+      "wrong": "Not quite. F = qvB."
+    },
+    {
+      "id": "magnetic-force.q3",
+      "type": "exercise",
+      "question": "What is the force on a wire parallel to the field?",
+      "options": [
+        "Zero",
+        "BIL",
+        "Half of BIL"
+      ],
+      "answer": 0,
+      "right": "Correct. sin 0° = 0.",
+      "wrong": "Not quite. sin 0° = 0."
+    },
+    {
+      "id": "magnetic-force.q4",
+      "type": "exercise",
+      "question": "How much work does a steady magnetic field do on a moving charge?",
+      "options": [
+        "qvB times the distance",
+        "None",
+        "Its full kinetic energy"
+      ],
+      "answer": 1,
+      "right": "Correct. The force is always perpendicular to the motion.",
+      "wrong": "Not quite. The force is always perpendicular to the motion."
+    }
+  ]
+}

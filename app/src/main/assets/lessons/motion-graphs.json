@@ -70,6 +70,62 @@
       "answer": 0,
       "right": "Correct. Distance adds all area magnitudes (18 + 6 = 24 m), while net displacement keeps signs (+18 - 6 = +12 m).",
       "wrong": "Not quite. Distance sums the magnitudes of all areas; net displacement subtracts areas below the time axis."
+    },
+    {
+      "id": "ext.s1",
+      "type": "section",
+      "text": "Reading slopes and areas on position-time and velocity-time graphs"
+    },
+    {
+      "id": "ext.s1.p1",
+      "type": "text",
+      "text": "Motion graphs turn algebraic equations into visual geometry. On a position-versus-time (x vs t) graph, time is plotted along the horizontal axis and position x along the vertical axis. The gradient (slope) of any straight segment equals rise over run: Δx / Δt, which is the object's velocity! A horizontal line on an x-t graph has zero slope, meaning the object is stationary at a fixed position. A straight line sloping upward to the right has a constant positive gradient, indicating steady motion in the positive direction; the steeper the line, the faster the object moves. A straight line sloping downward to the right has a negative gradient, showing steady motion in the negative direction, while a curved x-t graph indicates changing velocity (acceleration)."
+    },
+    {
+      "id": "ext.s1.p2",
+      "type": "text",
+      "text": "On a velocity-versus-time (v vs t) graph, velocity v is plotted on the vertical axis against time t on the horizontal axis. Here, the gradient Δv / Δt gives the object's acceleration! A horizontal line above the time axis (for example, v = +6 m·s⁻¹) does NOT mean the object is stopped—it means the object is moving steadily at +6 m·s⁻¹ with zero acceleration. Equally important, the signed area between the v-t graph and the horizontal time axis equals the displacement Δx during that time interval. Area above the time axis represents positive displacement, while area below the time axis represents negative displacement."
+    },
+    {
+      "id": "ext.s1.p3",
+      "type": "text",
+      "text": "Worked example (interpreting a two-stage v-t graph): Suppose a trolley starts from rest at t = 0 s, accelerates uniformly to v = +8.0 m·s⁻¹ at t = 4.0 s, and then maintains +8.0 m·s⁻¹ until t = 10.0 s. During the first 4.0 s, the gradient is (8.0 - 0) / (4.0 - 0) = +2.0 m·s⁻², and the triangular area under the line is (1/2) × base × height = 0.5 × 4.0 × 8.0 = +16 m. During the next 6.0 s (from t = 4.0 s to t = 10.0 s), the gradient is 0 m·s⁻² and the rectangular area is 6.0 × 8.0 = +48 m. Adding both areas gives a total displacement of 16 + 48 = +64 m over the 10.0 s run."
+    },
+    {
+      "id": "ext.s1.q1",
+      "type": "exercise",
+      "question": "On a velocity-versus-time (v-t) graph, what does a horizontal line at v = +5.0 m·s⁻¹ from t = 0 s to t = 6.0 s represent?",
+      "options": [
+        "Constant velocity of +5.0 m·s⁻¹ and a displacement of +30 m",
+        "An object at rest 5.0 m from the origin",
+        "Uniform acceleration of +5.0 m·s⁻²"
+      ],
+      "answer": 0,
+      "right": "Correct. A horizontal line on a v-t graph shows zero gradient (zero acceleration) at constant velocity +5.0 m·s⁻¹, covering area = 5.0 × 6.0 = +30 m.",
+      "wrong": "Not quite. Check the vertical axis label: on a velocity-time graph, a constant non-zero value means steady motion, not rest."
+    },
+    {
+      "id": "ext.s2",
+      "type": "section",
+      "text": "Common graph-reading traps in exams"
+    },
+    {
+      "id": "ext.s2.p1",
+      "type": "text",
+      "text": "The single most common graph error is confusing a position-time (x-t) graph with a velocity-time (v-t) graph because both use straight line segments. Before answering any graph question, circle the vertical axis label and unit! On an x-t graph, a flat horizontal line means v = 0 (at rest), and crossing the time axis means passing the origin x = 0. On a v-t graph, a flat horizontal line at v ≠ 0 means constant non-zero velocity, and crossing the time axis means the object momentarily stops and reverses its direction of motion."
+    },
+    {
+      "id": "ext.s2.q1",
+      "type": "exercise",
+      "question": "On a velocity-versus-time (v-t) graph, what happens at the instant the plotted line crosses the horizontal time axis from positive to negative values?",
+      "options": [
+        "The object reverses its direction of motion",
+        "The object returns to the starting origin x = 0",
+        "The object's acceleration becomes zero"
+      ],
+      "answer": 0,
+      "right": "Correct. Crossing v = 0 from positive to negative velocity means the object slows to a momentary stop and begins moving in the negative direction.",
+      "wrong": "Not quite. On a v-t graph, the sign of v gives direction of motion; crossing zero means reversing direction, not necessarily returning to x = 0."
     }
   ]
 }

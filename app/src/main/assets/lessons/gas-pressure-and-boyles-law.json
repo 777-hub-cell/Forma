@@ -1,0 +1,126 @@
+{
+  "id": "gas-pressure-and-boyles-law",
+  "title": "Gas Pressure and Boyle's Law",
+  "stage": "Matter & Materials",
+  "blocks": [
+    {
+      "id": "mt2.s1",
+      "type": "section",
+      "text": "Microscopic origin of gas pressure"
+    },
+    {
+      "id": "mt2.s1.p1",
+      "type": "text",
+      "text": "Whenever you pump air into a bicycle tyre, the tyre firms up because billions of air molecules inside bounce continuously off the inner rubber walls. Each individual molecular collision exerts a tiny outward impulse on the wall; summed over trillions of collisions every second across an area A, these impacts create a steady outward force F. Pressure (symbol P or p, measured in pascals, Pa, where 1 Pa = 1 N·m⁻²) is defined as the perpendicular force exerted per unit surface area:"
+    },
+    {
+      "id": "mt2.s1.e1",
+      "latex": "P = F / A     (1\\,kPa = 1000\\,Pa,  1\\,atm \\approx 101.3\\,kPa)",
+      "caption": "Pressure equals perpendicular force divided by contact area.",
+      "type": "equation"
+    },
+    {
+      "id": "mt2.s1.p2",
+      "type": "text",
+      "text": "Worked example 1 (pressure on a floor): A rectangular crate of weight F = 600 N rests on a base of dimensions 0.50 m by 0.40 m (area A = 0.50 × 0.40 = 0.20 m²). The pressure exerted on the floor is P = 600 N / 0.20 m² = 3000 Pa = 3.0 kPa. Turning the crate onto a narrower face of area 0.10 m² keeps the same weight 600 N but doubles the pressure to 6.0 kPa—which is why sharp knives cut easily and wide snowshoes prevent sinking in snow."
+    },
+    {
+      "id": "mt2.s1.q1",
+      "type": "exercise",
+      "question": "What causes the pressure exerted by an enclosed gas on the walls of its container?",
+      "options": [
+        "Continuous elastic collisions of countless moving gas molecules against the container walls",
+        "The static weight of gas molecules resting motionless on the floor of the container",
+        "Long-range electrostatic repulsion between stationary gas atoms"
+      ],
+      "answer": 0,
+      "right": "Correct. Every molecular impact transfers momentum to the wall, producing a steady outward force per unit area.",
+      "wrong": "Not quite. Gas pressure arises from rapid, continuous collisions of moving gas molecules with the walls."
+    },
+    {
+      "id": "mt2.s2",
+      "type": "section",
+      "text": "Boyle's Law (constant temperature)"
+    },
+    {
+      "id": "mt2.s2.p1",
+      "type": "text",
+      "text": "In 1662, Robert Boyle investigated how the pressure of a fixed mass of gas changes when its volume is compressed or expanded at a constant temperature. Boyle's law states that the pressure of a fixed amount of gas is inversely proportional to its volume, provided the temperature remains constant (p ∝ 1 / V at constant T and n). Therefore, the product of pressure and volume remains constant:"
+    },
+    {
+      "id": "mt2.s2.e1",
+      "latex": "p_1 \\times V_1 = p_2 \\times V_2     (T and n constant)",
+      "caption": "Boyle's law: doubling pressure halves volume when temperature and gas amount stay fixed.",
+      "type": "equation"
+    },
+    {
+      "id": "mt2.s2.p2",
+      "type": "text",
+      "text": "Why does Boyle's law hold microscopically? Keeping temperature constant keeps the average speed and kinetic energy of the gas molecules unchanged. When you squeeze the gas into half the volume (V_2 = 0.5 V_1), the molecules have only half as far to travel between walls, so they strike every square centimetre of the container walls TWICE as frequently—doubling the pressure (p_2 = 2 p_1)! Plotting p versus V produces a smooth hyperbolic curve, whereas plotting p versus 1 / V produces a straight line passing through the origin."
+    },
+    {
+      "id": "mt2.s2.p3",
+      "type": "text",
+      "text": "Worked example 2 (scuba air tank): A scuba tank holds V_1 = 12 L of compressed air at a high pressure of p_1 = 200 atm (2.00 × 10⁴ kPa). When released to breathe at normal surface atmospheric pressure p_2 = 1.0 atm (100 kPa) at the same temperature, what total volume V_2 does the air occupy? Notice that any consistent units of pressure and volume can be used on both sides of p_1 × V_1 = p_2 × V_2: 200 atm × 12 L = 1.0 atm × V_2, giving V_2 = 2400 L!"
+    },
+    {
+      "id": "mt2.s2.q1",
+      "type": "exercise",
+      "question": "A sealed syringe traps 60 cm³ of air at a pressure of 100 kPa. The plunger is pushed slowly inward at constant temperature until the air volume is 20 cm³. What is the new air pressure?",
+      "options": [
+        "300 kPa",
+        "33.3 kPa",
+        "140 kPa"
+      ],
+      "answer": 0,
+      "right": "Correct. By Boyle's law: p_2 = (p_1 × V_1) / V_2 = (100 kPa × 60 cm³) / 20 cm³ = 300 kPa.",
+      "wrong": "Not quite. Compressing the gas to one-third of its volume triples its pressure: p_2 = (100 × 60) / 20 = 300 kPa."
+    },
+    {
+      "id": "mt2.s3",
+      "type": "section",
+      "text": "Ideal vs real gases at extreme pressures"
+    },
+    {
+      "id": "mt2.s3.p1",
+      "type": "text",
+      "text": "Real gases obey Boyle's law closely at ordinary room temperatures and moderate pressures, but deviate at very high pressures (where molecular volume is no longer negligible) and very low temperatures (where intermolecular attractions pull molecules closer together and eventually liquefy the gas)."
+    },
+    {
+      "id": "mt2.s3b",
+      "type": "section",
+      "text": "Worked example: Trapped air column in a capillary tube"
+    },
+    {
+      "id": "mt2.s3b.p1",
+      "type": "text",
+      "text": "In Siyavula laboratory experiments verifying Boyle's law, a uniform glass tube closed at one end traps a column of dry air behind a small bead of mercury or oil. Because the tube has a uniform cross-sectional area A, the volume of the trapped air is directly proportional to the length L of the air column (V = A × L), so Boyle's law simplifies cleanly to p_1 × L_1 = p_2 × L_2! Suppose a trapped air column has length L_1 = 24.0 cm when the gas pressure is p_1 = 100 kPa. When external pressure compresses the air column to L_2 = 16.0 cm at constant room temperature, the new trapped air pressure is p_2 = (100 kPa × 24.0 cm) / 16.0 cm = 150 kPa."
+    },
+    {
+      "id": "mt2.s3.q1",
+      "type": "exercise",
+      "question": "An air bubble of volume 4.0 cm³ forms at the bottom of a lake where total pressure is 250 kPa and rises to the surface where pressure is 100 kPa at constant temperature. What is the bubble's volume just below the surface?",
+      "options": [
+        "10.0 cm³",
+        "1.6 cm³",
+        "62.5 cm³"
+      ],
+      "answer": 0,
+      "right": "Correct. V_2 = (p_1 × V_1) / p_2 = (250 kPa × 4.0 cm³) / 100 kPa = 10.0 cm³.",
+      "wrong": "Not quite. As external pressure drops from 250 kPa to 100 kPa, the bubble expands: V_2 = (250 × 4.0) / 100 = 10.0 cm³."
+    },
+    {
+      "id": "mt2.s3.q2",
+      "type": "exercise",
+      "question": "Which graph produces a straight line passing through the origin for a fixed mass of ideal gas at constant temperature?",
+      "options": [
+        "Pressure p plotted against inverse volume 1 / V",
+        "Pressure p plotted directly against volume V",
+        "The product p × V plotted against inverse pressure 1 / p"
+      ],
+      "answer": 0,
+      "right": "Correct. Since p = (constant) × (1 / V), plotting p against 1 / V yields a linear direct-proportion graph through (0, 0).",
+      "wrong": "Not quite. p vs V is a curve (hyperbola), whereas p vs 1 / V is a straight line through the origin."
+    }
+  ]
+}

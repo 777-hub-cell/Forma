@@ -47,3 +47,19 @@ Parsed in two passes by `loadLesson()` in `com.pat.forma.Lesson.kt`.
 - Dynamic practice sessions extract lesson prose and `quote` strings from `AVAILABLE` lessons in scope and require every generated question to be strictly answerable from that lesson text alone.
 - `numeric` questions bind named variables in `params` (`[a-z][a-z0-9_]{0,15}`, finite, `|val| <= 1e9`), evaluate `answer_expression` (`+ - * / ^`, parentheses, unary `-`, `sqrt`, `sin`, `cos`, `tan`, `abs` in radians), forbid `{answer}` in `prompt`, and grade with `1%` relative tolerance.
 - `multiple_choice` questions require 3–4 distinct plain-text options (no markdown or LaTeX).
+
+---
+
+## 5. Physics Academic Scope & Guardrails
+To maintain consistent mathematical rigor and instructional clarity across all lessons, assessments, AI explanations, and generated practice items:
+
+- **Curriculum Baseline:** Core Physics content aligns with *Siyavula Everything Science: Physical Sciences (Grades 10–12)* (`foundations`, linear `mechanics`, `waves`, `electromagnetism`, and `matter`), extending up to an **AP Physics 1 / introductory algebra-based university boundary** for rotational dynamics (`angular-acceleration`, `torque`, `moment-of-inertia`, `angular-momentum-and-rotational-energy`).
+- **Stage & Chapter Level Mapping:**
+  - `foundations` (`measurement-and-units`): Grade 10
+  - `mechanics` (`describing-motion`, `acceleration`, `equations-of-motion`): Grade 10
+  - `mechanics` (`newtons-laws`, `work-energy`, `momentum`): Grades 10–11
+  - `mechanics` (`gravitation` and circular motion lessons `angular-displacement-and-velocity` through `centripetal-force`): Grades 11–12
+  - `mechanics` (rotational dynamics lessons `angular-acceleration` through `angular-momentum-and-rotational-energy`): AP Physics 1 / introductory university level
+  - Unbuilt Grade 11–12 stages (`waves`, `electromagnetism`, `matter`): Planned to complete the Siyavula Grades 10–12 sequence.
+- **Strict No-Calculus Rule:** All derivations, explanations, and practice problems MUST be strictly algebra- and trigonometry-based. Never use derivatives ($dx/dt$, $dv/dt$, $d\omega/dt$), integrals ($\int$), or differential equations. Express rates of change using finite differences ($\Delta x / \Delta t$, $\Delta v / \Delta t$, $\Delta L / \Delta t$).
+- **Vector Constraint (1D & Simple 2D Components Only):** Vectors are restricted to signed 1D quantities along a line or 2D decomposition into perpendicular components ($A_x = A\cos\theta$, $A_y = A\sin\theta$) using standard trigonometry. Never introduce 3D vector notation, unit-vector basis notation ($\hat{i}, \hat{j}, \hat{k}$), dot products ($\vec{A} \cdot \vec{B}$), or cross products ($\vec{r} \times \vec{F}$); write torque magnitude algebraically as $\tau = rF\sin\theta$ or $\tau = r_{\perp}F$.

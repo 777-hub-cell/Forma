@@ -1,0 +1,521 @@
+{
+  "blueprint": {
+    "id": "bp-sound-waves",
+    "scopeType": "chapter",
+    "scopeId": "sound-waves",
+    "questionCount": 12,
+    "timeLimitMinutes": null,
+    "passMark": 9,
+    "sections": [
+      {
+        "title": "Conceptual Understanding",
+        "category": "CONCEPTUAL_UNDERSTANDING",
+        "count": 5,
+        "marksEach": 1
+      },
+      {
+        "title": "Calculations & Applications",
+        "category": "CALCULATION",
+        "count": 7,
+        "marksEach": 1
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "q-snd-01",
+      "version": 1,
+      "objectives": [
+        "obj-snd-1"
+      ],
+      "category": "CONCEPTUAL_UNDERSTANDING",
+      "answerFormat": "MULTIPLE_CHOICE",
+      "difficulty": "easy",
+      "marks": 1,
+      "uses": [
+        "PRACTICE",
+        "CHAPTER"
+      ],
+      "prompt": "Why can sound waves travel through air, water, and steel, but not through outer space?",
+      "answer": {
+        "options": [
+          {
+            "id": "a",
+            "text": "Sound is a mechanical wave that requires material particles to transmit vibrations"
+          },
+          {
+            "id": "b",
+            "text": "Sound is an electromagnetic wave that is absorbed by vacuum"
+          },
+          {
+            "id": "c",
+            "text": "Gravity in outer space stops longitudinal oscillations"
+          }
+        ],
+        "correctOptionId": "a"
+      },
+      "hints": [
+        "Compare mechanical waves with electromagnetic waves."
+      ],
+      "solution": [
+        "Sound requires a material medium whose particles collide and transmit compressions and rarefactions."
+      ]
+    },
+    {
+      "id": "q-snd-02",
+      "version": 1,
+      "objectives": [
+        "obj-snd-2"
+      ],
+      "category": "CONCEPTUAL_UNDERSTANDING",
+      "answerFormat": "MULTIPLE_CHOICE",
+      "difficulty": "easy",
+      "marks": 1,
+      "uses": [
+        "PRACTICE",
+        "CHAPTER"
+      ],
+      "prompt": "A violinist plucks a string softly and then plucks the same string harder so it vibrates at the same frequency with larger oscillations. How does the sound change?",
+      "answer": {
+        "options": [
+          {
+            "id": "a",
+            "text": "The loudness increases while the pitch stays the same"
+          },
+          {
+            "id": "b",
+            "text": "The pitch increases while the loudness stays the same"
+          },
+          {
+            "id": "c",
+            "text": "Both the pitch and the speed of sound double"
+          }
+        ],
+        "correctOptionId": "a"
+      },
+      "hints": [
+        "Pitch depends on frequency; loudness depends on amplitude."
+      ],
+      "solution": [
+        "Larger vibration amplitude carries more energy and produces a louder sound, while unchanged frequency keeps the pitch constant."
+      ]
+    },
+    {
+      "id": "q-snd-03",
+      "version": 1,
+      "objectives": [
+        "obj-snd-2"
+      ],
+      "category": "CONCEPTUAL_UNDERSTANDING",
+      "answerFormat": "MULTIPLE_CHOICE",
+      "difficulty": "medium",
+      "marks": 1,
+      "uses": [
+        "PRACTICE",
+        "CHAPTER"
+      ],
+      "prompt": "Why do a flute and a trumpet playing the exact same musical note at the same volume still sound noticeably different?",
+      "answer": {
+        "options": [
+          {
+            "id": "a",
+            "text": "They produce different combinations of overtones (harmonics), giving different waveforms"
+          },
+          {
+            "id": "b",
+            "text": "Sound from a brass instrument travels faster through air than sound from a woodwind"
+          },
+          {
+            "id": "c",
+            "text": "The flute produces transverse sound waves while the trumpet produces longitudinal waves"
+          }
+        ],
+        "correctOptionId": "a"
+      },
+      "hints": [
+        "Think about quality (timbre) and harmonic content."
+      ],
+      "solution": [
+        "Quality (timbre) is determined by the relative intensities of harmonics superimposed on the fundamental frequency."
+      ]
+    },
+    {
+      "id": "q-snd-04",
+      "version": 1,
+      "objectives": [
+        "obj-snd-3"
+      ],
+      "category": "CONCEPTUAL_UNDERSTANDING",
+      "answerFormat": "MULTIPLE_CHOICE",
+      "difficulty": "easy",
+      "marks": 1,
+      "uses": [
+        "PRACTICE",
+        "CHAPTER"
+      ],
+      "prompt": "Which frequency range defines ultrasound?",
+      "answer": {
+        "options": [
+          {
+            "id": "a",
+            "text": "Frequencies above 20 000 Hz (20 kHz), above the upper limit of human hearing"
+          },
+          {
+            "id": "b",
+            "text": "Frequencies below 20 Hz, below the lower limit of human hearing"
+          },
+          {
+            "id": "c",
+            "text": "Frequencies strictly between 20 Hz and 2 000 Hz"
+          }
+        ],
+        "correctOptionId": "a"
+      },
+      "hints": [
+        "The human audible range is roughly 20 Hz to 20 kHz."
+      ],
+      "solution": [
+        "Ultrasound consists of longitudinal sound waves with frequencies greater than 20 kHz."
+      ]
+    },
+    {
+      "id": "q-snd-05",
+      "version": 1,
+      "objectives": [
+        "obj-snd-4"
+      ],
+      "category": "CONCEPTUAL_UNDERSTANDING",
+      "answerFormat": "MULTIPLE_CHOICE",
+      "difficulty": "medium",
+      "marks": 1,
+      "uses": [
+        "PRACTICE",
+        "CHAPTER"
+      ],
+      "prompt": "An ambulance with its siren sounding approaches a stationary pedestrian at constant speed. What does the pedestrian hear compared to the siren's true emitted frequency?",
+      "answer": {
+        "options": [
+          {
+            "id": "a",
+            "text": "A higher-pitched sound because wavefronts are compressed in front of the moving source"
+          },
+          {
+            "id": "b",
+            "text": "A lower-pitched sound because the siren's speed adds to the wavelength"
+          },
+          {
+            "id": "c",
+            "text": "A pitch that steadily rises higher and higher as long as the ambulance moves at constant speed"
+          }
+        ],
+        "correctOptionId": "a"
+      },
+      "hints": [
+        "Constant approach speed gives a constant shortened wavelength λ' = (v - v_s) / f_s."
+      ],
+      "solution": [
+        "Ahead of the moving source, wavefronts bunch closer together, decreasing wavelength and raising the observed frequency to a steady higher pitch."
+      ]
+    },
+    {
+      "id": "q-snd-06",
+      "version": 1,
+      "objectives": [
+        "obj-snd-1"
+      ],
+      "category": "CALCULATION",
+      "answerFormat": "NUMERIC",
+      "difficulty": "easy",
+      "marks": 1,
+      "uses": [
+        "PRACTICE",
+        "CHAPTER"
+      ],
+      "prompt": "A hiker shouts toward a vertical rock cliff and hears the echo 1.8 s later. If the speed of sound in air is 340 m·s⁻¹, how far away is the cliff?",
+      "params": {
+        "v": 340.0,
+        "t": 1.8
+      },
+      "answer": {
+        "valueExpression": "v * t / 2",
+        "unit": "m",
+        "tolerance": {
+          "relative": 0.01
+        }
+      },
+      "hints": [
+        "Remember that the sound travels to the cliff and back in 1.8 s."
+      ],
+      "solution": [
+        "Total distance = v × t = 340 × 1.8 = 612 m.",
+        "Distance to cliff d = 612 / 2 = 306 m."
+      ]
+    },
+    {
+      "id": "q-snd-07",
+      "version": 1,
+      "objectives": [
+        "obj-snd-1"
+      ],
+      "category": "CALCULATION",
+      "answerFormat": "NUMERIC",
+      "difficulty": "medium",
+      "marks": 1,
+      "uses": [
+        "PRACTICE",
+        "CHAPTER"
+      ],
+      "prompt": "Sound travels at 343 m·s⁻¹ in air. Calculate the wavelength of a concert A tuning fork vibrating at 440 Hz.",
+      "params": {
+        "v": 343.0,
+        "f": 440.0
+      },
+      "answer": {
+        "valueExpression": "v / f",
+        "unit": "m",
+        "tolerance": {
+          "relative": 0.01
+        }
+      },
+      "hints": [
+        "Use λ = v / f."
+      ],
+      "solution": [
+        "λ = 343 / 440 ≈ 0.7795 m."
+      ]
+    },
+    {
+      "id": "q-snd-08",
+      "version": 1,
+      "objectives": [
+        "obj-snd-2"
+      ],
+      "category": "CALCULATION",
+      "answerFormat": "NUMERIC",
+      "difficulty": "easy",
+      "marks": 1,
+      "uses": [
+        "PRACTICE",
+        "CHAPTER"
+      ],
+      "prompt": "An oscilloscope trace of a sound wave completes 5 full cycles in 0.020 s. What is the frequency of the sound?",
+      "params": {
+        "n": 5.0,
+        "t": 0.02
+      },
+      "answer": {
+        "valueExpression": "n / t",
+        "unit": "Hz",
+        "tolerance": {
+          "relative": 0.01
+        }
+      },
+      "hints": [
+        "f = number of cycles / total time."
+      ],
+      "solution": [
+        "f = 5 / 0.020 = 250 Hz."
+      ]
+    },
+    {
+      "id": "q-snd-09",
+      "version": 1,
+      "objectives": [
+        "obj-snd-3"
+      ],
+      "category": "CALCULATION",
+      "answerFormat": "NUMERIC",
+      "difficulty": "medium",
+      "marks": 1,
+      "uses": [
+        "PRACTICE",
+        "CHAPTER"
+      ],
+      "prompt": "A ship's sonar sends an ultrasonic pulse straight down to the seabed and detects the reflected echo 0.64 s later. If sound travels at 1500 m·s⁻¹ in seawater, what is the ocean depth?",
+      "params": {
+        "v": 1500.0,
+        "t": 0.64
+      },
+      "answer": {
+        "valueExpression": "v * t / 2",
+        "unit": "m",
+        "tolerance": {
+          "relative": 0.01
+        }
+      },
+      "hints": [
+        "Pulse-echo depth is d = (v × Δt) / 2."
+      ],
+      "solution": [
+        "d = (1500 × 0.64) / 2 = 480 m."
+      ]
+    },
+    {
+      "id": "q-snd-10",
+      "version": 1,
+      "objectives": [
+        "obj-snd-3"
+      ],
+      "category": "CALCULATION",
+      "answerFormat": "NUMERIC",
+      "difficulty": "medium",
+      "marks": 1,
+      "uses": [
+        "PRACTICE",
+        "CHAPTER"
+      ],
+      "prompt": "In medical sonography, an ultrasound transducer emits pulses at 2.5 MHz into soft tissue where the speed of sound is 1540 m·s⁻¹. Calculate the wavelength in tissue in millimetres.",
+      "params": {
+        "v": 1540.0,
+        "f_mhz": 2.5
+      },
+      "answer": {
+        "valueExpression": "(v / (f_mhz * 1000000)) * 1000",
+        "unit": "mm",
+        "tolerance": {
+          "relative": 0.01
+        }
+      },
+      "hints": [
+        "Convert 2.5 MHz to Hz (2.5 × 10⁶ Hz) and metres to millimetres (× 1000)."
+      ],
+      "solution": [
+        "λ = 1540 / (2.5 × 10⁶) = 6.16 × 10⁻⁴ m = 0.616 mm."
+      ]
+    },
+    {
+      "id": "q-snd-11",
+      "version": 1,
+      "objectives": [
+        "obj-snd-4"
+      ],
+      "category": "CALCULATION",
+      "answerFormat": "NUMERIC",
+      "difficulty": "medium",
+      "marks": 1,
+      "uses": [
+        "PRACTICE",
+        "CHAPTER"
+      ],
+      "prompt": "A train whistle emits a frequency of 600 Hz while moving directly toward a stationary observer at 30 m·s⁻¹. Taking the speed of sound in air as 340 m·s⁻¹, what frequency does the observer hear?",
+      "params": {
+        "f_s": 600.0,
+        "v": 340.0,
+        "v_s": 30.0
+      },
+      "answer": {
+        "valueExpression": "f_s * v / (v - v_s)",
+        "unit": "Hz",
+        "tolerance": {
+          "relative": 0.01
+        }
+      },
+      "hints": [
+        "For an approaching source, f_L = f_s × v / (v - v_s)."
+      ],
+      "solution": [
+        "f_L = 600 × 340 / (340 - 30) = 600 × 340 / 310 ≈ 658.1 Hz."
+      ]
+    },
+    {
+      "id": "q-snd-12",
+      "version": 1,
+      "objectives": [
+        "obj-snd-4"
+      ],
+      "category": "CALCULATION",
+      "answerFormat": "NUMERIC",
+      "difficulty": "hard",
+      "marks": 1,
+      "uses": [
+        "PRACTICE",
+        "CHAPTER"
+      ],
+      "prompt": "A stationary siren emits sound at 850 Hz while a car drives directly away from it at 25 m·s⁻¹. Taking the speed of sound as 340 m·s⁻¹, calculate the frequency heard by the driver.",
+      "params": {
+        "f_s": 850.0,
+        "v": 340.0,
+        "v_l": 25.0
+      },
+      "answer": {
+        "valueExpression": "f_s * (v - v_l) / v",
+        "unit": "Hz",
+        "tolerance": {
+          "relative": 0.01
+        }
+      },
+      "hints": [
+        "For a listener moving away from a stationary source, f_L = f_s × (v - v_L) / v."
+      ],
+      "solution": [
+        "f_L = 850 × (340 - 25) / 340 = 850 × 315 / 340 = 787.5 Hz."
+      ]
+    },
+    {
+      "id": "q-resonance-and-beats-1",
+      "version": 1,
+      "objectives": [
+        "obj-snd-1"
+      ],
+      "category": "CALCULATION",
+      "answerFormat": "NUMERIC",
+      "difficulty": "easy",
+      "marks": 1,
+      "uses": [
+        "PRACTICE",
+        "CHAPTER"
+      ],
+      "prompt": "Forks of 512 Hz and 518 Hz sound together. Find the beat frequency.",
+      "params": {
+        "a": 512.0,
+        "b": 518.0
+      },
+      "answer": {
+        "valueExpression": "b-a",
+        "unit": "Hz",
+        "tolerance": {
+          "relative": 0.01
+        }
+      },
+      "hints": [
+        "Review the lesson formula and check your units."
+      ],
+      "solution": [
+        "b-a with the given values = 6 Hz"
+      ]
+    },
+    {
+      "id": "q-resonance-and-beats-2",
+      "version": 1,
+      "objectives": [
+        "obj-snd-1"
+      ],
+      "category": "CALCULATION",
+      "answerFormat": "NUMERIC",
+      "difficulty": "medium",
+      "marks": 1,
+      "uses": [
+        "PRACTICE",
+        "CHAPTER"
+      ],
+      "prompt": "Two notes, one of 330 Hz, give 5 beats per second. The other is higher. Find its frequency.",
+      "params": {
+        "a": 330.0,
+        "n": 5.0
+      },
+      "answer": {
+        "valueExpression": "a+n",
+        "unit": "Hz",
+        "tolerance": {
+          "relative": 0.01
+        }
+      },
+      "hints": [
+        "Review the lesson formula and check your units."
+      ],
+      "solution": [
+        "a+n with the given values = 335 Hz"
+      ]
+    }
+  ]
+}

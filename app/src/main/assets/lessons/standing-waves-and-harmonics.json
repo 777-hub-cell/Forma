@@ -1,0 +1,196 @@
+{
+  "id": "standing-waves-and-harmonics",
+  "title": "Standing Waves and Harmonics",
+  "stage": "Waves, Sound & Optics",
+  "blocks": [
+    {
+      "id": "sw1.s1",
+      "type": "section",
+      "text": "How a standing wave forms"
+    },
+    {
+      "id": "sw1.s1.p1",
+      "type": "text",
+      "text": "Shake one end of a rope tied to a wall and the wave reflects back. The incoming and reflected waves have the same frequency and overlap, so they superpose."
+    },
+    {
+      "id": "standing-waves-and-harmonics.dia",
+      "type": "diagram",
+      "shapes": "W 10 90 30 14 2;W 10 90 30 -14 2;P 10 30;P 50 30;P 90 30;T 10 52 node;T 50 52 node;T 90 52 node;T 30 8 antinode",
+      "caption": "Second harmonic. The solid curves show the two extremes of the string’s motion. Dots never move; each loop is half a wavelength."
+    },
+    {
+      "id": "sw1.s1.p2",
+      "type": "text",
+      "text": "At the right frequencies the pattern stops travelling. It becomes a standing wave: some points never move while others swing widely."
+    },
+    {
+      "id": "sw1.s1.p3",
+      "type": "text",
+      "text": "A node is a point of zero displacement. An antinode is a point of maximum displacement. Neighbouring nodes are half a wavelength apart."
+    },
+    {
+      "id": "standing-waves-and-harmonics.more1",
+      "type": "section",
+      "text": "Worked example: tuning a string"
+    },
+    {
+      "id": "standing-waves-and-harmonics.more1.p1",
+      "type": "text",
+      "text": "The wave speed on a string is √(T/μ), where T is tension and μ is mass per metre. Tightening a guitar string raises the speed, so every harmonic rises in pitch. Pressing a fret shortens L, which also raises the pitch."
+    },
+    {
+      "id": "standing-waves-and-harmonics.more1.p2",
+      "type": "text",
+      "text": "A 0.60 m string has waves at 240 m·s⁻¹. The fundamental is 240 / 1.20 = 200 Hz. The next two harmonics are 400 Hz and 600 Hz, with two and three loops."
+    },
+    {
+      "id": "standing-waves-and-harmonics.more2",
+      "type": "section",
+      "text": "Common mistakes"
+    },
+    {
+      "id": "standing-waves-and-harmonics.more2.p1",
+      "type": "text",
+      "text": "A standing wave’s nodes are fixed, but other points still move. Count loops, not nodes, to find n for a string. Neighbouring nodes are half a wavelength apart, while a node and the nearest antinode are a quarter apart. For pipes, check whether each end is open or closed before choosing a formula. The wave speed in a pipe is the speed of sound in the gas, which rises with temperature, so wind instruments drift in pitch as they warm up."
+    },
+    {
+      "id": "standing-waves-and-harmonics.extra",
+      "type": "section",
+      "text": "Seeing the pattern"
+    },
+    {
+      "id": "standing-waves-and-harmonics.extra.p1",
+      "type": "text",
+      "text": "Tie a string to a fixed point and drive the other end with a vibrator, increasing the frequency slowly. Large, steady loops appear only at certain frequencies. Between them the string barely moves. Each new resonance adds one more loop."
+    },
+    {
+      "id": "standing-waves-and-harmonics.extra.p2",
+      "type": "text",
+      "text": "If the first pattern appears at 25 Hz, expect two loops at 50 Hz and three at 75 Hz. The wave speed stays the same throughout, so the wavelength shortens as the frequency rises."
+    },
+    {
+      "id": "sw1.s1.q1",
+      "type": "exercise",
+      "question": "What is a node?",
+      "options": [
+        "A point of maximum displacement",
+        "A point that stays at rest",
+        "The crest of a travelling wave"
+      ],
+      "answer": 1,
+      "right": "Correct. Destructive interference keeps it at rest.",
+      "wrong": "Not quite. Think of the points that never move."
+    },
+    {
+      "id": "sw1.s1.q2",
+      "type": "exercise",
+      "question": "Adjacent nodes are 0.30 m apart. What is the wavelength?",
+      "options": [
+        "0.30 m",
+        "0.15 m",
+        "0.60 m"
+      ],
+      "answer": 2,
+      "right": "Correct. λ = 2 × 0.30 m = 0.60 m.",
+      "wrong": "Not quite. Node spacing is half a wavelength."
+    },
+    {
+      "id": "sw1.s2",
+      "type": "section",
+      "text": "Strings fixed at both ends"
+    },
+    {
+      "id": "sw1.s2.p1",
+      "type": "text",
+      "text": "A guitar string must have a node at each end, so only whole numbers of half wavelengths fit: L = nλ / 2, where n = 1, 2, 3 and so on."
+    },
+    {
+      "id": "sw1.s2.p2",
+      "type": "text",
+      "text": "So λ = 2L / n and f = nv / 2L. The lowest frequency (n = 1) is the fundamental. The others are whole-number multiples of it, called harmonics."
+    },
+    {
+      "id": "sw1.s2.q1",
+      "type": "exercise",
+      "question": "A 0.65 m string carries waves at 390 m·s⁻¹. What is its fundamental frequency?",
+      "options": [
+        "300 Hz",
+        "600 Hz",
+        "254 Hz"
+      ],
+      "answer": 0,
+      "right": "Correct. f = v / 2L = 390 / 1.30 = 300 Hz.",
+      "wrong": "Not quite. Use f = v / 2L."
+    },
+    {
+      "id": "sw1.s2.q2",
+      "type": "exercise",
+      "question": "A string has a fundamental of 110 Hz. What is its third harmonic?",
+      "options": [
+        "113 Hz",
+        "330 Hz",
+        "36.7 Hz"
+      ],
+      "answer": 1,
+      "right": "Correct. f₃ = 3 × 110 = 330 Hz.",
+      "wrong": "Not quite. Multiply the fundamental by n."
+    },
+    {
+      "id": "sw1.s3",
+      "type": "section",
+      "text": "Pipes"
+    },
+    {
+      "id": "sw1.s3.p1",
+      "type": "text",
+      "text": "In a pipe, air cannot move into a closed end, so it is a node. An open end is an antinode."
+    },
+    {
+      "id": "sw1.s3.p2",
+      "type": "text",
+      "text": "A pipe open at both ends follows f = nv / 2L with every whole n."
+    },
+    {
+      "id": "sw1.s3.p3",
+      "type": "text",
+      "text": "A pipe closed at one end fits a quarter wavelength at its lowest note: f = nv / 4L, with odd n only."
+    },
+    {
+      "id": "sw1.s3.q1",
+      "type": "exercise",
+      "question": "A pipe closed at one end is 0.50 m long. With sound at 340 m·s⁻¹, what is its fundamental?",
+      "options": [
+        "340 Hz",
+        "680 Hz",
+        "170 Hz"
+      ],
+      "answer": 2,
+      "right": "Correct. f = v / 4L = 340 / 2.0 = 170 Hz.",
+      "wrong": "Not quite. A closed pipe uses 4L."
+    },
+    {
+      "id": "sw1.s3.q2",
+      "type": "exercise",
+      "question": "Which harmonic is missing from a closed pipe?",
+      "options": [
+        "The second",
+        "The third",
+        "The fifth"
+      ],
+      "answer": 0,
+      "right": "Correct. Only odd harmonics fit.",
+      "wrong": "Not quite. Closed pipes allow odd n only."
+    },
+    {
+      "id": "sw1.s4",
+      "type": "section",
+      "text": "Summary"
+    },
+    {
+      "id": "sw1.s4.p1",
+      "type": "text",
+      "text": "Nodes are half a wavelength apart. Strings and open pipes: f = nv / 2L. Closed pipes: f = nv / 4L with odd n."
+    }
+  ]
+}

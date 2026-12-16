@@ -1,0 +1,215 @@
+{
+  "id": "period-frequency-and-speed-in-a-circle",
+  "title": "Period, frequency and speed in a circle",
+  "stage": "Classical Mechanics",
+  "blocks": [
+    {
+      "id": "rt2.s0",
+      "type": "section",
+      "text": "Period and frequency"
+    },
+    {
+      "id": "rt2.s0.p1",
+      "type": "text",
+      "text": "An object moving in a circle at a steady rate repeats the same motion again and again. The time for one full circle is the period T, measured in seconds. The number of circles per second is the frequency f, measured in hertz (Hz), where 1 Hz = 1 s⁻¹."
+    },
+    {
+      "id": "rt2.s0.e1",
+      "type": "equation",
+      "latex": "f = 1 / T",
+      "caption": "Frequency is the reciprocal of the period."
+    },
+    {
+      "id": "rt2.s0.p2",
+      "type": "text",
+      "text": "Worked example 1 (a wheel): A wheel turns 5.0 times in 2.0 s. Then f = 5.0 / 2.0 = 2.5 Hz and T = 1 / 2.5 = 0.40 s."
+    },
+    {
+      "id": "rt2.s0.q1",
+      "type": "exercise",
+      "question": "A wheel turns 5.0 times in 2.0 s. What is its period?",
+      "options": [
+        "0.40 s",
+        "2.5 s",
+        "10 s"
+      ],
+      "answer": 0,
+      "right": "Correct. f = 2.5 Hz, so T = 1 / 2.5 = 0.40 s.",
+      "wrong": "Not quite. The frequency is 2.5 Hz, so the period is 1 / 2.5 = 0.40 s."
+    },
+    {
+      "id": "rt2.s1",
+      "type": "section",
+      "text": "Angular velocity from the period"
+    },
+    {
+      "id": "rt2.s1.p1",
+      "type": "text",
+      "text": "In one period the object turns through 2π rad, so ω = 2π / T = 2π × f. This links angular velocity with the period and frequency."
+    },
+    {
+      "id": "rt2.s1.q1",
+      "type": "exercise",
+      "question": "An object completes one circle every 0.40 s. What is its angular velocity?",
+      "options": [
+        "15.7 rad·s⁻¹",
+        "2.5 rad·s⁻¹",
+        "0.40 rad·s⁻¹"
+      ],
+      "answer": 0,
+      "right": "Correct. ω = 2π / 0.40 ≈ 15.7 rad·s⁻¹.",
+      "wrong": "Not quite. Use ω = 2π / T = 2π / 0.40 ≈ 15.7 rad·s⁻¹."
+    },
+    {
+      "id": "rt2.s2",
+      "type": "section",
+      "text": "Speed along the circle"
+    },
+    {
+      "id": "rt2.s2.p1",
+      "type": "text",
+      "text": "In one period the object travels a distance equal to the circumference 2πr. So its speed along the path is v = 2πr / T. Since ω = 2π / T, this can also be written v = ω × r."
+    },
+    {
+      "id": "rt2.s2.p2",
+      "type": "text",
+      "text": "The same result follows from the arc length. An object that turns through an angle θ on a circle of radius r travels an arc of length r × θ. Dividing by the time gives v = r × ω."
+    },
+    {
+      "id": "rt2.s2.e1",
+      "type": "equation",
+      "latex": "v = 2πr / T = ω × r",
+      "caption": "Linear speed around a circle."
+    },
+    {
+      "id": "rt2.s2.p3",
+      "type": "text",
+      "text": "The velocity vector is always tangent to the circle. Its size stays constant for uniform circular motion, but its direction keeps changing."
+    },
+    {
+      "id": "rt2.s2.p4",
+      "type": "text",
+      "text": "Worked example 2 (ball on a string): A ball on a 0.50 m string completes one circle every 0.40 s. Then v = 2π × 0.50 / 0.40 ≈ 7.9 m·s⁻¹."
+    },
+    {
+      "id": "rt2.s2.q1",
+      "type": "exercise",
+      "question": "A ball on a 0.50 m string completes a circle every 0.40 s. What is its speed?",
+      "options": [
+        "7.9 m·s⁻¹",
+        "1.25 m·s⁻¹",
+        "0.79 m·s⁻¹"
+      ],
+      "answer": 0,
+      "right": "Correct. v = 2π × 0.50 / 0.40 ≈ 7.9 m·s⁻¹.",
+      "wrong": "Not quite. Use v = 2πr / T = 2π × 0.50 / 0.40 ≈ 7.9 m·s⁻¹."
+    },
+    {
+      "id": "rt2.s2.p5",
+      "type": "text",
+      "text": "Worked example 3 (a merry-go-round): A merry-go-round of radius 3.0 m takes 6.0 s per revolution. Then ω = 2π / 6.0 ≈ 1.05 rad·s⁻¹ and v = ω × r ≈ 3.1 m·s⁻¹ for a rider at the edge."
+    },
+    {
+      "id": "rt2.s2.q2",
+      "type": "exercise",
+      "question": "A rider sits 3.0 m from the centre of a merry-go-round that takes 6.0 s per revolution. What is the rider's speed?",
+      "options": [
+        "3.1 m·s⁻¹",
+        "1.05 m·s⁻¹",
+        "18 m·s⁻¹"
+      ],
+      "answer": 0,
+      "right": "Correct. v = 2π × 3.0 / 6.0 ≈ 3.1 m·s⁻¹.",
+      "wrong": "Not quite. Use v = 2πr / T = 2π × 3.0 / 6.0 ≈ 3.1 m·s⁻¹."
+    },
+    {
+      "id": "rt2.s3",
+      "type": "section",
+      "text": "Different radii, same angular velocity"
+    },
+    {
+      "id": "rt2.s3.p1",
+      "type": "text",
+      "text": "Every point on a rigid rotating disc has the same ω, but points farther from the axis travel on bigger circles and so move faster. Worked example 4: On a disc with ω = 4.0 rad·s⁻¹, a point at 1.0 m has v = 4.0 m·s⁻¹ and a point at 2.0 m has v = 8.0 m·s⁻¹."
+    },
+    {
+      "id": "rt2.s3.p2",
+      "type": "text",
+      "text": "A car wheel of radius 0.30 m on a car moving at 20 m·s⁻¹ has a rim that moves at 20 m·s⁻¹ relative to the car, so ω = 20 / 0.30 ≈ 67 rad·s⁻¹."
+    },
+    {
+      "id": "rt2.s3.q1",
+      "type": "exercise",
+      "question": "Two points on a spinning disc are 1.0 m and 2.0 m from the axis. How do their speeds compare?",
+      "options": [
+        "The outer point is twice as fast",
+        "They have the same speed",
+        "The inner point is twice as fast"
+      ],
+      "answer": 0,
+      "right": "Correct. v = ω × r, with the same ω, so v is proportional to r.",
+      "wrong": "Not quite. Since v = ω × r and ω is the same, the point at twice the radius moves twice as fast."
+    },
+    {
+      "id": "rt2.s3.q2",
+      "type": "exercise",
+      "question": "A disc has ω = 4.0 rad·s⁻¹. What is the speed of a point 2.0 m from the axis?",
+      "options": [
+        "8.0 m·s⁻¹",
+        "2.0 m·s⁻¹",
+        "0.50 m·s⁻¹"
+      ],
+      "answer": 0,
+      "right": "Correct. v = ω × r = 4.0 × 2.0 = 8.0 m·s⁻¹.",
+      "wrong": "Not quite. Multiply ω by the radius: 4.0 × 2.0 = 8.0 m·s⁻¹."
+    },
+    {
+      "id": "rt2.s4",
+      "type": "section",
+      "text": "Common mistakes"
+    },
+    {
+      "id": "rt2.s4.p1",
+      "type": "text",
+      "text": "Mixing up the period and the frequency is common. They are reciprocals: a high frequency means a short period. Another mistake is to say that the speed changes in uniform circular motion. The speed is constant, but the velocity changes because its direction changes."
+    },
+    {
+      "id": "rt2.s4.p2",
+      "type": "text",
+      "text": "Finally, v = ω × r needs ω in rad·s⁻¹. If you have rpm, convert first."
+    },
+    {
+      "id": "rt2.s4.q1",
+      "type": "exercise",
+      "question": "An object moves around a circle at constant speed. Which quantity is changing?",
+      "options": [
+        "The direction of its velocity",
+        "Its speed",
+        "Its period"
+      ],
+      "answer": 0,
+      "right": "Correct. The velocity is a vector, and its direction changes continuously.",
+      "wrong": "Not quite. The speed and period are constant; the direction of the velocity changes."
+    },
+    {
+      "id": "rt2.s5",
+      "type": "section",
+      "text": "Summary"
+    },
+    {
+      "id": "rt2.s5.p1",
+      "type": "text",
+      "text": "Period T is the time for one circle and f = 1 / T. Angular velocity is ω = 2π / T."
+    },
+    {
+      "id": "rt2.s5.p2",
+      "type": "text",
+      "text": "The speed along the circle is v = 2πr / T = ω × r, and the velocity is tangent to the path."
+    },
+    {
+      "id": "rt2.s5.p3",
+      "type": "text",
+      "text": "At the same ω, points farther from the axis move faster."
+    }
+  ]
+}

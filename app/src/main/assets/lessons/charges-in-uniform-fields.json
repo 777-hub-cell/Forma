@@ -1,0 +1,135 @@
+{
+  "id": "charges-in-uniform-fields",
+  "title": "Charged particles in uniform fields",
+  "stage": "Electricity & Magnetism",
+  "blocks": [
+    {
+      "id": "charges-in-uniform-fields.s1",
+      "type": "section",
+      "text": "Uniform field"
+    },
+    {
+      "id": "charges-in-uniform-fields.s1.p1",
+      "type": "text",
+      "text": "Between parallel plates the field is uniform, with E = V/d. A charge feels a constant force F = qE, so it accelerates uniformly."
+    },
+    {
+      "id": "charges-in-uniform-fields.dia",
+      "type": "diagram",
+      "shapes": "L 20 10 80 10;L 20 50 80 50;A 5 30 20 30;L 20 30 40 28;L 40 28 60 23;L 60 23 80 15;A 80 15 92 10;A 30 13 30 25;T 50 5 positive plate;T 50 56 negative plate;T 36 19 E;T 10 36 electron",
+      "caption": "The field points down, so the negative electron curves upward in a parabola."
+    },
+    {
+      "id": "charges-in-uniform-fields.s1.p2",
+      "type": "text",
+      "text": "A charge entering at right angles to the field follows a parabola, like a projectile."
+    },
+    {
+      "id": "charges-in-uniform-fields.s2",
+      "type": "section",
+      "text": "Energy"
+    },
+    {
+      "id": "charges-in-uniform-fields.s2.p1",
+      "type": "text",
+      "text": "A charge accelerated from rest through a potential difference V gains kinetic energy qV = ½mv²."
+    },
+    {
+      "id": "charges-in-uniform-fields.more1",
+      "type": "section",
+      "text": "Which way the force points"
+    },
+    {
+      "id": "charges-in-uniform-fields.more1.p1",
+      "type": "text",
+      "text": "The field between plates points from positive to negative. A positive charge is pushed along the field, and a negative one, such as an electron, is pushed against it, towards the positive plate. Use the size of the charge in F = qE and settle the direction separately."
+    },
+    {
+      "id": "charges-in-uniform-fields.more2",
+      "type": "section",
+      "text": "Worked problem: deflecting an electron"
+    },
+    {
+      "id": "charges-in-uniform-fields.more2.p1",
+      "type": "text",
+      "text": "An electron enters horizontally at 2.0 × 10⁷ m·s⁻¹ between plates 0.040 m long, where E = 1.0 × 10⁴ V·m⁻¹. Its acceleration is eE/m = 1.8 × 10¹⁵ m·s⁻²."
+    },
+    {
+      "id": "charges-in-uniform-fields.more2.p2",
+      "type": "text",
+      "text": "Horizontally there is no force, so the time between the plates is 0.040 / (2.0 × 10⁷) = 2.0 × 10⁻⁹ s. The vertical deflection is ½at², about 3.5 mm. It leaves with a vertical speed of 3.5 × 10⁶ m·s⁻¹, at about 10° to its original path."
+    },
+    {
+      "id": "charges-in-uniform-fields.more2.p3",
+      "type": "text",
+      "text": "Gravity is ignored here because the electric force is enormously larger than the electron’s weight."
+    },
+    {
+      "id": "charges-in-uniform-fields.more3",
+      "type": "section",
+      "text": "Worked problem: a floating drop"
+    },
+    {
+      "id": "charges-in-uniform-fields.more3.p1",
+      "type": "text",
+      "text": "An oil drop of mass 3.26 × 10⁻¹⁵ kg hangs at rest between plates 0.010 m apart with 400 V across them. E = 4.0 × 10⁴ V·m⁻¹. Balancing qE = mg gives q = 8.0 × 10⁻¹⁹ C, which is five elementary charges."
+    },
+    {
+      "id": "charges-in-uniform-fields.more3.p2",
+      "type": "text",
+      "text": "Millikan used experiments of this kind to show that charge comes in whole multiples of e."
+    },
+    {
+      "id": "charges-in-uniform-fields.q1",
+      "type": "exercise",
+      "question": "Plates 0.020 m apart have 200 V across them. What is the field strength?",
+      "options": [
+        "4.0 V·m⁻¹",
+        "1.0 × 10⁴ V·m⁻¹",
+        "1.0 × 10⁻⁴ V·m⁻¹"
+      ],
+      "answer": 1,
+      "right": "Correct. E = V/d = 200/0.020.",
+      "wrong": "Not quite. E = V/d = 200/0.020."
+    },
+    {
+      "id": "charges-in-uniform-fields.q2",
+      "type": "exercise",
+      "question": "What force acts on an electron in that field (e = 1.6 × 10⁻¹⁹ C)?",
+      "options": [
+        "3.2 × 10⁻¹⁷ N",
+        "1.6 × 10⁻²³ N",
+        "1.6 × 10⁻¹⁵ N"
+      ],
+      "answer": 2,
+      "right": "Correct. F = eE.",
+      "wrong": "Not quite. F = eE."
+    },
+    {
+      "id": "charges-in-uniform-fields.q3",
+      "type": "exercise",
+      "question": "An electron (m = 9.11 × 10⁻³¹ kg) starts from rest and crosses 100 V. What is its speed?",
+      "options": [
+        "5.9 × 10⁶ m·s⁻¹",
+        "4.2 × 10⁶ m·s⁻¹",
+        "3.5 × 10¹³ m·s⁻¹"
+      ],
+      "answer": 0,
+      "right": "Correct. v = √(2eV/m).",
+      "wrong": "Not quite. v = √(2eV/m)."
+    },
+    {
+      "id": "charges-in-uniform-fields.q4",
+      "type": "exercise",
+      "question": "An electron enters the same plates at twice the speed. What happens to its deflection?",
+      "options": [
+        "It halves",
+        "It becomes one quarter",
+        "It doubles"
+      ],
+      "answer": 1,
+      "right": "Correct. The time halves and deflection depends on t².",
+      "wrong": "Not quite. The time halves and deflection depends on t²."
+    }
+  ]
+}

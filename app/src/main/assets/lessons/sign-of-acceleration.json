@@ -26,7 +26,7 @@
     {
       "id": "s2.p1",
       "type": "text",
-      "text": "When velocity and acceleration have the same sign (both positive or both negative), acceleration acts in the same direction as motion, so the object speeds up. A car reversing in the negative direction from -2 m\u00b7s\u207b\u00b9 to -10 m\u00b7s\u207b\u00b9 in 4 s has a = (-10 - (-2)) / 4 = -2 m\u00b7s\u207b\u00b2\u2014negative acceleration, yet its speed increased from 2 m\u00b7s\u207b\u00b9 to 10 m\u00b7s\u207b\u00b9."
+      "text": "When velocity and acceleration have the same sign (both positive or both negative), acceleration acts in the same direction as motion, so the object speeds up. A car reversing in the negative direction from -2 m·s⁻¹ to -10 m·s⁻¹ in 4 s has a = (-10 - (-2)) / 4 = -2 m·s⁻²—negative acceleration, yet its speed increased from 2 m·s⁻¹ to 10 m·s⁻¹."
     },
     {
       "id": "s2.p2",
@@ -42,15 +42,15 @@
     {
       "id": "s2.q1",
       "type": "exercise",
-      "question": "A van moving east (+18 m\u00b7s\u207b\u00b9) applies its brakes and slows uniformly to +6 m\u00b7s\u207b\u00b9 in 4 s. Taking east as positive, what is its acceleration?",
+      "question": "A van moving east (+18 m·s⁻¹) applies its brakes and slows uniformly to +6 m·s⁻¹ in 4 s. Taking east as positive, what is its acceleration?",
       "options": [
-        "-3 m\u00b7s\u207b\u00b2 (3 m\u00b7s\u207b\u00b2 west)",
-        "+3 m\u00b7s\u207b\u00b2 (3 m\u00b7s\u207b\u00b2 east)",
-        "-6 m\u00b7s\u207b\u00b2 (6 m\u00b7s\u207b\u00b2 west)"
+        "-3 m·s⁻² (3 m·s⁻² west)",
+        "+3 m·s⁻² (3 m·s⁻² east)",
+        "-6 m·s⁻² (6 m·s⁻² west)"
       ],
       "answer": 0,
-      "right": "Correct. a = (6 - 18) / 4 = -12 / 4 = -3 m\u00b7s\u207b\u00b2. Because velocity is positive and acceleration is negative, the van slows down.",
-      "wrong": "Not quite. Subtract initial velocity from final velocity: v_f - v_i = 6 - 18 = -12 m\u00b7s\u207b\u00b9, then divide by 4 s."
+      "right": "Correct. a = (6 - 18) / 4 = -12 / 4 = -3 m·s⁻². Because velocity is positive and acceleration is negative, the van slows down.",
+      "wrong": "Not quite. Subtract initial velocity from final velocity: v_f - v_i = 6 - 18 = -12 m·s⁻¹, then divide by 4 s."
     },
     {
       "id": "s3",
@@ -60,25 +60,81 @@
     {
       "id": "s3.p1",
       "type": "text",
-      "text": "Suppose right is chosen as positive. A trolley rolls to the left, starting at v_i = -3 m\u00b7s\u207b\u00b9 and reaching v_f = -15 m\u00b7s\u207b\u00b9 after 3 s. Its acceleration is a = (-15 - (-3)) / 3 = -4 m\u00b7s\u207b\u00b2."
+      "text": "Suppose right is chosen as positive. A trolley rolls to the left, starting at v_i = -3 m·s⁻¹ and reaching v_f = -15 m·s⁻¹ after 3 s. Its acceleration is a = (-15 - (-3)) / 3 = -4 m·s⁻²."
     },
     {
       "id": "s3.p2",
       "type": "text",
-      "text": "Even though a = -4 m\u00b7s\u207b\u00b2 is negative, the trolley is speeding up to the left because both v and a point in the negative direction."
+      "text": "Even though a = -4 m·s⁻² is negative, the trolley is speeding up to the left because both v and a point in the negative direction."
     },
     {
       "id": "s3.q2",
       "type": "exercise",
-      "question": "An object has a velocity of -8 m\u00b7s\u207b\u00b9 and an acceleration of +2 m\u00b7s\u207b\u00b2. How is its speed changing?",
+      "question": "An object has a velocity of -8 m·s⁻¹ and an acceleration of +2 m·s⁻². How is its speed changing?",
       "options": [
         "It is slowing down, because velocity and acceleration have opposite signs",
         "It is speeding up, because acceleration is positive",
         "Its speed is constant, because the signs cancel out"
       ],
       "answer": 0,
-      "right": "Correct. Opposite signs mean the acceleration opposes the object's motion, reducing its speed from 8 m\u00b7s\u207b\u00b9 toward 0 m\u00b7s\u207b\u00b9.",
-      "wrong": "Not quite. Compare the signs of v (-8 m\u00b7s\u207b\u00b9) and a (+2 m\u00b7s\u207b\u00b9): opposite signs always mean slowing down."
+      "right": "Correct. Opposite signs mean the acceleration opposes the object's motion, reducing its speed from 8 m·s⁻¹ toward 0 m·s⁻¹.",
+      "wrong": "Not quite. Compare the signs of v (-8 m·s⁻¹) and a (+2 m·s⁻¹): opposite signs always mean slowing down."
+    },
+    {
+      "id": "ext.s1",
+      "type": "section",
+      "text": "The four combinations of velocity sign and acceleration sign"
+    },
+    {
+      "id": "ext.s1.p1",
+      "type": "text",
+      "text": "One of the most important conceptual breakthroughs in Grade 10 physics is realizing that a negative acceleration does NOT automatically mean an object is slowing down. Whether an object speeds up or slows down depends on comparing the sign of velocity v with the sign of acceleration a—that is, whether velocity and acceleration point in the same direction or in opposite directions."
+    },
+    {
+      "id": "ext.s1.p2",
+      "type": "text",
+      "text": "Consider all four possible combinations along a straight line where east is positive and west is negative: (1) v > 0 and a > 0: the object moves east and accelerates east, so it speeds up in the positive direction. (2) v > 0 and a < 0: the object moves east while acceleration points west, so it slows down while still moving east. (3) v < 0 and a < 0: the object moves west and accelerates west—both vectors point in the same negative direction, so the object speeds up toward the west! For example, a car reversing from v_i = -2.0 m·s⁻¹ to v_f = -8.0 m·s⁻¹ in 3.0 s has a = (-8.0 - (-2.0)) / 3.0 = -2.0 m·s⁻², yet its speed increased from 2.0 m·s⁻¹ to 8.0 m·s⁻¹. (4) v < 0 and a > 0: the object moves west while acceleration points east, so it slows down while moving west."
+    },
+    {
+      "id": "ext.s1.p3",
+      "type": "text",
+      "text": "This rule also explains what happens when you toss a stone straight upward (taking upward as positive). On the way up, v is positive while gravity pulls downward with a = -9.8 m·s⁻²; because v and a have opposite signs, the stone slows down. At the very peak, v = 0 m·s⁻¹ for an instant, yet gravity has not turned off—acceleration is still -9.8 m·s⁻²! Immediately after the peak, on the way down, both v and a are negative, so the stone speeds up downward."
+    },
+    {
+      "id": "ext.s1.q1",
+      "type": "exercise",
+      "question": "Along a straight road where north is positive, a truck has velocity v = -12 m·s⁻¹ and acceleration a = -2.5 m·s⁻². How is the truck moving?",
+      "options": [
+        "Moving south and speeding up",
+        "Moving south and slowing down",
+        "Moving north and slowing down"
+      ],
+      "answer": 0,
+      "right": "Correct. Negative velocity means moving south, and because acceleration is also negative (pointing south), the two vectors act in the same direction and the truck speeds up.",
+      "wrong": "Not quite. Check both signs: v < 0 means south, and a < 0 means acceleration also points south—same direction means speeding up."
+    },
+    {
+      "id": "ext.s2",
+      "type": "section",
+      "text": "Summary rule for speeding up versus slowing down"
+    },
+    {
+      "id": "ext.s2.p1",
+      "type": "text",
+      "text": "Whenever you face a question asking whether an object is speeding up or slowing down, resist guessing from the sign of acceleration alone. Instead, place the sign of v and the sign of a side by side: same signs (+ and +, or - and -) always mean speeding up; opposite signs (+ and -, or - and +) always mean slowing down. This single two-sign test works for horizontal tracks, inclined ramps, and vertical free fall alike."
+    },
+    {
+      "id": "ext.s2.q1",
+      "type": "exercise",
+      "question": "A ball rolls up a ramp where up-the-ramp is chosen as positive. While rolling upward, its velocity is positive and its acceleration is negative. Is the ball speeding up or slowing down?",
+      "options": [
+        "Slowing down, because velocity and acceleration have opposite signs",
+        "Speeding up, because velocity is positive",
+        "Moving at constant speed"
+      ],
+      "answer": 0,
+      "right": "Correct. Opposite signs for velocity (+) and acceleration (-) mean the acceleration opposes the motion, causing the ball to slow down.",
+      "wrong": "Not quite. Compare both signs: v is positive while a is negative, so acceleration acts opposite to velocity and slows the ball down."
     }
   ]
 }

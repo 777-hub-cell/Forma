@@ -118,6 +118,62 @@
       "id": "s4.p2",
       "type": "text",
       "text": "At the starting angle the components are {s4.v1.fx} m and {s4.v1.fy} m. As the angle grows, the horizontal component shrinks and the vertical component grows."
+    },
+    {
+      "id": "ext.s1",
+      "type": "section",
+      "text": "Combining kinematics concepts in multi-step problems"
+    },
+    {
+      "id": "ext.s1.p1",
+      "type": "text",
+      "text": "Real motion problems rarely ask for just one isolated definition; instead, they ask you to track position, distance, displacement, speed, velocity, and 2D vector components together in a coherent sequence. A reliable problem-solving habit from Siyavula Physical Sciences is to follow four disciplined steps: (1) sketch the path and choose a clear origin and positive axis; (2) list every known quantity with its SI unit and sign; (3) distinguish scalar totals (distance and average speed) from vector changes (displacement and average velocity); and (4) check whether your final signs and units make physical sense."
+    },
+    {
+      "id": "ext.s1.p2",
+      "type": "text",
+      "text": "Worked example (two-leg walk and vector check): A surveyor walks 120 m due east along a straight boundary line in 80 s, pauses for 20 s to record a reading, and then walks 45 m due west along the same line in 30 s. Taking east as positive, what are the total distance, net displacement, average speed, and average velocity for the entire 130 s interval? First, total distance is 120 m + 0 m + 45 m = 165 m. Second, net displacement is +120 m + 0 m - 45 m = +75 m (75 m east of the starting peg). Third, the total elapsed time includes the 20 s rest pause: Δt = 80 + 20 + 30 = 130 s. Therefore, average speed is 165 m / 130 s ≈ 1.27 m·s⁻¹, whereas average velocity is +75 m / 130 s ≈ +0.58 m·s⁻¹."
+    },
+    {
+      "id": "ext.s1.p3",
+      "type": "text",
+      "text": "When motion occurs at an angle to the horizontal—such as a drone climbing at 30° above level ground or a boat crossing a river—we resolve the displacement or velocity vector into perpendicular horizontal (x) and vertical (y) components using A_x = A cos θ and A_y = A sin θ. Each perpendicular direction can then be analysed independently using one-dimensional kinematics rules, keeping trigonometry clean and avoiding confusion between axes."
+    },
+    {
+      "id": "ext.s1.q1",
+      "type": "exercise",
+      "question": "A drone flies 100 m east in 10 s, hovers stationary for 5 s, and then flies 40 m west in 5 s. Taking east as positive, what is its average velocity for the full 20 s?",
+      "options": [
+        "+3.0 m·s⁻¹",
+        "+7.0 m·s⁻¹",
+        "+4.0 m·s⁻¹"
+      ],
+      "answer": 0,
+      "right": "Correct. Net displacement is +100 - 40 = +60 m over a total time of 10 + 5 + 5 = 20 s, so v_av = +60 / 20 = +3.0 m·s⁻¹.",
+      "wrong": "Not quite. Remember to include the 5 s hovering time in the denominator (total time = 20 s) and subtract the westward leg for displacement (+60 m)."
+    },
+    {
+      "id": "ext.s2",
+      "type": "section",
+      "text": "Checking consistency between scalar and vector descriptions"
+    },
+    {
+      "id": "ext.s2.p1",
+      "type": "text",
+      "text": "A quick sanity check prevents many kinematics mistakes: the magnitude of an object's displacement can never exceed the distance it travelled, and the magnitude of its average velocity can never exceed its average speed. If your calculation yields a displacement larger than total distance, re-check your signs at turning points! Equal magnitudes occur only when motion stays along a straight line without reversing direction."
+    },
+    {
+      "id": "ext.s2.q1",
+      "type": "exercise",
+      "question": "Which relationship is ALWAYS true for any journey between two points?",
+      "options": [
+        "Distance is greater than or equal to the magnitude of displacement",
+        "Distance is always strictly greater than displacement",
+        "Average velocity is always equal to average speed"
+      ],
+      "answer": 0,
+      "right": "Correct. Distance is at least as large as the straight-line magnitude of displacement, equalling it only when moving straight without turning back.",
+      "wrong": "Not quite. A straight line is the shortest distance between two points, so path length is always greater than or equal to displacement magnitude."
     }
   ]
 }

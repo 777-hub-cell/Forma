@@ -1,0 +1,131 @@
+{
+  "id": "production-and-speed-of-sound",
+  "title": "Production, Propagation and Speed of Sound",
+  "stage": "Waves, Sound & Optics",
+  "blocks": [
+    {
+      "id": "sn1.s1",
+      "type": "section",
+      "text": "How sound is produced and why it needs a medium"
+    },
+    {
+      "id": "sn1.s1.p1",
+      "type": "text",
+      "text": "Every sound begins with a vibrating object—a plucked guitar string, a beating drumhead, human vocal cords, or the paper cone of a loudspeaker. As a loudspeaker cone pushes outward, it crowds adjacent air molecules together into a compression; as the cone pulls inward, it leaves behind a low-pressure rarefaction. These alternating compressions and rarefactions propagate outward through the air as a longitudinal pressure wave until they strike your eardrum, causing it to vibrate at the exact same frequency."
+    },
+    {
+      "id": "sn1.s1.p2",
+      "type": "text",
+      "text": "Because sound relies on neighbouring particles colliding and passing momentum along, sound is a mechanical wave and strictly requires a material medium (solid, liquid, or gas). Sound CANNOT travel through a vacuum! In the classic bell-jar demonstration, an electric bell ringing inside a sealed glass jar becomes completely silent once a vacuum pump removes the air, even though you can still see the hammer striking the gong."
+    },
+    {
+      "id": "sn1.s1.p3",
+      "type": "text",
+      "text": "How fast does sound travel? Speed depends strongly on the medium's stiffness (elasticity) and density, as well as temperature. In dry air at 20 °C, sound travels at approximately 343 m·s⁻¹ (often rounded to 340 m·s⁻¹ in Grade 10 problems). Because water is far less compressible than air, sound travels more than four times faster in water (about 1480 m·s⁻¹), and in stiff solids like steel or granite it races along at 5000–6000 m·s⁻¹! Warmer air also conducts sound faster than cold air because faster-moving gas molecules collide more frequently (roughly 331 m·s⁻¹ at 0 °C, increasing by about 0.6 m·s⁻¹ per °C)."
+    },
+    {
+      "id": "sn1.s1.e1",
+      "type": "equation",
+      "latex": "v_{sound} = D / \\Delta t",
+      "caption": "Sound travels at constant speed in a uniform medium: roughly 343 m·s⁻¹ in air at 20 °C."
+    },
+    {
+      "id": "sn1.s1.q1",
+      "type": "exercise",
+      "question": "Through which medium does sound travel the fastest?",
+      "options": [
+        "A solid steel rail",
+        "Fresh water at 20 °C",
+        "Dry air at 20 °C"
+      ],
+      "answer": 0,
+      "right": "Correct. Strong interatomic bonds in solids transmit pressure disturbances much faster (~5900 m·s⁻¹ in steel) than liquids (~1480 m·s⁻¹) or gases (~343 m·s⁻¹).",
+      "wrong": "Not quite. Sound generally travels fastest in solids, slower in liquids, and slowest in gases (and cannot travel at all in a vacuum)."
+    },
+    {
+      "id": "sn1.s2",
+      "type": "section",
+      "text": "Reflection of sound, echoes, and round-trip calculations"
+    },
+    {
+      "id": "sn1.s2.p1",
+      "type": "text",
+      "text": "Just like water waves hitting a harbour wall, sound waves reflect off hard, flat surfaces such as cliff faces, stadium walls, and the ocean floor. When a reflected sound arrives at your ears at least 0.1 s after the original sound (corresponding to a reflecting surface at least 17 m away in air), your brain perceives it as a distinct echo. In large halls with smooth walls, multiple overlapping reflections blur together into reverberation, which acoustic engineers control using soft curtains, carpets, and perforated ceiling panels that absorb sound energy."
+    },
+    {
+      "id": "sn1.s2.e1",
+      "type": "equation",
+      "latex": "2 \\times d = v \\times \\Delta t     so     d = (v \\times \\Delta t) / 2",
+      "caption": "Echo distance formula: the sound travels to the reflector and back (2d)."
+    },
+    {
+      "id": "sn1.s2.p2",
+      "type": "text",
+      "text": "Worked example 1 (cliff echo): A hiker shouts toward a distant cliff and hears the echo 2.4 s later. Taking the speed of sound in air as 340 m·s⁻¹, how far away is the cliff? During the 2.4 s interval, the sound wave travels from the hiker to the cliff AND back again—a total path of 2d. Therefore, 2d = 340 m·s⁻¹ × 2.4 s = 816 m, so the one-way distance to the cliff is d = 816 m / 2 = 408 m. Forgetting to divide by 2 is the single most common error in echo problems!"
+    },
+    {
+      "id": "sn1.s2.p3",
+      "type": "text",
+      "text": "Worked example 2 (thunder and lightning): Light travels at 3.0 × 10⁸ m·s⁻¹, reaching your eyes almost instantaneously, while thunder travels at 340 m·s⁻¹. If you hear thunder 5.0 s after seeing a lightning flash, the sound travelled one-way (no echo!), so the storm is d = 340 m·s⁻¹ × 5.0 s = 1700 m (1.7 km) away."
+    },
+    {
+      "id": "sn1.s2.q1",
+      "type": "exercise",
+      "question": "A person claps in front of a large brick wall and hears the echo 0.60 s later. If the speed of sound in air is 340 m·s⁻¹, how far is the wall from the person?",
+      "options": [
+        "102 m",
+        "204 m",
+        "567 m"
+      ],
+      "answer": 0,
+      "right": "Correct. Total round-trip distance is 340 × 0.60 = 204 m, so one-way distance to the wall is 204 / 2 = 102 m.",
+      "wrong": "Not quite. Remember that an echo travels to the wall and back (2d), so divide v × Δt by 2."
+    },
+    {
+      "id": "sn1.s2.q2",
+      "type": "exercise",
+      "question": "Why can astronauts on the Moon not talk directly to one another without radio communication, even when standing 2 m apart?",
+      "options": [
+        "The Moon has no atmosphere, and sound waves require a material medium to propagate",
+        "Moon gravity is too weak to pull sound waves downward",
+        "Sound travels too fast in a vacuum for human ears to detect"
+      ],
+      "answer": 0,
+      "right": "Correct. Sound is a mechanical longitudinal wave that requires particles to collide and transmit pressure; it cannot travel through a vacuum.",
+      "wrong": "Not quite. Without air molecules to compress and rarefy, no mechanical sound wave can travel between the astronauts."
+    },
+    {
+      "id": "sn1.s3",
+      "type": "section",
+      "text": "Summary of sound propagation"
+    },
+    {
+      "id": "sn1.s3b",
+      "type": "section",
+      "text": "Worked example: Comparing sound travel times in air and water"
+    },
+    {
+      "id": "sn1.s3b.p1",
+      "type": "text",
+      "text": "Suppose an underwater demolition charge explodes 2960 m away from a coastal observation boat. Two hydrophone and microphone sensors on the boat record the arrival of the sound pulse through seawater (v_water = 1480 m·s⁻¹) and through air (v_air = 340 m·s⁻¹). Through the water, the sound arrives in Δt_water = 2960 m / 1480 m·s⁻¹ = 2.00 s. Through the air, the exact same sound takes Δt_air = 2960 m / 340 m·s⁻¹ ≈ 8.71 s—arriving 6.71 s later! This dramatic difference confirms why whales can communicate across hundreds of kilometres of ocean far faster and more efficiently than sound travels in air."
+    },
+    {
+      "id": "sn1.s3.p1",
+      "type": "text",
+      "text": "Sound is a longitudinal mechanical wave consisting of compressions and rarefactions. Always distinguish one-way propagation (lightning-to-thunder, d = v × Δt) from two-way echo reflection (d = v × Δt / 2)."
+    },
+    {
+      "id": "sn1.s3.q1",
+      "type": "exercise",
+      "question": "You see a firework explode high in the sky and hear the bang 3.0 s later. Taking v_sound = 340 m·s⁻¹, how far away did the explosion occur?",
+      "options": [
+        "1020 m",
+        "510 m",
+        "113 m"
+      ],
+      "answer": 0,
+      "right": "Correct. This is a one-way trip from the firework to your ears, so d = 340 m·s⁻¹ × 3.0 s = 1020 m.",
+      "wrong": "Not quite. The sound travelled one way from the firework to you (not a round-trip echo), so d = v × Δt = 340 × 3.0 = 1020 m."
+    }
+  ]
+}

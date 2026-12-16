@@ -78,6 +78,8 @@ internal fun LessonContent(
                     is Block.Journey -> Journey(block)
                     is Block.VectorComponents -> VectorComponents(block)
                     is Block.Equation -> Equation(block)
+                    is Block.Diagram -> Diagram(block)
+                    is Block.Lens -> LensDiagram(block)
                     is Block.Exercise -> Exercise(block)
                 }
             }

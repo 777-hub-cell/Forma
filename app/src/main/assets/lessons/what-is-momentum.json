@@ -1,0 +1,230 @@
+{
+  "id": "what-is-momentum",
+  "title": "What is momentum?",
+  "stage": "Classical Mechanics",
+  "blocks": [
+    {
+      "id": "mo1.s0",
+      "type": "section",
+      "text": "Mass in motion"
+    },
+    {
+      "id": "mo1.s0.p1",
+      "type": "text",
+      "text": "A rolling bowling ball is much harder to stop than a rolling tennis ball, even at the same speed. A slow, heavy truck can be harder to stop than a fast, light bicycle. Physicists capture this idea with a quantity called momentum, which combines how much mass an object has with how fast it is moving."
+    },
+    {
+      "id": "mo1.s0.p2",
+      "type": "text",
+      "text": "The momentum of an object is its mass multiplied by its velocity. It is represented by the symbol p."
+    },
+    {
+      "id": "mo1.s0.e1",
+      "type": "equation",
+      "latex": "p = m \\times v",
+      "caption": "Momentum equals mass times velocity."
+    },
+    {
+      "id": "mo1.s0.p3",
+      "type": "text",
+      "text": "Momentum is useful because it tells us how hard an object is to bring to rest. The more momentum an object has, the greater the push, or the longer the time, needed to stop it."
+    },
+    {
+      "id": "mo1.s0.q1",
+      "type": "exercise",
+      "question": "What is the momentum of a 5.0 kg object moving at 4.0 m·s⁻¹?",
+      "options": [
+        "20 kg·m·s⁻¹",
+        "9.0 kg·m·s⁻¹",
+        "1.25 kg·m·s⁻¹"
+      ],
+      "answer": 0,
+      "right": "Correct. p = m × v = 5.0 × 4.0 = 20 kg·m·s⁻¹.",
+      "wrong": "Not quite. Multiply the mass by the velocity: 5.0 × 4.0 = 20 kg·m·s⁻¹."
+    },
+    {
+      "id": "mo1.s1",
+      "type": "section",
+      "text": "Units and direction"
+    },
+    {
+      "id": "mo1.s1.p1",
+      "type": "text",
+      "text": "Mass is measured in kilograms and velocity in metres per second, so the SI unit of momentum is the kilogram metre per second, written kg·m·s⁻¹. It has no special name of its own."
+    },
+    {
+      "id": "mo1.s1.p2",
+      "type": "text",
+      "text": "Because velocity is a vector, momentum is a vector too. It points in the same direction as the velocity. In one dimension we show the direction with a sign: choose a positive direction, and give momentum a negative sign when the object moves the other way."
+    },
+    {
+      "id": "mo1.s1.q1",
+      "type": "exercise",
+      "question": "Which is the SI unit of momentum?",
+      "options": [
+        "kg·m·s⁻¹",
+        "kg·m·s⁻²",
+        "kg·m²·s⁻²"
+      ],
+      "answer": 0,
+      "right": "Correct. Mass in kg times velocity in m·s⁻¹ gives kg·m·s⁻¹.",
+      "wrong": "Not quite. Momentum is mass times velocity, so its unit is kg·m·s⁻¹."
+    },
+    {
+      "id": "mo1.s1.q2",
+      "type": "exercise",
+      "question": "Right is positive. A 2.0 kg cart moves to the left at 3.0 m·s⁻¹. What is its momentum?",
+      "options": [
+        "-6.0 kg·m·s⁻¹",
+        "+6.0 kg·m·s⁻¹",
+        "-1.5 kg·m·s⁻¹"
+      ],
+      "answer": 0,
+      "right": "Correct. The velocity is -3.0 m·s⁻¹, so p = 2.0 × (-3.0) = -6.0 kg·m·s⁻¹.",
+      "wrong": "Not quite. Moving left means a negative velocity, so p = 2.0 × (-3.0) = -6.0 kg·m·s⁻¹."
+    },
+    {
+      "id": "mo1.s2",
+      "type": "section",
+      "text": "Comparing momentum"
+    },
+    {
+      "id": "mo1.s2.p1",
+      "type": "text",
+      "text": "Momentum depends on both mass and velocity, so neither factor alone decides which object has more. Compare a 0.45 kg football kicked at 20 m·s⁻¹ with an 80 kg person walking at 1.5 m·s⁻¹. The football has p = 0.45 × 20 = 9.0 kg·m·s⁻¹. The walker has p = 80 × 1.5 = 120 kg·m·s⁻¹. The slow, heavy walker has more than ten times the momentum of the fast ball."
+    },
+    {
+      "id": "mo1.s2.p2",
+      "type": "text",
+      "text": "Momentum is directly proportional to velocity. If the mass stays the same and the velocity doubles, the momentum doubles. This is different from kinetic energy, which grows with the square of the speed. An object at rest has a velocity of zero, so its momentum is zero."
+    },
+    {
+      "id": "mo1.s2.q1",
+      "type": "exercise",
+      "question": "A 0.45 kg football moves at 20 m·s⁻¹ and an 80 kg person walks at 1.5 m·s⁻¹. Which has more momentum?",
+      "options": [
+        "The person",
+        "The football",
+        "They have the same momentum"
+      ],
+      "answer": 0,
+      "right": "Correct. The person has 120 kg·m·s⁻¹ and the football has 9.0 kg·m·s⁻¹.",
+      "wrong": "Not quite. Calculate both: the person has 80 × 1.5 = 120 kg·m·s⁻¹ and the football has 0.45 × 20 = 9.0 kg·m·s⁻¹."
+    },
+    {
+      "id": "mo1.s2.q2",
+      "type": "exercise",
+      "question": "The velocity of an object doubles and its mass stays the same. What happens to its momentum?",
+      "options": [
+        "It doubles",
+        "It becomes four times larger",
+        "It stays the same"
+      ],
+      "answer": 0,
+      "right": "Correct. Momentum is proportional to velocity, so doubling v doubles p.",
+      "wrong": "Not quite. Since p = m × v, doubling v doubles p. Only kinetic energy grows with v²."
+    },
+    {
+      "id": "mo1.s3",
+      "type": "section",
+      "text": "Worked examples"
+    },
+    {
+      "id": "mo1.s3.p1",
+      "type": "text",
+      "text": "Worked example 1 (a ball): A 0.16 kg ball is thrown at 25 m·s⁻¹. Its momentum is p = 0.16 × 25 = 4.0 kg·m·s⁻¹ in the direction of the throw."
+    },
+    {
+      "id": "mo1.s3.q1",
+      "type": "exercise",
+      "question": "A 0.16 kg ball moves at 25 m·s⁻¹. What is its momentum?",
+      "options": [
+        "4.0 kg·m·s⁻¹",
+        "0.0064 kg·m·s⁻¹",
+        "156 kg·m·s⁻¹"
+      ],
+      "answer": 0,
+      "right": "Correct. p = 0.16 × 25 = 4.0 kg·m·s⁻¹.",
+      "wrong": "Not quite. Multiply the mass by the velocity: 0.16 × 25 = 4.0 kg·m·s⁻¹."
+    },
+    {
+      "id": "mo1.s3.p2",
+      "type": "text",
+      "text": "Worked example 2 (a car): A 1000 kg car travels at 72 km·h⁻¹. Convert first: 72 km·h⁻¹ = 72 ÷ 3.6 = 20 m·s⁻¹. Then p = 1000 × 20 = 2.0 × 10⁴ kg·m·s⁻¹."
+    },
+    {
+      "id": "mo1.s3.q2",
+      "type": "exercise",
+      "question": "A 1000 kg car travels at 72 km·h⁻¹. What is its momentum in kg·m·s⁻¹?",
+      "options": [
+        "2.0 × 10⁴",
+        "7.2 × 10⁴",
+        "72"
+      ],
+      "answer": 0,
+      "right": "Correct. 72 km·h⁻¹ = 20 m·s⁻¹, so p = 1000 × 20 = 2.0 × 10⁴ kg·m·s⁻¹.",
+      "wrong": "Not quite. Convert the speed to 20 m·s⁻¹ first, then p = 1000 × 20 = 2.0 × 10⁴ kg·m·s⁻¹."
+    },
+    {
+      "id": "mo1.s4",
+      "type": "section",
+      "text": "Common mistakes"
+    },
+    {
+      "id": "mo1.s4.p1",
+      "type": "text",
+      "text": "Forgetting the direction is the most common error. Two objects with equal mass and equal speed moving in opposite directions have momenta of equal size but opposite sign."
+    },
+    {
+      "id": "mo1.s4.p2",
+      "type": "text",
+      "text": "Another mistake is leaving the speed in km·h⁻¹. Always convert to m·s⁻¹ before using p = m × v with SI units. Finally, do not confuse momentum with force: momentum describes the motion an object has, while a force changes it."
+    },
+    {
+      "id": "mo1.s4.q1",
+      "type": "exercise",
+      "question": "Two objects have equal mass. One moves at 10 m·s⁻¹ and the other at 5.0 m·s⁻¹ in the same direction. How do their momenta compare?",
+      "options": [
+        "The faster one has twice the momentum",
+        "They are equal",
+        "The slower one has more"
+      ],
+      "answer": 0,
+      "right": "Correct. With equal mass, the momentum is proportional to the velocity.",
+      "wrong": "Not quite. With equal mass, p is proportional to v, so the faster object has twice the momentum."
+    },
+    {
+      "id": "mo1.s4.q2",
+      "type": "exercise",
+      "question": "A 3.0 kg object is at rest. What is its momentum?",
+      "options": [
+        "0 kg·m·s⁻¹",
+        "3.0 kg·m·s⁻¹",
+        "It cannot be determined"
+      ],
+      "answer": 0,
+      "right": "Correct. Its velocity is zero, so p = 3.0 × 0 = 0.",
+      "wrong": "Not quite. At rest the velocity is zero, so the momentum is zero whatever the mass."
+    },
+    {
+      "id": "mo1.s5",
+      "type": "section",
+      "text": "Summary"
+    },
+    {
+      "id": "mo1.s5.p1",
+      "type": "text",
+      "text": "Momentum is mass times velocity, p = m × v, measured in kg·m·s⁻¹."
+    },
+    {
+      "id": "mo1.s5.p2",
+      "type": "text",
+      "text": "It is a vector that points in the direction of the velocity, so it carries a sign in one dimension."
+    },
+    {
+      "id": "mo1.s5.p3",
+      "type": "text",
+      "text": "Momentum is proportional to velocity, and an object at rest has zero momentum."
+    }
+  ]
+}

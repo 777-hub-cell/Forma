@@ -1,0 +1,275 @@
+{
+  "id": "power",
+  "title": "Power",
+  "stage": "Classical Mechanics",
+  "blocks": [
+    {
+      "id": "we6.s0",
+      "type": "section",
+      "text": "How fast energy is transferred"
+    },
+    {
+      "id": "we6.s0.p1",
+      "type": "text",
+      "text": "Two people can carry the same load up the same staircase and do the same work, but one of them can be done much faster. Power measures how quickly work is done, or energy transferred."
+    },
+    {
+      "id": "we6.s0.e1",
+      "type": "equation",
+      "latex": "P = W / t",
+      "caption": "Power is work done divided by the time taken."
+    },
+    {
+      "id": "we6.s0.p2",
+      "type": "text",
+      "text": "The SI unit of power is the watt (W), where 1 W = 1 J·s⁻¹. A larger unit is the kilowatt: 1 kW = 1000 W."
+    },
+    {
+      "id": "we6.s0.q1",
+      "type": "exercise",
+      "question": "Which unit is equal to one joule per second?",
+      "options": [
+        "The watt",
+        "The newton",
+        "The pascal"
+      ],
+      "answer": 0,
+      "right": "Correct. 1 W = 1 J·s⁻¹.",
+      "wrong": "Not quite. Power is energy per unit time, so its unit is the watt."
+    },
+    {
+      "id": "we6.s1",
+      "type": "section",
+      "text": "Power and velocity"
+    },
+    {
+      "id": "we6.s1.p1",
+      "type": "text",
+      "text": "When a constant force acts along the direction of motion at a steady speed v, the work done in time t is F × (v × t), so the power can also be written as shown below."
+    },
+    {
+      "id": "we6.s1.e1",
+      "type": "equation",
+      "latex": "P = F \\times v",
+      "caption": "Power delivered by a force F acting along the motion at speed v."
+    },
+    {
+      "id": "we6.s1.q1",
+      "type": "exercise",
+      "question": "A car engine delivers a constant forward force. If the car doubles its speed while the force stays the same, what happens to the power delivered?",
+      "options": [
+        "It doubles",
+        "It is halved",
+        "It stays the same"
+      ],
+      "answer": 0,
+      "right": "Correct. P = F × v, so doubling v doubles P.",
+      "wrong": "Not quite. Power is proportional to speed when F is constant."
+    },
+    {
+      "id": "we6.s2",
+      "type": "section",
+      "text": "Worked examples"
+    },
+    {
+      "id": "we6.s2.p1",
+      "type": "text",
+      "text": "Worked example 1 (power from work and time): A machine does 600 J of work in 3.0 s. P = W / t = 600 J / 3.0 s = 200 W."
+    },
+    {
+      "id": "we6.s2.q1",
+      "type": "exercise",
+      "question": "A machine does 600 J of work in 3.0 s. What is its power?",
+      "options": [
+        "200 W",
+        "1800 W",
+        "2.0 W"
+      ],
+      "answer": 0,
+      "right": "Correct. 600 J / 3.0 s = 200 W.",
+      "wrong": "Not quite. Divide the work by the time: 600 / 3.0 = 200 W."
+    },
+    {
+      "id": "we6.s2.p2",
+      "type": "text",
+      "text": "Worked example 2 (a lifting task): A person lifts a 50 kg load through 4.0 m in 10 s at constant speed. Work = m × g × h = (50)(9.8)(4.0) = 1960 J. P = 1960 J / 10 s = 196 W."
+    },
+    {
+      "id": "we6.s2.q2",
+      "type": "exercise",
+      "question": "A 50 kg load is lifted 4.0 m in 10 s at constant speed (g = 9.8 m·s⁻²). What is the average power of the lift?",
+      "options": [
+        "196 W",
+        "1960 W",
+        "19.6 W"
+      ],
+      "answer": 0,
+      "right": "Correct. W = 1960 J and P = 1960 / 10 = 196 W.",
+      "wrong": "Not quite. Find the work m × g × h = 1960 J, then divide by 10 s."
+    },
+    {
+      "id": "we6.s2.p3",
+      "type": "text",
+      "text": "Worked example 3 (a car at steady speed): A car travels at 25 m·s⁻¹ with a forward force of 2000 N balancing the resistive forces. P = F × v = (2000 N)(25 m·s⁻¹) = 50 000 W = 50 kW."
+    },
+    {
+      "id": "we6.s2.q3",
+      "type": "exercise",
+      "question": "A car moves at 25 m·s⁻¹ with a forward force of 2000 N. What power does the force deliver?",
+      "options": [
+        "50 000 W",
+        "80 W",
+        "500 W"
+      ],
+      "answer": 0,
+      "right": "Correct. P = 2000 × 25 = 50 000 W = 50 kW.",
+      "wrong": "Not quite. Multiply force by speed: 2000 N × 25 m·s⁻¹ = 50 000 W."
+    },
+    {
+      "id": "we6.s2.p4",
+      "type": "text",
+      "text": "Worked example 4 (energy from power): A 1500 W kettle runs for 120 s. The energy transferred is W = P × t = (1500 W)(120 s) = 180 000 J = 180 kJ."
+    },
+    {
+      "id": "we6.s2.q4",
+      "type": "exercise",
+      "question": "A 1500 W kettle runs for 120 s. How much energy does it transfer?",
+      "options": [
+        "180 000 J",
+        "12.5 J",
+        "1620 J"
+      ],
+      "answer": 0,
+      "right": "Correct. 1500 W × 120 s = 180 000 J.",
+      "wrong": "Not quite. Rearrange P = W / t to W = P × t = 1500 × 120."
+    },
+    {
+      "id": "we6.s2.p5",
+      "type": "text",
+      "text": "Worked example 5 (climbing stairs): A 60 kg student climbs stairs that rise 3.0 m in 4.0 s. The work done against gravity is (60)(9.8)(3.0) = 1764 J, so the average power is 1764 / 4.0 = 441 W."
+    },
+    {
+      "id": "we6.s2.q5",
+      "type": "exercise",
+      "question": "A 60 kg student climbs a 3.0 m staircase in 4.0 s (g = 9.8 m·s⁻²). What average power is developed against gravity?",
+      "options": [
+        "441 W",
+        "1764 W",
+        "5.9 W"
+      ],
+      "answer": 0,
+      "right": "Correct. W = 1764 J and P = 1764 / 4.0 = 441 W.",
+      "wrong": "Not quite. Find the work m × g × h = 1764 J, then divide by 4.0 s."
+    },
+    {
+      "id": "we6.s2.p6",
+      "type": "text",
+      "text": "Worked example 6 (a truck): A truck moves at 15 m·s⁻¹ with a forward force of 8000 N. P = F × v = (8000)(15) = 120 000 W = 120 kW."
+    },
+    {
+      "id": "we6.s2.q6",
+      "type": "exercise",
+      "question": "A truck moves at 15 m·s⁻¹ with a forward force of 8000 N. What is the power delivered?",
+      "options": [
+        "120 kW",
+        "533 W",
+        "8015 W"
+      ],
+      "answer": 0,
+      "right": "Correct. P = 8000 N × 15 m·s⁻¹ = 120 000 W = 120 kW.",
+      "wrong": "Not quite. Multiply force by speed: 8000 × 15."
+    },
+    {
+      "id": "we6.s3",
+      "type": "section",
+      "text": "Power, energy, and the kilowatt-hour"
+    },
+    {
+      "id": "we6.s3.p1",
+      "type": "text",
+      "text": "Rearranging P = W / t gives the energy transferred as power multiplied by time."
+    },
+    {
+      "id": "we6.s3.e1",
+      "type": "equation",
+      "latex": "W = P \\times t",
+      "caption": "Energy transferred equals power multiplied by the time taken."
+    },
+    {
+      "id": "we6.s3.p2",
+      "type": "text",
+      "text": "Electricity bills use the kilowatt-hour (kWh), the energy used by a 1 kW device running for 1 hour. Since 1 kW = 1000 W and 1 h = 3600 s, 1 kWh = 1000 × 3600 = 3.6 × 10⁶ J."
+    },
+    {
+      "id": "we6.s3.p3",
+      "type": "text",
+      "text": "A 2.0 kW heater that runs for 3.0 h transfers 2.0 kW × 3.0 h = 6.0 kWh, which is 6.0 × 3.6 × 10⁶ J = 2.16 × 10⁷ J."
+    },
+    {
+      "id": "we6.s3.q1",
+      "type": "exercise",
+      "question": "A 2.0 kW heater runs for 3.0 hours. How much energy does it use in kilowatt-hours?",
+      "options": [
+        "6.0 kWh",
+        "0.67 kWh",
+        "1.5 kWh"
+      ],
+      "answer": 0,
+      "right": "Correct. 2.0 kW × 3.0 h = 6.0 kWh.",
+      "wrong": "Not quite. Multiply the power in kilowatts by the time in hours."
+    },
+    {
+      "id": "we6.s4",
+      "type": "section",
+      "text": "Common mistakes"
+    },
+    {
+      "id": "we6.s4.p1",
+      "type": "text",
+      "text": "Confusing power with energy is a common error. A joule measures energy; a watt measures energy per second."
+    },
+    {
+      "id": "we6.s4.p2",
+      "type": "text",
+      "text": "Forgetting to convert minutes or hours to seconds gives answers that are wrong by a large factor. Use seconds with watts."
+    },
+    {
+      "id": "we6.s4.p3",
+      "type": "text",
+      "text": "Using P = F × v when the force is not along the motion overestimates the power. Use the component of the force along the velocity."
+    },
+    {
+      "id": "we6.s4.q1",
+      "type": "exercise",
+      "question": "Two machines each do 1000 J of work. Machine A takes 5 s and machine B takes 10 s. Which statement is correct?",
+      "options": [
+        "Machine A has twice the power of machine B",
+        "Both have the same power",
+        "Machine B has twice the power of machine A"
+      ],
+      "answer": 0,
+      "right": "Correct. P = W / t, so A has 200 W and B has 100 W.",
+      "wrong": "Not quite. The same work done in half the time means twice the power."
+    },
+    {
+      "id": "we6.s5",
+      "type": "section",
+      "text": "Summary"
+    },
+    {
+      "id": "we6.s5.p1",
+      "type": "text",
+      "text": "Power is the rate of doing work: P = W / t, measured in watts (1 W = 1 J·s⁻¹)."
+    },
+    {
+      "id": "we6.s5.p2",
+      "type": "text",
+      "text": "For a force along the motion, P = F × v."
+    },
+    {
+      "id": "we6.s5.p3",
+      "type": "text",
+      "text": "Energy transferred equals power multiplied by time: W = P × t."
+    }
+  ]
+}

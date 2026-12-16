@@ -6,18 +6,18 @@
     {
       "id": "s1",
       "type": "section",
-      "text": "Reading acceleration from a velocity\u2013time (v\u2013t) graph"
+      "text": "Reading acceleration from a velocity–time (v–t) graph"
     },
     {
       "id": "s1.p1",
       "type": "text",
-      "text": "On a velocity\u2013time graph, the gradient (slope) of the line equals acceleration. A straight, non-horizontal line means the gradient is constant, so the acceleration is uniform."
+      "text": "On a velocity–time graph, the gradient (slope) of the line equals acceleration. A straight, non-horizontal line means the gradient is constant, so the acceleration is uniform."
     },
     {
       "id": "s1.e1",
       "type": "equation",
       "latex": "a = \\Delta v / \\Delta t = (v_f - v_i) / (t_f - t_i)",
-      "caption": "Gradient of a velocity\u2013time graph."
+      "caption": "Gradient of a velocity–time graph."
     },
     {
       "id": "s1.p2",
@@ -27,49 +27,105 @@
     {
       "id": "s1.q1",
       "type": "exercise",
-      "question": "On a velocity\u2013time graph, a straight line runs from (t = 2 s, v = +5 m\u00b7s\u207b\u00b9) to (t = 7 s, v = +25 m\u00b7s\u207b\u00b9). What is the object's acceleration?",
+      "question": "On a velocity–time graph, a straight line runs from (t = 2 s, v = +5 m·s⁻¹) to (t = 7 s, v = +25 m·s⁻¹). What is the object's acceleration?",
       "options": [
-        "+4 m\u00b7s\u207b\u00b2",
-        "+5 m\u00b7s\u207b\u00b2",
-        "+20 m\u00b7s\u207b\u00b2"
+        "+4 m·s⁻²",
+        "+5 m·s⁻²",
+        "+20 m·s⁻²"
       ],
       "answer": 0,
-      "right": "Correct. Gradient = \u0394v / \u0394t = (25 - 5) / (7 - 2) = 20 / 5 = +4 m\u00b7s\u207b\u00b2.",
+      "right": "Correct. Gradient = Δv / Δt = (25 - 5) / (7 - 2) = 20 / 5 = +4 m·s⁻².",
       "wrong": "Not quite. Divide the change in velocity (25 - 5) by the change in time (7 - 2)."
     },
     {
       "id": "s2",
       "type": "section",
-      "text": "Acceleration\u2013time (a\u2013t) graphs"
+      "text": "Acceleration–time (a–t) graphs"
     },
     {
       "id": "s2.p1",
       "type": "text",
-      "text": "An acceleration\u2013time graph plots acceleration a on the vertical axis against time t on the horizontal axis. For uniform acceleration, the graph is a flat horizontal line at the constant value of a."
+      "text": "An acceleration–time graph plots acceleration a on the vertical axis against time t on the horizontal axis. For uniform acceleration, the graph is a flat horizontal line at the constant value of a."
     },
     {
       "id": "s2.p2",
       "type": "text",
-      "text": "Just as the area under a velocity\u2013time graph gives displacement, the area between an acceleration\u2013time graph and the time axis gives the change in velocity \u0394v over that time interval."
+      "text": "Just as the area under a velocity–time graph gives displacement, the area between an acceleration–time graph and the time axis gives the change in velocity Δv over that time interval."
     },
     {
       "id": "s2.e2",
       "type": "equation",
       "latex": "\\Delta v = a \\times \\Delta t",
-      "caption": "For constant acceleration, the rectangular area under the a\u2013t graph equals \u0394v."
+      "caption": "For constant acceleration, the rectangular area under the a–t graph equals Δv."
     },
     {
       "id": "s2.q2",
       "type": "exercise",
-      "question": "An acceleration\u2013time graph shows a constant acceleration of +3 m\u00b7s\u207b\u00b2 from t = 0 s to t = 6 s. If the object started at +2 m\u00b7s\u207b\u00b9, what is its velocity at t = 6 s?",
+      "question": "An acceleration–time graph shows a constant acceleration of +3 m·s⁻² from t = 0 s to t = 6 s. If the object started at +2 m·s⁻¹, what is its velocity at t = 6 s?",
       "options": [
-        "+20 m\u00b7s\u207b\u00b9",
-        "+18 m\u00b7s\u207b\u00b9",
-        "+9 m\u00b7s\u207b\u00b9"
+        "+20 m·s⁻¹",
+        "+18 m·s⁻¹",
+        "+9 m·s⁻¹"
       ],
       "answer": 0,
-      "right": "Correct. The area under the a\u2013t graph gives \u0394v = 3 \u00d7 6 = +18 m\u00b7s\u207b\u00b9, so v_f = v_i + \u0394v = 2 + 18 = +20 m\u00b7s\u207b\u00b9.",
-      "wrong": "Not quite. The area under the a\u2013t graph (+18 m\u00b7s\u207b\u00b9) is the change in velocity \u0394v; add it to the initial velocity (+2 m\u00b7s\u207b\u00b9)."
+      "right": "Correct. The area under the a–t graph gives Δv = 3 × 6 = +18 m·s⁻¹, so v_f = v_i + Δv = 2 + 18 = +20 m·s⁻¹.",
+      "wrong": "Not quite. The area under the a–t graph (+18 m·s⁻¹) is the change in velocity Δv; add it to the initial velocity (+2 m·s⁻¹)."
+    },
+    {
+      "id": "ext.s1",
+      "type": "section",
+      "text": "Area under acceleration-time graphs and linking x-t, v-t, and a-t graphs"
+    },
+    {
+      "id": "ext.s1.p1",
+      "type": "text",
+      "text": "An acceleration-versus-time (a vs t) graph shows how an object's acceleration varies over time. For uniform acceleration—such as a trolley rolling down a straight ramp or a stone in free fall—the a-t graph is simply a horizontal straight line at a constant value (for instance, a = +2.5 m·s⁻² or a = -9.8 m·s⁻²). Just as the area under a velocity-time graph gives displacement Δx, the signed area between an acceleration-time graph and the time axis gives the change in velocity Δv = a × Δt over that interval."
+    },
+    {
+      "id": "ext.s1.p2",
+      "type": "text",
+      "text": "Worked example (finding final velocity from an a-t graph): A scooter is moving at an initial velocity of v_i = +4.0 m·s⁻¹ at t = 0 s. From t = 0 s to t = 3.0 s, its a-t graph is a horizontal line at a = +2.0 m·s⁻². From t = 3.0 s to t = 5.0 s, the graph drops to a = -1.5 m·s⁻². During the first 3.0 s, the rectangular area above the axis is Δv_1 = (+2.0) × 3.0 = +6.0 m·s⁻¹. During the next 2.0 s, the rectangular area below the axis is Δv_2 = (-1.5) × 2.0 = -3.0 m·s⁻¹. The net change in velocity over the 5.0 s is Δv = +6.0 + (-3.0) = +3.0 m·s⁻¹, so the scooter's final velocity at t = 5.0 s is v_f = v_i + Δv = +4.0 + 3.0 = +7.0 m·s⁻¹."
+    },
+    {
+      "id": "ext.s1.p3",
+      "type": "text",
+      "text": "Keeping the three kinematics graphs aligned prevents most exam errors: the slope of x-t gives v; the slope of v-t gives a; the area under a-t gives Δv; and the area under v-t gives Δx. Always read the vertical axis label first before interpreting a horizontal line or calculating a slope."
+    },
+    {
+      "id": "ext.s1.q1",
+      "type": "exercise",
+      "question": "A cart starts with velocity v_i = +3.0 m·s⁻¹ and undergoes constant acceleration a = +4.0 m·s⁻² for 2.5 s. What is the area under its a-t graph, and what is its final velocity?",
+      "options": [
+        "Area = +10 m·s⁻¹, final velocity = +13 m·s⁻¹",
+        "Area = +10 m·s⁻¹, final velocity = +10 m·s⁻¹",
+        "Area = +7.5 m·s⁻¹, final velocity = +10.5 m·s⁻¹"
+      ],
+      "answer": 0,
+      "right": "Correct. The area under the a-t graph is Δv = 4.0 × 2.5 = +10 m·s⁻¹, and adding v_i = +3.0 m·s⁻¹ gives v_f = +13 m·s⁻¹.",
+      "wrong": "Not quite. The area under an a-t graph equals the change in velocity Δv = a × Δt; add this to the initial velocity v_i."
+    },
+    {
+      "id": "ext.s2",
+      "type": "section",
+      "text": "Sketching v-t graphs from a-t graphs"
+    },
+    {
+      "id": "ext.s2.p1",
+      "type": "text",
+      "text": "Translating between an acceleration-time (a-t) graph and a velocity-time (v-t) graph reinforces the meaning of slope and area. Whenever the a-t graph is a positive horizontal line, the corresponding v-t graph is a straight line sloping steadily upward with constant positive gradient. Whenever the a-t graph lies along zero, the v-t graph is horizontal (constant velocity). Whenever the a-t graph is a negative horizontal line, the v-t graph slopes steadily downward with constant negative gradient."
+    },
+    {
+      "id": "ext.s2.q1",
+      "type": "exercise",
+      "question": "An object's acceleration-time (a-t) graph is a horizontal line at a = -3.0 m·s⁻² from t = 0 s to t = 4.0 s. What is the shape of its velocity-time (v-t) graph over the same interval?",
+      "options": [
+        "A straight line sloping downward with a constant gradient of -3.0 m·s⁻²",
+        "A horizontal line at v = -3.0 m·s⁻¹",
+        "A straight line sloping upward with a constant gradient of +3.0 m·s⁻²"
+      ],
+      "answer": 0,
+      "right": "Correct. Constant negative acceleration produces a straight v-t line with a constant negative slope equal to -3.0 m·s⁻².",
+      "wrong": "Not quite. The acceleration value (-3.0 m·s⁻²) is the gradient (slope) of the v-t graph, not a constant velocity."
     }
   ]
 }

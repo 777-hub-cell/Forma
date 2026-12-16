@@ -1,0 +1,235 @@
+{
+  "id": "displacement-time-equation",
+  "title": "The displacement-time equation",
+  "stage": "Classical Mechanics",
+  "blocks": [
+    {
+      "id": "eom4.s0",
+      "type": "section",
+      "text": "Finding displacement when final velocity is not given"
+    },
+    {
+      "id": "eom4.s0.p1",
+      "type": "text",
+      "text": "Suppose a scooter starts from rest (0 m·s⁻¹) and accelerates at +2.5 m·s⁻² for 4 s along a straight road. You know its initial velocity, acceleration, and time, without needing to find final velocity first."
+    },
+    {
+      "id": "eom4.s0.p2",
+      "type": "text",
+      "text": "By combining the velocity-time relation with the displacement-time relation for uniform acceleration, we obtain an equation that gives displacement Δx directly from v_i, a, and t."
+    },
+    {
+      "id": "eom4.s0.q1",
+      "type": "exercise",
+      "question": "Which set of quantities lets you find displacement directly using Δx = v_i × t + (1 / 2) × a × t²?",
+      "options": [
+        "Initial velocity v_i, acceleration a, and time t",
+        "Final velocity v_f, displacement Δx, and acceleration a",
+        "Distance, speed, and path angle"
+      ],
+      "answer": 0,
+      "right": "Correct. The equation uses v_i, a, and t to determine displacement Δx.",
+      "wrong": "Not quite. Check the variables in Δx = v_i × t + (1 / 2) × a × t²: initial velocity, acceleration, and time."
+    },
+    {
+      "id": "eom4.s1",
+      "type": "section",
+      "text": "Deriving the displacement-time equation"
+    },
+    {
+      "id": "eom4.s1.p1",
+      "type": "text",
+      "text": "Start with Δx = ((v_i + v_f) / 2) × t for constant acceleration. Substitute v_f = v_i + a × t into the expression for v_f."
+    },
+    {
+      "id": "eom4.s1.p2",
+      "type": "text",
+      "text": "Inside the average, (v_i + v_i + a × t) / 2 simplifies to v_i + (1 / 2) × a × t. Multiplying by t gives the displacement-time equation."
+    },
+    {
+      "id": "eom4.s1.e1",
+      "type": "equation",
+      "latex": "\\Delta x = v_i \\times t + (1 / 2) \\times a \\times t^2",
+      "caption": "Displacement for uniform acceleration from initial velocity v_i, acceleration a, and time t."
+    },
+    {
+      "id": "eom4.s1.p3",
+      "type": "text",
+      "text": "Notice the two terms: v_i × t is the displacement if velocity stayed constant at v_i, and (1 / 2) × a × t² is the extra displacement from constant acceleration."
+    },
+    {
+      "id": "eom4.s1.q1",
+      "type": "exercise",
+      "question": "In Δx = v_i × t + (1 / 2) × a × t², which term accounts for the change due to acceleration?",
+      "options": [
+        "v_i × t",
+        "(1 / 2) × a × t²",
+        "v_i + a"
+      ],
+      "answer": 1,
+      "right": "Correct. The term (1 / 2) × a × t² comes from the uniform change in velocity over time t.",
+      "wrong": "Not quite. v_i × t alone would apply with zero acceleration; (1 / 2) × a × t² adds the acceleration term."
+    },
+    {
+      "id": "eom4.s2",
+      "type": "section",
+      "text": "Direction and motion along a straight line"
+    },
+    {
+      "id": "eom4.s2.p1",
+      "type": "text",
+      "text": "Because Δx, v_i, and a are one-dimensional vectors, their signs follow your chosen positive axis. Imagine moving {eom4.j1.forward} m forward and then {eom4.j1.back} m backward along a line."
+    },
+    {
+      "id": "eom4.j1",
+      "type": "journey",
+      "forward": 7,
+      "back": 2
+    },
+    {
+      "id": "eom4.s2.p2",
+      "type": "text",
+      "text": "The net displacement is +{eom4.j1.finish} m and total distance is {eom4.j1.distance} m. When applying Δx = v_i × t + (1 / 2) × a × t², a negative v_i or negative a enters with its minus sign."
+    },
+    {
+      "id": "eom4.s2.q1",
+      "type": "exercise",
+      "question": "An object starts from rest (v_i = 0 m·s⁻¹) with a = +4 m·s⁻² for 3 s. What is (1 / 2) × a × t²?",
+      "options": [
+        "+12 m",
+        "+18 m",
+        "+36 m"
+      ],
+      "answer": 1,
+      "right": "Correct. (1 / 2)(+4 m·s⁻²)(3 s)² = 2 × 9 m = +18 m.",
+      "wrong": "Not quite. Square 3 s first to get 9 s², then multiply by 4 m·s⁻² and by 1 / 2: 0.5 × 4 × 9 = 18 m."
+    },
+    {
+      "id": "eom4.s3",
+      "type": "section",
+      "text": "Worked examples using Δx = v_i × t + (1 / 2) × a × t²"
+    },
+    {
+      "id": "eom4.s3.p1",
+      "type": "text",
+      "text": "Worked example 1 (starting from rest): A scooter starts from rest (v_i = 0 m·s⁻¹) and accelerates at +2.5 m·s⁻² in a straight line for 4 s. Take the forward direction as positive."
+    },
+    {
+      "id": "eom4.s3.p2",
+      "type": "text",
+      "text": "Substitute with units: Δx = (0 m·s⁻¹)(4 s) + (1 / 2)(+2.5 m·s⁻²)(4 s)² = 0 m + (1.25 m·s⁻²)(16 s²) = +20 m."
+    },
+    {
+      "id": "eom4.s3.q1",
+      "type": "exercise",
+      "question": "A scooter starts from rest and accelerates at +2.5 m·s⁻² for 4 s. What is its displacement?",
+      "options": [
+        "+10 m",
+        "+20 m",
+        "+40 m"
+      ],
+      "answer": 1,
+      "right": "Correct. (1 / 2)(2.5)(4)² = 1.25 × 16 = +20 m.",
+      "wrong": "Not quite. Square 4 s to get 16 s², multiply by 2.5 m·s⁻², and divide by 2 to get +20 m."
+    },
+    {
+      "id": "eom4.s3.p3",
+      "type": "text",
+      "text": "Worked example 2 (non-zero initial velocity): A cyclist moves forward at v_i = +6 m·s⁻¹ and accelerates uniformly at +2 m·s⁻² for 5 s."
+    },
+    {
+      "id": "eom4.s3.p4",
+      "type": "text",
+      "text": "Substitute with units: Δx = (+6 m·s⁻¹)(5 s) + (1 / 2)(+2 m·s⁻²)(5 s)² = +30 m + (1 m·s⁻²)(25 s²) = +30 m + 25 m = +55 m."
+    },
+    {
+      "id": "eom4.s3.q2",
+      "type": "exercise",
+      "question": "An object with v_i = +6 m·s⁻¹ and a = +2 m·s⁻² moves for 5 s. What is its displacement?",
+      "options": [
+        "+55 m",
+        "+30 m",
+        "+80 m"
+      ],
+      "answer": 0,
+      "right": "Correct. v_i × t = +30 m and (1 / 2)a × t² = +25 m, so Δx = +30 m + 25 m = +55 m.",
+      "wrong": "Not quite. Add both terms: (+6)(5) = 30 m and (1 / 2)(2)(5)² = 25 m, giving +55 m."
+    },
+    {
+      "id": "eom4.s3.p5",
+      "type": "text",
+      "text": "Worked example 3 (negative acceleration while moving positively): A car travelling at v_i = +20 m·s⁻¹ brakes with constant acceleration a = -4 m·s⁻² for 3 s."
+    },
+    {
+      "id": "eom4.s3.p6",
+      "type": "text",
+      "text": "Substitute with units: Δx = (+20 m·s⁻¹)(3 s) + (1 / 2)(-4 m·s⁻²)(3 s)² = +60 m + (-2 m·s⁻²)(9 s²) = +60 m - 18 m = +42 m."
+    },
+    {
+      "id": "eom4.s3.q3",
+      "type": "exercise",
+      "question": "With v_i = +20 m·s⁻¹ and a = -4 m·s⁻² over 3 s, what is Δx?",
+      "options": [
+        "+78 m",
+        "+42 m",
+        "-42 m"
+      ],
+      "answer": 1,
+      "right": "Correct. +60 m + (1 / 2)(-4)(9) = +60 m - 18 m = +42 m.",
+      "wrong": "Not quite. Because a is -4 m·s⁻², the second term is (1 / 2)(-4)(9) = -18 m, giving +42 m."
+    },
+    {
+      "id": "eom4.s4",
+      "type": "section",
+      "text": "Common mistakes"
+    },
+    {
+      "id": "eom4.s4.p1",
+      "type": "text",
+      "text": "Squaring (a × t) instead of squaring only t in (1 / 2) × a × t² is a frequent arithmetic error. Only the time t is squared in that term."
+    },
+    {
+      "id": "eom4.s4.p2",
+      "type": "text",
+      "text": "Forgetting to multiply by (1 / 2) in the acceleration term makes the second part twice as large as it should be. Always include the factor 1 / 2."
+    },
+    {
+      "id": "eom4.s4.p3",
+      "type": "text",
+      "text": "Omitting the minus sign on a negative acceleration turns subtraction into addition when v_i is positive. Keep the sign of a throughout every step."
+    },
+    {
+      "id": "eom4.s4.q1",
+      "type": "exercise",
+      "question": "In (1 / 2) × a × t², which quantity is raised to the power 2?",
+      "options": [
+        "Only the time t",
+        "Both a and t together",
+        "Only the acceleration a"
+      ],
+      "answer": 0,
+      "right": "Correct. Only t is squared in (1 / 2) × a × t².",
+      "wrong": "Not quite. In Δx = v_i × t + (1 / 2) × a × t², the exponent 2 applies to t."
+    },
+    {
+      "id": "eom4.s5",
+      "type": "section",
+      "text": "Summary"
+    },
+    {
+      "id": "eom4.s5.p1",
+      "type": "text",
+      "text": "Substituting v_f = v_i + a × t into Δx = ((v_i + v_f) / 2) × t yields Δx = v_i × t + (1 / 2) × a × t² for constant acceleration."
+    },
+    {
+      "id": "eom4.s5.p2",
+      "type": "text",
+      "text": "Square only the time t in (1 / 2) × a × t² and preserve signs on v_i and a."
+    },
+    {
+      "id": "eom4.s5.p3",
+      "type": "text",
+      "text": "Carry units (m·s⁻¹, m·s⁻², s, m) through every step to verify your final displacement."
+    }
+  ]
+}

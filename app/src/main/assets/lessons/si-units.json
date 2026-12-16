@@ -1,0 +1,258 @@
+{
+  "id": "si-units",
+  "title": "The SI base units",
+  "stage": "Foundations of Physics",
+  "blocks": [
+    {
+      "id": "si.s0",
+      "type": "section",
+      "text": "Why a shared measurement system matters"
+    },
+    {
+      "id": "si.s0.p1",
+      "type": "text",
+      "text": "Imagine two teams in different countries building parts for the same machine or comparing experimental results. If one team records lengths, masses, or temperatures using local or differing scales without a common agreement, numbers are easy to misread and costly mistakes can follow."
+    },
+    {
+      "id": "si.s0.p2",
+      "type": "text",
+      "text": "A shared international system of units—the International System of Units, or SI—gives scientists and engineers a common language. When everyone uses standard SI units, measurements can be checked, compared, and reproduced reliably across laboratories and borders."
+    },
+    {
+      "id": "si.s0.q1",
+      "type": "exercise",
+      "question": "Why does physics rely on a shared system of units like the SI?",
+      "options": [
+        "To make every experiment give a different result",
+        "To allow measurements to be compared and checked consistently across observers",
+        "To remove the need for numbers in physical measurements"
+      ],
+      "answer": 1,
+      "right": "Correct. A shared system of units keeps measurements clear and comparable for everyone.",
+      "wrong": "Not quite. Shared units help people compare and verify measurements consistently."
+    },
+    {
+      "id": "si.s1",
+      "type": "section",
+      "text": "The seven SI base quantities and units"
+    },
+    {
+      "id": "si.s1.p1",
+      "type": "text",
+      "text": "The SI is built on seven base quantities. Each base quantity has its own SI base unit and unit symbol, serving as a foundation for describing physical measurements."
+    },
+    {
+      "id": "si.s1.p2",
+      "type": "text",
+      "text": "Length is an SI base quantity whose SI base unit is the metre, with symbol m."
+    },
+    {
+      "id": "si.s1.p3",
+      "type": "text",
+      "text": "Mass is an SI base quantity whose SI base unit is the kilogram, with symbol kg."
+    },
+    {
+      "id": "si.s1.p4",
+      "type": "text",
+      "text": "Time is an SI base quantity whose SI base unit is the second, with symbol s."
+    },
+    {
+      "id": "si.s1.p5",
+      "type": "text",
+      "text": "Electric current is an SI base quantity whose SI base unit is the ampere, with symbol A."
+    },
+    {
+      "id": "si.s1.p6",
+      "type": "text",
+      "text": "Thermodynamic temperature is an SI base quantity whose SI base unit is the kelvin, with symbol K."
+    },
+    {
+      "id": "si.s1.p7",
+      "type": "text",
+      "text": "Amount of substance is an SI base quantity whose SI base unit is the mole, with symbol mol."
+    },
+    {
+      "id": "si.s1.p8",
+      "type": "text",
+      "text": "Luminous intensity is an SI base quantity whose SI base unit is the candela, with symbol cd."
+    },
+    {
+      "id": "si.s1.q1",
+      "type": "exercise",
+      "question": "Which symbol is the SI base unit symbol for electric current?",
+      "options": [
+        "A",
+        "K",
+        "mol",
+        "cd"
+      ],
+      "answer": 0,
+      "right": "Correct. The SI base unit of electric current is the ampere, written with the symbol A.",
+      "wrong": "Not quite. Check the symbols for the seven SI base units: m, kg, s, A, K, mol, and cd."
+    },
+    {
+      "id": "si.s1.q2",
+      "type": "exercise",
+      "question": "Which quantity has the candela (cd) as its SI base unit?",
+      "options": [
+        "Amount of substance",
+        "Mass",
+        "Luminous intensity"
+      ],
+      "answer": 2,
+      "right": "Correct. Luminous intensity has the SI base unit candela with symbol cd.",
+      "wrong": "Not quite. Candela (cd) is the SI base unit for luminous intensity."
+    },
+    {
+      "id": "si.s2",
+      "type": "section",
+      "text": "Base units versus derived units"
+    },
+    {
+      "id": "si.s2.p1",
+      "type": "text",
+      "text": "Not every physical quantity is one of the seven base quantities. Many quantities in physics are derived quantities formed by combining base quantities through multiplication or division."
+    },
+    {
+      "id": "si.s2.p2",
+      "type": "text",
+      "text": "Because derived quantities come from combinations of base quantities, their units are built from base units such as m, kg, and s."
+    },
+    {
+      "id": "si.s2.e1",
+      "type": "equation",
+      "latex": "v = \\Delta x / \\Delta t",
+      "caption": "Average velocity combines displacement (length) and time interval."
+    },
+    {
+      "id": "si.s2.q1",
+      "type": "exercise",
+      "question": "Which of the following is an SI base unit rather than a unit formed by combining base units?",
+      "options": [
+        "m·s⁻¹",
+        "m·s⁻²",
+        "kg"
+      ],
+      "answer": 2,
+      "right": "Correct. The kilogram (kg) is one of the seven SI base units.",
+      "wrong": "Not quite. m·s⁻¹ and m·s⁻² combine length and time units, whereas kg is a base unit."
+    },
+    {
+      "id": "si.s3",
+      "type": "section",
+      "text": "Worked examples connecting base and derived units"
+    },
+    {
+      "id": "si.s3.p1",
+      "type": "text",
+      "text": "Worked example 1 (building the unit of speed from base units): Suppose an object moves a distance of 24 m in a time of 6 s along a straight path."
+    },
+    {
+      "id": "si.s3.p2",
+      "type": "text",
+      "text": "Carrying units through the division gives speed = 24 m / 6 s = 4 m·s⁻¹. Combining the base unit m with the inverse of s produces the derived unit m·s⁻¹."
+    },
+    {
+      "id": "si.s3.q1",
+      "type": "exercise",
+      "question": "An object travels 30 m in 5 s. Carrying the units through, what is its speed?",
+      "options": [
+        "6 m·s⁻¹",
+        "150 m·s⁻¹",
+        "6 m·s⁻²"
+      ],
+      "answer": 0,
+      "right": "Correct. Dividing 30 m by 5 s gives 6 m·s⁻¹.",
+      "wrong": "Not quite. Divide 30 m by 5 s and keep the unit m·s⁻¹."
+    },
+    {
+      "id": "si.s3.p3",
+      "type": "text",
+      "text": "Worked example 2 (building a volume unit from the metre): A rectangular block has length 2 m, width 3 m, and height 4 m."
+    },
+    {
+      "id": "si.s3.p4",
+      "type": "text",
+      "text": "Carrying units through the multiplication gives volume = 2 m × 3 m × 4 m = 24 m³. Multiplying three lengths in m builds the derived volume unit m³ from the SI base unit m."
+    },
+    {
+      "id": "si.s3.q2",
+      "type": "exercise",
+      "question": "A rectangular surface has length 5 m and width 2 m. Carrying units through, what is its area?",
+      "options": [
+        "7 m",
+        "10 m²",
+        "10 m³"
+      ],
+      "answer": 1,
+      "right": "Correct. Multiplying 5 m by 2 m gives 10 m².",
+      "wrong": "Not quite. Multiply the two lengths in metres (5 m × 2 m) so the unit becomes m²."
+    },
+    {
+      "id": "si.s4",
+      "type": "section",
+      "text": "Common mistakes"
+    },
+    {
+      "id": "si.s4.p1",
+      "type": "text",
+      "text": "Writing the wrong unit symbol or capitalising symbols carelessly can cause confusion. For example, s stands for second, K stands for kelvin, and mol stands for mole."
+    },
+    {
+      "id": "si.s4.p2",
+      "type": "text",
+      "text": "Dropping units during intermediate calculation steps makes it easy to lose track of what a number represents. Always write units with each measured value and carry them through to the final result."
+    },
+    {
+      "id": "si.s4.p3",
+      "type": "text",
+      "text": "Treating every physical quantity as an SI base quantity overlooks how many quantities are derived. Length, mass, time, electric current, thermodynamic temperature, amount of substance, and luminous intensity are the seven base quantities, while quantities such as speed and acceleration are derived."
+    },
+    {
+      "id": "si.s4.q1",
+      "type": "exercise",
+      "question": "Which practice helps prevent errors when calculating a derived quantity?",
+      "options": [
+        "Leaving units out until the very end or guessing them",
+        "Carrying units through each calculation step and checking the resulting unit",
+        "Treating speed and acceleration as SI base quantities"
+      ],
+      "answer": 1,
+      "right": "Correct. Carrying units through every step helps verify that your calculation matches the expected quantity.",
+      "wrong": "Not quite. Keep units attached throughout each step so you can check the final unit."
+    },
+    {
+      "id": "si.s4.q2",
+      "type": "exercise",
+      "question": "Which set of symbols matches time, mass, and amount of substance in SI?",
+      "options": [
+        "s, kg, cd",
+        "K, mol, A",
+        "s, kg, mol"
+      ],
+      "answer": 2,
+      "right": "Correct. Time is s, mass is kg, and amount of substance is mol.",
+      "wrong": "Not quite. Check each base quantity: time (s), mass (kg), and amount of substance (mol)."
+    },
+    {
+      "id": "si.s5",
+      "type": "section",
+      "text": "Summary"
+    },
+    {
+      "id": "si.s5.p1",
+      "type": "text",
+      "text": "The International System of Units (SI) provides a shared standard so measurements can be compared and checked reliably."
+    },
+    {
+      "id": "si.s5.p2",
+      "type": "text",
+      "text": "There are seven SI base quantities with base units and symbols: length (m), mass (kg), time (s), electric current (A), thermodynamic temperature (K), amount of substance (mol), and luminous intensity (cd)."
+    },
+    {
+      "id": "si.s5.p3",
+      "type": "text",
+      "text": "Derived quantities combine base quantities, producing units such as m·s⁻¹, m·s⁻², m², and m³ when units are carried through calculations."
+    }
+  ]
+}

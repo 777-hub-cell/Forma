@@ -1,0 +1,140 @@
+{
+  "id": "specific-and-latent-heat",
+  "title": "Heat capacity, latent heat and calorimetry",
+  "stage": "Matter & Materials",
+  "blocks": [
+    {
+      "id": "specific-and-latent-heat.s1",
+      "type": "section",
+      "text": "Specific heat"
+    },
+    {
+      "id": "specific-and-latent-heat.s1.p1",
+      "type": "text",
+      "text": "The energy needed to change temperature is Q = mcΔT, where c is the specific heat capacity."
+    },
+    {
+      "id": "specific-and-latent-heat.dia",
+      "type": "diagram",
+      "shapes": "A 10 52 96 52;A 10 52 10 5;L 10 50 25 40;L 25 40 45 40;L 45 40 65 22;L 65 22 90 22;T 35 35 melting;T 78 17 boiling;T 50 58 energy supplied;T 7 4 T",
+      "caption": "A heating curve. Sloping parts warm one state; flat parts change state at constant temperature."
+    },
+    {
+      "id": "specific-and-latent-heat.s2",
+      "type": "section",
+      "text": "Latent heat"
+    },
+    {
+      "id": "specific-and-latent-heat.s2.p1",
+      "type": "text",
+      "text": "During a change of state the temperature stays constant and Q = mL."
+    },
+    {
+      "id": "specific-and-latent-heat.s3",
+      "type": "section",
+      "text": "Calorimetry"
+    },
+    {
+      "id": "specific-and-latent-heat.s3.p1",
+      "type": "text",
+      "text": "In an insulated container, heat lost by hot objects equals heat gained by cold ones."
+    },
+    {
+      "id": "specific-and-latent-heat.more1",
+      "type": "section",
+      "text": "Why temperature pauses"
+    },
+    {
+      "id": "specific-and-latent-heat.more1.p1",
+      "type": "text",
+      "text": "While ice melts, the energy supplied goes into breaking the arrangement that holds molecules in fixed places. Their average kinetic energy does not rise, so the temperature stays at 0 °C. Boiling needs far more energy per kilogram than melting, because molecules must be separated almost completely. The same energy is released when steam condenses or water freezes, which is why a steam burn is severe."
+    },
+    {
+      "id": "specific-and-latent-heat.more2",
+      "type": "section",
+      "text": "Worked problem: ice to warm water"
+    },
+    {
+      "id": "specific-and-latent-heat.more2.p1",
+      "type": "text",
+      "text": "Take 0.20 kg of ice at −10 °C to water at 20 °C. Work in stages. Warm the ice: 0.20 × 2100 × 10 = 4200 J. Melt it: 0.20 × 334 000 = 66 800 J. Warm the water: 0.20 × 4180 × 20 = 16 720 J. The total is about 88 kJ, and melting is by far the largest part."
+    },
+    {
+      "id": "specific-and-latent-heat.more3",
+      "type": "section",
+      "text": "Worked problem: finding c"
+    },
+    {
+      "id": "specific-and-latent-heat.more3.p1",
+      "type": "text",
+      "text": "A 0.50 kg metal block at 100 °C is placed in 0.40 kg of water at 20 °C. The mixture settles at 28 °C. The water gains 0.40 × 4180 × 8 = 13 376 J. The metal loses the same amount while cooling 72 K, so c = 13 376 / (0.50 × 72), about 370 J·kg⁻¹·K⁻¹."
+    },
+    {
+      "id": "specific-and-latent-heat.more3.p2",
+      "type": "text",
+      "text": "In a real experiment some heat reaches the container and the air, so insulate the cup and stir gently."
+    },
+    {
+      "id": "specific-and-latent-heat.more4",
+      "type": "section",
+      "text": "Heating with a known power"
+    },
+    {
+      "id": "specific-and-latent-heat.more4.p1",
+      "type": "text",
+      "text": "Since energy is power multiplied by time, a 2000 W kettle warming 1.0 kg of water from 25 °C to 100 °C needs 313 500 J, or about 157 s if nothing is lost. A real kettle takes a little longer."
+    },
+    {
+      "id": "specific-and-latent-heat.q1",
+      "type": "exercise",
+      "question": "How much energy warms 2.0 kg of water by 10 K (c = 4180 J·kg⁻¹·K⁻¹)?",
+      "options": [
+        "8.4 kJ",
+        "84 kJ",
+        "42 kJ"
+      ],
+      "answer": 1,
+      "right": "Correct. Q = 2.0 × 4180 × 10.",
+      "wrong": "Not quite. Q = 2.0 × 4180 × 10."
+    },
+    {
+      "id": "specific-and-latent-heat.q2",
+      "type": "exercise",
+      "question": "How much energy melts 0.50 kg of ice at 0 °C (L = 334 kJ·kg⁻¹)?",
+      "options": [
+        "668 kJ",
+        "334 kJ",
+        "167 kJ"
+      ],
+      "answer": 2,
+      "right": "Correct. Q = mL.",
+      "wrong": "Not quite. Q = mL."
+    },
+    {
+      "id": "specific-and-latent-heat.q3",
+      "type": "exercise",
+      "question": "Equal masses of water at 80 °C and 20 °C are mixed with no losses. Final temperature?",
+      "options": [
+        "50 °C",
+        "60 °C",
+        "100 °C"
+      ],
+      "answer": 0,
+      "right": "Correct. Equal mass and c give the average.",
+      "wrong": "Not quite. Equal mass and c give the average."
+    },
+    {
+      "id": "specific-and-latent-heat.q4",
+      "type": "exercise",
+      "question": "How much energy boils away 0.10 kg of water already at 100 °C (L = 2260 kJ·kg⁻¹)?",
+      "options": [
+        "22.6 kJ",
+        "226 kJ",
+        "41.8 kJ"
+      ],
+      "answer": 1,
+      "right": "Correct. Q = mL = 0.10 × 2260 kJ.",
+      "wrong": "Not quite. Q = mL = 0.10 × 2260 kJ."
+    }
+  ]
+}

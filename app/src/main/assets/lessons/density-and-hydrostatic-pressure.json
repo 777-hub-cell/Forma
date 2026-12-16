@@ -1,0 +1,126 @@
+{
+  "id": "density-and-hydrostatic-pressure",
+  "title": "Density and Pressure in a Fluid",
+  "stage": "Matter & Materials",
+  "blocks": [
+    {
+      "id": "fl1.s1",
+      "type": "section",
+      "text": "Mass density of solids, liquids, and gases"
+    },
+    {
+      "id": "fl1.s1.p1",
+      "type": "text",
+      "text": "Why does a small iron bolt sink immediately in a bucket of water whereas a massive wooden log floats? The answer depends not on total mass alone, but on how tightly mass is packed into each unit of volume. Density (symbol ρ, the Greek letter rho, measured in kilograms per cubic metre, kg·m⁻³) is defined as mass per unit volume:"
+    },
+    {
+      "id": "fl1.s1.e1",
+      "latex": "ρ = m / V     (1\\,gcdotcm^{-3} = 1000\\,kg\\cdot m^{-3})",
+      "caption": "Density equation: multiply g·cm⁻³ by 1000 to convert to SI units (kg·m⁻³).",
+      "type": "equation"
+    },
+    {
+      "id": "fl1.s1.p2",
+      "type": "text",
+      "text": "Pure fresh water has a standard density of ρ = 1000 kg·m⁻³ (1.00 g·cm⁻³), seawater is slightly denser at ~1025 kg·m⁻³, aluminium is 2700 kg·m⁻³, iron/steel is ~7850 kg·m⁻³, and mercury is 13 600 kg·m⁻³. Worked example 1 (finding mass from density and volume): A rectangular swimming pool 10 m long, 5.0 m wide, and 2.0 m deep holds a water volume of V = 10 × 5.0 × 2.0 = 100 m³. The mass of water inside is m = ρ × V = 1000 kg·m⁻³ × 100 m³ = 1.00 × 10⁵ kg (100 metric tonnes!)."
+    },
+    {
+      "id": "fl1.s1.q1",
+      "type": "exercise",
+      "question": "A solid metal block has a mass of 5.4 kg and a volume of 0.0020 m³. What is its density in SI units?",
+      "options": [
+        "2700 kg·m⁻³",
+        "0.0108 kg·m⁻³",
+        "2.7 kg·m⁻³"
+      ],
+      "answer": 0,
+      "right": "Correct. ρ = m / V = 5.4 kg / 0.0020 m³ = 2700 kg·m⁻³ (the density of aluminium).",
+      "wrong": "Not quite. Divide mass in kilograms (5.4 kg) by volume in cubic metres (0.0020 m³)."
+    },
+    {
+      "id": "fl1.s2",
+      "type": "section",
+      "text": "Hydrostatic pressure at depth in a liquid"
+    },
+    {
+      "id": "fl1.s2.p1",
+      "type": "text",
+      "text": "Dive to the deep end of a swimming pool and your eardrums immediately feel an inward squeeze from the surrounding water. Because a fluid (liquid or gas) flows freely, the weight of the fluid column overhead pushes downward and sideways in ALL directions perpendicular to any submerged surface. Consider a vertical column of liquid of uniform density ρ, cross-sectional area A, and vertical depth h below the free surface. The volume of this liquid column is V = A × h, its mass is m = ρ × A × h, and its weight is W = m × g = ρ × g × A × h. Dividing this downward force by the base area A gives the gauge hydrostatic pressure at depth h:"
+    },
+    {
+      "id": "fl1.s2.e1",
+      "latex": "P_{gauge} = ρ \\times g \\times h     and     P_{abs} = P_{atm} + ρ \\times g \\times h",
+      "caption": "Hydrostatic gauge pressure depends ONLY on liquid density ρ, gravity g, and vertical depth h.",
+      "type": "equation"
+    },
+    {
+      "id": "fl1.s2.p2",
+      "type": "text",
+      "text": "Look closely at what is NOT in P_gauge = ρ × g × h: the shape, width, or total volume of the container! Whether you dive 5.0 m deep in a narrow vertical well or 5.0 m deep in the middle of the Atlantic Ocean, the water pressure at 5.0 m depth is identical because ρ, g, and vertical depth h are identical—a famous result known as the hydrostatic paradox. Note also the difference between gauge pressure (excess pressure above atmospheric pressure, ρ × g × h) and absolute (total) pressure (P_atm + ρ × g × h, where P_atm ≈ 1.01 × 10⁵ Pa at sea level)."
+    },
+    {
+      "id": "fl1.s2.p3",
+      "type": "text",
+      "text": "Worked example 2 (dam wall pressure): Calculate the water gauge pressure at the base of a dam wall at vertical depth h = 25 m below the reservoir surface (ρ = 1000 kg·m⁻³, g = 9.8 m·s⁻²). Substituting gives P_gauge = 1000 × 9.8 × 25 = 245 000 Pa = 245 kPa. Because water pressure increases linearly with depth h, dam walls are engineered much thicker at the bottom than at the top!"
+    },
+    {
+      "id": "fl1.s2.q1",
+      "type": "exercise",
+      "question": "What is the hydrostatic gauge pressure at a depth of 15 m below the surface of a freshwater lake (ρ = 1000 kg·m⁻³, g = 9.8 m·s⁻²)?",
+      "options": [
+        "1.47 × 10⁵ Pa (147 kPa)",
+        "1.50 × 10⁴ Pa (15 kPa)",
+        "653 Pa"
+      ],
+      "answer": 0,
+      "right": "Correct. P_gauge = ρ × g × h = 1000 × 9.8 × 15 = 147 000 Pa = 1.47 × 10⁵ Pa.",
+      "wrong": "Not quite. Multiply density (1000 kg·m⁻³) × gravitational acceleration (9.8 m·s⁻²) × depth (15 m)."
+    },
+    {
+      "id": "fl1.s3",
+      "type": "section",
+      "text": "Barometers and manometers"
+    },
+    {
+      "id": "fl1.s3.p1",
+      "type": "text",
+      "text": "A mercury barometer measures atmospheric pressure by balancing the weight of a mercury column (ρ = 13 600 kg·m⁻³) against outside air pressure: P_atm = ρ × g × h ≈ 13 600 × 9.8 × 0.760 m ≈ 1.013 × 10⁵ Pa (760 mmHg)."
+    },
+    {
+      "id": "fl1.s3b",
+      "type": "section",
+      "text": "Worked example: U-tube manometer with two immiscible liquids"
+    },
+    {
+      "id": "fl1.s3b.p1",
+      "type": "text",
+      "text": "In a U-tube containing two liquids that do not mix—such as water (ρ_w = 1000 kg·m⁻³) and cooking oil (ρ_oil)—the hydrostatic pressure at the same horizontal level inside a continuous stationary liquid must be equal on both sides. Suppose the oil column on the left side stands h_oil = 0.25 m above the oil-water interface, balanced by a water column on the right side standing h_w = 0.20 m above that same horizontal interface level. Equating gauge pressures at the interface level gives ρ_oil × g × h_oil = ρ_w × g × h_w. Cancelling g yields ρ_oil = ρ_w × (h_w / h_oil) = 1000 kg·m⁻³ × (0.20 m / 0.25 m) = 800 kg·m⁻³—showing why less-dense oil floats atop water with a taller column height!"
+    },
+    {
+      "id": "fl1.s3.q1",
+      "type": "exercise",
+      "question": "Three containers—a wide beaker, a narrow cylinder, and a tilted conical flask—are filled with pure water to the exact same vertical depth of 0.40 m. How do the water pressures at the bottom of the three containers compare?",
+      "options": [
+        "All three have the exact same pressure at the bottom",
+        "The wide beaker has the greatest pressure because it holds the largest mass of water",
+        "The narrow cylinder has the greatest pressure because the water is squeezed"
+      ],
+      "answer": 0,
+      "right": "Correct. Hydrostatic pressure P = ρ × g × h depends solely on fluid density, gravity, and vertical depth h—never on container width or total volume.",
+      "wrong": "Not quite. By the hydrostatic paradox, equal vertical depth h in the same liquid guarantees equal pressure at the bottom."
+    },
+    {
+      "id": "fl1.s3.q2",
+      "type": "exercise",
+      "question": "If sea-level atmospheric pressure is 101 kPa, what is the ABSOLUTE (total) pressure at a depth of 10 m in fresh water (ρ = 1000 kg·m⁻³, g = 9.8 m·s⁻²)?",
+      "options": [
+        "199 kPa",
+        "98 kPa",
+        "101 kPa"
+      ],
+      "answer": 0,
+      "right": "Correct. Gauge pressure is 1000 × 9.8 × 10 = 98 000 Pa = 98 kPa; adding atmospheric pressure gives P_abs = 101 + 98 = 199 kPa.",
+      "wrong": "Not quite. Absolute pressure adds atmospheric pressure at the surface (101 kPa) to the water gauge pressure (98 kPa)."
+    }
+  ]
+}

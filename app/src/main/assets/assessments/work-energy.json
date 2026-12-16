@@ -1,0 +1,471 @@
+{
+  "blueprint": {
+    "id": "bp-work-energy",
+    "scopeType": "chapter",
+    "scopeId": "work-energy",
+    "questionCount": 12,
+    "timeLimitMinutes": null,
+    "passMark": 9,
+    "sections": [
+      {
+        "title": "Conceptual Understanding",
+        "category": "CONCEPTUAL_UNDERSTANDING",
+        "count": 5,
+        "marksEach": 1
+      },
+      {
+        "title": "Calculations & Applications",
+        "category": "CALCULATION",
+        "count": 7,
+        "marksEach": 1
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "q-we-01",
+      "version": 1,
+      "objectives": [
+        "obj-we-1"
+      ],
+      "category": "CONCEPTUAL_UNDERSTANDING",
+      "answerFormat": "MULTIPLE_CHOICE",
+      "difficulty": "easy",
+      "marks": 1,
+      "uses": [
+        "PRACTICE",
+        "CHAPTER"
+      ],
+      "prompt": "A person carries a bag at a constant height while walking horizontally. How much work does the upward force of the hand do on the bag?",
+      "answer": {
+        "options": [
+          {
+            "id": "a",
+            "text": "Zero"
+          },
+          {
+            "id": "b",
+            "text": "Positive, equal to the weight times the distance"
+          },
+          {
+            "id": "c",
+            "text": "Negative, equal to minus the weight times the distance"
+          }
+        ],
+        "correctOptionId": "a"
+      },
+      "hints": [
+        "Compare the direction of the hand force with the direction of the displacement."
+      ],
+      "solution": [
+        "The hand force is vertical and the displacement is horizontal, so the angle is 90°.",
+        "W = F × d × cos 90° = 0, so no work is done."
+      ]
+    },
+    {
+      "id": "q-we-02",
+      "version": 1,
+      "objectives": [
+        "obj-we-2"
+      ],
+      "category": "CONCEPTUAL_UNDERSTANDING",
+      "answerFormat": "MULTIPLE_CHOICE",
+      "difficulty": "medium",
+      "marks": 1,
+      "uses": [
+        "PRACTICE",
+        "CHAPTER"
+      ],
+      "prompt": "The speed of a car doubles while its mass stays the same. What happens to its kinetic energy?",
+      "answer": {
+        "options": [
+          {
+            "id": "a",
+            "text": "It becomes four times larger"
+          },
+          {
+            "id": "b",
+            "text": "It doubles"
+          },
+          {
+            "id": "c",
+            "text": "It becomes eight times larger"
+          }
+        ],
+        "correctOptionId": "a"
+      },
+      "hints": [
+        "Kinetic energy depends on the square of the speed."
+      ],
+      "solution": [
+        "E_k = (1/2) × m × v², so E_k is proportional to v².",
+        "Doubling v multiplies E_k by 2² = 4."
+      ]
+    },
+    {
+      "id": "q-we-03",
+      "version": 1,
+      "objectives": [
+        "obj-we-3"
+      ],
+      "category": "CONCEPTUAL_UNDERSTANDING",
+      "answerFormat": "MULTIPLE_CHOICE",
+      "difficulty": "medium",
+      "marks": 1,
+      "uses": [
+        "PRACTICE",
+        "CHAPTER"
+      ],
+      "prompt": "A car brakes to a stop. Which statement describes the work done on the car by the brakes?",
+      "answer": {
+        "options": [
+          {
+            "id": "a",
+            "text": "It is negative and equal to minus the initial kinetic energy"
+          },
+          {
+            "id": "b",
+            "text": "It is positive and equal to the initial kinetic energy"
+          },
+          {
+            "id": "c",
+            "text": "It is zero because the final kinetic energy is zero"
+          }
+        ],
+        "correctOptionId": "a"
+      },
+      "hints": [
+        "Use W_net = change in kinetic energy, and consider the direction of the braking force."
+      ],
+      "solution": [
+        "The change in kinetic energy is 0 - E_k,initial = -E_k,initial.",
+        "By the work-energy theorem, the work done by the brakes is that negative value."
+      ]
+    },
+    {
+      "id": "q-we-04",
+      "version": 1,
+      "objectives": [
+        "obj-we-5"
+      ],
+      "category": "CONCEPTUAL_UNDERSTANDING",
+      "answerFormat": "MULTIPLE_CHOICE",
+      "difficulty": "medium",
+      "marks": 1,
+      "uses": [
+        "PRACTICE",
+        "CHAPTER"
+      ],
+      "prompt": "A ball falls freely from rest and air resistance is negligible. As it falls, what happens to its gravitational potential energy and kinetic energy?",
+      "answer": {
+        "options": [
+          {
+            "id": "a",
+            "text": "Potential energy decreases and kinetic energy increases by the same amount"
+          },
+          {
+            "id": "b",
+            "text": "Both potential and kinetic energy increase"
+          },
+          {
+            "id": "c",
+            "text": "Potential energy stays constant and kinetic energy increases"
+          }
+        ],
+        "correctOptionId": "a"
+      },
+      "hints": [
+        "Think about the total mechanical energy."
+      ],
+      "solution": [
+        "With only gravity doing work, E_k + E_p is constant.",
+        "The ball loses height (E_p falls) and gains speed (E_k rises) by an equal amount."
+      ]
+    },
+    {
+      "id": "q-we-05",
+      "version": 1,
+      "objectives": [
+        "obj-we-7"
+      ],
+      "category": "CONCEPTUAL_UNDERSTANDING",
+      "answerFormat": "MULTIPLE_CHOICE",
+      "difficulty": "medium",
+      "marks": 1,
+      "uses": [
+        "PRACTICE",
+        "CHAPTER"
+      ],
+      "prompt": "Which statement about the efficiency of a real machine is correct?",
+      "answer": {
+        "options": [
+          {
+            "id": "a",
+            "text": "It is always less than 100% because some energy is transferred to thermal energy"
+          },
+          {
+            "id": "b",
+            "text": "It can exceed 100% if the machine is well designed"
+          },
+          {
+            "id": "c",
+            "text": "It equals 100% because energy is conserved"
+          }
+        ],
+        "correctOptionId": "a"
+      },
+      "hints": [
+        "Think about where the wasted energy goes."
+      ],
+      "solution": [
+        "Total energy is conserved, but some input energy is transferred as thermal energy to the surroundings.",
+        "So the useful output is always less than the input, and the efficiency is below 100%."
+      ]
+    },
+    {
+      "id": "q-we-06",
+      "version": 1,
+      "objectives": [
+        "obj-we-1"
+      ],
+      "category": "CALCULATION",
+      "answerFormat": "NUMERIC",
+      "difficulty": "easy",
+      "marks": 1,
+      "uses": [
+        "PRACTICE",
+        "CHAPTER"
+      ],
+      "prompt": "A 50 N force pulls a crate through 10 m of horizontal displacement at an angle of 60° to the displacement (cos 60° = 0.50). How much work does the force do in joules?",
+      "params": {
+        "F": 50.0,
+        "d": 10.0,
+        "c": 0.5
+      },
+      "answer": {
+        "valueExpression": "F * d * c",
+        "unit": "J",
+        "tolerance": {
+          "relative": 0.01
+        }
+      },
+      "hints": [
+        "Use W = F × d × cos θ with cos 60° = 0.50."
+      ],
+      "solution": [
+        "W = (50 N)(10 m)(0.50).",
+        "W = 250 J."
+      ]
+    },
+    {
+      "id": "q-we-07",
+      "version": 1,
+      "objectives": [
+        "obj-we-2"
+      ],
+      "category": "CALCULATION",
+      "answerFormat": "NUMERIC",
+      "difficulty": "easy",
+      "marks": 1,
+      "uses": [
+        "PRACTICE",
+        "CHAPTER"
+      ],
+      "prompt": "A 3.0 kg trolley moves at 4.0 m·s⁻¹. What is its kinetic energy in joules?",
+      "params": {
+        "m": 3.0,
+        "v": 4.0
+      },
+      "answer": {
+        "valueExpression": "0.5 * m * v^2",
+        "unit": "J",
+        "tolerance": {
+          "relative": 0.01
+        }
+      },
+      "hints": [
+        "Use E_k = (1/2) × m × v² and square only the speed."
+      ],
+      "solution": [
+        "v² = (4.0 m·s⁻¹)² = 16 (m·s⁻¹)².",
+        "E_k = (0.5)(3.0 kg)(16) = 24 J."
+      ]
+    },
+    {
+      "id": "q-we-08",
+      "version": 1,
+      "objectives": [
+        "obj-we-3"
+      ],
+      "category": "CALCULATION",
+      "answerFormat": "NUMERIC",
+      "difficulty": "medium",
+      "marks": 1,
+      "uses": [
+        "PRACTICE",
+        "CHAPTER"
+      ],
+      "prompt": "A 2.0 kg trolley starts from rest and is pushed by a constant net force of 25 N through 4.0 m. What is its final speed in m·s⁻¹?",
+      "params": {
+        "m": 2.0,
+        "F": 25.0,
+        "d": 4.0
+      },
+      "answer": {
+        "valueExpression": "sqrt(2 * F * d / m)",
+        "unit": "m·s⁻¹",
+        "tolerance": {
+          "relative": 0.01
+        }
+      },
+      "hints": [
+        "Net work equals the final kinetic energy because the trolley starts from rest."
+      ],
+      "solution": [
+        "W_net = (25 N)(4.0 m) = 100 J, so (1/2)(2.0)v² = 100.",
+        "v² = 100 (m·s⁻¹)², so v = 10 m·s⁻¹."
+      ]
+    },
+    {
+      "id": "q-we-09",
+      "version": 1,
+      "objectives": [
+        "obj-we-4"
+      ],
+      "category": "CALCULATION",
+      "answerFormat": "NUMERIC",
+      "difficulty": "medium",
+      "marks": 1,
+      "uses": [
+        "PRACTICE",
+        "CHAPTER"
+      ],
+      "prompt": "A 4.0 kg object is 1.5 m above the floor, which is the reference level. Using g = 9.8 m·s⁻², what is its gravitational potential energy in joules?",
+      "params": {
+        "m": 4.0,
+        "g": 9.8,
+        "h": 1.5
+      },
+      "answer": {
+        "valueExpression": "m * g * h",
+        "unit": "J",
+        "tolerance": {
+          "relative": 0.01
+        }
+      },
+      "hints": [
+        "Use E_p = m × g × h."
+      ],
+      "solution": [
+        "E_p = (4.0 kg)(9.8 m·s⁻²)(1.5 m).",
+        "E_p = 58.8 J."
+      ]
+    },
+    {
+      "id": "q-we-10",
+      "version": 1,
+      "objectives": [
+        "obj-we-5"
+      ],
+      "category": "CALCULATION",
+      "answerFormat": "NUMERIC",
+      "difficulty": "medium",
+      "marks": 1,
+      "uses": [
+        "PRACTICE",
+        "CHAPTER"
+      ],
+      "prompt": "A stone is dropped from rest from a height of 12 m. Neglecting air resistance and using g = 9.8 m·s⁻², what is its speed just before landing, in m·s⁻¹?",
+      "params": {
+        "g": 9.8,
+        "h": 12.0
+      },
+      "answer": {
+        "valueExpression": "sqrt(2 * g * h)",
+        "unit": "m·s⁻¹",
+        "tolerance": {
+          "relative": 0.01
+        }
+      },
+      "hints": [
+        "All the potential energy becomes kinetic energy: m × g × h = (1/2) × m × v²."
+      ],
+      "solution": [
+        "The mass cancels: v² = 2 × g × h = 2(9.8)(12) = 235.2 (m·s⁻¹)².",
+        "v ≈ 15.3 m·s⁻¹."
+      ]
+    },
+    {
+      "id": "q-we-11",
+      "version": 1,
+      "objectives": [
+        "obj-we-6"
+      ],
+      "category": "CALCULATION",
+      "answerFormat": "NUMERIC",
+      "difficulty": "medium",
+      "marks": 1,
+      "uses": [
+        "PRACTICE",
+        "CHAPTER"
+      ],
+      "prompt": "A motor lifts an 80 kg load through 3.0 m at constant speed in 12 s. Using g = 9.8 m·s⁻², what is the average power of the motor in watts?",
+      "params": {
+        "m": 80.0,
+        "g": 9.8,
+        "h": 3.0,
+        "t": 12.0
+      },
+      "answer": {
+        "valueExpression": "m * g * h / t",
+        "unit": "W",
+        "tolerance": {
+          "relative": 0.01
+        }
+      },
+      "hints": [
+        "Find the work done against gravity first, then divide by the time."
+      ],
+      "solution": [
+        "Work = m × g × h = (80)(9.8)(3.0) = 2352 J.",
+        "P = W / t = 2352 J / 12 s = 196 W."
+      ]
+    },
+    {
+      "id": "q-we-12",
+      "version": 1,
+      "objectives": [
+        "obj-we-7"
+      ],
+      "category": "CALCULATION",
+      "answerFormat": "NUMERIC",
+      "difficulty": "hard",
+      "marks": 1,
+      "uses": [
+        "PRACTICE",
+        "CHAPTER"
+      ],
+      "prompt": "A 1.5 kg block slides from rest down a ramp that begins 4.0 m above the bottom and reaches the bottom at 7.0 m·s⁻¹. Using g = 9.8 m·s⁻², how much mechanical energy is lost to friction, in joules?",
+      "params": {
+        "m": 1.5,
+        "g": 9.8,
+        "h": 4.0,
+        "v": 7.0
+      },
+      "answer": {
+        "valueExpression": "m * g * h - 0.5 * m * v^2",
+        "unit": "J",
+        "tolerance": {
+          "relative": 0.01
+        }
+      },
+      "hints": [
+        "Energy lost = potential energy lost - kinetic energy gained."
+      ],
+      "solution": [
+        "E_p lost = (1.5)(9.8)(4.0) = 58.8 J; E_k gained = (0.5)(1.5)(7.0)² = 36.75 J.",
+        "Energy lost = 58.8 J - 36.75 J = 22.05 J."
+      ]
+    }
+  ]
+}

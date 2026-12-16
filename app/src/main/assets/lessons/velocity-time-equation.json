@@ -1,0 +1,241 @@
+{
+  "id": "velocity-time-equation",
+  "title": "The velocity-time equation",
+  "stage": "Classical Mechanics",
+  "blocks": [
+    {
+      "id": "eom2.s0",
+      "type": "section",
+      "text": "Predicting how fast a moving object gets"
+    },
+    {
+      "id": "eom2.s0.p1",
+      "type": "text",
+      "text": "Suppose a train leaves a station at +4 m·s⁻¹ and accelerates steadily at +2 m·s⁻² along a straight track. How fast is it moving after 8 s?"
+    },
+    {
+      "id": "eom2.s0.p2",
+      "type": "text",
+      "text": "Because acceleration is the rate of change of velocity, constant acceleration adds the same change in velocity during every second. The velocity-time equation lets you calculate final velocity directly from initial velocity, acceleration, and time."
+    },
+    {
+      "id": "eom2.s0.q1",
+      "type": "exercise",
+      "question": "If an object has a constant acceleration of +2 m·s⁻², how much does its velocity change every second?",
+      "options": [
+        "By +2 m·s⁻¹ each second",
+        "By +2 m each second",
+        "By 0 m·s⁻¹ each second"
+      ],
+      "answer": 0,
+      "right": "Correct. An acceleration of +2 m·s⁻² means velocity changes by +2 m·s⁻¹ every second.",
+      "wrong": "Not quite. Acceleration is change in velocity per unit time, so +2 m·s⁻² changes velocity by +2 m·s⁻¹ per second."
+    },
+    {
+      "id": "eom2.s1",
+      "type": "section",
+      "text": "Deriving the velocity-time equation"
+    },
+    {
+      "id": "eom2.s1.p1",
+      "type": "text",
+      "text": "Start from the definition of constant acceleration: acceleration equals change in velocity divided by elapsed time, where Δv = v_f - v_i."
+    },
+    {
+      "id": "eom2.s1.e1",
+      "type": "equation",
+      "latex": "a = (v_f - v_i) / t",
+      "caption": "Acceleration is change in velocity (v_f - v_i) divided by time interval t."
+    },
+    {
+      "id": "eom2.s1.p2",
+      "type": "text",
+      "text": "Multiply both sides by t to get a × t = v_f - v_i, then add v_i to both sides. This gives the first equation of motion for constant acceleration."
+    },
+    {
+      "id": "eom2.s1.e2",
+      "type": "equation",
+      "latex": "v_f = v_i + a \\times t",
+      "caption": "Final velocity equals initial velocity plus acceleration multiplied by time."
+    },
+    {
+      "id": "eom2.s1.p3",
+      "type": "text",
+      "text": "You can also rearrange this equation to solve for a, t, or v_i whenever three of the four quantities (v_f, v_i, a, t) are known."
+    },
+    {
+      "id": "eom2.s1.q1",
+      "type": "exercise",
+      "question": "Which equation gives final velocity v_f for constant acceleration a over time t starting from v_i?",
+      "options": [
+        "v_f = v_i + a × t",
+        "v_f = v_i - a × t",
+        "v_f = a / t"
+      ],
+      "answer": 0,
+      "right": "Correct. Starting from a = (v_f - v_i) / t gives v_f = v_i + a × t.",
+      "wrong": "Not quite. Add a × t to v_i because acceleration is change in velocity per unit time."
+    },
+    {
+      "id": "eom2.s2",
+      "type": "section",
+      "text": "Direction and motion along a line"
+    },
+    {
+      "id": "eom2.s2.p1",
+      "type": "text",
+      "text": "Along a straight line, v_i, v_f, and a all carry signs according to your chosen positive direction. Consider a walker who moves {eom2.j1.forward} m forward and then {eom2.j1.back} m backward along a line."
+    },
+    {
+      "id": "eom2.j1",
+      "type": "journey",
+      "forward": 8,
+      "back": 3
+    },
+    {
+      "id": "eom2.s2.p2",
+      "type": "text",
+      "text": "The net displacement is +{eom2.j1.finish} m and distance is {eom2.j1.distance} m. In the same way, a velocity change along a line can be positive or negative depending on the signs of v_i, v_f, and a."
+    },
+    {
+      "id": "eom2.s2.q1",
+      "type": "exercise",
+      "question": "If an object has v_i = +12 m·s⁻¹ and a = -3 m·s⁻², what is its velocity after 2 s?",
+      "options": [
+        "+18 m·s⁻¹",
+        "+6 m·s⁻¹",
+        "-6 m·s⁻¹"
+      ],
+      "answer": 1,
+      "right": "Correct. v_f = +12 m·s⁻¹ + (-3 m·s⁻²)(2 s) = +12 m·s⁻¹ - 6 m·s⁻¹ = +6 m·s⁻¹.",
+      "wrong": "Not quite. Substitute v_i = +12 m·s⁻¹, a = -3 m·s⁻², and t = 2 s into v_f = v_i + a × t."
+    },
+    {
+      "id": "eom2.s3",
+      "type": "section",
+      "text": "Worked examples using v_f = v_i + a × t"
+    },
+    {
+      "id": "eom2.s3.p1",
+      "type": "text",
+      "text": "Worked example 1 (finding final velocity): A train travelling east at +4 m·s⁻¹ accelerates uniformly at +2 m·s⁻² for 8 s. Take east as positive."
+    },
+    {
+      "id": "eom2.s3.p2",
+      "type": "text",
+      "text": "Write v_f = v_i + a × t and substitute with units: v_f = +4 m·s⁻¹ + (+2 m·s⁻²)(8 s) = +4 m·s⁻¹ + 16 m·s⁻¹ = +20 m·s⁻¹ (20 m·s⁻¹ east)."
+    },
+    {
+      "id": "eom2.s3.q1",
+      "type": "exercise",
+      "question": "A train starts at +4 m·s⁻¹ and accelerates at +2 m·s⁻² for 8 s. What is its final velocity?",
+      "options": [
+        "+12 m·s⁻¹",
+        "+20 m·s⁻¹",
+        "+36 m·s⁻¹"
+      ],
+      "answer": 1,
+      "right": "Correct. +4 m·s⁻¹ + (+2 m·s⁻²)(8 s) = +20 m·s⁻¹.",
+      "wrong": "Not quite. Multiply +2 m·s⁻² by 8 s first to get +16 m·s⁻¹, then add +4 m·s⁻¹."
+    },
+    {
+      "id": "eom2.s3.p3",
+      "type": "text",
+      "text": "Worked example 2 (finding acceleration from velocity change): A car accelerates uniformly along a straight road from +6 m·s⁻¹ to +24 m·s⁻¹ in 6 s. Take the direction of motion as positive."
+    },
+    {
+      "id": "eom2.s3.p4",
+      "type": "text",
+      "text": "Using v_f = v_i + a × t: +24 m·s⁻¹ = +6 m·s⁻¹ + a(6 s). Subtract +6 m·s⁻¹ to get +18 m·s⁻¹ = a(6 s), so a = +18 m·s⁻¹ / 6 s = +3 m·s⁻²."
+    },
+    {
+      "id": "eom2.s3.q2",
+      "type": "exercise",
+      "question": "A car speeds up from +6 m·s⁻¹ to +24 m·s⁻¹ in 6 s. What is its acceleration?",
+      "options": [
+        "+3 m·s⁻²",
+        "+4 m·s⁻²",
+        "+5 m·s⁻²"
+      ],
+      "answer": 0,
+      "right": "Correct. Change in velocity is +18 m·s⁻¹, and +18 m·s⁻¹ / 6 s = +3 m·s⁻².",
+      "wrong": "Not quite. Subtract +6 m·s⁻¹ from +24 m·s⁻¹ first, then divide by 6 s."
+    },
+    {
+      "id": "eom2.s3.p5",
+      "type": "text",
+      "text": "Worked example 3 (finding time to come to rest): A scooter moving at +15 m·s⁻¹ slows with a constant acceleration of -3 m·s⁻² until it stops (v_f = 0 m·s⁻¹)."
+    },
+    {
+      "id": "eom2.s3.p6",
+      "type": "text",
+      "text": "Substitute into v_f = v_i + a × t: 0 m·s⁻¹ = +15 m·s⁻¹ + (-3 m·s⁻²)t. Rearranging gives (3 m·s⁻²)t = 15 m·s⁻¹, so t = 15 m·s⁻¹ / 3 m·s⁻² = 5 s."
+    },
+    {
+      "id": "eom2.s3.q3",
+      "type": "exercise",
+      "question": "An object at +15 m·s⁻¹ with acceleration -3 m·s⁻² comes to rest (0 m·s⁻¹). How long does that take?",
+      "options": [
+        "45 s",
+        "5 s",
+        "3 s"
+      ],
+      "answer": 1,
+      "right": "Correct. 0 = 15 - 3t gives 3t = 15, so t = 5 s.",
+      "wrong": "Not quite. Divide the speed change (15 m·s⁻¹) by the magnitude of acceleration (3 m·s⁻²) to get 5 s."
+    },
+    {
+      "id": "eom2.s4",
+      "type": "section",
+      "text": "Common mistakes"
+    },
+    {
+      "id": "eom2.s4.p1",
+      "type": "text",
+      "text": "Forgetting the minus sign on acceleration when an object slows down in the positive direction is a common error. If v_i = +15 m·s⁻¹ and the object slows down, its acceleration points opposite to v_i and must have a negative sign."
+    },
+    {
+      "id": "eom2.s4.p2",
+      "type": "text",
+      "text": "Adding v_i and a × t without checking units—such as mixing km·h⁻¹ with seconds—produces an invalid result. Convert speeds in km·h⁻¹ to m·s⁻¹ (divide by 3.6) before calculating."
+    },
+    {
+      "id": "eom2.s4.p3",
+      "type": "text",
+      "text": "Reversing v_f - v_i when finding change in velocity flips the sign of acceleration. Always subtract initial velocity from final velocity."
+    },
+    {
+      "id": "eom2.s4.q1",
+      "type": "exercise",
+      "question": "What happens if you use +3 m·s⁻² instead of -3 m·s⁻² when an object at +15 m·s⁻¹ slows down?",
+      "options": [
+        "The equation predicts velocity increasing above +15 m·s⁻¹ instead of decreasing",
+        "The time t becomes negative automatically",
+        "The initial velocity becomes zero"
+      ],
+      "answer": 0,
+      "right": "Correct. A positive acceleration in the positive direction increases velocity rather than slowing it down.",
+      "wrong": "Not quite. A positive acceleration added to +15 m·s⁻¹ makes the velocity grow larger, not smaller."
+    },
+    {
+      "id": "eom2.s5",
+      "type": "section",
+      "text": "Summary"
+    },
+    {
+      "id": "eom2.s5.p1",
+      "type": "text",
+      "text": "Constant acceleration is the rate of change of velocity: a = (v_f - v_i) / t."
+    },
+    {
+      "id": "eom2.s5.p2",
+      "type": "text",
+      "text": "Rearranging gives the velocity-time equation v_f = v_i + a × t for uniform acceleration."
+    },
+    {
+      "id": "eom2.s5.p3",
+      "type": "text",
+      "text": "Consistent signs and SI units (m·s⁻¹, m·s⁻², s) at every step keep calculations accurate."
+    }
+  ]
+}

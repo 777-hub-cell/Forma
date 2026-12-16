@@ -1,0 +1,215 @@
+{
+  "id": "friction",
+  "title": "Friction",
+  "stage": "Classical Mechanics",
+  "blocks": [
+    {
+      "id": "nl6.s0",
+      "type": "section",
+      "text": "Friction opposes sliding"
+    },
+    {
+      "id": "nl6.s0.p1",
+      "type": "text",
+      "text": "Friction is the contact force between two surfaces that resists sliding, or the tendency to slide. It acts parallel to the surfaces and points opposite to the relative motion, or opposite to the push that would cause motion."
+    },
+    {
+      "id": "nl6.s0.p2",
+      "type": "text",
+      "text": "Static friction acts when the surfaces are not sliding. Kinetic friction acts when they are sliding. Static friction adjusts to match the applied force, up to a maximum, while kinetic friction has a fixed value for a given pair of surfaces."
+    },
+    {
+      "id": "nl6.s0.q1",
+      "type": "exercise",
+      "question": "A crate sits at rest on a floor and you push it gently, but it does not move. What type of friction acts on it?",
+      "options": [
+        "Static friction",
+        "Kinetic friction",
+        "No friction acts"
+      ],
+      "answer": 0,
+      "right": "Correct. The crate is not sliding, so static friction balances your push.",
+      "wrong": "Not quite. Friction is present and balances the push; because there is no sliding, it is static."
+    },
+    {
+      "id": "nl6.s1",
+      "type": "section",
+      "text": "The friction equations"
+    },
+    {
+      "id": "nl6.s1.p1",
+      "type": "text",
+      "text": "For sliding surfaces, kinetic friction is proportional to the normal force. The constant of proportionality is the coefficient of kinetic friction, μ_k, which has no units."
+    },
+    {
+      "id": "nl6.s1.e1",
+      "type": "equation",
+      "latex": "f_k = μ_k \\times N",
+      "caption": "Kinetic friction equals the coefficient of kinetic friction times the normal force."
+    },
+    {
+      "id": "nl6.s1.p2",
+      "type": "text",
+      "text": "Static friction can take any value from zero up to a maximum, which is set by the coefficient of static friction μ_s."
+    },
+    {
+      "id": "nl6.s1.e2",
+      "type": "equation",
+      "latex": "f_{s,max} = μ_s \\times N",
+      "caption": "Maximum static friction. The crate starts to slide when the applied force exceeds this value."
+    },
+    {
+      "id": "nl6.s1.p3",
+      "type": "text",
+      "text": "For most pairs of surfaces μ_s is larger than μ_k, so it takes more force to start an object moving than to keep it moving."
+    },
+    {
+      "id": "nl6.s1.q1",
+      "type": "exercise",
+      "question": "A crate starts to slide only when the push exceeds the maximum static friction. Which statement about μ_s and μ_k is usually true?",
+      "options": [
+        "μ_s is greater than μ_k",
+        "μ_s is smaller than μ_k",
+        "They are always equal"
+      ],
+      "answer": 0,
+      "right": "Correct. It usually takes more force to start sliding than to keep sliding.",
+      "wrong": "Not quite. For most surfaces the static coefficient is the larger one."
+    },
+    {
+      "id": "nl6.s2",
+      "type": "section",
+      "text": "Worked examples"
+    },
+    {
+      "id": "nl6.s2.p1",
+      "type": "text",
+      "text": "Worked example 1 (kinetic friction): A 20 kg crate slides on a level floor with μ_k = 0.30. The normal force is N = m × g = (20 kg)(9.8 m·s⁻²) = 196 N."
+    },
+    {
+      "id": "nl6.s2.p2",
+      "type": "text",
+      "text": "f_k = μ_k × N = (0.30)(196 N) = 58.8 N, directed opposite to the motion."
+    },
+    {
+      "id": "nl6.s2.q1",
+      "type": "exercise",
+      "question": "A 20 kg crate slides on a level floor with μ_k = 0.30 (N = 196 N). What is the kinetic friction force?",
+      "options": [
+        "58.8 N",
+        "196 N",
+        "6.5 N"
+      ],
+      "answer": 0,
+      "right": "Correct. 0.30 × 196 N = 58.8 N.",
+      "wrong": "Not quite. Multiply the coefficient by the normal force: 0.30 × 196 = 58.8 N."
+    },
+    {
+      "id": "nl6.s2.p3",
+      "type": "text",
+      "text": "Worked example 2 (static friction): The same crate has μ_s = 0.50, so the maximum static friction is (0.50)(196 N) = 98 N. If you push with 60 N and the crate stays put, static friction equals your push: 60 N, not 98 N."
+    },
+    {
+      "id": "nl6.s2.q2",
+      "type": "exercise",
+      "question": "The crate (maximum static friction 98 N) is pushed with 60 N and does not move. How large is the static friction force on it?",
+      "options": [
+        "60 N",
+        "98 N",
+        "0 N"
+      ],
+      "answer": 0,
+      "right": "Correct. The crate is in equilibrium, so static friction matches the 60 N push.",
+      "wrong": "Not quite. Static friction only needs to be as large as the push, as long as it does not exceed 98 N."
+    },
+    {
+      "id": "nl6.s2.p4",
+      "type": "text",
+      "text": "Worked example 3 (pushing past the limit): Now push the same crate with 120 N. This exceeds 98 N, so it slides and kinetic friction (58.8 N) acts. F_net = 120 N - 58.8 N = +61.2 N, so a = 61.2 N / 20 kg = +3.06 m·s⁻²."
+    },
+    {
+      "id": "nl6.s2.q3",
+      "type": "exercise",
+      "question": "The 20 kg crate (f_k = 58.8 N) is pushed with 120 N and slides. What is its acceleration?",
+      "options": [
+        "+3.06 m·s⁻²",
+        "+6.00 m·s⁻²",
+        "+4.90 m·s⁻²"
+      ],
+      "answer": 0,
+      "right": "Correct. (120 - 58.8) / 20 = +3.06 m·s⁻².",
+      "wrong": "Not quite. Net force is 120 N - 58.8 N = 61.2 N; divide by 20 kg to get +3.06 m·s⁻²."
+    },
+    {
+      "id": "nl6.s2.p5",
+      "type": "text",
+      "text": "Worked example 4 (sliding to a stop): A block slides at +6.0 m·s⁻¹ on a level surface with μ_k = 0.30. Friction is the only horizontal force, so a = -μ_k × g = -(0.30)(9.8 m·s⁻²) = -2.94 m·s⁻². Using v_f² = v_i² + 2 × a × Δx with v_f = 0: Δx = 36 / (2 × 2.94) ≈ 6.1 m."
+    },
+    {
+      "id": "nl6.s2.q4",
+      "type": "exercise",
+      "question": "A block slides at 6.0 m·s⁻¹ on a level surface with μ_k = 0.30. About how far does it slide before stopping?",
+      "options": [
+        "6.1 m",
+        "12.2 m",
+        "3.1 m"
+      ],
+      "answer": 0,
+      "right": "Correct. With a = -2.94 m·s⁻², Δx = 6.0² / (2 × 2.94) ≈ 6.1 m.",
+      "wrong": "Not quite. Use v_f² = v_i² + 2aΔx with a = -2.94 m·s⁻²: Δx = 36 / 5.88 ≈ 6.1 m."
+    },
+    {
+      "id": "nl6.s3",
+      "type": "section",
+      "text": "Common mistakes"
+    },
+    {
+      "id": "nl6.s3.p1",
+      "type": "text",
+      "text": "Using the weight instead of the normal force in f = μ × N works only on a level surface with no other vertical forces. On slopes or with extra vertical forces, use the actual normal force."
+    },
+    {
+      "id": "nl6.s3.p2",
+      "type": "text",
+      "text": "Using the maximum static friction value whenever the object is at rest is another error. Static friction equals the applied force until that maximum is reached."
+    },
+    {
+      "id": "nl6.s3.p3",
+      "type": "text",
+      "text": "Giving friction the wrong direction reverses the answer. Friction opposes the relative motion, or the tendency to move."
+    },
+    {
+      "id": "nl6.s3.q1",
+      "type": "exercise",
+      "question": "A crate is at rest and pushed with a force smaller than the maximum static friction. What is the size of the static friction?",
+      "options": [
+        "Equal to the push",
+        "Equal to the maximum static friction",
+        "Zero"
+      ],
+      "answer": 0,
+      "right": "Correct. Static friction adjusts to equal the push, so the net force stays zero.",
+      "wrong": "Not quite. Static friction equals the applied force until the maximum is exceeded."
+    },
+    {
+      "id": "nl6.s4",
+      "type": "section",
+      "text": "Summary"
+    },
+    {
+      "id": "nl6.s4.p1",
+      "type": "text",
+      "text": "Friction opposes sliding. Kinetic friction is f_k = μ_k × N; static friction can be as large as μ_s × N."
+    },
+    {
+      "id": "nl6.s4.p2",
+      "type": "text",
+      "text": "Static friction matches the applied force below its maximum, so the object stays at rest."
+    },
+    {
+      "id": "nl6.s4.p3",
+      "type": "text",
+      "text": "Friction combines with F_net = m × a and the equations of motion to describe sliding and stopping."
+    }
+  ]
+}

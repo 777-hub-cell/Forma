@@ -1,0 +1,177 @@
+{
+  "id": "polarisation",
+  "title": "Polarisation",
+  "stage": "Waves, Sound & Optics",
+  "blocks": [
+    {
+      "id": "polarisation.s1",
+      "type": "section",
+      "text": "Polarised light"
+    },
+    {
+      "id": "polarisation.s1.p1",
+      "type": "text",
+      "text": "A transverse wave can vibrate in many directions at right angles to its travel. A polariser passes only one of them. Longitudinal waves such as sound cannot be polarised."
+    },
+    {
+      "id": "polarisation.dia",
+      "type": "diagram",
+      "shapes": "A 3 30 17 30;R 22 14 4 32;A 29 30 47 30;R 52 14 4 32;A 59 30 77 30;L 10 20 10 40;L 4 24 16 36;L 4 36 16 24;L 38 20 38 40;T 24 52 polariser;T 54 8 analyser;T 85 30 I cos²θ",
+      "caption": "Unpolarised light vibrates in all directions. The polariser leaves one direction, and the analyser passes a fraction of it set by the angle θ."
+    },
+    {
+      "id": "polarisation.s2",
+      "type": "section",
+      "text": "Intensity"
+    },
+    {
+      "id": "polarisation.s2.p1",
+      "type": "text",
+      "text": "An ideal polariser passes half the intensity of unpolarised light. A second one at angle θ to the first then passes I = I₀ cos² θ (Malus’s law)."
+    },
+    {
+      "id": "polarisation.more1",
+      "type": "section",
+      "text": "Picturing the vibrations"
+    },
+    {
+      "id": "polarisation.more1.p1",
+      "type": "text",
+      "text": "Think of a rope passed through a vertical slot in a fence. Flick it up and down and the wave passes through. Flick it sideways and the slot stops it. The slot selects one direction of vibration, which is what a polariser does for light."
+    },
+    {
+      "id": "polarisation.more1.p2",
+      "type": "text",
+      "text": "Light is an electromagnetic wave with an oscillating electric field at right angles to its direction of travel. The direction of that electric field is called the direction of polarisation. Light from the Sun or a lamp is unpolarised: the direction changes rapidly and randomly, with no preferred angle."
+    },
+    {
+      "id": "polarisation.more2",
+      "type": "section",
+      "text": "Why half gets through"
+    },
+    {
+      "id": "polarisation.more2.p1",
+      "type": "text",
+      "text": "Unpolarised light contains every angle equally. The fraction passed at angle θ is cos² θ, and the average of cos² θ over all angles is one half. So an ideal first polariser always passes half the intensity, however you rotate it."
+    },
+    {
+      "id": "polarisation.more2.p2",
+      "type": "text",
+      "text": "The light leaving it is now polarised along the polariser’s transmission axis."
+    },
+    {
+      "id": "polarisation.more3",
+      "type": "section",
+      "text": "Two polarisers"
+    },
+    {
+      "id": "polarisation.more3.p1",
+      "type": "text",
+      "text": "The second polariser is often called the analyser. With its axis parallel to the first, θ = 0° and all the polarised light passes. At 90°, the axes are crossed and cos² 90° = 0, so nothing passes. Rotating the analyser through a full turn gives two bright and two dark positions."
+    },
+    {
+      "id": "polarisation.more3.p2",
+      "type": "text",
+      "text": "The angle in Malus’s law is always the angle between the light’s polarisation and the analyser’s axis, not the angle from the horizontal."
+    },
+    {
+      "id": "polarisation.more4",
+      "type": "section",
+      "text": "Worked example: three polarisers"
+    },
+    {
+      "id": "polarisation.more4.p1",
+      "type": "text",
+      "text": "Unpolarised light of 40 W·m⁻² meets a vertical polariser, leaving 20 W·m⁻². A crossed horizontal polariser would block all of it."
+    },
+    {
+      "id": "polarisation.more4.p2",
+      "type": "text",
+      "text": "Now place a third one between them at 45°. After the middle polariser the intensity is 20 × cos² 45° = 10 W·m⁻². This light is polarised at 45°, so the horizontal polariser is another 45° away and passes 10 × cos² 45° = 5 W·m⁻². Adding a filter has let more light through, because it changed the direction of polarisation in two steps."
+    },
+    {
+      "id": "polarisation.more5",
+      "type": "section",
+      "text": "Polarisation by reflection"
+    },
+    {
+      "id": "polarisation.more5.p1",
+      "type": "text",
+      "text": "Light reflected from water, glass or a wet road is partly polarised, mainly horizontally. Polarising sunglasses have a vertical transmission axis, so they cut much of this glare while still letting in a good share of other light."
+    },
+    {
+      "id": "polarisation.more6",
+      "type": "section",
+      "text": "Uses"
+    },
+    {
+      "id": "polarisation.more6.p1",
+      "type": "text",
+      "text": "Liquid crystal displays place a liquid crystal layer between polarisers and use a voltage to control how much it rotates the light. Photographers use polarising filters to reduce reflections. Engineers view stressed clear plastic between polarisers, where coloured bands show where the stress is concentrated. Radio aerials also need to be aligned with the polarisation of the incoming signal to receive it strongly."
+    },
+    {
+      "id": "polarisation.more7",
+      "type": "section",
+      "text": "Common mistakes"
+    },
+    {
+      "id": "polarisation.more7.p1",
+      "type": "text",
+      "text": "Do not apply Malus’s law to unpolarised light at the first polariser: just halve the intensity. Remember to square the cosine. Check that your calculator is set to degrees. Finally, intensity can never increase at a single ideal polariser."
+    },
+    {
+      "id": "polarisation.extra",
+      "type": "section",
+      "text": "Trying it yourself"
+    },
+    {
+      "id": "polarisation.extra.p1",
+      "type": "text",
+      "text": "Look at the glare on a table or a wet road through polarising sunglasses, then slowly tilt your head. The glare changes in brightness as the transmission axis rotates. A phone screen viewed through the same glasses may darken almost completely at one angle, because the screen already emits polarised light."
+    },
+    {
+      "id": "polarisation.extra.p2",
+      "type": "text",
+      "text": "If brightness does not change at all as you rotate the glasses, the light reaching them is unpolarised, or the glasses are only tinted. This simple rotation test is how you identify polarised light."
+    },
+    {
+      "id": "polarisation.q1",
+      "type": "exercise",
+      "question": "Which wave cannot be polarised?",
+      "options": [
+        "Light",
+        "Sound in air",
+        "A wave on a rope"
+      ],
+      "answer": 1,
+      "right": "Correct. Sound is longitudinal.",
+      "wrong": "Not quite. Sound is longitudinal."
+    },
+    {
+      "id": "polarisation.q2",
+      "type": "exercise",
+      "question": "Unpolarised light of 8 W·m⁻² passes one ideal polariser. What comes out?",
+      "options": [
+        "8 W·m⁻²",
+        "2 W·m⁻²",
+        "4 W·m⁻²"
+      ],
+      "answer": 2,
+      "right": "Correct. Half is transmitted.",
+      "wrong": "Not quite. Half is transmitted."
+    },
+    {
+      "id": "polarisation.q3",
+      "type": "exercise",
+      "question": "That 4 W·m⁻² meets a second polariser at 60°. What comes out?",
+      "options": [
+        "1 W·m⁻²",
+        "2 W·m⁻²",
+        "3.5 W·m⁻²"
+      ],
+      "answer": 0,
+      "right": "Correct. 4 × cos² 60° = 1.",
+      "wrong": "Not quite. 4 × cos² 60° = 1."
+    }
+  ]
+}

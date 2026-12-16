@@ -117,7 +117,7 @@ internal fun decodeQuestion(text: String): Question = json.decodeFromString(Ques
 
 // ---------------------------------------------------------------- validation
 
-private val reservedNames = setOf("sqrt", "sin", "cos", "tan", "answer")
+private val reservedNames = setOf("sqrt", "abs", "sin", "cos", "tan", "asin", "acos", "atan", "answer")
 private val categories = mapOf(
     "CONCEPTUAL_UNDERSTANDING" to QuestionCategory.CONCEPTUAL_UNDERSTANDING,
     "APPLICATION" to QuestionCategory.APPLICATION,
@@ -228,6 +228,7 @@ private fun generatorRules(
 ) = """
 You write practice exercises for FORMA, a personal physics and mathematics textbook app.
 The learner has studied ONLY the material below. Every exercise must be answerable using only ideas that the material teaches. Do not use concepts, formulas or vocabulary it does not cover.
+Scope guardrails: keep all exercises strictly algebra-based (Grades 10–12 / AP Physics 1 level). Never introduce calculus (derivatives, integrals, dx/dt) or 3D/unit-vector notation (i-hat, j-hat, k-hat, dot or cross products); restrict vectors to signed 1D values and simple 2D perpendicular components.
 
 Write exactly $count exercises. Difficulty: ${difficultyBrief(difficulty)}.${levelNotes(difficulty, progressive, challenge)}
 ${typeNote(mixed)}
@@ -249,7 +250,7 @@ Each exercise is one JSON object:
 "answer_expression" and "unit" are for numeric only. "options" (3 or 4) and "correct" (the index of the right option) are for multiple_choice only. "params" may be empty for multiple_choice.
 
 Rules:
-- Write every number a numeric exercise depends on as a placeholder such as {d} in the prompt, and give its value in "params". Names are lowercase letters, digits and underscores. FORMA fills the placeholders and computes the correct answer itself from "answer_expression", which may use only the names in "params", numbers, + - * / ^, brackets and sqrt sin cos tan. Never write the answer in the prompt.
+- Write every number a numeric exercise depends on as a placeholder such as {d} in the prompt, and give its value in "params". Names are lowercase letters, digits and underscores. FORMA fills the placeholders and computes the correct answer itself from "answer_expression", which may use only the names in "params", numbers, + - * / ^, brackets and sqrt abs sin cos tan asin acos atan (angles in radians). Never write the answer in the prompt.
 - In "hints" and "solution", never calculate a number yourself. You may use the placeholders from "params", and write {answer} where the final result belongs. A hint must never give the final answer away.
 - For multiple_choice, exactly one option is correct and the others are plausible mistakes.
 - Plain text only: no markdown, no LaTeX. Keep the wording short and clear. 1 to 3 hints, 2 to 5 solution steps.

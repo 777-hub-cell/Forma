@@ -1,0 +1,235 @@
+{
+  "id": "work-done-by-a-force",
+  "title": "Work done by a force",
+  "stage": "Classical Mechanics",
+  "blocks": [
+    {
+      "id": "we1.s0",
+      "type": "section",
+      "text": "Work as energy transferred by a force"
+    },
+    {
+      "id": "we1.s0.p1",
+      "type": "text",
+      "text": "In physics, a force does work when it moves an object through a distance. Pushing a trolley across a room does work on the trolley, but holding a heavy box motionless does no work on it, however tired your arms become."
+    },
+    {
+      "id": "we1.s0.p2",
+      "type": "text",
+      "text": "Work is a scalar. Its SI unit is the joule (J), and 1 J = 1 N·m = 1 kg·m²·s⁻². One joule is the work done by a force of 1 N moving an object 1 m in the direction of the force."
+    },
+    {
+      "id": "we1.s0.q1",
+      "type": "exercise",
+      "question": "Which situation involves a force doing work on an object?",
+      "options": [
+        "A person pushes a trolley 5 m across a floor",
+        "A person holds a box still for a minute",
+        "A table supports a book at rest"
+      ],
+      "answer": 0,
+      "right": "Correct. The push moves the trolley through a distance.",
+      "wrong": "Not quite. Holding a box still or supporting a book at rest produces no displacement, so no work is done on it."
+    },
+    {
+      "id": "we1.s1",
+      "type": "section",
+      "text": "The work equation"
+    },
+    {
+      "id": "we1.s1.p1",
+      "type": "text",
+      "text": "When a constant force F acts on an object that moves a distance d, and the angle between the force and the displacement is θ, the work done by the force is given by the equation below."
+    },
+    {
+      "id": "we1.s1.e1",
+      "type": "equation",
+      "latex": "W = F \\times d \\times \\cos \\theta",
+      "caption": "Work done by a constant force F over a displacement of size d at angle θ to the force."
+    },
+    {
+      "id": "we1.s1.p2",
+      "type": "text",
+      "text": "Only the component of the force along the displacement does work. If the force points along the motion, θ = 0° and cos θ = 1, so W = F × d. If the force is perpendicular to the motion, θ = 90° and cos θ = 0, so no work is done. If the force points opposite to the motion, θ = 180° and cos θ = -1, so the work is negative."
+    },
+    {
+      "id": "we1.s1.q1",
+      "type": "exercise",
+      "question": "A force acts at 90° to the direction of motion of an object. How much work does it do?",
+      "options": [
+        "Zero",
+        "F × d",
+        "-F × d"
+      ],
+      "answer": 0,
+      "right": "Correct. cos 90° = 0, so a perpendicular force does no work.",
+      "wrong": "Not quite. Only the component of force along the motion does work, and a perpendicular force has none."
+    },
+    {
+      "id": "we1.s2",
+      "type": "section",
+      "text": "Using components"
+    },
+    {
+      "id": "we1.s2.p1",
+      "type": "text",
+      "text": "A rope pulls a crate with a force of {we1.v1.magnitude} N at {we1.v1.angle} degrees above the horizontal while the crate moves horizontally. The horizontal component of the force is {we1.v1.fx} N, and the vertical component is {we1.v1.fy} N."
+    },
+    {
+      "id": "we1.v1",
+      "type": "vector_components",
+      "magnitude": 50,
+      "angle": 60,
+      "unit": "N",
+      "interactive": true
+    },
+    {
+      "id": "we1.s2.p2",
+      "type": "text",
+      "text": "Only the horizontal component, which lies along the motion, does work on the crate. The vertical component lifts the crate slightly but produces no displacement in that direction."
+    },
+    {
+      "id": "we1.s2.q1",
+      "type": "exercise",
+      "question": "Which component of a slanted pull does work on a crate that slides along a horizontal floor?",
+      "options": [
+        "The horizontal component",
+        "The vertical component",
+        "Both components equally"
+      ],
+      "answer": 0,
+      "right": "Correct. The horizontal component acts along the displacement.",
+      "wrong": "Not quite. The vertical component is perpendicular to the displacement, so it does no work."
+    },
+    {
+      "id": "we1.s3",
+      "type": "section",
+      "text": "Worked examples"
+    },
+    {
+      "id": "we1.s3.p1",
+      "type": "text",
+      "text": "Worked example 1 (force along the motion): A person pushes a trolley with a constant horizontal force of 20 N through 5.0 m. The force and displacement point the same way, so W = F × d = (20 N)(5.0 m) = 100 J."
+    },
+    {
+      "id": "we1.s3.q1",
+      "type": "exercise",
+      "question": "A 20 N force pushes a trolley 5.0 m in the direction of the force. How much work does the force do?",
+      "options": [
+        "100 J",
+        "25 J",
+        "4.0 J"
+      ],
+      "answer": 0,
+      "right": "Correct. W = 20 N × 5.0 m = 100 J.",
+      "wrong": "Not quite. Multiply force by distance: 20 × 5.0 = 100 J."
+    },
+    {
+      "id": "we1.s3.p2",
+      "type": "text",
+      "text": "Worked example 2 (angled force): A rope pulls a crate with 50 N at 60° above the horizontal through 10 m of horizontal displacement. W = F × d × cos θ = (50 N)(10 m)(cos 60°) = (50)(10)(0.50) = 250 J."
+    },
+    {
+      "id": "we1.s3.q2",
+      "type": "exercise",
+      "question": "A 50 N force at 60° to the displacement acts through 10 m. How much work does it do?",
+      "options": [
+        "250 J",
+        "500 J",
+        "433 J"
+      ],
+      "answer": 0,
+      "right": "Correct. cos 60° = 0.50, so W = 50 × 10 × 0.50 = 250 J.",
+      "wrong": "Not quite. Include the factor cos 60° = 0.50: 500 J × 0.50 = 250 J."
+    },
+    {
+      "id": "we1.s3.p3",
+      "type": "text",
+      "text": "Worked example 3 (negative work): A box slides 4.0 m across a floor while friction of 30 N acts opposite to the motion. Here θ = 180°, so W = (30 N)(4.0 m)(cos 180°) = (30)(4.0)(-1) = -120 J."
+    },
+    {
+      "id": "we1.s3.q3",
+      "type": "exercise",
+      "question": "Friction of 30 N acts opposite to a box that slides 4.0 m. How much work does friction do?",
+      "options": [
+        "-120 J",
+        "+120 J",
+        "0 J"
+      ],
+      "answer": 0,
+      "right": "Correct. The force opposes the motion, so the work is negative: -120 J.",
+      "wrong": "Not quite. Friction points opposite to the displacement, so cos 180° = -1 and the work is negative."
+    },
+    {
+      "id": "we1.s3.p4",
+      "type": "text",
+      "text": "Worked example 4 (lifting at constant speed): A 5.0 kg object is lifted 2.0 m at constant speed. The lifting force equals the weight, F = m × g = (5.0)(9.8) = 49 N, upward along the motion. W = (49 N)(2.0 m) = 98 J."
+    },
+    {
+      "id": "we1.s3.q4",
+      "type": "exercise",
+      "question": "A 5.0 kg object is lifted 2.0 m at constant speed (g = 9.8 m·s⁻²). How much work does the lifting force do?",
+      "options": [
+        "98 J",
+        "10 J",
+        "49 J"
+      ],
+      "answer": 0,
+      "right": "Correct. F = 49 N and W = 49 N × 2.0 m = 98 J.",
+      "wrong": "Not quite. Find the lifting force 5.0 × 9.8 = 49 N first, then multiply by 2.0 m."
+    },
+    {
+      "id": "we1.s4",
+      "type": "section",
+      "text": "Common mistakes"
+    },
+    {
+      "id": "we1.s4.p1",
+      "type": "text",
+      "text": "Using the full force when it is not parallel to the motion overestimates the work. Use F × cos θ, the component along the displacement."
+    },
+    {
+      "id": "we1.s4.p2",
+      "type": "text",
+      "text": "Thinking that work needs effort rather than displacement is a common mistake. If the displacement is zero, the work is zero."
+    },
+    {
+      "id": "we1.s4.p3",
+      "type": "text",
+      "text": "Forgetting that work can be negative leads to sign errors. A force that points against the motion, such as friction, does negative work."
+    },
+    {
+      "id": "we1.s4.q1",
+      "type": "exercise",
+      "question": "The sign of the work done by a force is negative when the force",
+      "options": [
+        "has a component opposite to the displacement",
+        "is larger than the weight",
+        "acts for a long time"
+      ],
+      "answer": 0,
+      "right": "Correct. A component opposite to the displacement gives cos θ < 0.",
+      "wrong": "Not quite. The sign depends on the direction of the force relative to the displacement."
+    },
+    {
+      "id": "we1.s5",
+      "type": "section",
+      "text": "Summary"
+    },
+    {
+      "id": "we1.s5.p1",
+      "type": "text",
+      "text": "Work done by a constant force is W = F × d × cos θ, measured in joules (1 J = 1 N·m)."
+    },
+    {
+      "id": "we1.s5.p2",
+      "type": "text",
+      "text": "A force along the motion does positive work; perpendicular does zero work; opposite does negative work."
+    },
+    {
+      "id": "we1.s5.p3",
+      "type": "text",
+      "text": "Only the component of force along the displacement counts."
+    }
+  ]
+}

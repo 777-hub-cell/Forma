@@ -1,0 +1,126 @@
+{
+  "id": "charles-law-and-ideal-gas-law",
+  "title": "Kelvin Temperature, Charles's Law and the Ideal Gas Law",
+  "stage": "Matter & Materials",
+  "blocks": [
+    {
+      "id": "mt3.s1",
+      "type": "section",
+      "text": "Absolute zero and the Kelvin temperature scale"
+    },
+    {
+      "id": "mt3.s1.p1",
+      "type": "text",
+      "text": "When you cool a gas at constant pressure, its volume shrinks linearly with temperature. Extrapolating that straight line backward shows that an ideal gas's volume—and molecular translational kinetic energy—would reach zero at -273.15 °C (rounded to -273 °C in Siyavula Physical Sciences). Lord Kelvin defined this lowest possible temperature in nature as 0 K (absolute zero), establishing the Kelvin thermodynamic temperature scale:"
+    },
+    {
+      "id": "mt3.s1.e1",
+      "latex": "T(K) = t(^circC) + 273     and     t(^circC) = T(K) - 273",
+      "caption": "Converting between Celsius (°C) and absolute Kelvin (K) temperature.",
+      "type": "equation"
+    },
+    {
+      "id": "mt3.s1.p2",
+      "type": "text",
+      "text": "CRITICAL RULE FOR ALL GAS LAWS: Never substitute Celsius (°C) into Charles's law, Gay-Lussac's law, the combined gas law, or the ideal gas law! Always add 273 first to convert every temperature into kelvins (K). For example, room temperature 27 °C equals 27 + 273 = 300 K, and boiling water 100 °C equals 100 + 273 = 373 K. Notice also that a temperature CHANGE of 1 °C equals a temperature change of 1 K (ΔT in K = Δt in °C), though absolute ratios T_2 / T_1 must strictly use kelvins."
+    },
+    {
+      "id": "mt3.s1.q1",
+      "type": "exercise",
+      "question": "A gas sample is heated from 27 °C to 327 °C. By what factor does its absolute (Kelvin) temperature increase?",
+      "options": [
+        "It doubles (from 300 K to 600 K)",
+        "It increases by a factor of 12.1",
+        "It increases by 273 K"
+      ],
+      "answer": 0,
+      "right": "Correct. Convert both temperatures to kelvins: T_1 = 27 + 273 = 300 K and T_2 = 327 + 273 = 600 K, so T doubles!",
+      "wrong": "Not quite. Never take ratios in Celsius: convert 27 °C → 300 K and 327 °C → 600 K first."
+    },
+    {
+      "id": "mt3.s2",
+      "type": "section",
+      "text": "Charles's Law, Combined Gas Law, and the Ideal Gas Law"
+    },
+    {
+      "id": "mt3.s2.p1",
+      "type": "text",
+      "text": "Charles's law states that the volume of a fixed mass of gas is directly proportional to its absolute Kelvin temperature, provided pressure remains constant (V_1 / T_1 = V_2 / T_2). Similarly, Gay-Lussac's pressure-temperature law states that at constant volume, pressure is directly proportional to Kelvin temperature (p_1 / T_1 = p_2 / T_2)—explaining why aerosol cans warn against heating and why car tyre pressures rise after fast highway driving. Combining Boyle's, Charles's, and Gay-Lussac's laws for a fixed amount of gas gives the combined gas law, while including moles n gives the universal ideal gas law:"
+    },
+    {
+      "id": "mt3.s2.e1",
+      "latex": "(p_1 \\times V_1) / T_1 = (p_2 \\times V_2) / T_2     and     p \\times V = n \\times R \\times T",
+      "caption": "Combined gas law (fixed n) and ideal gas law (R = 8.31 J·K⁻¹·mol⁻¹, T in K, p in Pa, V in m³).",
+      "type": "equation"
+    },
+    {
+      "id": "mt3.s2.p2",
+      "type": "text",
+      "text": "Worked example 1 (Charles's law): A balloon holds V_1 = 2.4 L of helium at 27 °C (T_1 = 300 K). If warmed at constant atmospheric pressure to 77 °C (T_2 = 350 K), its new volume is V_2 = V_1 × (T_2 / T_1) = 2.4 L × (350 K / 300 K) = 2.8 L."
+    },
+    {
+      "id": "mt3.s2.p3",
+      "type": "text",
+      "text": "Worked example 2 (Ideal gas law in SI units): Calculate the pressure exerted by n = 2.0 mol of an ideal gas confined in a rigid tank of volume V = 0.050 m³ at 27 °C (T = 300 K), using R = 8.31 J·K⁻¹·mol⁻¹. Remember that p × V = n × R × T requires strict SI units: p in pascals (Pa), V in cubic metres (m³, where 1 m³ = 1000 L), and T in kelvins (K). Solving gives p = (n × R × T) / V = (2.0 × 8.31 × 300) / 0.050 = 4986 / 0.050 = 99 720 Pa ≈ 99.7 kPa."
+    },
+    {
+      "id": "mt3.s2.q1",
+      "type": "exercise",
+      "question": "A rigid steel cylinder contains oxygen gas at 200 kPa and 27 °C (300 K). If the cylinder is warmed to 177 °C (450 K) at constant volume, what is the new gas pressure?",
+      "options": [
+        "300 kPa",
+        "1311 kPa",
+        "133 kPa"
+      ],
+      "answer": 0,
+      "right": "Correct. At constant volume, p_2 = p_1 × (T_2 / T_1) = 200 kPa × (450 K / 300 K) = 300 kPa.",
+      "wrong": "Not quite. Convert temperatures to kelvins (300 K and 450 K) and multiply 200 kPa by 450 / 300."
+    },
+    {
+      "id": "mt3.s3",
+      "type": "section",
+      "text": "SI unit checklist for p V = n R T"
+    },
+    {
+      "id": "mt3.s3.p1",
+      "type": "text",
+      "text": "In p × V = n × R × T with R = 8.31 J·K⁻¹·mol⁻¹, always convert: kPa → Pa (multiply by 1000), litres or cm³ → m³ (divide litres by 1000; divide cm³ by 10⁶), and °C → K (add 273)."
+    },
+    {
+      "id": "mt3.s3b",
+      "type": "section",
+      "text": "Worked example: Finding number of moles and mass of gas in a cylinder"
+    },
+    {
+      "id": "mt3.s3b.p1",
+      "type": "text",
+      "text": "Suppose a steel laboratory cylinder of internal volume V = 0.020 m³ (20 L) contains nitrogen gas (molar mass M = 28.0 g·mol⁻¹) at a gauge pressure of 315.5 kPa when atmospheric pressure is 100 kPa, at a room temperature of 27 °C. First, find the absolute pressure in pascals: p_abs = 315.5 kPa + 100 kPa = 415.5 kPa = 4.155 × 10⁵ Pa. Second, convert temperature to kelvins: T = 27 + 273 = 300 K. Third, solve p × V = n × R × T for moles n: n = (p × V) / (R × T) = (4.155 × 10⁵ × 0.020) / (8.31 × 300) = 8310 / 2493 ≈ 3.33 mol. Multiplying by molar mass gives m = 3.33 mol × 28.0 g·mol⁻¹ ≈ 93.3 g of nitrogen gas."
+    },
+    {
+      "id": "mt3.s3.q1",
+      "type": "exercise",
+      "question": "A gas sample occupies 3.0 L at 100 kPa and 300 K. It is compressed to 1.5 L while heated to 450 K. What is its new pressure?",
+      "options": [
+        "300 kPa",
+        "133 kPa",
+        "75 kPa"
+      ],
+      "answer": 0,
+      "right": "Correct. Using (p_1 × V_1) / T_1 = (p_2 × V_2) / T_2: p_2 = 100 × (3.0 / 1.5) × (450 / 300) = 100 × 2.0 × 1.5 = 300 kPa.",
+      "wrong": "Not quite. Halving the volume doubles pressure (× 2) and raising T from 300 K to 450 K multiplies pressure by 1.5, giving 100 × 2 × 1.5 = 300 kPa."
+    },
+    {
+      "id": "mt3.s3.q2",
+      "type": "exercise",
+      "question": "Which SI units must be used for pressure p, volume V, and temperature T when substituting R = 8.31 J·K⁻¹·mol⁻¹ into p × V = n × R × T?",
+      "options": [
+        "p in pascals (Pa), V in cubic metres (m³), and T in kelvins (K)",
+        "p in kilopascals (kPa), V in litres (L), and T in degrees Celsius (°C)",
+        "p in atmospheres (atm), V in cm³, and T in kelvins (K)"
+      ],
+      "answer": 0,
+      "right": "Correct. Since 1 J = 1 Pa·m³, the gas constant R = 8.31 J·K⁻¹·mol⁻¹ requires p in Pa, V in m³, and T in K.",
+      "wrong": "Not quite. Because R is in J·K⁻¹·mol⁻¹ and 1 J = 1 N·m = 1 Pa·m³, pressure must be in Pa and volume in m³."
+    }
+  ]
+}

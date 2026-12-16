@@ -1,0 +1,110 @@
+{
+  "id": "coulombs-law",
+  "title": "Coulomb's Law",
+  "stage": "Electricity & Magnetism",
+  "blocks": [
+    {
+      "id": "el2.s1",
+      "type": "section",
+      "text": "Electrostatic force between point charges"
+    },
+    {
+      "id": "el2.s1.p1",
+      "type": "text",
+      "text": "In 1785, Charles-Augustin de Coulomb used a delicate torsion balance to measure how the electrostatic force between two small charged spheres depends on the size of each charge and the distance separating their centres. Coulomb's law states that the magnitude of the electrostatic force F exerted by one point charge on another point charge is directly proportional to the product of the magnitudes of the charges and inversely proportional to the square of the distance between them:"
+    },
+    {
+      "id": "el2.s1.e1",
+      "latex": "F = (k \\times Q_1 \\times Q_2) / r^2     (k = 9.0 \\times 10^9\\,N\\cdot m^2\\cdot C^{-2})",
+      "caption": "Coulomb's law: k is Coulomb's electrostatic constant in vacuum or air.",
+      "type": "equation"
+    },
+    {
+      "id": "el2.s1.p2",
+      "type": "text",
+      "text": "Notice how closely Coulomb's law mirrors Newton's law of universal gravitation F = (G × m_1 × m_2) / r²: both are inverse-square laws! Doubling the separation distance r reduces the electrostatic force to one-quarter (1 / 2² = 1/4) of its original value; halving the distance quadruples the force (4F). However, unlike gravity—which is always attractive—the electrostatic force can be either attractive (opposite signs) or repulsive (same signs), and Coulomb's constant k = 9.0 × 10⁹ N·m²·C⁻² is vastly larger than G = 6.67 × 10⁻¹¹ N·m²·kg⁻², making electrical forces enormously stronger than gravity at the atomic scale."
+    },
+    {
+      "id": "el2.s1.p3",
+      "type": "text",
+      "text": "Best practice from Siyavula Physical Sciences: substitute ONLY the positive magnitudes |Q_1| and |Q_2| into F = k × |Q_1| × |Q_2| / r² to find the magnitude of the force in newtons, and determine the direction of the force separately using 'like charges repel, opposite charges attract'. Also remember Newton's third law: charge Q_1 exerts the exact same magnitude of force on Q_2 as Q_2 exerts back on Q_1, even if one charge is a hundred times larger than the other!"
+    },
+    {
+      "id": "el2.s1.q1",
+      "type": "exercise",
+      "question": "Two point charges exert a repulsive electrostatic force of 36 N on each other when separated by distance r. If their separation is tripled to 3r while their charges stay unchanged, what is the new electrostatic force?",
+      "options": [
+        "4.0 N",
+        "12 N",
+        "108 N"
+      ],
+      "answer": 0,
+      "right": "Correct. By the inverse-square law, tripling r divides the force by 3² = 9: F_new = 36 / 9 = 4.0 N.",
+      "wrong": "Not quite. Force is inversely proportional to r², so tripling the distance reduces the force by a factor of 3² = 9."
+    },
+    {
+      "id": "el2.s2",
+      "type": "section",
+      "text": "Calculating force and net 1D electrostatic force"
+    },
+    {
+      "id": "el2.s2.p1",
+      "type": "text",
+      "text": "Worked example 1 (two point charges): Two small spheres carry charges Q_1 = +4.0 μC (4.0 × 10⁻⁶ C) and Q_2 = -3.0 μC (3.0 × 10⁻⁶ C) and sit r = 0.20 m apart in air. Find the magnitude and direction of the force on Q_2. Using magnitudes: F = (9.0 × 10⁹ × 4.0 × 10⁻⁶ × 3.0 × 10⁻⁶) / (0.20)² = (9.0 × 10⁹ × 1.2 × 10⁻¹¹) / 0.040 = 0.108 / 0.040 = 2.7 N. Because Q_1 is positive and Q_2 is negative, they attract each other, so the force on Q_2 points directly toward Q_1."
+    },
+    {
+      "id": "el2.s2.p2",
+      "type": "text",
+      "text": "Worked example 2 (net 1D electrostatic force on a middle charge): Three point charges lie along a straight horizontal line (taking right as positive). Charge Q_A = +2.0 μC is at x = 0 m, charge Q_B = -1.0 μC is at x = 0.10 m, and charge Q_C = +4.0 μC is at x = 0.30 m. Find the net electrostatic force acting on Q_B. First, calculate the force exerted by Q_A on Q_B (r_AB = 0.10 m): F_AB = (9.0 × 10⁹ × 2.0 × 10⁻⁶ × 1.0 × 10⁻⁶) / (0.10)² = 1.8 N. Since Q_A (+) attracts Q_B (-), F_AB pulls Q_B to the LEFT (-1.8 N). Second, calculate the force exerted by Q_C on Q_B (r_BC = 0.30 - 0.10 = 0.20 m): F_CB = (9.0 × 10⁹ × 4.0 × 10⁻⁶ × 1.0 × 10⁻⁶) / (0.20)² = 0.90 N. Since Q_C (+) also attracts Q_B (-), F_CB pulls Q_B to the RIGHT (+0.90 N). Adding both signed vectors gives F_net = -1.8 N + 0.90 N = -0.90 N (0.90 N to the left)."
+    },
+    {
+      "id": "el2.s2.q1",
+      "type": "exercise",
+      "question": "Two point charges of +2.0 × 10⁻⁶ C and +5.0 × 10⁻⁶ C are separated by 0.30 m in air (k = 9.0 × 10⁹ N·m²·C⁻²). What is the magnitude of the repulsive force between them?",
+      "options": [
+        "1.0 N",
+        "0.30 N",
+        "3.0 N"
+      ],
+      "answer": 0,
+      "right": "Correct. F = (9.0 × 10⁹ × 2.0 × 10⁻⁶ × 5.0 × 10⁻⁶) / 0.30² = 0.090 / 0.090 = 1.0 N.",
+      "wrong": "Not quite. Remember to square the distance r = 0.30 m (0.30² = 0.090 m²) in the denominator of Coulomb's law."
+    },
+    {
+      "id": "el2.s3",
+      "type": "section",
+      "text": "Common pitfalls in Coulomb's law"
+    },
+    {
+      "id": "el2.s3.p1",
+      "type": "text",
+      "text": "Three mistakes account for almost all lost marks in Coulomb's law questions: forgetting to convert centimetres to metres before squaring r, forgetting to square r altogether, and plugging negative charge signs into the formula instead of finding magnitude first and reasoning about attraction or repulsion."
+    },
+    {
+      "id": "el2.s3.q1",
+      "type": "exercise",
+      "question": "Sphere X (+10 μC) and Sphere Y (+1 μC) are 0.50 m apart. How does the magnitude of the electrostatic force exerted by X on Y compare with the force exerted by Y on X?",
+      "options": [
+        "They are equal in magnitude and opposite in direction",
+        "X exerts a force 10 times larger on Y than Y exerts on X",
+        "Y exerts a force 10 times larger on X because Y is lighter"
+      ],
+      "answer": 0,
+      "right": "Correct. By Newton's third law and symmetry of k × Q_1 × Q_2 / r², both spheres experience the exact same force magnitude in opposite directions.",
+      "wrong": "Not quite. Coulomb's force depends on the product Q_1 × Q_2, so F_XY and F_YX form an equal-and-opposite action-reaction pair."
+    },
+    {
+      "id": "el2.s3.q2",
+      "type": "exercise",
+      "question": "Along a straight line (right positive), a negative charge q sits halfway between +Q on its left and -Q on its right. In which direction is the net electrostatic force on q?",
+      "options": [
+        "To the left",
+        "To the right",
+        "Zero net force"
+      ],
+      "answer": 0,
+      "right": "Correct. +Q on the left attracts negative q to the left, and -Q on the right repels negative q to the left—both forces push left!",
+      "wrong": "Not quite. Check both interactions on negative q: +Q pulls it left, and -Q pushes it left, so the two forces add toward the left."
+    }
+  ]
+}

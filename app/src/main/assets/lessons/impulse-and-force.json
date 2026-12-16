@@ -1,0 +1,199 @@
+{
+  "id": "impulse-and-force",
+  "title": "Impulse and force",
+  "stage": "Classical Mechanics",
+  "blocks": [
+    {
+      "id": "mo3.s0",
+      "type": "section",
+      "text": "Force changes momentum"
+    },
+    {
+      "id": "mo3.s0.p1",
+      "type": "text",
+      "text": "Newton's second law can be written in terms of momentum. Since a = Δv / Δt, the net force F = m × a becomes F = m × Δv / Δt = Δp / Δt. In words, the net force equals the rate of change of momentum."
+    },
+    {
+      "id": "mo3.s0.p2",
+      "type": "text",
+      "text": "Multiplying both sides by the time interval gives a new quantity. The impulse of a force is the force multiplied by the time for which it acts, and it equals the change in momentum."
+    },
+    {
+      "id": "mo3.s0.e1",
+      "type": "equation",
+      "latex": "F_{net} \\times \\Delta t = \\Delta p",
+      "caption": "Impulse equals the change in momentum."
+    },
+    {
+      "id": "mo3.s0.p3",
+      "type": "text",
+      "text": "The SI unit of impulse is the newton second, N·s. Because 1 N = 1 kg·m·s⁻², we have 1 N·s = 1 kg·m·s⁻¹, the same as the unit of momentum."
+    },
+    {
+      "id": "mo3.s0.q1",
+      "type": "exercise",
+      "question": "A force of 250 N acts on a ball for 0.040 s. What is the impulse?",
+      "options": [
+        "10 N·s",
+        "6250 N·s",
+        "0.16 N·s"
+      ],
+      "answer": 0,
+      "right": "Correct. Impulse = F × Δt = 250 × 0.040 = 10 N·s.",
+      "wrong": "Not quite. Multiply the force by the time: 250 × 0.040 = 10 N·s."
+    },
+    {
+      "id": "mo3.s0.q2",
+      "type": "exercise",
+      "question": "Which unit is equivalent to the newton second?",
+      "options": [
+        "kg·m·s⁻¹",
+        "kg·m·s⁻²",
+        "kg·m²·s⁻²"
+      ],
+      "answer": 0,
+      "right": "Correct. 1 N·s = 1 kg·m·s⁻² × s = 1 kg·m·s⁻¹.",
+      "wrong": "Not quite. Since 1 N = 1 kg·m·s⁻², 1 N·s = 1 kg·m·s⁻¹."
+    },
+    {
+      "id": "mo3.s1",
+      "type": "section",
+      "text": "Finding the force"
+    },
+    {
+      "id": "mo3.s1.p1",
+      "type": "text",
+      "text": "Rearranging gives F_net = Δp / Δt. If we know how much the momentum changes and how long this takes, we can find the average force."
+    },
+    {
+      "id": "mo3.s1.p2",
+      "type": "text",
+      "text": "Worked example 1 (hitting a wall): A 0.50 kg ball has Δp = -5.0 kg·m·s⁻¹ after striking a wall, and the contact lasts 0.020 s. The average force on the ball is F = -5.0 / 0.020 = -250 N. The negative sign shows the force acts opposite to the initial motion."
+    },
+    {
+      "id": "mo3.s1.q1",
+      "type": "exercise",
+      "question": "A ball has Δp = -5.0 kg·m·s⁻¹ during a contact that lasts 0.020 s. What is the average force on it?",
+      "options": [
+        "-250 N",
+        "-0.10 N",
+        "-100 N"
+      ],
+      "answer": 0,
+      "right": "Correct. F = Δp / Δt = -5.0 / 0.020 = -250 N.",
+      "wrong": "Not quite. Divide the change in momentum by the time: -5.0 / 0.020 = -250 N."
+    },
+    {
+      "id": "mo3.s2",
+      "type": "section",
+      "text": "Longer time, smaller force"
+    },
+    {
+      "id": "mo3.s2.p1",
+      "type": "text",
+      "text": "For a fixed change in momentum, a longer contact time means a smaller force. This idea explains airbags, crumple zones and bent knees when landing."
+    },
+    {
+      "id": "mo3.s2.p2",
+      "type": "text",
+      "text": "Worked example 2 (a crash): A 70 kg passenger travelling at 15 m·s⁻¹ must be stopped, so |Δp| = 70 × 15 = 1050 kg·m·s⁻¹. Hitting a hard dashboard stops the passenger in 0.10 s, giving a force of 1050 / 0.10 = 1.05 × 10⁴ N. An airbag lengthens the stop to 0.50 s, giving 1050 / 0.50 = 2100 N. The impulse is identical, but the force is five times smaller."
+    },
+    {
+      "id": "mo3.s2.q1",
+      "type": "exercise",
+      "question": "A 70 kg passenger moving at 15 m·s⁻¹ is stopped in 0.50 s by an airbag. What is the size of the average force?",
+      "options": [
+        "2100 N",
+        "10 500 N",
+        "525 N"
+      ],
+      "answer": 0,
+      "right": "Correct. F = 1050 / 0.50 = 2100 N.",
+      "wrong": "Not quite. The momentum change is 70 × 15 = 1050 kg·m·s⁻¹, and 1050 / 0.50 = 2100 N."
+    },
+    {
+      "id": "mo3.s2.q2",
+      "type": "exercise",
+      "question": "Why does an airbag reduce the force on a passenger?",
+      "options": [
+        "It increases the stopping time for the same Δp",
+        "It reduces the change in momentum",
+        "It increases the mass of the passenger"
+      ],
+      "answer": 0,
+      "right": "Correct. A longer time with the same Δp gives a smaller average force.",
+      "wrong": "Not quite. The change in momentum is the same; the airbag spreads it over a longer time, so F = Δp / Δt is smaller."
+    },
+    {
+      "id": "mo3.s3",
+      "type": "section",
+      "text": "Finding the final velocity"
+    },
+    {
+      "id": "mo3.s3.p1",
+      "type": "text",
+      "text": "Impulse also lets us find a final velocity. Worked example 3: A constant net force of 20 N acts on a 4.0 kg object, initially at rest, for 3.0 s. The impulse is 20 × 3.0 = 60 N·s, so Δp = 60 kg·m·s⁻¹. The final momentum is 60, and v = p / m = 60 / 4.0 = 15 m·s⁻¹."
+    },
+    {
+      "id": "mo3.s3.q1",
+      "type": "exercise",
+      "question": "A constant net force of 20 N acts on a 4.0 kg object at rest for 3.0 s. What is its final speed?",
+      "options": [
+        "15 m·s⁻¹",
+        "60 m·s⁻¹",
+        "5.0 m·s⁻¹"
+      ],
+      "answer": 0,
+      "right": "Correct. Impulse = 60 N·s, so v = 60 / 4.0 = 15 m·s⁻¹.",
+      "wrong": "Not quite. The impulse 20 × 3.0 = 60 N·s equals the final momentum, so v = 60 / 4.0 = 15 m·s⁻¹."
+    },
+    {
+      "id": "mo3.s4",
+      "type": "section",
+      "text": "Common mistakes"
+    },
+    {
+      "id": "mo3.s4.p1",
+      "type": "text",
+      "text": "Impulse and force are not the same thing. Impulse is force multiplied by time, and a small force acting for a long time can produce the same impulse as a large force acting briefly."
+    },
+    {
+      "id": "mo3.s4.p2",
+      "type": "text",
+      "text": "Remember also that F = Δp / Δt gives the average force over the contact. During a real collision the force rises and falls, so the average is what the equation provides. Always use the net force, and keep the sign of Δp."
+    },
+    {
+      "id": "mo3.s4.q1",
+      "type": "exercise",
+      "question": "Two collisions produce the same change in momentum. The first lasts 0.010 s and the second 0.040 s. How do the average forces compare?",
+      "options": [
+        "The first force is four times larger",
+        "The forces are equal",
+        "The second force is four times larger"
+      ],
+      "answer": 0,
+      "right": "Correct. For the same Δp, F is inversely proportional to Δt.",
+      "wrong": "Not quite. F = Δp / Δt, so a time four times shorter gives a force four times larger."
+    },
+    {
+      "id": "mo3.s5",
+      "type": "section",
+      "text": "Summary"
+    },
+    {
+      "id": "mo3.s5.p1",
+      "type": "text",
+      "text": "Impulse is the force multiplied by the time it acts, and it equals the change in momentum: F × Δt = Δp."
+    },
+    {
+      "id": "mo3.s5.p2",
+      "type": "text",
+      "text": "The net force equals the rate of change of momentum, F = Δp / Δt."
+    },
+    {
+      "id": "mo3.s5.p3",
+      "type": "text",
+      "text": "Spreading the same change in momentum over a longer time reduces the average force."
+    }
+  ]
+}

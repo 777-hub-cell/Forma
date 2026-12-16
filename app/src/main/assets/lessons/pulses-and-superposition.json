@@ -1,0 +1,121 @@
+{
+  "id": "pulses-and-superposition",
+  "title": "Pulses and the Principle of Superposition",
+  "stage": "Waves, Sound & Optics",
+  "blocks": [
+    {
+      "id": "wv1.s1",
+      "type": "section",
+      "text": "What is a pulse?"
+    },
+    {
+      "id": "wv1.s1.p1",
+      "type": "text",
+      "text": "Imagine stretching a long Slinky spring across a smooth classroom floor and giving one end a single sharp flick sideways before returning your hand to rest. A single disturbance travels smoothly along the coils from one end to the other, yet each individual coil simply moves sideways and returns to its original equilibrium position once the disturbance passes. In Siyavula Physical Sciences, a single disturbance that moves through a medium is called a pulse. Crucially, a pulse transfers energy from one place to another without transferring matter permanently along the medium."
+    },
+    {
+      "id": "wv1.s1.p2",
+      "type": "text",
+      "text": "Every pulse has two key measurable properties: its pulse length (the horizontal distance from the front edge of the disturbance to its trailing edge) and its amplitude (the maximum displacement of a particle in the medium from its undisturbed rest position). In a transverse pulse, particles of the medium vibrate perpendicular (at 90°) to the direction in which the pulse travels. If the pulse moves horizontally to the right along a rope, each piece of rope moves vertically up and down."
+    },
+    {
+      "id": "wv1.s1.e1",
+      "type": "equation",
+      "latex": "v = D / \\Delta t",
+      "caption": "Pulse speed equals distance travelled along the medium divided by time elapsed."
+    },
+    {
+      "id": "wv1.s1.p3",
+      "type": "text",
+      "text": "Worked example 1 (pulse speed): A student flicks one end of a 6.0 m taut rope and observes the transverse pulse reach the far wall 0.40 s later. The speed of the pulse is v = 6.0 m / 0.40 s = 15 m·s⁻¹. Notice that the pulse speed depends on the physical properties of the medium—such as tension and mass per unit length of the rope—rather than how hard you flicked your wrist. Flicking harder increases the amplitude of the pulse, not its travel speed."
+    },
+    {
+      "id": "wv1.s1.q1",
+      "type": "exercise",
+      "question": "As a transverse pulse moves to the right along a stretched string, in which direction does a small ribbon tied to the string move?",
+      "options": [
+        "Up and down, perpendicular to the string, returning to its rest position",
+        "Steadily to the right along with the pulse until it reaches the end",
+        "In circles around the string's equilibrium line"
+      ],
+      "answer": 0,
+      "right": "Correct. In a transverse pulse, particles oscillate perpendicular to the wave propagation direction and do not travel along with the pulse.",
+      "wrong": "Not quite. A pulse transfers energy through the medium, while the particles themselves vibrate perpendicular to the pulse motion and return to equilibrium."
+    },
+    {
+      "id": "wv1.s2",
+      "type": "section",
+      "text": "The Principle of Superposition"
+    },
+    {
+      "id": "wv1.s2.p1",
+      "type": "text",
+      "text": "What happens when two pulses travelling in opposite directions along the same rope meet in the middle? Unlike solid billiard balls that bounce off one another, pulses pass right through each other without altering each other's shape, size, or speed afterward. During the brief moment they overlap, their displacements combine according to the principle of superposition: the algebraic sum of the amplitudes of two pulses that occupy the same space at the same time equals the resultant amplitude at that point."
+    },
+    {
+      "id": "wv1.s2.e1",
+      "type": "equation",
+      "latex": "A_{res} = A_1 + A_2",
+      "caption": "Resultant displacement equals the algebraic sum of individual pulse displacements."
+    },
+    {
+      "id": "wv1.s2.p2",
+      "type": "text",
+      "text": "When two pulses meet on the same side of the rest position (for example, two upward crests of amplitudes +3.0 cm and +5.0 cm), their displacements add together to form a momentary larger crest of amplitude +8.0 cm. This reinforcement is called constructive interference. Conversely, when an upward crest of amplitude +4.0 cm meets a downward trough of amplitude -4.0 cm on the opposite side of equilibrium, their displacements cancel out at the exact instant of overlap: A_res = +4.0 cm + (-4.0 cm) = 0 cm! This cancellation is called destructive interference. Even at that instant when the rope looks momentarily flat, the energy of both pulses is still present in the moving rope, and a fraction of a second later both pulses emerge completely unchanged, continuing on their original paths."
+    },
+    {
+      "id": "wv1.s2.p3",
+      "type": "text",
+      "text": "Worked example 2 (partial destructive interference): A crest of amplitude +6.5 cm moving right meets a trough of amplitude -2.5 cm moving left. At full overlap, the resultant displacement is A_res = +6.5 + (-2.5) = +4.0 cm (a crest of 4.0 cm). After passing each other, the rightward pulse still has amplitude +6.5 cm and the leftward pulse still has amplitude -2.5 cm."
+    },
+    {
+      "id": "wv1.s2.q1",
+      "type": "exercise",
+      "question": "A pulse of amplitude +5.0 cm travelling east meets a pulse of amplitude -3.5 cm travelling west on the same rope. What is the resultant displacement at the instant of complete overlap?",
+      "options": [
+        "+1.5 cm",
+        "+8.5 cm",
+        "-1.5 cm"
+      ],
+      "answer": 0,
+      "right": "Correct. Applying superposition: A_res = +5.0 cm + (-3.5 cm) = +1.5 cm.",
+      "wrong": "Not quite. Add the signed amplitudes algebraically: +5.0 + (-3.5) = +1.5 cm."
+    },
+    {
+      "id": "wv1.s3",
+      "type": "section",
+      "text": "Reflection of pulses at fixed and free ends"
+    },
+    {
+      "id": "wv1.s3.p1",
+      "type": "text",
+      "text": "When a pulse reaches the end of a medium, it reflects back. How it reflects depends on the boundary condition. If the end of the rope is tied tightly to a rigid wall (a fixed end), the upward pulse pulls upward on the wall, and by Newton's third law the wall pulls downward on the rope, inverting the pulse—an upward crest reflects back as a downward trough. If the end of the rope is attached to a light ring that slides freely up and down a vertical rod (a free end), the end whips upward without inversion, reflecting a crest back as an upright crest."
+    },
+    {
+      "id": "wv1.s3.q1",
+      "type": "exercise",
+      "question": "An upward transverse crest travels along a rope tied tightly to a rigid hook on a wall. What does the reflected pulse look like?",
+      "options": [
+        "An inverted downward trough of the same speed",
+        "An upright crest of double the amplitude",
+        "No pulse reflects because the wall absorbs all the energy"
+      ],
+      "answer": 0,
+      "right": "Correct. Reflection at a fixed boundary inverts the pulse, turning an incoming crest into a reflected trough.",
+      "wrong": "Not quite. A fixed end exerts an opposite reaction force that flips (inverts) the incoming pulse upon reflection."
+    },
+    {
+      "id": "wv1.s3.q2",
+      "type": "exercise",
+      "question": "After two pulses undergo destructive interference and momentarily cancel to zero amplitude, what happens next?",
+      "options": [
+        "Both pulses continue travelling in their original directions with their original amplitudes",
+        "Both pulses stop permanently at the meeting point",
+        "Both pulses reverse direction and bounce backward"
+      ],
+      "answer": 0,
+      "right": "Correct. Pulses pass straight through one another without permanent change once overlap ends.",
+      "wrong": "Not quite. Superposition only applies during overlap; afterward each pulse retains its original shape, amplitude, and velocity."
+    }
+  ]
+}

@@ -3,17 +3,24 @@ package com.pat.forma
 enum class TopicIcon {
     Calculator, Algebra, Powers, Shapes, Triangle, Axes, Vectors,
     Graph, Matrix, Trend, Bars, Tree, Infinity,
-    Ruler, Orbit, Waves, Bolt, Thermometer, Atom
+    Ruler, Orbit, Waves, Bolt, Cube, Thermometer, Atom
 }
 
-data class Topic(val id: String, val title: String, val summary: String, val icon: TopicIcon)
+data class Topic(
+    val id: String,
+    val title: String,
+    val summary: String,
+    val icon: TopicIcon,
+    val level: String? = null
+)
 
 data class Subject(
     val name: String,
     val headline: String,
     val description: String,
     val pathIntro: String,
-    val topics: List<Topic>
+    val topics: List<Topic>,
+    val level: String? = null
 )
 
 val mathTopics = listOf(
@@ -35,13 +42,14 @@ val mathTopics = listOf(
 )
 
 val physicsTopics = listOf(
-    Topic("foundations", "Foundations of Physics", "Measurements, units, quantities and scientific reasoning", TopicIcon.Ruler),
-    Topic("mechanics", "Classical Mechanics", "Motion, forces, energy, momentum and rotation", TopicIcon.Orbit),
-    Topic("waves", "Waves, Sound & Optics", "Oscillations, wave behaviour, light and lenses", TopicIcon.Waves),
-    Topic("electromagnetism", "Electricity & Magnetism", "Electric fields, circuits, magnetism and electromagnetism", TopicIcon.Bolt),
-    Topic("thermal", "Thermal & Statistical Physics", "Heat, temperature, thermodynamics and statistical behaviour", TopicIcon.Thermometer),
-    Topic("modern", "Modern Physics", "Atoms, nuclear physics, quantum mechanics and relativity", TopicIcon.Atom),
-    Topic("theoretical", "Advanced Theoretical Physics", "Lagrangian mechanics, general relativity, quantum field theory and cosmology", TopicIcon.Tree),
+    Topic("foundations", "Foundations of Physics", "Measurements, units, quantities and scientific reasoning", TopicIcon.Ruler, "Grade 10"),
+    Topic("mechanics", "Classical Mechanics", "Motion, forces, energy, momentum, circular motion and rotation", TopicIcon.Orbit, "Grades 10–12 · AP Physics 1"),
+    Topic("waves", "Waves, Sound & Optics", "Oscillations, wave behaviour, light and lenses", TopicIcon.Waves, "Grades 10–12 · Planned"),
+    Topic("electromagnetism", "Electricity & Magnetism", "Electric fields, circuits, magnetism and electromagnetism", TopicIcon.Bolt, "Grades 10–12 · Planned"),
+    Topic("matter", "Matter & Materials", "States of matter, properties of materials and atomic structure", TopicIcon.Cube, "Grades 10–12 · Planned"),
+    Topic("thermal", "Thermal & Statistical Physics", "Heat, temperature, thermodynamics and statistical behaviour", TopicIcon.Thermometer, "Post-Secondary · Planned"),
+    Topic("modern", "Modern Physics", "Atoms, nuclear physics, quantum mechanics and relativity", TopicIcon.Atom, "Grade 12+ · Planned"),
+    Topic("theoretical", "Advanced Theoretical Physics", "Lagrangian mechanics, general relativity, quantum field theory and cosmology", TopicIcon.Tree, "Advanced · Planned"),
 )
 
 val mathematics = Subject(
@@ -51,9 +59,11 @@ val mathematics = Subject(
 )
 
 val physics = Subject(
-    "Physics", "Understand the universe",
-    "From the fundamental laws of nature to the deepest questions about space, time and matter.",
-    "Build your understanding from foundational physics to advanced theory.", physicsTopics
+    "Physics", "Understand the physical world",
+    "Algebra-based physics from Grade 10 foundations through Grade 12 mechanics and AP Physics 1 rotational dynamics.",
+    "Build your understanding step by step from Grade 10 foundations through algebra-based mechanics.",
+    physicsTopics,
+    level = "Grades 10–12 · Algebra-based"
 )
 
 /** Biology's stages and chapters aren't designed yet, so none are listed. */

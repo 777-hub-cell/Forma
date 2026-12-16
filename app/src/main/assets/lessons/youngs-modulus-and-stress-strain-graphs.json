@@ -1,0 +1,125 @@
+{
+  "id": "youngs-modulus-and-stress-strain-graphs",
+  "title": "Young’s modulus and stress–strain graphs",
+  "stage": "Matter & Materials",
+  "blocks": [
+    {
+      "id": "youngs-modulus-and-stress-strain-graphs.s1",
+      "type": "section",
+      "text": "Young’s modulus"
+    },
+    {
+      "id": "youngs-modulus-and-stress-strain-graphs.s1.p1",
+      "type": "text",
+      "text": "Stress is F/A and strain is ΔL/L. In the linear region, Young’s modulus is stress divided by strain."
+    },
+    {
+      "id": "youngs-modulus-and-stress-strain-graphs.dia",
+      "type": "diagram",
+      "shapes": "A 12 52 95 52;A 12 52 12 5;L 12 52 40 22;L 40 22 52 16;L 52 16 70 11;L 70 11 88 18;P 40 22;P 70 11;T 30 16 elastic limit;T 70 5 maximum;T 88 25 break;T 50 58 strain;T 6 5 σ",
+      "caption": "The straight part has gradient equal to Young’s modulus. Beyond the elastic limit the stretch is partly permanent."
+    },
+    {
+      "id": "youngs-modulus-and-stress-strain-graphs.s2",
+      "type": "section",
+      "text": "Reading the graph"
+    },
+    {
+      "id": "youngs-modulus-and-stress-strain-graphs.s2.p1",
+      "type": "text",
+      "text": "The gradient of the straight part is Young’s modulus. Past the elastic limit the sample keeps a permanent stretch. A brittle material breaks with little plastic deformation; a ductile one stretches a lot first."
+    },
+    {
+      "id": "youngs-modulus-and-stress-strain-graphs.more1",
+      "type": "section",
+      "text": "Why use stress and strain"
+    },
+    {
+      "id": "youngs-modulus-and-stress-strain-graphs.more1.p1",
+      "type": "text",
+      "text": "Force and extension depend on the size of the sample. A thick wire needs more force than a thin one, and a long wire stretches more than a short one. Dividing by area and original length removes these effects, so Young’s modulus describes the material itself. A large value means a stiff material. Stiffness is not the same as strength, which is the stress a material can bear before breaking."
+    },
+    {
+      "id": "youngs-modulus-and-stress-strain-graphs.more2",
+      "type": "section",
+      "text": "Worked problem: a hanging load"
+    },
+    {
+      "id": "youngs-modulus-and-stress-strain-graphs.more2.p1",
+      "type": "text",
+      "text": "A steel wire 2.0 m long and 1.0 mm in diameter carries 100 N. The radius is 0.50 × 10⁻³ m, so A = πr² = 7.85 × 10⁻⁷ m². Stress is 100 / A = 1.27 × 10⁸ Pa. With E = 200 GPa, strain is 6.4 × 10⁻⁴, and the extension is strain × length, about 1.3 mm."
+    },
+    {
+      "id": "youngs-modulus-and-stress-strain-graphs.more3",
+      "type": "section",
+      "text": "Points along the graph"
+    },
+    {
+      "id": "youngs-modulus-and-stress-strain-graphs.more3.p1",
+      "type": "text",
+      "text": "The limit of proportionality is where the line stops being straight. The elastic limit, close by, is the largest stress from which the sample fully recovers. Some metals then yield, stretching noticeably with little extra stress. The highest stress on the curve is the ultimate tensile strength."
+    },
+    {
+      "id": "youngs-modulus-and-stress-strain-graphs.more4",
+      "type": "section",
+      "text": "Measuring it"
+    },
+    {
+      "id": "youngs-modulus-and-stress-strain-graphs.more4.p1",
+      "type": "text",
+      "text": "Use a long, thin wire so that the extension is large enough to measure. Measure the diameter at several places with a micrometer. Add loads, record extensions, and plot stress against strain. The gradient of the straight part is E. Wear eye protection in case the wire snaps."
+    },
+    {
+      "id": "youngs-modulus-and-stress-strain-graphs.q1",
+      "type": "exercise",
+      "question": "A stress of 2.0 × 10⁸ Pa gives a strain of 1.0 × 10⁻³. What is Young’s modulus?",
+      "options": [
+        "2 GPa",
+        "200 GPa",
+        "0.20 GPa"
+      ],
+      "answer": 1,
+      "right": "Correct. 2.0 × 10⁸ / 1.0 × 10⁻³ = 2.0 × 10¹¹ Pa.",
+      "wrong": "Not quite. 2.0 × 10⁸ / 1.0 × 10⁻³ = 2.0 × 10¹¹ Pa."
+    },
+    {
+      "id": "youngs-modulus-and-stress-strain-graphs.q2",
+      "type": "exercise",
+      "question": "What does the gradient of the linear region give?",
+      "options": [
+        "Breaking stress",
+        "Stored energy",
+        "Young’s modulus"
+      ],
+      "answer": 2,
+      "right": "Correct. Gradient = stress/strain.",
+      "wrong": "Not quite. Gradient = stress/strain."
+    },
+    {
+      "id": "youngs-modulus-and-stress-strain-graphs.q3",
+      "type": "exercise",
+      "question": "A material snaps soon after its elastic limit. What is it?",
+      "options": [
+        "Brittle",
+        "Ductile",
+        "Plastic"
+      ],
+      "answer": 0,
+      "right": "Correct. It has little plastic deformation.",
+      "wrong": "Not quite. It has little plastic deformation."
+    },
+    {
+      "id": "youngs-modulus-and-stress-strain-graphs.q4",
+      "type": "exercise",
+      "question": "Wire B has twice the diameter of wire A, with the same material, length and load. How does its extension compare?",
+      "options": [
+        "One half",
+        "One quarter",
+        "Twice as much"
+      ],
+      "answer": 1,
+      "right": "Correct. Area is four times larger, so strain is one quarter.",
+      "wrong": "Not quite. Area is four times larger, so strain is one quarter."
+    }
+  ]
+}

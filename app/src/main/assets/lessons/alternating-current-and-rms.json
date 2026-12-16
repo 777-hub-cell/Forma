@@ -1,0 +1,192 @@
+{
+  "id": "alternating-current-and-rms",
+  "title": "Alternating current and RMS values",
+  "stage": "Electricity & Magnetism",
+  "blocks": [
+    {
+      "id": "alternating-current-and-rms.s1",
+      "type": "section",
+      "text": "Alternating current"
+    },
+    {
+      "id": "alternating-current-and-rms.s1.p1",
+      "type": "text",
+      "text": "An alternating current reverses direction regularly, usually as a sine wave."
+    },
+    {
+      "id": "alternating-current-and-rms.dia",
+      "type": "diagram",
+      "shapes": "A 8 30 96 30;L 8 5 8 55;W 8 92 30 20 4;D 8 16 92 16;T 80 11 RMS;T 14 5 V;T 90 36 time;T 30 6 peak",
+      "caption": "The voltage swings between +peak and −peak. The dashed RMS level is about 0.71 of the peak."
+    },
+    {
+      "id": "alternating-current-and-rms.s2",
+      "type": "section",
+      "text": "RMS values"
+    },
+    {
+      "id": "alternating-current-and-rms.s2.p1",
+      "type": "text",
+      "text": "The RMS value is the steady value that delivers the same average power to a resistor. For a sine wave, V_rms = V_peak/√2 and I_rms = I_peak/√2."
+    },
+    {
+      "id": "alternating-current-and-rms.s2.p2",
+      "type": "text",
+      "text": "Average power is P = V_rms I_rms."
+    },
+    {
+      "id": "alternating-current-and-rms.more1",
+      "type": "section",
+      "text": "The shape of the supply"
+    },
+    {
+      "id": "alternating-current-and-rms.more1.p1",
+      "type": "text",
+      "text": "A generator coil turning steadily in a magnetic field produces a voltage that follows a sine curve. It rises to a positive peak, falls through zero, reaches a negative peak and returns. One full pattern is a cycle. The period T is the time for one cycle, and the frequency is f = 1/T."
+    },
+    {
+      "id": "alternating-current-and-rms.more1.p2",
+      "type": "text",
+      "text": "Nigeria’s mains supply is at 50 Hz, so each cycle lasts 0.020 s and the current changes direction 100 times each second."
+    },
+    {
+      "id": "alternating-current-and-rms.more2",
+      "type": "section",
+      "text": "Why the ordinary average fails"
+    },
+    {
+      "id": "alternating-current-and-rms.more2.p1",
+      "type": "text",
+      "text": "Over a whole cycle, the positive and negative halves cancel, so the average current is zero. Yet a heater on AC clearly gets hot. Heating depends on I²R, and the square of a negative current is positive."
+    },
+    {
+      "id": "alternating-current-and-rms.more2.p2",
+      "type": "text",
+      "text": "RMS means root mean square. Square the current, take the average over a cycle, then take the square root. For a sine wave, the average of the square is half the peak squared, so the RMS value is the peak divided by √2, about 0.707 times the peak."
+    },
+    {
+      "id": "alternating-current-and-rms.more3",
+      "type": "section",
+      "text": "Using RMS values"
+    },
+    {
+      "id": "alternating-current-and-rms.more3.p1",
+      "type": "text",
+      "text": "Mains voltages are quoted as RMS values. A 230 V supply peaks at about 230 × 1.41 = 325 V. Insulation must withstand the peak, while power calculations use the RMS value."
+    },
+    {
+      "id": "alternating-current-and-rms.more3.p2",
+      "type": "text",
+      "text": "For a resistor, Ohm’s law works with RMS values: V_rms = I_rms R. Then P = V_rms I_rms = I²R = V²/R. Do not mix a peak voltage with an RMS current."
+    },
+    {
+      "id": "alternating-current-and-rms.more4",
+      "type": "section",
+      "text": "Worked example: a kettle"
+    },
+    {
+      "id": "alternating-current-and-rms.more4.p1",
+      "type": "text",
+      "text": "A kettle takes 2300 W from a 230 V supply. Its RMS current is 2300 / 230 = 10 A, and the peak current is 14 A. Its resistance is 230 / 10 = 23 Ω."
+    },
+    {
+      "id": "alternating-current-and-rms.more4.p2",
+      "type": "text",
+      "text": "Running for 3 minutes, it uses 2300 × 180 = 414 000 J."
+    },
+    {
+      "id": "alternating-current-and-rms.more5",
+      "type": "section",
+      "text": "Why grids use AC"
+    },
+    {
+      "id": "alternating-current-and-rms.more5.p1",
+      "type": "text",
+      "text": "Transformers change AC voltages efficiently. For an ideal transformer, V_s / V_p = N_s / N_p. Power stations step the voltage up for transmission, which reduces the current for the same power. Line losses are I²R, so one tenth of the current gives one hundredth of the loss. Substations then step the voltage down for homes."
+    },
+    {
+      "id": "alternating-current-and-rms.more6",
+      "type": "section",
+      "text": "Worked example: line losses"
+    },
+    {
+      "id": "alternating-current-and-rms.more6.p1",
+      "type": "text",
+      "text": "Sending 100 kW at 1 kV needs 100 A. In lines of 2 Ω, the loss is 100² × 2 = 20 000 W. At 10 kV the current is 10 A and the loss is only 200 W."
+    },
+    {
+      "id": "alternating-current-and-rms.more7",
+      "type": "section",
+      "text": "Converting to DC"
+    },
+    {
+      "id": "alternating-current-and-rms.more7.p1",
+      "type": "text",
+      "text": "Phone chargers and laptops need direct current. A rectifier, made from diodes, lets current pass in one direction only, and a capacitor then smooths the result."
+    },
+    {
+      "id": "alternating-current-and-rms.more8",
+      "type": "section",
+      "text": "Common mistakes"
+    },
+    {
+      "id": "alternating-current-and-rms.more8.p1",
+      "type": "text",
+      "text": "The factor √2 applies to sine waves, not every waveform. Check whether a question gives peak, RMS or peak-to-peak; peak-to-peak is twice the peak. In line-loss problems, use the voltage drop across the line, not the whole transmission voltage, if you calculate V²/R."
+    },
+    {
+      "id": "alternating-current-and-rms.extra",
+      "type": "section",
+      "text": "Safety devices"
+    },
+    {
+      "id": "alternating-current-and-rms.extra.p1",
+      "type": "text",
+      "text": "A fuse or circuit breaker is rated by RMS current. To choose a fuse, find the normal current from I = P/V and pick the next standard rating above it. A 920 W iron on 230 V draws 4 A, so a 5 A fuse suits it."
+    },
+    {
+      "id": "alternating-current-and-rms.extra.p2",
+      "type": "text",
+      "text": "The fuse goes in the live wire, so that the appliance is disconnected from the high voltage when it blows. An earth wire gives fault current a low resistance path, which makes the protective device act quickly."
+    },
+    {
+      "id": "alternating-current-and-rms.q1",
+      "type": "exercise",
+      "question": "A sine supply has a 325 V peak. What is its RMS voltage?",
+      "options": [
+        "460 V",
+        "230 V",
+        "163 V"
+      ],
+      "answer": 1,
+      "right": "Correct. 325/√2 ≈ 230 V.",
+      "wrong": "Not quite. 325/√2 ≈ 230 V."
+    },
+    {
+      "id": "alternating-current-and-rms.q2",
+      "type": "exercise",
+      "question": "230 V RMS is across a 10 Ω resistor. What is the average power?",
+      "options": [
+        "23 W",
+        "10.6 kW",
+        "5.3 kW"
+      ],
+      "answer": 2,
+      "right": "Correct. P = V²/R = 5290 W.",
+      "wrong": "Not quite. P = V²/R = 5290 W."
+    },
+    {
+      "id": "alternating-current-and-rms.q3",
+      "type": "exercise",
+      "question": "Why can a transformer not run on steady DC?",
+      "options": [
+        "The magnetic flux does not change",
+        "DC carries no energy",
+        "The core blocks DC"
+      ],
+      "answer": 0,
+      "right": "Correct. Induction needs a changing flux.",
+      "wrong": "Not quite. Induction needs a changing flux."
+    }
+  ]
+}

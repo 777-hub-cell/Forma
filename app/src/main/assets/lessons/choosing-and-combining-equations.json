@@ -1,0 +1,322 @@
+{
+  "id": "choosing-and-combining-equations",
+  "title": "Choosing and combining motion equations",
+  "stage": "Classical Mechanics",
+  "blocks": [
+    {
+      "id": "eom6.s0",
+      "type": "section",
+      "text": "Picking the right tool for a motion problem"
+    },
+    {
+      "id": "eom6.s0.p1",
+      "type": "text",
+      "text": "When solving a constant-acceleration problem, you often have more than one equation available. Choosing the equation that matches your known values and target unknown saves steps and avoids unnecessary intermediate rounding."
+    },
+    {
+      "id": "eom6.s0.p2",
+      "type": "text",
+      "text": "In other problems, one equation gives an intermediate quantity—such as acceleration or time—that you then use in a second equation to reach the final answer."
+    },
+    {
+      "id": "eom6.s0.q1",
+      "type": "exercise",
+      "question": "What is the best first step when a constant-acceleration word problem gives several numbers?",
+      "options": [
+        "List the known quantities with their signs and units, and identify the unknown",
+        "Guess an equation and plug numbers in without units",
+        "Set initial velocity to zero even when a value is given"
+      ],
+      "answer": 0,
+      "right": "Correct. Listing knowns with signs and units shows which equation fits directly.",
+      "wrong": "Not quite. Identify your knowns, signs, units, and unknown first."
+    },
+    {
+      "id": "eom6.s1",
+      "type": "section",
+      "text": "Matching knowns and unknowns to equations"
+    },
+    {
+      "id": "eom6.s1.p1",
+      "type": "text",
+      "text": "Use v_f = v_i + a × t when relating initial velocity, final velocity, acceleration, and time without displacement."
+    },
+    {
+      "id": "eom6.s1.e1",
+      "type": "equation",
+      "latex": "v_f = v_i + a \\times t",
+      "caption": "Leaves out displacement Δx."
+    },
+    {
+      "id": "eom6.s1.p2",
+      "type": "text",
+      "text": "Use Δx = ((v_i + v_f) / 2) × t when you know initial and final velocities and time and want displacement (or vice versa), without needing acceleration a."
+    },
+    {
+      "id": "eom6.s1.e2",
+      "type": "equation",
+      "latex": "\\Delta x = ((v_i + v_f) / 2) \\times t",
+      "caption": "Leaves out acceleration a."
+    },
+    {
+      "id": "eom6.s1.p3",
+      "type": "text",
+      "text": "Use Δx = v_i × t + (1 / 2) × a × t² when you know v_i, a, and t and want displacement without needing v_f. Use v_f² = v_i² + 2 × a × Δx when time t is neither known nor asked for."
+    },
+    {
+      "id": "eom6.s1.e3",
+      "type": "equation",
+      "latex": "\\Delta x = v_i \\times t + (1 / 2) \\times a \\times t^2",
+      "caption": "Leaves out final velocity v_f."
+    },
+    {
+      "id": "eom6.s1.e4",
+      "type": "equation",
+      "latex": "v_f^2 = v_i^2 + 2 \\times a \\times \\Delta x",
+      "caption": "Use when relating v_f, v_i, a, and Δx without time t."
+    },
+    {
+      "id": "eom6.s1.q1",
+      "type": "exercise",
+      "question": "You know v_i, a, and Δx, and want v_f without finding time t. Which equation fits best?",
+      "options": [
+        "v_f² = v_i² + 2 × a × Δx",
+        "Δx = ((v_i + v_f) / 2) × t",
+        "a = (v_f - v_i) / t"
+      ],
+      "answer": 0,
+      "right": "Correct. v_f² = v_i² + 2 × a × Δx connects v_i, a, Δx, and v_f directly.",
+      "wrong": "Not quite. The other choices require time t."
+    },
+    {
+      "id": "eom6.s2",
+      "type": "section",
+      "text": "A quick way to choose: find the missing variable"
+    },
+    {
+      "id": "eom6.s2.p1",
+      "type": "text",
+      "text": "Each equation of motion leaves out exactly one of the five variables v_i, v_f, Δx, a, and t. So the quickest way to choose is to ask which variable is neither given nor asked for, and pick the equation that leaves it out."
+    },
+    {
+      "id": "eom6.s2.p2",
+      "type": "text",
+      "text": "Missing Δx: use v_f = v_i + a × t. Missing a: use Δx = ((v_i + v_f) / 2) × t. Missing v_f: use Δx = v_i × t + (1 / 2) × a × t². Missing t: use v_f² = v_i² + 2 × a × Δx."
+    },
+    {
+      "id": "eom6.s2.q1",
+      "type": "exercise",
+      "question": "A problem gives v_i, v_f, and Δx and asks for a. Which variable is neither given nor asked for, and which equation leaves it out?",
+      "options": [
+        "Time t, so use v_f² = v_i² + 2 × a × Δx",
+        "Displacement Δx, so use v_f = v_i + a × t",
+        "Acceleration a, so use Δx = ((v_i + v_f) / 2) × t"
+      ],
+      "answer": 0,
+      "right": "Correct. With t neither given nor asked for, v_f² = v_i² + 2 × a × Δx connects the four variables that matter.",
+      "wrong": "Not quite. Δx and a are both involved, so the unused variable is time t."
+    },
+    {
+      "id": "eom6.s2.q2",
+      "type": "exercise",
+      "question": "You know v_i, a, and t and want Δx. Which variable is unused, and which equation fits?",
+      "options": [
+        "v_f is unused, so use Δx = v_i × t + (1 / 2) × a × t²",
+        "t is unused, so use v_f² = v_i² + 2 × a × Δx",
+        "Δx is unused, so use v_f = v_i + a × t"
+      ],
+      "answer": 0,
+      "right": "Correct. Leaving out v_f points to Δx = v_i × t + (1 / 2) × a × t².",
+      "wrong": "Not quite. Time is given here, and Δx is the unknown, so the unused variable is v_f."
+    },
+    {
+      "id": "eom6.s3",
+      "type": "section",
+      "text": "Following paths and combined steps"
+    },
+    {
+      "id": "eom6.s3.p1",
+      "type": "text",
+      "text": "Consider a path where someone walks {eom6.j1.forward} m forward and {eom6.j1.back} m backward along a straight line. Net displacement is +{eom6.j1.finish} m while distance is {eom6.j1.distance} m."
+    },
+    {
+      "id": "eom6.j1",
+      "type": "journey",
+      "forward": 10,
+      "back": 6
+    },
+    {
+      "id": "eom6.s3.p2",
+      "type": "text",
+      "text": "In two-step problems, you might first find acceleration from velocity and time using v_f = v_i + a × t, and then substitute that acceleration into Δx = v_i × t + (1 / 2) × a × t² to find displacement."
+    },
+    {
+      "id": "eom6.s3.q1",
+      "type": "exercise",
+      "question": "If a problem gives v_i, v_f, and t, and asks for Δx, which two-step plan works?",
+      "options": [
+        "Find a from v_f = v_i + a × t, then find Δx using Δx = v_i × t + (1 / 2) × a × t²",
+        "Multiply v_i by t and ignore v_f and acceleration",
+        "Divide v_f by Δx before knowing Δx"
+      ],
+      "answer": 0,
+      "right": "Correct. Finding a first lets you use Δx = v_i × t + (1 / 2) × a × t² (or you can use Δx = ((v_i + v_f) / 2) × t directly).",
+      "wrong": "Not quite. Using v_f = v_i + a × t to get a and then substituting into Δx = v_i × t + (1 / 2) × a × t² is valid."
+    },
+    {
+      "id": "eom6.s4",
+      "type": "section",
+      "text": "Worked examples of choosing and combining equations"
+    },
+    {
+      "id": "eom6.s4.p1",
+      "type": "text",
+      "text": "Worked example 1 (one-step selection without time): A car starts from rest (v_i = 0 m·s⁻¹) and accelerates uniformly at +3 m·s⁻² over a displacement Δx = +24 m. Find v_f."
+    },
+    {
+      "id": "eom6.s4.p2",
+      "type": "text",
+      "text": "Since t is not given, use v_f² = v_i² + 2 × a × Δx: v_f² = 0² + 2(+3 m·s⁻²)(+24 m) = 144 (m·s⁻¹)². Taking the positive square root gives v_f = +12 m·s⁻¹."
+    },
+    {
+      "id": "eom6.s4.q1",
+      "type": "exercise",
+      "question": "Starting from rest (v_i = 0 m·s⁻¹) with a = +3 m·s⁻² and Δx = +24 m, what is v_f?",
+      "options": [
+        "+72 m·s⁻¹",
+        "+12 m·s⁻¹",
+        "+144 m·s⁻¹"
+      ],
+      "answer": 1,
+      "right": "Correct. v_f² = 2(3)(24) = 144, so v_f = +12 m·s⁻¹.",
+      "wrong": "Not quite. Take the square root of 144 to get v_f = +12 m·s⁻¹."
+    },
+    {
+      "id": "eom6.s4.p3",
+      "type": "text",
+      "text": "Worked example 2 (two-step calculation): A train moves at v_i = +4 m·s⁻¹ and reaches v_f = +20 m·s⁻¹ in 8 s. Find its acceleration and then its displacement."
+    },
+    {
+      "id": "eom6.s4.p4",
+      "type": "text",
+      "text": "Step 1: a = (v_f - v_i) / t = (+20 m·s⁻¹ - +4 m·s⁻¹) / 8 s = +16 m·s⁻¹ / 8 s = +2 m·s⁻². Step 2: Δx = v_i × t + (1 / 2) × a × t² = (+4 m·s⁻¹)(8 s) + (1 / 2)(+2 m·s⁻²)(8 s)² = +32 m + 64 m = +96 m."
+    },
+    {
+      "id": "eom6.s4.q2",
+      "type": "exercise",
+      "question": "In Worked example 2 (v_i = +4 m·s⁻¹, v_f = +20 m·s⁻¹, t = 8 s), what is the displacement Δx?",
+      "options": [
+        "+96 m",
+        "+32 m",
+        "+160 m"
+      ],
+      "answer": 0,
+      "right": "Correct. +32 m + 64 m = +96 m (also ((4 + 20) / 2) × 8 = 12 × 8 = +96 m).",
+      "wrong": "Not quite. Add v_i × t (+32 m) and (1 / 2)a × t² (+64 m) to get +96 m."
+    },
+    {
+      "id": "eom6.s4.p5",
+      "type": "text",
+      "text": "Worked example 3 (converting speed before using an equation): A cyclist travels at 36 km·h⁻¹ (which is 36 000 m / 3 600 s = +10 m·s⁻¹) and brakes uniformly to rest (0 m·s⁻¹) over +25 m. Find acceleration."
+    },
+    {
+      "id": "eom6.s4.p6",
+      "type": "text",
+      "text": "Using v_f² = v_i² + 2 × a × Δx: 0² = (+10 m·s⁻¹)² + 2(a)(+25 m), so 0 = 100 + 50a. Thus 50a = -100, giving a = -2 m·s⁻²."
+    },
+    {
+      "id": "eom6.s4.q3",
+      "type": "exercise",
+      "question": "Starting at +10 m·s⁻¹ and stopping (0 m·s⁻¹) over +25 m, what is the constant acceleration?",
+      "options": [
+        "+2 m·s⁻²",
+        "-2 m·s⁻²",
+        "-4 m·s⁻²"
+      ],
+      "answer": 1,
+      "right": "Correct. 0 = 100 + 50a gives a = -100 / 50 = -2 m·s⁻².",
+      "wrong": "Not quite. Divide -100 by 2 × 25 = 50 to get -2 m·s⁻²."
+    },
+    {
+      "id": "eom6.s4.p7",
+      "type": "text",
+      "text": "Worked example 4 (two steps with an intermediate velocity): A ball rolls at v_i = +3 m·s⁻¹ and accelerates uniformly at +0.5 m·s⁻² for 10 s. Find its final velocity and then its displacement."
+    },
+    {
+      "id": "eom6.s4.p8",
+      "type": "text",
+      "text": "Step 1: v_f = v_i + a × t = +3 m·s⁻¹ + (+0.5 m·s⁻²)(10 s) = +8 m·s⁻¹. Step 2: Δx = ((v_i + v_f) / 2) × t = ((+3 m·s⁻¹ + +8 m·s⁻¹) / 2)(10 s) = (+5.5 m·s⁻¹)(10 s) = +55 m. Check with Δx = v_i × t + (1 / 2) × a × t² = +30 m + 25 m = +55 m."
+    },
+    {
+      "id": "eom6.s4.q4",
+      "type": "exercise",
+      "question": "A ball with v_i = +3 m·s⁻¹ and a = +0.5 m·s⁻² moves for 10 s. What is its displacement?",
+      "options": [
+        "+55 m",
+        "+30 m",
+        "+80 m"
+      ],
+      "answer": 0,
+      "right": "Correct. v_f = +8 m·s⁻¹, so Δx = ((3 + 8) / 2)(10) = +55 m.",
+      "wrong": "Not quite. Find v_f = 3 + 0.5 × 10 = +8 m·s⁻¹, average the velocities (5.5 m·s⁻¹), and multiply by 10 s."
+    },
+    {
+      "id": "eom6.s5",
+      "type": "section",
+      "text": "Common mistakes"
+    },
+    {
+      "id": "eom6.s5.p1",
+      "type": "text",
+      "text": "Using an equation for constant acceleration when acceleration changes during the interval is invalid. Check that acceleration stays uniform across the motion you analyze."
+    },
+    {
+      "id": "eom6.s5.p2",
+      "type": "text",
+      "text": "Forgetting to convert km·h⁻¹ to m·s⁻¹ before substituting into motion equations causes scale errors. Convert speeds to m·s⁻¹ first."
+    },
+    {
+      "id": "eom6.s5.p3",
+      "type": "text",
+      "text": "Rounding intermediate numbers too early can reduce accuracy in multi-step calculations. Keep exact or well-preserved values until the final step."
+    },
+    {
+      "id": "eom6.s5.p4",
+      "type": "text",
+      "text": "Choosing an equation with two unknowns forces extra steps. Count the variables first: if your chosen equation contains two quantities you do not know, pick a different equation or solve in two steps."
+    },
+    {
+      "id": "eom6.s5.q1",
+      "type": "exercise",
+      "question": "What must be true about acceleration before applying the constant-acceleration equations of motion?",
+      "options": [
+        "Acceleration must be constant over the chosen time interval",
+        "Acceleration must always equal zero",
+        "Initial velocity must always be zero"
+      ],
+      "answer": 0,
+      "right": "Correct. These equations apply to motion with uniform (constant) acceleration.",
+      "wrong": "Not quite. Uniform acceleration means constant acceleration, not necessarily zero acceleration or zero v_i."
+    },
+    {
+      "id": "eom6.s6",
+      "type": "section",
+      "text": "Summary"
+    },
+    {
+      "id": "eom6.s6.p1",
+      "type": "text",
+      "text": "Match known variables, target unknown, and signs to pick the most direct constant-acceleration equation."
+    },
+    {
+      "id": "eom6.s6.p2",
+      "type": "text",
+      "text": "Combine equations step by step when a problem asks for an intermediate quantity or gives a speed in km·h⁻¹ that must be converted to m·s⁻¹."
+    },
+    {
+      "id": "eom6.s6.p3",
+      "type": "text",
+      "text": "Carry units through every step and check that the sign of your result matches the chosen positive direction."
+    }
+  ]
+}

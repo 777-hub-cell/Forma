@@ -1,0 +1,126 @@
+{
+  "id": "series-and-parallel-resistors",
+  "title": "Series and Parallel Resistor Networks",
+  "stage": "Electricity & Magnetism",
+  "blocks": [
+    {
+      "id": "cr2.s1",
+      "type": "section",
+      "text": "Resistors in series: shared current, divided voltage"
+    },
+    {
+      "id": "cr2.s1.p1",
+      "type": "text",
+      "text": "When resistors R_1, R_2, R_3 are connected end-to-end in a single unbranched loop (a series circuit), every charge that leaves the battery must pass through each resistor one after another. Consequently, three rules govern every series circuit: (1) Current is identical everywhere: I_total = I_1 = I_2 = I_3. (2) Total potential difference splits across the resistors in proportion to their resistances: V_total = V_1 + V_2 + V_3 (a voltage divider, where V_k = I × R_k). (3) Equivalent (total) series resistance equals the direct sum of individual resistances—always LARGER than the largest single resistor:"
+    },
+    {
+      "id": "cr2.s1.e1",
+      "latex": "R_s = R_1 + R_2 + R_3",
+      "caption": "Equivalent resistance of resistors connected in series.",
+      "type": "equation"
+    },
+    {
+      "id": "cr2.s1.p2",
+      "type": "text",
+      "text": "Worked example 1 (series network): A 4.0 Ω resistor and an 8.0 Ω resistor are connected in series across a 24 V battery. First, R_s = 4.0 Ω + 8.0 Ω = 12.0 Ω. Second, total circuit current is I = V / R_s = 24 V / 12.0 Ω = 2.0 A through both resistors. Third, individual voltage drops are V_1 = 2.0 A × 4.0 Ω = 8.0 V and V_2 = 2.0 A × 8.0 Ω = 16.0 V—checking 8.0 V + 16.0 V = 24 V!"
+    },
+    {
+      "id": "cr2.s1.q1",
+      "type": "exercise",
+      "question": "Resistors of 3.0 Ω, 5.0 Ω, and 7.0 Ω are connected in series across a 30 V supply. What is the potential difference across the 5.0 Ω resistor?",
+      "options": [
+        "10 V",
+        "6.0 V",
+        "14 V"
+      ],
+      "answer": 0,
+      "right": "Correct. R_s = 3.0 + 5.0 + 7.0 = 15.0 Ω, so current is I = 30 / 15.0 = 2.0 A, and V_5Ω = 2.0 A × 5.0 Ω = 10 V.",
+      "wrong": "Not quite. Find total series resistance (15 Ω) and total current (30 / 15 = 2.0 A), then multiply by 5.0 Ω."
+    },
+    {
+      "id": "cr2.s2",
+      "type": "section",
+      "text": "Resistors in parallel: shared voltage, divided current"
+    },
+    {
+      "id": "cr2.s2.p1",
+      "type": "text",
+      "text": "When resistors are connected side-by-side between the same two junction nodes (a parallel circuit), each branch provides an independent path for current. Consequently, three rules govern every parallel circuit: (1) Potential difference is identical across every parallel branch: V_total = V_1 = V_2 = V_3. (2) Main-line current splits among the branches in inverse proportion to branch resistance (more current takes the path of lower resistance): I_total = I_1 + I_2 + I_3, where I_k = V / R_k. (3) Adding parallel branches opens extra pathways for charge, so the equivalent parallel resistance R_p is ALWAYS SMALLER than the smallest individual branch resistor:"
+    },
+    {
+      "id": "cr2.s2.e1",
+      "latex": "1 / R_p = 1 / R_1 + 1 / R_2 + 1 / R_3",
+      "caption": "Reciprocal formula for equivalent resistance of resistors in parallel (don't forget to invert at the end!).",
+      "type": "equation"
+    },
+    {
+      "id": "cr2.s2.p2",
+      "type": "text",
+      "text": "Worked example 2 (parallel network): A 6.0 Ω resistor and a 3.0 Ω resistor are connected in parallel across a 12 V battery. First, 1 / R_p = 1 / 6.0 + 1 / 3.0 = 1 / 6.0 + 2 / 6.0 = 3 / 6.0 = 1 / 2.0; inverting gives R_p = 2.0 Ω (smaller than 3.0 Ω!). Second, branch currents are I_1 = 12 V / 6.0 Ω = 2.0 A and I_2 = 12 V / 3.0 Ω = 4.0 A, summing to main-line current I_total = 2.0 + 4.0 = 6.0 A (which matches 12 V / 2.0 Ω = 6.0 A)."
+    },
+    {
+      "id": "cr2.s2.p3",
+      "type": "text",
+      "text": "Worked example 3 (series-parallel combination): Suppose the 2.0 Ω parallel pair above is connected in series with a 4.0 Ω resistor across an 18 V supply. Collapse the parallel group first (R_p = 2.0 Ω), add the series resistor (R_total = 2.0 + 4.0 = 6.0 Ω), find main current (I = 18 / 6.0 = 3.0 A), find voltage across the parallel group (V_p = 3.0 A × 2.0 Ω = 6.0 V), and finally split V_p across the individual parallel branches!"
+    },
+    {
+      "id": "cr2.s2.q1",
+      "type": "exercise",
+      "question": "Two resistors of 12 Ω and 4.0 Ω are connected in parallel across a 12 V battery. What is their equivalent resistance R_p and the total current leaving the battery?",
+      "options": [
+        "R_p = 3.0 Ω, total current = 4.0 A",
+        "R_p = 16 Ω, total current = 0.75 A",
+        "R_p = 0.33 Ω, total current = 36 A"
+      ],
+      "answer": 0,
+      "right": "Correct. 1 / R_p = 1/12 + 1/4 = 1/12 + 3/12 = 4/12 = 1/3, so R_p = 3.0 Ω and I_total = 12 V / 3.0 Ω = 4.0 A.",
+      "wrong": "Not quite. Remember to invert 1 / R_p = 4 / 12 to get R_p = 3.0 Ω, then divide 12 V by 3.0 Ω."
+    },
+    {
+      "id": "cr2.s3",
+      "type": "section",
+      "text": "Why household outlets are wired in parallel"
+    },
+    {
+      "id": "cr2.s3.p1",
+      "type": "text",
+      "text": "Household appliances are connected in parallel across the 230 V mains so every appliance receives the full rated 230 V and can be switched on or off independently without breaking the circuit for other rooms."
+    },
+    {
+      "id": "cr2.s3b",
+      "type": "section",
+      "text": "Worked example: Complete step-by-step series-parallel circuit analysis"
+    },
+    {
+      "id": "cr2.s3b.p1",
+      "type": "text",
+      "text": "Consider a 15 V ideal battery connected in series with a 2.0 Ω resistor R_1 and a parallel combination of R_2 = 6.0 Ω and R_3 = 12.0 Ω. Step 1: Collapse the parallel branch first: 1 / R_p = 1 / 6.0 + 1 / 12.0 = 2 / 12 + 1 / 12 = 3 / 12 = 1 / 4.0, so R_p = 4.0 Ω. Step 2: Add the series resistor to get total resistance: R_total = R_1 + R_p = 2.0 + 4.0 = 6.0 Ω. Step 3: Find total battery current: I_total = 15 V / 6.0 Ω = 2.5 A. Step 4: Find voltage across R_1 (V_1 = 2.5 × 2.0 = 5.0 V) and across the parallel pair (V_p = 2.5 × 4.0 = 10.0 V, checking 5.0 + 10.0 = 15 V). Step 5: Split current in the parallel branches: I_2 = 10.0 / 6.0 ≈ 1.67 A and I_3 = 10.0 / 12.0 ≈ 0.83 A, checking 1.67 + 0.83 = 2.50 A!"
+    },
+    {
+      "id": "cr2.s3.q1",
+      "type": "exercise",
+      "question": "Three identical 15 Ω resistors are connected in parallel. What is their equivalent resistance?",
+      "options": [
+        "5.0 Ω",
+        "45 Ω",
+        "0.20 Ω"
+      ],
+      "answer": 0,
+      "right": "Correct. 1 / R_p = 1/15 + 1/15 + 1/15 = 3/15 = 1/5, so R_p = 5.0 Ω.",
+      "wrong": "Not quite. For N identical resistors R in parallel, equivalent resistance is R / N = 15 Ω / 3 = 5.0 Ω."
+    },
+    {
+      "id": "cr2.s3.q2",
+      "type": "exercise",
+      "question": "When an extra resistor is added in parallel to an existing circuit connected to an ideal battery, what happens to the total circuit resistance and main-line current?",
+      "options": [
+        "Total resistance decreases and main-line current increases",
+        "Total resistance increases and main-line current decreases",
+        "Both total resistance and main-line current stay unchanged"
+      ],
+      "answer": 0,
+      "right": "Correct. Adding a parallel branch creates an extra pathway for charge, lowering total resistance and drawing more current from the battery.",
+      "wrong": "Not quite. More parallel branches mean easier overall charge flow (lower R_total) and higher total current I = V / R_total."
+    }
+  ]
+}

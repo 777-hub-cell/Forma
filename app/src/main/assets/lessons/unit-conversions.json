@@ -1,0 +1,314 @@
+{
+  "id": "unit-conversions",
+  "title": "Prefixes and unit conversions",
+  "stage": "Foundations of Physics",
+  "blocks": [
+    {
+      "id": "uc.s0",
+      "type": "section",
+      "text": "Choosing the right scale for everyday lengths"
+    },
+    {
+      "id": "uc.s0.p1",
+      "type": "text",
+      "text": "A long-distance runner might record a training run in kilometres rather than metres, while a phone designer specifies a screen or frame thickness in millimetres instead of metres. Both describe length, yet each scale keeps the numbers practical and easy to read."
+    },
+    {
+      "id": "uc.s0.p2",
+      "type": "text",
+      "text": "Working across scales in physics means changing between prefixed units and base units without altering the physical size of the quantity itself. Scientific notation and measurement precision are covered in detail in the next lesson."
+    },
+    {
+      "id": "uc.s0.q1",
+      "type": "exercise",
+      "question": "Why is millimetres often more convenient than metres when stating the thickness of a small component?",
+      "options": [
+        "It avoids tiny decimal fractions of a metre for small lengths",
+        "It changes the physical thickness of the component",
+        "It turns a length into a time measurement"
+      ],
+      "answer": 0,
+      "right": "Correct. Matching the prefix scale to the size of the object keeps numbers manageable.",
+      "wrong": "Not quite. A prefix changes the unit scale, not the actual physical size of the object."
+    },
+    {
+      "id": "uc.s1",
+      "type": "section",
+      "text": "Metric prefixes and factors of ten"
+    },
+    {
+      "id": "uc.s1.p1",
+      "type": "text",
+      "text": "Metric prefixes attach to a unit symbol to represent powers of ten relative to the unprefixed unit. Each prefix stands for a specific multiplying factor."
+    },
+    {
+      "id": "uc.s1.p2",
+      "type": "text",
+      "text": "Larger prefixes scale up the unit: giga (G) is 10⁹, mega (M) is 10⁶, and kilo (k) is 10³."
+    },
+    {
+      "id": "uc.s1.p3",
+      "type": "text",
+      "text": "Intermediate prefixes are hecto (h) at 10², deca (da) at 10¹, and deci (d) at 10⁻¹."
+    },
+    {
+      "id": "uc.s1.p4",
+      "type": "text",
+      "text": "Smaller prefixes scale down the unit: centi (c) is 10⁻², milli (m) is 10⁻³, micro (µ) is 10⁻⁶, and nano (n) is 10⁻⁹."
+    },
+    {
+      "id": "uc.s1.e1",
+      "type": "equation",
+      "latex": "1\\,km = 10^3\\,m",
+      "caption": "Kilo (k) represents a factor of 10³ (1 000) relative to the base unit."
+    },
+    {
+      "id": "uc.s1.q1",
+      "type": "exercise",
+      "question": "Which metric prefix represents a factor of 10⁻³?",
+      "options": [
+        "milli (m)",
+        "mega (M)",
+        "giga (G)",
+        "centi (c)"
+      ],
+      "answer": 0,
+      "right": "Correct. The prefix milli (m) corresponds to 10⁻³ (one thousandth).",
+      "wrong": "Not quite. Milli (m) is 10⁻³, centi (c) is 10⁻², mega (M) is 10⁶, and giga (G) is 10⁹."
+    },
+    {
+      "id": "uc.s1.q2",
+      "type": "exercise",
+      "question": "What factor of ten does the prefix micro (µ) represent?",
+      "options": [
+        "10⁻³",
+        "10⁻⁶",
+        "10⁻⁹"
+      ],
+      "answer": 1,
+      "right": "Correct. Micro (µ) equals 10⁻⁶ (one millionth).",
+      "wrong": "Not quite. Micro (µ) is 10⁻⁶, whereas milli (m) is 10⁻³ and nano (n) is 10⁻⁹."
+    },
+    {
+      "id": "uc.s2",
+      "type": "section",
+      "text": "How to convert using the conversion factor"
+    },
+    {
+      "id": "uc.s2.p1",
+      "type": "text",
+      "text": "To convert a measurement from one unit to another, find the relationship between the two units and either multiply or divide by the conversion factor while carrying units through every step."
+    },
+    {
+      "id": "uc.s2.p2",
+      "type": "text",
+      "text": "Use this direction rule to check your result: converting to a smaller unit means the number gets bigger, because more small units fit into the same physical amount. Converting to a larger unit means the number gets smaller, because fewer large units are needed."
+    },
+    {
+      "id": "uc.s2.q1",
+      "type": "exercise",
+      "question": "When converting a measurement to a smaller unit (such as metres to millimetres), what happens to the number?",
+      "options": [
+        "The number gets smaller",
+        "The number stays unchanged",
+        "The number gets bigger"
+      ],
+      "answer": 2,
+      "right": "Correct. To a smaller unit, the number gets bigger because more smaller units make up the same quantity.",
+      "wrong": "Not quite. A smaller unit fits more times into the same physical size, so the number increases."
+    },
+    {
+      "id": "uc.s3",
+      "type": "section",
+      "text": "Worked example 1: converting 2.5 km to m"
+    },
+    {
+      "id": "uc.s3.p1",
+      "type": "text",
+      "text": "Start with 2.5 km. Because 1 km = 1 000 m and the metre is a smaller unit than the kilometre, the number must get bigger."
+    },
+    {
+      "id": "uc.s3.p2",
+      "type": "text",
+      "text": "Multiply by 1 000 m / km: 2.5 km × (1 000 m / 1 km) = 2 500 m. The kilometre units cancel, leaving 2 500 m."
+    },
+    {
+      "id": "uc.s3.q1",
+      "type": "exercise",
+      "question": "What is 4.2 km expressed in metres (m)?",
+      "options": [
+        "0.0042 m",
+        "420 m",
+        "4 200 m"
+      ],
+      "answer": 2,
+      "right": "Correct. Multiply 4.2 km by 1 000 m / km to get 4 200 m.",
+      "wrong": "Not quite. Moving from km to m makes the number bigger by a factor of 1 000: 4.2 × 1 000 = 4 200."
+    },
+    {
+      "id": "uc.s4",
+      "type": "section",
+      "text": "Worked example 2: converting 350 mm to m"
+    },
+    {
+      "id": "uc.s4.p1",
+      "type": "text",
+      "text": "Start with 350 mm. Since 1 m = 1 000 mm and the metre is a larger unit than the millimetre, the number must get smaller."
+    },
+    {
+      "id": "uc.s4.p2",
+      "type": "text",
+      "text": "Divide by 1 000 mm / m: 350 mm / (1 000 mm / 1 m) = 0.35 m. The millimetre units cancel, leaving 0.35 m."
+    },
+    {
+      "id": "uc.s4.q1",
+      "type": "exercise",
+      "question": "What is 600 mm expressed in metres (m)?",
+      "options": [
+        "0.6 m",
+        "6 m",
+        "600 000 m"
+      ],
+      "answer": 0,
+      "right": "Correct. Dividing 600 mm by 1 000 gives 0.6 m.",
+      "wrong": "Not quite. Moving from mm to m makes the number smaller by a factor of 1 000: 600 / 1 000 = 0.6."
+    },
+    {
+      "id": "uc.s5",
+      "type": "section",
+      "text": "Worked example 3: converting 4500 g to kg"
+    },
+    {
+      "id": "uc.s5.p1",
+      "type": "text",
+      "text": "Start with 4500 g. Because 1 kg = 1 000 g and the kilogram is a larger unit than the gram, the number must get smaller."
+    },
+    {
+      "id": "uc.s5.p2",
+      "type": "text",
+      "text": "Divide by 1 000 g / kg: 4500 g / (1 000 g / 1 kg) = 4.5 kg. Carrying units through shows 4500 g equals 4.5 kg."
+    },
+    {
+      "id": "uc.s5.q1",
+      "type": "exercise",
+      "question": "What is 1250 g converted to kilograms (kg)?",
+      "options": [
+        "1 250 000 kg",
+        "12.5 kg",
+        "1.25 kg"
+      ],
+      "answer": 2,
+      "right": "Correct. Divide 1250 g by 1 000 to get 1.25 kg.",
+      "wrong": "Not quite. Because kg is larger than g, divide 1250 by 1 000 to get 1.25 kg."
+    },
+    {
+      "id": "uc.s6",
+      "type": "section",
+      "text": "Worked example 4: converting 90 minutes to hours"
+    },
+    {
+      "id": "uc.s6.p1",
+      "type": "text",
+      "text": "Start with 90 min. Since 1 h = 60 min and the hour is a larger unit than the minute, the number must get smaller."
+    },
+    {
+      "id": "uc.s6.p2",
+      "type": "text",
+      "text": "Divide by 60 min / h: 90 min / (60 min / 1 h) = 1.5 h. The minute units cancel, leaving 1.5 h."
+    },
+    {
+      "id": "uc.s6.q1",
+      "type": "exercise",
+      "question": "How many hours is 150 minutes?",
+      "options": [
+        "9 000 h",
+        "2.5 h",
+        "0.25 h"
+      ],
+      "answer": 1,
+      "right": "Correct. Dividing 150 min by 60 min / h gives 2.5 h.",
+      "wrong": "Not quite. Divide 150 by 60 because 1 hour equals 60 minutes."
+    },
+    {
+      "id": "uc.s7",
+      "type": "section",
+      "text": "Worked example 5: converting 72 km·h⁻¹ to m·s⁻¹"
+    },
+    {
+      "id": "uc.s7.p1",
+      "type": "text",
+      "text": "To convert a derived speed from km·h⁻¹ to m·s⁻¹, convert both the distance unit and the time unit: 72 km = 72 000 m, and 1 h = 3 600 s."
+    },
+    {
+      "id": "uc.s7.p2",
+      "type": "text",
+      "text": "Now divide the distance in metres by the time in seconds: 72 000 m / 3 600 s = 20 m·s⁻¹. Notice that dividing 72 by 3.6 gives the same result: 72 / 3.6 = 20 m·s⁻¹."
+    },
+    {
+      "id": "uc.s7.q1",
+      "type": "exercise",
+      "question": "What is 36 km·h⁻¹ expressed in m·s⁻¹?",
+      "options": [
+        "10 m·s⁻¹",
+        "129.6 m·s⁻¹",
+        "36 000 m·s⁻¹"
+      ],
+      "answer": 0,
+      "right": "Correct. 36 km = 36 000 m, and 36 000 m / 3 600 s = 10 m·s⁻¹ (also 36 / 3.6 = 10).",
+      "wrong": "Not quite. Convert 36 km to 36 000 m and divide by 3 600 s (or divide 36 by 3.6)."
+    },
+    {
+      "id": "uc.s8",
+      "type": "section",
+      "text": "Common mistakes"
+    },
+    {
+      "id": "uc.s8.p1",
+      "type": "text",
+      "text": "Multiplying instead of dividing (or dividing instead of multiplying) often happens when skipping the direction check. Always verify whether the new unit is larger or smaller so the number moves in the right direction."
+    },
+    {
+      "id": "uc.s8.p2",
+      "type": "text",
+      "text": "Mixing up milli (m, 10⁻³) and micro (µ, 10⁻⁶) shifts the answer by a factor of 1 000. Check each prefix symbol and its power of ten carefully."
+    },
+    {
+      "id": "uc.s8.p3",
+      "type": "text",
+      "text": "Converting only the numerator (km to m) while leaving hours instead of seconds in the denominator gives the wrong speed unit. Convert both distance and time when moving between km·h⁻¹ and m·s⁻¹."
+    },
+    {
+      "id": "uc.s8.q1",
+      "type": "exercise",
+      "question": "Which mistake happens if you convert 72 km to 72 000 m but forget to convert 1 h to 3 600 s?",
+      "options": [
+        "You get m·s⁻¹ instead of km·h⁻¹",
+        "You get m·h⁻¹ instead of m·s⁻¹",
+        "You get 20 m·s⁻¹ by accident"
+      ],
+      "answer": 1,
+      "right": "Correct. Leaving hours in the denominator gives m·h⁻¹ rather than m·s⁻¹.",
+      "wrong": "Not quite. If km becomes m and h stays h, the unit is m·h⁻¹, not m·s⁻¹."
+    },
+    {
+      "id": "uc.s9",
+      "type": "section",
+      "text": "Summary"
+    },
+    {
+      "id": "uc.s9.p1",
+      "type": "text",
+      "text": "Metric prefixes scale units by powers of ten, ranging from large prefixes like G (10⁹), M (10⁶), and k (10³) down to small prefixes like c (10⁻²), m (10⁻³), µ (10⁻⁶), and n (10⁻⁹)."
+    },
+    {
+      "id": "uc.s9.p2",
+      "type": "text",
+      "text": "To convert units, multiply or divide by the conversion factor with units written at every step: converting to a smaller unit makes the number bigger, while converting to a larger unit makes the number smaller."
+    },
+    {
+      "id": "uc.s9.p3",
+      "type": "text",
+      "text": "For derived speeds, convert both distance and time—for example, 72 km·h⁻¹ = 72 000 m / 3 600 s = 20 m·s⁻¹—and avoid mixing up prefix factors."
+    }
+  ]
+}

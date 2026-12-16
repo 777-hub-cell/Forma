@@ -1,0 +1,136 @@
+{
+  "id": "current-voltage-and-ohms-law",
+  "title": "Electric Current, Potential Difference and Ohm's Law",
+  "stage": "Electricity & Magnetism",
+  "blocks": [
+    {
+      "id": "cr1.s1",
+      "type": "section",
+      "text": "Electric current and conventional current direction"
+    },
+    {
+      "id": "cr1.s1.p1",
+      "type": "text",
+      "text": "When a conducting metal wire connects the two terminals of a battery in a closed loop, the battery's electric field drives free conduction electrons steadily around the circuit. Electric current (symbol I, measured in amperes, A) is defined as the rate of flow of electric charge past a cross-section of a conductor:"
+    },
+    {
+      "id": "cr1.s1.e1",
+      "latex": "I = Q / \\Delta t     and     Q = I \\times \\Delta t",
+      "caption": "Electric current: 1 ampere = 1 coulomb per second (1 A = 1 C·s⁻¹).",
+      "type": "equation"
+    },
+    {
+      "id": "cr1.s1.p2",
+      "type": "text",
+      "text": "By historical convention established before the electron was discovered, conventional current direction is defined as the direction in which positive charges would flow—from the positive terminal of a battery, through the external circuit, back to the negative terminal. In metal wires, negatively charged electrons actually drift in the opposite direction (from negative to positive), yet all circuit equations use conventional current. To measure current, an ammeter is always connected in SERIES with the component so all the current passes through it (an ideal ammeter has near-zero resistance). To measure potential difference across a component, a voltmeter is always connected in PARALLEL across its two ends (an ideal voltmeter has extremely high resistance so it draws virtually no current)."
+    },
+    {
+      "id": "cr1.s1.p3",
+      "type": "text",
+      "text": "Worked example 1 (charge flowing through a headlight): A car headlight draws a steady current of I = 4.5 A for Δt = 2.0 minutes (120 s). How much electric charge passes through the filament? First convert minutes to seconds: Δt = 2.0 × 60 = 120 s. Then Q = I × Δt = 4.5 A × 120 s = 540 C."
+    },
+    {
+      "id": "cr1.s1.q1",
+      "type": "exercise",
+      "question": "A steady current of 0.25 A flows through a resistor for 40 s. How much electric charge passes through the resistor?",
+      "options": [
+        "10 C",
+        "160 C",
+        "0.00625 C"
+      ],
+      "answer": 0,
+      "right": "Correct. Q = I × Δt = 0.25 A × 40 s = 10 C.",
+      "wrong": "Not quite. Multiply current (0.25 A) by time in seconds (40 s): 0.25 × 40 = 10 C."
+    },
+    {
+      "id": "cr1.s2",
+      "type": "section",
+      "text": "Electrical resistance, Ohm's Law, and ohmic vs non-ohmic conductors"
+    },
+    {
+      "id": "cr1.s2.p1",
+      "type": "text",
+      "text": "As electrons drift through a conductor, they collide repeatedly with vibrating metal ions, impeding their flow. Electrical resistance (symbol R, measured in ohms, Ω) quantifies how strongly a component opposes electric current, defined by R = V / I (1 Ω = 1 V·A⁻¹). Four physical factors govern the resistance of a uniform metallic wire: (1) Length L: longer wires have proportionally greater resistance (R ∝ L). (2) Cross-sectional area A: thicker wires offer a wider path and lower resistance (R ∝ 1 / A). (3) Material resistivity: copper and silver have very low resistance, whereas nichrome has high resistance. (4) Temperature: heating a metal makes its atoms vibrate more vigorously, increasing collisions and raising resistance."
+    },
+    {
+      "id": "cr1.s2.p2",
+      "type": "text",
+      "text": "Ohm's law states that the electric current through a metallic conductor is directly proportional to the potential difference across its ends, PROVIDED its temperature remains constant:"
+    },
+    {
+      "id": "cr1.s2.e1",
+      "latex": "V = I \\times R     or     I = V / R",
+      "caption": "Ohm's law: valid when resistance R remains constant at constant temperature.",
+      "type": "equation"
+    },
+    {
+      "id": "cr1.s2.p3",
+      "type": "text",
+      "text": "On a graph of current I versus potential difference V (or V versus I): (1) An ohmic conductor (such as a standard carbon-film resistor or a constantan wire kept at constant temperature) yields a straight line passing straight through the origin (0, 0), proving constant resistance R = V / I. (2) A non-ohmic conductor (such as a glowing tungsten filament light bulb or a semiconductor diode) yields a curved I-V graph: as higher current heats a filament bulb from room temperature to 2500 °C, its resistance increases markedly so current rises less steeply at higher voltages."
+    },
+    {
+      "id": "cr1.s2.p4",
+      "type": "text",
+      "text": "Worked example 2 (applying Ohm's law): A 15 Ω heating element is connected across a 6.0 V battery. The current through the element is I = V / R = 6.0 V / 15 Ω = 0.40 A."
+    },
+    {
+      "id": "cr1.s2.q1",
+      "type": "exercise",
+      "question": "When a potential difference of 9.0 V is applied across a resistor, a current of 0.30 A flows through it. What is the resistance of the resistor?",
+      "options": [
+        "30 Ω",
+        "2.7 Ω",
+        "0.033 Ω"
+      ],
+      "answer": 0,
+      "right": "Correct. R = V / I = 9.0 V / 0.30 A = 30 Ω.",
+      "wrong": "Not quite. Divide potential difference (9.0 V) by current (0.30 A) to find resistance in ohms."
+    },
+    {
+      "id": "cr1.s3",
+      "type": "section",
+      "text": "Meter placement and graph gradients"
+    },
+    {
+      "id": "cr1.s3.p1",
+      "type": "text",
+      "text": "Watch out for axes on Ohm's law graphs: on a V-versus-I graph (V on the vertical axis), the slope ΔV / ΔI equals R directly; on an I-versus-V graph (I on the vertical axis), the slope ΔI / ΔV equals 1 / R."
+    },
+    {
+      "id": "cr1.s3b",
+      "type": "section",
+      "text": "Worked example: Counting electrons flowing in a current and reading I-V graphs"
+    },
+    {
+      "id": "cr1.s3b.p1",
+      "type": "text",
+      "text": "Because electric current is charge flow per second (I = Q / Δt) and charge is quantised (Q = n × q_e), we can calculate how many conduction electrons pass a point in a copper wire every second when a 3.2 A current flows: in Δt = 1.0 s, total charge is Q = 3.2 A × 1.0 s = 3.2 C, corresponding to n = 3.2 C / (1.6 × 10⁻¹⁹ C) = 2.0 × 10¹⁹ electrons per second! On an experimental graph where potential difference V (vertical axis) is plotted against current I (horizontal axis) for an ohmic wire, two points on the straight line are (0.20 A, 1.6 V) and (0.50 A, 4.0 V). The gradient gives the resistance directly: R = ΔV / ΔI = (4.0 - 1.6) / (0.50 - 0.20) = 2.4 / 0.30 = 8.0 Ω."
+    },
+    {
+      "id": "cr1.s3.q1",
+      "type": "exercise",
+      "question": "Why does a tungsten filament light bulb fail to obey Ohm's law over a wide range of voltages?",
+      "options": [
+        "Its temperature rises sharply as current increases, causing its resistance to increase",
+        "Its resistance drops to zero once the filament begins glowing",
+        "Electrons stop flowing through tungsten at high voltages"
+      ],
+      "answer": 0,
+      "right": "Correct. Ohm's law requires constant temperature; heating the filament increases atomic lattice vibrations and raises resistance.",
+      "wrong": "Not quite. Ohm's law only holds at constant temperature; a glowing filament heats up dramatically and its resistance rises."
+    },
+    {
+      "id": "cr1.s3.q2",
+      "type": "exercise",
+      "question": "How must an ammeter and a voltmeter be connected to measure the current through and voltage across a resistor R?",
+      "options": [
+        "Ammeter in series with R; voltmeter in parallel across R",
+        "Ammeter in parallel across R; voltmeter in series with R",
+        "Both meters connected in series with R"
+      ],
+      "answer": 0,
+      "right": "Correct. Current flows through a series ammeter, while potential difference is measured between two points by a parallel voltmeter.",
+      "wrong": "Not quite. Connecting a low-resistance ammeter in parallel creates a short circuit, while a high-resistance voltmeter in series blocks current."
+    }
+  ]
+}

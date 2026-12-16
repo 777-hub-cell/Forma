@@ -1,0 +1,292 @@
+{
+  "id": "motion-equations-and-graphs",
+  "title": "Connecting motion equations to graphs",
+  "stage": "Classical Mechanics",
+  "blocks": [
+    {
+      "id": "eom8.s0",
+      "type": "section",
+      "text": "Reading equations inside motion graphs"
+    },
+    {
+      "id": "eom8.s0.p1",
+      "type": "text",
+      "text": "Motion graphs and equations of motion describe the exact same physical motion in two complementary ways. A slope (gradient) or area on a graph corresponds directly to a quantity in our equations."
+    },
+    {
+      "id": "eom8.s0.p2",
+      "type": "text",
+      "text": "Linking graphs with equations lets you check a calculation visually or pull numbers straight from a graph into an equation of motion."
+    },
+    {
+      "id": "eom8.s0.q1",
+      "type": "exercise",
+      "question": "How do motion graphs and equations of motion relate to one another?",
+      "options": [
+        "They represent the same motion, with graph gradients and areas matching equation quantities",
+        "Motion graphs only apply to curved paths while equations only apply to rest",
+        "Equations never use velocity or time from a graph"
+      ],
+      "answer": 0,
+      "right": "Correct. Gradients and areas on motion graphs correspond to rates of change and displacements in equations.",
+      "wrong": "Not quite. Both graphs and equations describe the same motion variables."
+    },
+    {
+      "id": "eom8.s1",
+      "type": "section",
+      "text": "Gradients on position-time and velocity-time graphs"
+    },
+    {
+      "id": "eom8.s1.p1",
+      "type": "text",
+      "text": "On a position-time (x-t) graph, the gradient (Δx / Δt) equals velocity. A straight sloping line means constant velocity, while a horizontal line means zero velocity (stationary)."
+    },
+    {
+      "id": "eom8.s1.e1",
+      "type": "equation",
+      "latex": "v = \\Delta x / \\Delta t",
+      "caption": "Velocity equals the gradient of a position-time graph."
+    },
+    {
+      "id": "eom8.s1.p2",
+      "type": "text",
+      "text": "On a velocity-time (v-t) graph, the gradient (Δv / Δt) equals acceleration. A straight sloping line means uniform acceleration, matching v_f = v_i + a × t."
+    },
+    {
+      "id": "eom8.s1.e2",
+      "type": "equation",
+      "latex": "a = (v_f - v_i) / \\Delta t",
+      "caption": "Acceleration equals the gradient of a velocity-time graph."
+    },
+    {
+      "id": "eom8.s1.p3",
+      "type": "text",
+      "text": "A positive slope on a v-t graph means positive acceleration; a negative slope means negative acceleration; a horizontal line means zero acceleration (constant velocity)."
+    },
+    {
+      "id": "eom8.s1.q1",
+      "type": "exercise",
+      "question": "What does the gradient of a velocity-time (v-t) graph equal?",
+      "options": [
+        "Acceleration",
+        "Displacement",
+        "Distance travelled"
+      ],
+      "answer": 0,
+      "right": "Correct. The gradient Δv / Δt of a v-t graph equals acceleration.",
+      "wrong": "Not quite. Gradient of a v-t graph is acceleration; area between the graph and time axis is displacement."
+    },
+    {
+      "id": "eom8.s2",
+      "type": "section",
+      "text": "Areas under velocity-time graphs and paths"
+    },
+    {
+      "id": "eom8.s2.p1",
+      "type": "text",
+      "text": "The area between a velocity-time graph and the time axis equals displacement. Areas above the time axis give positive displacement, and areas below give negative displacement."
+    },
+    {
+      "id": "eom8.s2.p2",
+      "type": "text",
+      "text": "For example, a walk of {eom8.j1.forward} m forward and {eom8.j1.back} m backward has a net displacement of +{eom8.j1.finish} m and total distance {eom8.j1.distance} m—just as positive and negative areas on a v-t graph sum with signs for net displacement and add magnitudes for distance."
+    },
+    {
+      "id": "eom8.j1",
+      "type": "journey",
+      "forward": 18,
+      "back": 6
+    },
+    {
+      "id": "eom8.s2.q1",
+      "type": "exercise",
+      "question": "On a v-t graph, an area of +18 m lies above the time axis and an area of -6 m lies below it. What is the net displacement?",
+      "options": [
+        "+24 m",
+        "+12 m",
+        "-12 m"
+      ],
+      "answer": 1,
+      "right": "Correct. Net displacement adds signed areas: +18 m + (-6 m) = +12 m.",
+      "wrong": "Not quite. Keep the signs when finding net displacement: +18 m - 6 m = +12 m."
+    },
+    {
+      "id": "eom8.s3",
+      "type": "section",
+      "text": "Straight lines versus curves"
+    },
+    {
+      "id": "eom8.s3.p1",
+      "type": "text",
+      "text": "When acceleration is zero, the x-t graph is a straight line because velocity is constant. When acceleration is constant but not zero, the x-t graph is a curve, because Δx = v_i × t + (1 / 2) × a × t² contains t². The gradient of the curve at any point is the instantaneous velocity at that moment."
+    },
+    {
+      "id": "eom8.s3.p2",
+      "type": "text",
+      "text": "On a curved x-t graph that steepens as time passes, velocity is increasing; if it flattens, velocity is decreasing. The v-t graph for the same motion is a straight line whose gradient is the constant acceleration."
+    },
+    {
+      "id": "eom8.s3.q1",
+      "type": "exercise",
+      "question": "An x-t graph curves upward, getting steeper over time. What does this tell you about the motion?",
+      "options": [
+        "Velocity is increasing, so the object is accelerating",
+        "Velocity is constant",
+        "The object is at rest"
+      ],
+      "answer": 0,
+      "right": "Correct. A steepening x-t curve means the gradient, which is velocity, is increasing.",
+      "wrong": "Not quite. The gradient of an x-t graph is velocity; a steepening curve means velocity is growing."
+    },
+    {
+      "id": "eom8.s4",
+      "type": "section",
+      "text": "Worked examples linking graphs and equations"
+    },
+    {
+      "id": "eom8.s4.p1",
+      "type": "text",
+      "text": "Worked example 1 (gradient of a v-t graph): A straight line on a v-t graph runs from (t = 2 s, v = +5 m·s⁻¹) to (t = 7 s, v = +25 m·s⁻¹). Find the acceleration."
+    },
+    {
+      "id": "eom8.s4.p2",
+      "type": "text",
+      "text": "Gradient = (v_f - v_i) / (t_f - t_i) = (+25 m·s⁻¹ - +5 m·s⁻¹) / (7 s - 2 s) = +20 m·s⁻¹ / 5 s = +4 m·s⁻²."
+    },
+    {
+      "id": "eom8.s4.q1",
+      "type": "exercise",
+      "question": "A v-t graph line goes from (t = 2 s, v = +5 m·s⁻¹) to (t = 7 s, v = +25 m·s⁻¹). What is the acceleration?",
+      "options": [
+        "+4 m·s⁻²",
+        "+5 m·s⁻²",
+        "+20 m·s⁻²"
+      ],
+      "answer": 0,
+      "right": "Correct. (+25 - +5) / (7 - 2) = 20 / 5 = +4 m·s⁻².",
+      "wrong": "Not quite. Divide change in velocity (20 m·s⁻¹) by change in time (5 s) to get +4 m·s⁻²."
+    },
+    {
+      "id": "eom8.s4.p3",
+      "type": "text",
+      "text": "Worked example 2 (area under a v-t graph): A v-t graph has a rectangular area of +18 m above the time axis and a triangular area of -6 m below the time axis. Find total distance and net displacement."
+    },
+    {
+      "id": "eom8.s4.p4",
+      "type": "text",
+      "text": "Total distance adds magnitudes: 18 m + 6 m = 24 m. Net displacement keeps signs: Δx = +18 m + (-6 m) = +12 m."
+    },
+    {
+      "id": "eom8.s4.q2",
+      "type": "exercise",
+      "question": "With v-t graph areas of +18 m above and -6 m below the time axis, what is the total distance travelled?",
+      "options": [
+        "12 m",
+        "24 m",
+        "18 m"
+      ],
+      "answer": 1,
+      "right": "Correct. Total distance adds the magnitudes of both areas: 18 m + 6 m = 24 m.",
+      "wrong": "Not quite. Distance adds magnitudes (18 m + 6 m = 24 m), whereas net displacement is +12 m."
+    },
+    {
+      "id": "eom8.s4.p5",
+      "type": "text",
+      "text": "Worked example 3 (gradient of an x-t graph): A straight line on an x-t graph runs from (t = 0 s, x = 4 m) to (t = 5 s, x = 24 m). Find the velocity."
+    },
+    {
+      "id": "eom8.s4.p6",
+      "type": "text",
+      "text": "Gradient = Δx / Δt = (24 m - 4 m) / (5 s - 0 s) = 20 m / 5 s = +4 m·s⁻¹."
+    },
+    {
+      "id": "eom8.s4.q3",
+      "type": "exercise",
+      "question": "A straight line on an x-t graph goes from (t = 0 s, x = 4 m) to (t = 5 s, x = 24 m). What is the velocity?",
+      "options": [
+        "+4.8 m·s⁻¹",
+        "+20 m·s⁻¹",
+        "+4 m·s⁻¹"
+      ],
+      "answer": 2,
+      "right": "Correct. (24 m - 4 m) / (5 s - 0 s) = 20 m / 5 s = +4 m·s⁻¹.",
+      "wrong": "Not quite. Subtract initial position 4 m from final position 24 m first, then divide by 5 s."
+    },
+    {
+      "id": "eom8.s4.p7",
+      "type": "text",
+      "text": "Worked example 4 (trapezium area): A v-t graph is a straight line from (t = 0 s, v = +4 m·s⁻¹) to (t = 8 s, v = +20 m·s⁻¹). Find the displacement using the area under the graph, then check it with an equation."
+    },
+    {
+      "id": "eom8.s4.p8",
+      "type": "text",
+      "text": "The area is a trapezium: ((+4 m·s⁻¹ + +20 m·s⁻¹) / 2) × 8 s = (+12 m·s⁻¹)(8 s) = +96 m. Check: the gradient is a = +16 m·s⁻¹ / 8 s = +2 m·s⁻², and Δx = v_i × t + (1 / 2) × a × t² = +32 m + 64 m = +96 m."
+    },
+    {
+      "id": "eom8.s4.q4",
+      "type": "exercise",
+      "question": "A v-t graph runs in a straight line from (0 s, +4 m·s⁻¹) to (8 s, +20 m·s⁻¹). What is the displacement?",
+      "options": [
+        "+96 m",
+        "+32 m",
+        "+160 m"
+      ],
+      "answer": 0,
+      "right": "Correct. The trapezium area is ((4 + 20) / 2) × 8 = +96 m.",
+      "wrong": "Not quite. Average the two velocities (12 m·s⁻¹) and multiply by 8 s."
+    },
+    {
+      "id": "eom8.s5",
+      "type": "section",
+      "text": "Common mistakes"
+    },
+    {
+      "id": "eom8.s5.p1",
+      "type": "text",
+      "text": "Reading the gradient of an x-t graph as acceleration or the gradient of a v-t graph as displacement is a common mix-up. Check which variables are on the vertical and horizontal axes first."
+    },
+    {
+      "id": "eom8.s5.p2",
+      "type": "text",
+      "text": "Subtracting areas below the time axis when asked for total distance instead of net displacement confuses scalar distance with vector displacement. Distance adds magnitudes; net displacement keeps signs."
+    },
+    {
+      "id": "eom8.s5.p3",
+      "type": "text",
+      "text": "Forgetting to subtract starting coordinates (x_i or t_i) when a line does not begin at the origin distorts gradients. Always use Δx = x_f - x_i and Δt = t_f - t_i."
+    },
+    {
+      "id": "eom8.s5.q1",
+      "type": "exercise",
+      "question": "If an x-t line starts at (t = 0 s, x = 4 m) and ends at (t = 5 s, x = 24 m), what error occurs if you divide 24 m by 5 s instead of (24 - 4) m by 5 s?",
+      "options": [
+        "You ignore the initial position x = 4 m when finding Δx",
+        "You get acceleration instead of velocity",
+        "You find total distance instead of time"
+      ],
+      "answer": 0,
+      "right": "Correct. Velocity is Δx / Δt, so you must subtract x_i = 4 m from x_f = 24 m.",
+      "wrong": "Not quite. Δx is change in position (24 m - 4 m = 20 m), not the final position alone."
+    },
+    {
+      "id": "eom8.s6",
+      "type": "section",
+      "text": "Summary"
+    },
+    {
+      "id": "eom8.s6.p1",
+      "type": "text",
+      "text": "On an x-t graph, gradient equals velocity; on a v-t graph, gradient equals acceleration."
+    },
+    {
+      "id": "eom8.s6.p2",
+      "type": "text",
+      "text": "The area between a v-t graph and the time axis equals displacement: sum magnitudes for distance and sum with signs for net displacement."
+    },
+    {
+      "id": "eom8.s6.p3",
+      "type": "text",
+      "text": "Always use changes (Δx and Δt) and carry units through every calculation."
+    }
+  ]
+}

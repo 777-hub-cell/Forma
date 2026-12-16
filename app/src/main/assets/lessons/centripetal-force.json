@@ -1,0 +1,212 @@
+{
+  "id": "centripetal-force",
+  "title": "Centripetal force",
+  "stage": "Classical Mechanics",
+  "blocks": [
+    {
+      "id": "rt4.s0",
+      "type": "section",
+      "text": "The force toward the centre"
+    },
+    {
+      "id": "rt4.s0.p1",
+      "type": "text",
+      "text": "By Newton's second law, an object with acceleration a needs a net force F = m × a. For circular motion the acceleration points toward the centre, so the net force points toward the centre as well. This net force is called the centripetal force."
+    },
+    {
+      "id": "rt4.s0.e1",
+      "type": "equation",
+      "latex": "F_c = m × v^2 / r = m × ω^2 × r",
+      "caption": "Net force toward the centre."
+    },
+    {
+      "id": "rt4.s0.p2",
+      "type": "text",
+      "text": "Centripetal force is not a new kind of force. It is the name for the net inward force, and it is always provided by something real: tension in a string, friction between tyres and road, gravity, or a normal force."
+    },
+    {
+      "id": "rt4.s0.q1",
+      "type": "exercise",
+      "question": "What is the centripetal force on a car going around a flat bend?",
+      "options": [
+        "The friction between the tyres and the road",
+        "A special outward force",
+        "The weight of the car"
+      ],
+      "answer": 0,
+      "right": "Correct. On a flat bend, friction supplies the inward net force.",
+      "wrong": "Not quite. Centripetal force is the net inward force, and on a flat bend it is supplied by friction."
+    },
+    {
+      "id": "rt4.s1",
+      "type": "section",
+      "text": "Using the equation"
+    },
+    {
+      "id": "rt4.s1.p1",
+      "type": "text",
+      "text": "Worked example 1 (ball on a string): A 0.50 kg ball moves at 4.0 m·s⁻¹ on a string of length 0.80 m, in a horizontal circle. The tension provides the force: F = 0.50 × 4.0² / 0.80 = 10 N."
+    },
+    {
+      "id": "rt4.s1.q1",
+      "type": "exercise",
+      "question": "A 0.50 kg ball moves at 4.0 m·s⁻¹ in a circle of radius 0.80 m. What force is needed?",
+      "options": [
+        "10 N",
+        "2.5 N",
+        "6.4 N"
+      ],
+      "answer": 0,
+      "right": "Correct. F = m v² / r = 0.50 × 16 / 0.80 = 10 N.",
+      "wrong": "Not quite. Use F = m × v² / r = 0.50 × 16 / 0.80 = 10 N."
+    },
+    {
+      "id": "rt4.s1.p2",
+      "type": "text",
+      "text": "Worked example 2 (a car on a bend): A 1000 kg car travels at 12 m·s⁻¹ around a bend of radius 40 m. The friction needed is F = 1000 × 12² / 40 = 3600 N."
+    },
+    {
+      "id": "rt4.s1.q2",
+      "type": "exercise",
+      "question": "A 1000 kg car travels at 12 m·s⁻¹ around a bend of radius 40 m. What inward force is needed?",
+      "options": [
+        "3600 N",
+        "36 000 N",
+        "300 N"
+      ],
+      "answer": 0,
+      "right": "Correct. F = 1000 × 144 / 40 = 3600 N.",
+      "wrong": "Not quite. Use F = m × v² / r = 1000 × 144 / 40 = 3600 N."
+    },
+    {
+      "id": "rt4.s2",
+      "type": "section",
+      "text": "The limit of friction"
+    },
+    {
+      "id": "rt4.s2.p1",
+      "type": "text",
+      "text": "Friction can supply only so much force. The maximum is μ × m × g, where μ is the coefficient of friction. If the needed force is larger than this, the car slides outward off the curve."
+    },
+    {
+      "id": "rt4.s2.p2",
+      "type": "text",
+      "text": "Worked example 3 (the fastest safe speed): Set μ × m × g = m × v² / r. The mass cancels, so v = √(μ × g × r). With μ = 0.80 and r = 40 m, v = √(0.80 × 9.8 × 40) = √313.6 ≈ 17.7 m·s⁻¹, about 18 m·s⁻¹."
+    },
+    {
+      "id": "rt4.s2.q1",
+      "type": "exercise",
+      "question": "On a bend of radius 40 m with μ = 0.80, what is the greatest speed at which a car can turn without sliding?",
+      "options": [
+        "About 18 m·s⁻¹",
+        "About 313 m·s⁻¹",
+        "About 6.3 m·s⁻¹"
+      ],
+      "answer": 0,
+      "right": "Correct. v = √(0.80 × 9.8 × 40) ≈ 17.7 m·s⁻¹.",
+      "wrong": "Not quite. v = √(μ × g × r) = √313.6 ≈ 17.7 m·s⁻¹."
+    },
+    {
+      "id": "rt4.s2.q2",
+      "type": "exercise",
+      "question": "Does the greatest safe speed on a flat bend depend on the mass of the car?",
+      "options": [
+        "No, the mass cancels",
+        "Yes, heavier cars are slower",
+        "Yes, heavier cars are faster"
+      ],
+      "answer": 0,
+      "right": "Correct. Both the friction and the needed force are proportional to mass.",
+      "wrong": "Not quite. Mass appears on both sides of μ m g = m v² / r and cancels."
+    },
+    {
+      "id": "rt4.s2.p3",
+      "type": "text",
+      "text": "Worked example 4 (a turntable): A 2.0 kg object sits 0.50 m from the centre of a platform turning at 3.0 rad·s⁻¹. The friction needed is F = m × ω² × r = 2.0 × 9.0 × 0.50 = 9.0 N."
+    },
+    {
+      "id": "rt4.s2.q3",
+      "type": "exercise",
+      "question": "A 2.0 kg object sits 0.50 m from the centre of a platform turning at 3.0 rad·s⁻¹. What friction force is needed to keep it in place?",
+      "options": [
+        "9.0 N",
+        "3.0 N",
+        "18 N"
+      ],
+      "answer": 0,
+      "right": "Correct. F = m ω² r = 2.0 × 9.0 × 0.50 = 9.0 N.",
+      "wrong": "Not quite. Use F = m × ω² × r = 2.0 × 3.0² × 0.50 = 9.0 N."
+    },
+    {
+      "id": "rt4.s2.p4",
+      "type": "text",
+      "text": "Gravity can also be the centripetal force. A satellite in a circular orbit is pulled toward the Earth's centre by gravity, and this pull is the net force that keeps it on its circle."
+    },
+    {
+      "id": "rt4.s3",
+      "type": "section",
+      "text": "Where does the outward push come from?"
+    },
+    {
+      "id": "rt4.s3.p1",
+      "type": "text",
+      "text": "In a turning car you feel pushed outward, but no outward force acts on you. Your body tends to keep moving in a straight line, as Newton's first law says, while the car turns. The door pushes you inward. If the string on a whirling ball breaks, the ball flies off along the tangent, not outward."
+    },
+    {
+      "id": "rt4.s3.q1",
+      "type": "exercise",
+      "question": "A ball whirled on a string is released. In which direction does it move?",
+      "options": [
+        "Along the tangent to the circle",
+        "Straight outward from the centre",
+        "Toward the centre"
+      ],
+      "answer": 0,
+      "right": "Correct. With no net force it keeps its velocity, which is tangent to the circle.",
+      "wrong": "Not quite. Without a force, the ball keeps moving along the tangent."
+    },
+    {
+      "id": "rt4.s4",
+      "type": "section",
+      "text": "Common mistakes"
+    },
+    {
+      "id": "rt4.s4.p1",
+      "type": "text",
+      "text": "Do not draw centripetal force as an extra force on a free-body diagram. Draw the real forces, and the net of them points toward the centre. Another mistake is to forget that F depends on v²: doubling the speed needs four times the force."
+    },
+    {
+      "id": "rt4.s4.q1",
+      "type": "exercise",
+      "question": "An object moves in a circle at twice the speed on the same radius. How does the required force change?",
+      "options": [
+        "It becomes four times larger",
+        "It doubles",
+        "It halves"
+      ],
+      "answer": 0,
+      "right": "Correct. F = m v² / r grows with the square of the speed.",
+      "wrong": "Not quite. The force is proportional to v², so doubling the speed means four times the force."
+    },
+    {
+      "id": "rt4.s5",
+      "type": "section",
+      "text": "Summary"
+    },
+    {
+      "id": "rt4.s5.p1",
+      "type": "text",
+      "text": "The net force toward the centre is F_c = m × v² / r = m × ω² × r."
+    },
+    {
+      "id": "rt4.s5.p2",
+      "type": "text",
+      "text": "It is supplied by real forces such as tension, friction or gravity."
+    },
+    {
+      "id": "rt4.s5.p3",
+      "type": "text",
+      "text": "On a flat bend the speed limit is v = √(μ × g × r), independent of the mass."
+    }
+  ]
+}

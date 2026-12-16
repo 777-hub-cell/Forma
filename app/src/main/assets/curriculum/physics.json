@@ -1,12 +1,104 @@
 {
   "id": "physics",
   "name": "Physics",
+  "level": "Grades 10–12 · Algebra-based (AP Physics 1 upper bound)",
+  "scope": {
+    "overall": "Algebra-based Grade 10 to Grade 12 / AP Physics 1 level (no calculus; vectors limited to 1D and simple 2D components).",
+    "baseline": "Siyavula Everything Science: Physical Sciences (Grades 10–12, CC BY 3.0), extended through AP Physics 1 rotational dynamics.",
+    "stages": {
+      "foundations": "Grade 10 — Measurements, SI units, scientific notation and physical quantities.",
+      "mechanics": "Grades 10–12 & AP Physics 1 — Linear kinematics and Newton's laws (Grades 10–11), circular motion and gravitation (Grades 11–12), rotational dynamics (AP Physics 1 / introductory university).",
+      "waves": "Grades 10–12 — Oscillations, wave behaviour, sound and light.",
+      "electromagnetism": "Grades 10–12 — Electrostatics, electric circuits, magnetism and electromagnetism.",
+      "matter": "Grades 10–12 — Atomic structure, states of matter, mechanical properties and materials.",
+      "thermal": "Post-Secondary Extension (Planned) — Heat, temperature, thermodynamics and statistical behaviour.",
+      "modern": "Grade 12 & Post-Secondary Extension (Planned) — Optical phenomena, nuclear physics, quantum foundations and relativity.",
+      "theoretical": "Post-Secondary / Advanced Extension (Planned) — Analytical mechanics and modern theoretical frameworks."
+    }
+  },
   "stages": [
     {
       "id": "foundations",
       "title": "Foundations of Physics",
       "summary": "Measurements, units, quantities and scientific reasoning",
-      "chapters": []
+      "chapters": [
+        {
+          "id": "measurement-and-units",
+          "title": "Measurement and Units",
+          "summary": "How physicists describe the world with quantities, units and numbers",
+          "planned": 5,
+          "objectives": [
+            {
+              "id": "obj-meas-1",
+              "text": "Explain how physics uses observation, models, and measurement to describe natural phenomena"
+            },
+            {
+              "id": "obj-meas-2",
+              "text": "Distinguish between qualitative descriptions and quantitative measurements with units"
+            },
+            {
+              "id": "obj-meas-3",
+              "text": "Classify physical quantities as fundamental or derived and as scalar or vector"
+            },
+            {
+              "id": "obj-meas-4",
+              "text": "Identify the seven SI base quantities and their standard base units and symbols"
+            },
+            {
+              "id": "obj-meas-5",
+              "text": "Convert between metric prefixes and express measurements in scientific notation with appropriate precision"
+            }
+          ],
+          "assessment": {
+            "status": "PLANNED"
+          },
+          "lessons": [
+            {
+              "id": "what-is-physics",
+              "title": "What is physics?",
+              "status": "AVAILABLE",
+              "teaches": [
+                "obj-meas-1",
+                "obj-meas-2"
+              ]
+            },
+            {
+              "id": "physical-quantities",
+              "title": "Physical quantities and units",
+              "status": "AVAILABLE",
+              "teaches": [
+                "obj-meas-3"
+              ]
+            },
+            {
+              "id": "si-units",
+              "title": "The SI base units",
+              "status": "AVAILABLE",
+              "teaches": [
+                "obj-meas-4"
+              ]
+            },
+            {
+              "id": "unit-conversions",
+              "title": "Prefixes and unit conversions",
+              "status": "AVAILABLE",
+              "teaches": [
+                "obj-meas-5"
+              ]
+            },
+            {
+              "id": "scientific-notation-and-precision",
+              "title": "Scientific notation and precision",
+              "status": "AVAILABLE",
+              "teaches": [
+                "obj-meas-5"
+              ]
+            }
+          ],
+          "level": "Grade 10"
+        }
+      ],
+      "level": "Grade 10"
     },
     {
       "id": "mechanics",
@@ -96,7 +188,8 @@
           ],
           "assessment": {
             "status": "PLANNED"
-          }
+          },
+          "level": "Grade 10"
         },
         {
           "id": "acceleration",
@@ -169,81 +262,1367 @@
           ],
           "assessment": {
             "status": "PLANNED"
-          }
+          },
+          "level": "Grade 10"
         },
         {
           "id": "equations-of-motion",
           "title": "Equations of Motion",
           "summary": "Deriving and applying motion equations",
           "planned": 8,
-          "lessons": []
+          "objectives": [
+            {
+              "id": "obj-eom-1",
+              "text": "Apply a consistent sign convention and identify known and unknown variables in constant-acceleration motion"
+            },
+            {
+              "id": "obj-eom-2",
+              "text": "Derive and apply the velocity-time equation relating initial velocity, final velocity, constant acceleration, and time"
+            },
+            {
+              "id": "obj-eom-3",
+              "text": "Relate displacement to average velocity and time for motion with constant acceleration"
+            },
+            {
+              "id": "obj-eom-4",
+              "text": "Derive and apply the displacement-time equation with initial velocity, constant acceleration, and time"
+            },
+            {
+              "id": "obj-eom-5",
+              "text": "Derive and apply the velocity-displacement equation when time is not given"
+            },
+            {
+              "id": "obj-eom-6",
+              "text": "Select and combine appropriate equations of motion to solve multi-step constant-acceleration problems"
+            },
+            {
+              "id": "obj-eom-7",
+              "text": "Solve vertical free-fall and upward-throw problems using constant gravitational acceleration"
+            },
+            {
+              "id": "obj-eom-8",
+              "text": "Connect position-time and velocity-time graph gradients and areas to the equations of motion"
+            }
+          ],
+          "assessment": {
+            "status": "PLANNED"
+          },
+          "lessons": [
+            {
+              "id": "uniform-acceleration-and-signs",
+              "title": "Uniform acceleration and sign conventions",
+              "status": "AVAILABLE",
+              "teaches": [
+                "obj-eom-1"
+              ]
+            },
+            {
+              "id": "velocity-time-equation",
+              "title": "The velocity-time equation",
+              "status": "AVAILABLE",
+              "teaches": [
+                "obj-eom-2"
+              ]
+            },
+            {
+              "id": "displacement-average-velocity",
+              "title": "Displacement and average velocity",
+              "status": "AVAILABLE",
+              "teaches": [
+                "obj-eom-3"
+              ]
+            },
+            {
+              "id": "displacement-time-equation",
+              "title": "The displacement-time equation",
+              "status": "AVAILABLE",
+              "teaches": [
+                "obj-eom-4"
+              ]
+            },
+            {
+              "id": "velocity-displacement-equation",
+              "title": "The velocity-displacement equation",
+              "status": "AVAILABLE",
+              "teaches": [
+                "obj-eom-5"
+              ]
+            },
+            {
+              "id": "choosing-and-combining-equations",
+              "title": "Choosing and combining motion equations",
+              "status": "AVAILABLE",
+              "teaches": [
+                "obj-eom-6"
+              ]
+            },
+            {
+              "id": "vertical-motion-and-free-fall",
+              "title": "Vertical motion and free fall",
+              "status": "AVAILABLE",
+              "teaches": [
+                "obj-eom-7"
+              ]
+            },
+            {
+              "id": "motion-equations-and-graphs",
+              "title": "Connecting motion equations to graphs",
+              "status": "AVAILABLE",
+              "teaches": [
+                "obj-eom-8"
+              ]
+            }
+          ],
+          "level": "Grade 10"
         },
         {
           "id": "newtons-laws",
           "title": "Forces & Newton's Laws",
           "summary": "Interactions, inertia and net force",
           "planned": 8,
-          "lessons": []
+          "lessons": [
+            {
+              "id": "forces-and-free-body-diagrams",
+              "title": "Forces and free-body diagrams",
+              "status": "AVAILABLE",
+              "teaches": [
+                "obj-nl-1"
+              ]
+            },
+            {
+              "id": "newtons-first-law",
+              "title": "Newton's first law and equilibrium",
+              "status": "AVAILABLE",
+              "teaches": [
+                "obj-nl-2"
+              ]
+            },
+            {
+              "id": "newtons-second-law",
+              "title": "Newton's second law",
+              "status": "AVAILABLE",
+              "teaches": [
+                "obj-nl-3"
+              ]
+            },
+            {
+              "id": "weight-mass-and-normal-force",
+              "title": "Weight, mass, and the normal force",
+              "status": "AVAILABLE",
+              "teaches": [
+                "obj-nl-4"
+              ]
+            },
+            {
+              "id": "newtons-third-law",
+              "title": "Newton's third law",
+              "status": "AVAILABLE",
+              "teaches": [
+                "obj-nl-5"
+              ]
+            },
+            {
+              "id": "friction",
+              "title": "Friction",
+              "status": "AVAILABLE",
+              "teaches": [
+                "obj-nl-6"
+              ]
+            },
+            {
+              "id": "applying-the-second-law-in-one-dimension",
+              "title": "Applying the second law along a line",
+              "status": "AVAILABLE",
+              "teaches": [
+                "obj-nl-7"
+              ]
+            },
+            {
+              "id": "inclined-planes-and-components",
+              "title": "Inclined planes and force components",
+              "status": "AVAILABLE",
+              "teaches": [
+                "obj-nl-8"
+              ]
+            }
+          ],
+          "objectives": [
+            {
+              "id": "obj-nl-1",
+              "text": "Identify forces acting on an object, combine them into a net force, and represent them in free-body diagrams"
+            },
+            {
+              "id": "obj-nl-2",
+              "text": "State Newton's first law and use it to analyse inertia and equilibrium"
+            },
+            {
+              "id": "obj-nl-3",
+              "text": "Apply Newton's second law F = m × a to relate net force, mass, and acceleration"
+            },
+            {
+              "id": "obj-nl-4",
+              "text": "Distinguish mass from weight and determine the normal force in simple situations"
+            },
+            {
+              "id": "obj-nl-5",
+              "text": "Apply Newton's third law to identify force pairs and compare their effects on different objects"
+            },
+            {
+              "id": "obj-nl-6",
+              "text": "Calculate static and kinetic friction using coefficients of friction"
+            },
+            {
+              "id": "obj-nl-7",
+              "text": "Solve one-dimensional force problems involving lifts, tension, and connected objects"
+            },
+            {
+              "id": "obj-nl-8",
+              "text": "Resolve weight into components on an inclined plane and find acceleration with and without friction"
+            }
+          ],
+          "assessment": {
+            "status": "PLANNED"
+          },
+          "level": "Grades 10–11"
         },
         {
           "id": "work-energy",
           "title": "Work, Energy & Power",
           "summary": "Energy transfer and conservation",
           "planned": 7,
-          "lessons": []
+          "lessons": [
+            {
+              "id": "work-done-by-a-force",
+              "title": "Work done by a force",
+              "status": "AVAILABLE",
+              "teaches": [
+                "obj-we-1"
+              ]
+            },
+            {
+              "id": "kinetic-energy",
+              "title": "Kinetic energy",
+              "status": "AVAILABLE",
+              "teaches": [
+                "obj-we-2"
+              ]
+            },
+            {
+              "id": "work-energy-theorem",
+              "title": "The work-energy theorem",
+              "status": "AVAILABLE",
+              "teaches": [
+                "obj-we-3"
+              ]
+            },
+            {
+              "id": "gravitational-potential-energy",
+              "title": "Gravitational potential energy",
+              "status": "AVAILABLE",
+              "teaches": [
+                "obj-we-4"
+              ]
+            },
+            {
+              "id": "conservation-of-mechanical-energy",
+              "title": "Conservation of mechanical energy",
+              "status": "AVAILABLE",
+              "teaches": [
+                "obj-we-5"
+              ]
+            },
+            {
+              "id": "power",
+              "title": "Power",
+              "status": "AVAILABLE",
+              "teaches": [
+                "obj-we-6"
+              ]
+            },
+            {
+              "id": "energy-losses-and-efficiency",
+              "title": "Energy losses and efficiency",
+              "status": "AVAILABLE",
+              "teaches": [
+                "obj-we-7"
+              ]
+            }
+          ],
+          "objectives": [
+            {
+              "id": "obj-we-1",
+              "text": "Calculate the work done by a constant force, including forces at an angle and negative work"
+            },
+            {
+              "id": "obj-we-2",
+              "text": "Calculate kinetic energy and relate it to the mass and speed of an object"
+            },
+            {
+              "id": "obj-we-3",
+              "text": "Apply the work-energy theorem to relate net work to the change in kinetic energy"
+            },
+            {
+              "id": "obj-we-4",
+              "text": "Calculate gravitational potential energy and its change with height"
+            },
+            {
+              "id": "obj-we-5",
+              "text": "Apply conservation of mechanical energy to motion under gravity"
+            },
+            {
+              "id": "obj-we-6",
+              "text": "Calculate power as the rate of doing work, including P = F × v"
+            },
+            {
+              "id": "obj-we-7",
+              "text": "Account for energy lost to friction and calculate the efficiency of a device"
+            }
+          ],
+          "assessment": {
+            "status": "PLANNED"
+          },
+          "level": "Grades 10–11"
         },
         {
           "id": "momentum",
           "title": "Momentum & Collisions",
           "summary": "Impulse, momentum and conservation",
           "planned": 6,
-          "lessons": []
+          "lessons": [
+            {
+              "id": "what-is-momentum",
+              "title": "What is momentum?",
+              "status": "AVAILABLE",
+              "teaches": [
+                "obj-mom-1"
+              ]
+            },
+            {
+              "id": "change-in-momentum",
+              "title": "Change in momentum",
+              "status": "AVAILABLE",
+              "teaches": [
+                "obj-mom-2"
+              ]
+            },
+            {
+              "id": "impulse-and-force",
+              "title": "Impulse and force",
+              "status": "AVAILABLE",
+              "teaches": [
+                "obj-mom-3"
+              ]
+            },
+            {
+              "id": "conservation-of-momentum",
+              "title": "Conservation of momentum",
+              "status": "AVAILABLE",
+              "teaches": [
+                "obj-mom-4"
+              ]
+            },
+            {
+              "id": "collisions-in-one-dimension",
+              "title": "Collisions in one dimension",
+              "status": "AVAILABLE",
+              "teaches": [
+                "obj-mom-5"
+              ]
+            },
+            {
+              "id": "explosions-and-recoil",
+              "title": "Explosions and recoil",
+              "status": "AVAILABLE",
+              "teaches": [
+                "obj-mom-6"
+              ]
+            }
+          ],
+          "objectives": [
+            {
+              "id": "obj-mom-1",
+              "text": "Calculate momentum as the product of mass and velocity, and express it as a vector in kg·m·s⁻¹"
+            },
+            {
+              "id": "obj-mom-2",
+              "text": "Calculate the change in momentum of an object, including when its direction reverses"
+            },
+            {
+              "id": "obj-mom-3",
+              "text": "Relate impulse to change in momentum and net force, and explain how a longer contact time reduces the force"
+            },
+            {
+              "id": "obj-mom-4",
+              "text": "Apply conservation of momentum to an isolated system in one dimension"
+            },
+            {
+              "id": "obj-mom-5",
+              "text": "Classify collisions as elastic or inelastic using kinetic energy, and solve one-dimensional collisions in which objects stick together"
+            },
+            {
+              "id": "obj-mom-6",
+              "text": "Use conservation of momentum to analyse explosions and recoil from rest"
+            }
+          ],
+          "assessment": {
+            "status": "PLANNED"
+          },
+          "level": "Grades 10–11"
         },
         {
           "id": "rotation",
           "title": "Circular & Rotational Motion",
           "summary": "Rotation, torque and angular momentum",
           "planned": 8,
-          "lessons": []
+          "lessons": [
+            {
+              "id": "angular-displacement-and-velocity",
+              "title": "Angles and angular velocity",
+              "status": "AVAILABLE",
+              "teaches": [
+                "obj-rot-1"
+              ],
+              "level": "Grades 11–12"
+            },
+            {
+              "id": "period-frequency-and-speed-in-a-circle",
+              "title": "Period, frequency and speed in a circle",
+              "status": "AVAILABLE",
+              "teaches": [
+                "obj-rot-2"
+              ],
+              "level": "Grades 11–12"
+            },
+            {
+              "id": "centripetal-acceleration",
+              "title": "Centripetal acceleration",
+              "status": "AVAILABLE",
+              "teaches": [
+                "obj-rot-3"
+              ],
+              "level": "Grades 11–12"
+            },
+            {
+              "id": "centripetal-force",
+              "title": "Centripetal force",
+              "status": "AVAILABLE",
+              "teaches": [
+                "obj-rot-4"
+              ],
+              "level": "Grades 11–12"
+            },
+            {
+              "id": "angular-acceleration",
+              "title": "Angular acceleration",
+              "status": "AVAILABLE",
+              "teaches": [
+                "obj-rot-5"
+              ],
+              "level": "AP Physics 1"
+            },
+            {
+              "id": "torque",
+              "title": "Torque",
+              "status": "AVAILABLE",
+              "teaches": [
+                "obj-rot-6"
+              ],
+              "level": "AP Physics 1"
+            },
+            {
+              "id": "moment-of-inertia",
+              "title": "Moment of inertia and rotational dynamics",
+              "status": "AVAILABLE",
+              "teaches": [
+                "obj-rot-7"
+              ],
+              "level": "AP Physics 1"
+            },
+            {
+              "id": "angular-momentum-and-rotational-energy",
+              "title": "Angular momentum and rotational energy",
+              "status": "AVAILABLE",
+              "teaches": [
+                "obj-rot-8"
+              ],
+              "level": "AP Physics 1"
+            }
+          ],
+          "objectives": [
+            {
+              "id": "obj-rot-1",
+              "text": "Measure rotation in radians and calculate angular velocity, including conversions from revolutions per minute"
+            },
+            {
+              "id": "obj-rot-2",
+              "text": "Relate period, frequency, angular velocity and the speed of a point moving in a circle"
+            },
+            {
+              "id": "obj-rot-3",
+              "text": "Explain and calculate centripetal acceleration in uniform circular motion"
+            },
+            {
+              "id": "obj-rot-4",
+              "text": "Calculate the centripetal force and identify which real force provides it"
+            },
+            {
+              "id": "obj-rot-5",
+              "text": "Apply the equations of rotational motion with constant angular acceleration"
+            },
+            {
+              "id": "obj-rot-6",
+              "text": "Calculate the torque of a force and apply the balance of torques"
+            },
+            {
+              "id": "obj-rot-7",
+              "text": "Calculate the moment of inertia of point masses and apply τ = I × α"
+            },
+            {
+              "id": "obj-rot-8",
+              "text": "Calculate angular momentum and rotational kinetic energy, and apply conservation of angular momentum"
+            }
+          ],
+          "assessment": {
+            "status": "PLANNED"
+          },
+          "level": "Grades 11–12 · AP Physics 1"
         },
         {
           "id": "gravitation",
           "title": "Gravitation",
           "summary": "Gravity, orbits and gravitational fields",
           "planned": 7,
-          "lessons": []
+          "lessons": [
+            {
+              "id": "universal-gravitation",
+              "title": "Newton's law of universal gravitation",
+              "status": "AVAILABLE",
+              "teaches": [
+                "obj-grav-1"
+              ]
+            },
+            {
+              "id": "inverse-square-law",
+              "title": "The inverse-square law",
+              "status": "AVAILABLE",
+              "teaches": [
+                "obj-grav-2"
+              ]
+            },
+            {
+              "id": "gravitational-field-strength",
+              "title": "Gravitational field strength",
+              "status": "AVAILABLE",
+              "teaches": [
+                "obj-grav-3"
+              ]
+            },
+            {
+              "id": "gravity-with-height-and-weightlessness",
+              "title": "Gravity with height and weightlessness",
+              "status": "AVAILABLE",
+              "teaches": [
+                "obj-grav-4"
+              ]
+            },
+            {
+              "id": "circular-orbits",
+              "title": "Circular orbits and orbital speed",
+              "status": "AVAILABLE",
+              "teaches": [
+                "obj-grav-5"
+              ]
+            },
+            {
+              "id": "orbital-period-and-keplers-third-law",
+              "title": "Orbital period and Kepler's third law",
+              "status": "AVAILABLE",
+              "teaches": [
+                "obj-grav-6"
+              ]
+            },
+            {
+              "id": "gravitational-potential-energy-and-escape-speed",
+              "title": "Gravitational potential energy and escape speed",
+              "status": "AVAILABLE",
+              "teaches": [
+                "obj-grav-7"
+              ]
+            }
+          ],
+          "objectives": [
+            {
+              "id": "obj-grav-1",
+              "text": "Apply Newton's law of universal gravitation F = G × m₁ × m₂ / r² to calculate the force between two masses"
+            },
+            {
+              "id": "obj-grav-2",
+              "text": "Use the inverse-square relationship to find how gravitational force changes with distance and mass"
+            },
+            {
+              "id": "obj-grav-3",
+              "text": "Calculate gravitational field strength g = G × M / r² for a planet or moon"
+            },
+            {
+              "id": "obj-grav-4",
+              "text": "Calculate how g and weight change with height and explain apparent weightlessness in orbit"
+            },
+            {
+              "id": "obj-grav-5",
+              "text": "Calculate the orbital speed of a satellite in a circular orbit"
+            },
+            {
+              "id": "obj-grav-6",
+              "text": "Relate orbital period to orbital radius using T² = 4π² × r³ / (G × M)"
+            },
+            {
+              "id": "obj-grav-7",
+              "text": "Describe gravitational potential energy E_p = -G × M × m / r and calculate escape speed"
+            }
+          ],
+          "assessment": {
+            "status": "PLANNED"
+          },
+          "level": "Grades 11–12"
         }
-      ]
+      ],
+      "level": "Grades 10–12 · AP Physics 1"
     },
     {
       "id": "waves",
       "title": "Waves, Sound & Optics",
-      "summary": "Oscillations, wave behaviour, light and lenses",
-      "chapters": []
+      "summary": "Oscillations, wave behaviour, sound and light",
+      "level": "Grades 10–12",
+      "chapters": [
+        {
+          "id": "transverse-longitudinal-waves",
+          "title": "Transverse and Longitudinal Waves",
+          "summary": "Pulses, superposition, wave anatomy, wave speed and longitudinal compressions",
+          "level": "Grades 10–11",
+          "planned": 6,
+          "assessment": {
+            "status": "AVAILABLE"
+          },
+          "objectives": [
+            {
+              "id": "obj-wav-1",
+              "text": "Explain pulse propagation and apply the principle of superposition to constructive and destructive interference"
+            },
+            {
+              "id": "obj-wav-2",
+              "text": "Identify crests, troughs, amplitude, wavelength, and points in phase on a transverse wave"
+            },
+            {
+              "id": "obj-wav-3",
+              "text": "Calculate period, frequency, and wave speed using f = 1 / T and v = f × λ"
+            },
+            {
+              "id": "obj-wav-4",
+              "text": "Describe compressions and rarefactions in longitudinal waves and calculate their wavelength and speed"
+            }
+          ],
+          "lessons": [
+            {
+              "id": "pulses-and-superposition",
+              "title": "Pulses and the Principle of Superposition",
+              "status": "AVAILABLE",
+              "level": "Grade 10",
+              "teaches": [
+                "obj-wav-1"
+              ]
+            },
+            {
+              "id": "transverse-waves",
+              "title": "Transverse Waves: Crest, Trough, Wavelength and Amplitude",
+              "status": "AVAILABLE",
+              "level": "Grade 10",
+              "teaches": [
+                "obj-wav-2"
+              ]
+            },
+            {
+              "id": "period-frequency-and-wave-speed",
+              "title": "Period, Frequency and the Wave Speed Equation",
+              "status": "AVAILABLE",
+              "level": "Grade 10",
+              "teaches": [
+                "obj-wav-3"
+              ]
+            },
+            {
+              "id": "longitudinal-waves",
+              "title": "Longitudinal Waves: Compressions and Rarefactions",
+              "status": "AVAILABLE",
+              "level": "Grade 10",
+              "teaches": [
+                "obj-wav-4"
+              ]
+            },
+            {
+              "id": "standing-waves-and-harmonics",
+              "title": "Standing waves and harmonics",
+              "status": "AVAILABLE",
+              "teaches": [
+                "obj-wav-3"
+              ]
+            },
+            {
+              "id": "springs-and-pendulums",
+              "title": "Oscillating springs and pendulums",
+              "status": "AVAILABLE",
+              "teaches": [
+                "obj-wav-3"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "sound-waves",
+          "title": "Sound Waves and the Doppler Effect",
+          "summary": "Production and speed of sound, echoes, pitch, loudness, ultrasound and Doppler shifts",
+          "level": "Grades 10–12",
+          "planned": 5,
+          "assessment": {
+            "status": "AVAILABLE"
+          },
+          "objectives": [
+            {
+              "id": "obj-snd-1",
+              "text": "Explain how sound propagates as a longitudinal mechanical wave and calculate distances using echoes"
+            },
+            {
+              "id": "obj-snd-2",
+              "text": "Relate pitch, loudness, and waveform quality to frequency, amplitude, and harmonic content"
+            },
+            {
+              "id": "obj-snd-3",
+              "text": "Describe ultrasound frequencies above 20 kHz and calculate pulse-echo depths in sonar and medical imaging"
+            },
+            {
+              "id": "obj-snd-4",
+              "text": "Explain the Doppler effect and calculate observed frequencies for moving sources or listeners"
+            }
+          ],
+          "lessons": [
+            {
+              "id": "production-and-speed-of-sound",
+              "title": "Production, Propagation and Speed of Sound",
+              "status": "AVAILABLE",
+              "level": "Grade 10",
+              "teaches": [
+                "obj-snd-1"
+              ]
+            },
+            {
+              "id": "pitch-loudness-and-quality",
+              "title": "Pitch, Loudness and Waveform Quality",
+              "status": "AVAILABLE",
+              "level": "Grade 10",
+              "teaches": [
+                "obj-snd-2"
+              ]
+            },
+            {
+              "id": "ultrasound-and-medical-imaging",
+              "title": "Ultrasound and Echo-Ranging Applications",
+              "status": "AVAILABLE",
+              "level": "Grade 10",
+              "teaches": [
+                "obj-snd-3"
+              ]
+            },
+            {
+              "id": "doppler-effect",
+              "title": "The Doppler Effect",
+              "status": "AVAILABLE",
+              "level": "Grade 12",
+              "teaches": [
+                "obj-snd-4"
+              ]
+            },
+            {
+              "id": "resonance-and-beats",
+              "title": "Resonance and beats",
+              "status": "AVAILABLE",
+              "teaches": [
+                "obj-snd-1"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "geometrical-optics",
+          "title": "Geometrical Optics",
+          "summary": "Reflection, plane mirrors, refraction, Snell's law, total internal reflection and thin lenses",
+          "level": "Grades 10–11",
+          "planned": 5,
+          "assessment": {
+            "status": "AVAILABLE"
+          },
+          "objectives": [
+            {
+              "id": "obj-opt-1",
+              "text": "Apply the laws of reflection to plane mirrors and describe the properties of virtual mirror images"
+            },
+            {
+              "id": "obj-opt-2",
+              "text": "Define refractive index n = c / v and apply Snell's law n₁ × sin θ₁ = n₂ × sin θ₂ across boundaries"
+            },
+            {
+              "id": "obj-opt-3",
+              "text": "Calculate the critical angle sin θ_c = n₂ / n₁ and explain total internal reflection in optical fibres"
+            },
+            {
+              "id": "obj-opt-4",
+              "text": "Locate real and virtual images formed by converging and diverging thin lenses using ray rules and the thin-lens equation"
+            }
+          ],
+          "lessons": [
+            {
+              "id": "reflection-and-plane-mirrors",
+              "title": "Reflection of Light and Plane Mirrors",
+              "status": "AVAILABLE",
+              "level": "Grade 10",
+              "teaches": [
+                "obj-opt-1"
+              ]
+            },
+            {
+              "id": "refraction-and-snells-law",
+              "title": "Refraction and Snell's Law",
+              "status": "AVAILABLE",
+              "level": "Grade 11",
+              "teaches": [
+                "obj-opt-2"
+              ]
+            },
+            {
+              "id": "total-internal-reflection",
+              "title": "Total Internal Reflection and Critical Angle",
+              "status": "AVAILABLE",
+              "level": "Grade 11",
+              "teaches": [
+                "obj-opt-3"
+              ]
+            },
+            {
+              "id": "thin-lenses-and-ray-diagrams",
+              "title": "Thin Lenses and Image Formation",
+              "status": "AVAILABLE",
+              "level": "Grade 11",
+              "teaches": [
+                "obj-opt-4"
+              ]
+            },
+            {
+              "id": "lenses-and-magnification",
+              "title": "The lens equation and magnification",
+              "status": "AVAILABLE",
+              "teaches": [
+                "obj-opt-4"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "physical-optics-em-spectrum",
+          "title": "Diffraction, Electromagnetic Spectrum and Photons",
+          "summary": "Huygens' principle, single-slit diffraction, electromagnetic waves and photon energy quanta",
+          "level": "Grades 10–12",
+          "planned": 5,
+          "assessment": {
+            "status": "AVAILABLE"
+          },
+          "objectives": [
+            {
+              "id": "obj-pop-1",
+              "text": "Apply Huygens' principle to explain single-slit diffraction and how spreading depends on λ / w"
+            },
+            {
+              "id": "obj-pop-2",
+              "text": "Describe the nature and regions of the electromagnetic spectrum and calculate frequency and wavelength using c = f × λ"
+            },
+            {
+              "id": "obj-pop-3",
+              "text": "Calculate photon energy E = h × f = (h × c) / λ and explain the wave-particle duality of light"
+            }
+          ],
+          "lessons": [
+            {
+              "id": "diffraction-and-huygens-principle",
+              "title": "Huygens' Principle and Single-Slit Diffraction",
+              "status": "AVAILABLE",
+              "level": "Grade 11",
+              "teaches": [
+                "obj-pop-1"
+              ]
+            },
+            {
+              "id": "electromagnetic-waves-and-spectrum",
+              "title": "Electromagnetic Waves and the EM Spectrum",
+              "status": "AVAILABLE",
+              "level": "Grade 10",
+              "teaches": [
+                "obj-pop-2"
+              ]
+            },
+            {
+              "id": "photons-and-wave-particle-duality",
+              "title": "Photons, Energy Quantisation and Wave-Particle Duality",
+              "status": "AVAILABLE",
+              "level": "Grades 10–12",
+              "teaches": [
+                "obj-pop-3"
+              ]
+            },
+            {
+              "id": "double-slit-and-gratings",
+              "title": "Double slits and diffraction gratings",
+              "status": "AVAILABLE",
+              "teaches": [
+                "obj-pop-1"
+              ]
+            },
+            {
+              "id": "polarisation",
+              "title": "Polarisation",
+              "status": "AVAILABLE",
+              "teaches": [
+                "obj-pop-2"
+              ]
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "electromagnetism",
       "title": "Electricity & Magnetism",
       "summary": "Electric fields, circuits, magnetism and electromagnetism",
-      "chapters": []
+      "level": "Grades 10–12",
+      "chapters": [
+        {
+          "id": "electrostatics",
+          "title": "Electrostatics",
+          "summary": "Charge conservation and quantisation, Coulomb's law, electric fields and potential difference",
+          "level": "Grades 10–11",
+          "planned": 6,
+          "assessment": {
+            "status": "AVAILABLE"
+          },
+          "objectives": [
+            {
+              "id": "obj-elc-1",
+              "text": "Apply conservation of charge and charge quantisation Q = n × q_e to charging and contact problems"
+            },
+            {
+              "id": "obj-elc-2",
+              "text": "Use Coulomb's law F = (k × Q₁ × Q₂) / r² to calculate electrostatic forces between point charges"
+            },
+            {
+              "id": "obj-elc-3",
+              "text": "Sketch electric field patterns and calculate electric field strength E = F / q and E = (k × Q) / r²"
+            },
+            {
+              "id": "obj-elc-4",
+              "text": "Calculate electrostatic work and electric potential difference using V = W / Q"
+            }
+          ],
+          "lessons": [
+            {
+              "id": "electric-charge-and-quantisation",
+              "title": "Electric Charge, Conservation and Quantisation",
+              "status": "AVAILABLE",
+              "level": "Grade 10",
+              "teaches": [
+                "obj-elc-1"
+              ]
+            },
+            {
+              "id": "coulombs-law",
+              "title": "Coulomb's Law",
+              "status": "AVAILABLE",
+              "level": "Grade 11",
+              "teaches": [
+                "obj-elc-2"
+              ]
+            },
+            {
+              "id": "electric-fields",
+              "title": "Electric Fields and Field Strength",
+              "status": "AVAILABLE",
+              "level": "Grade 11",
+              "teaches": [
+                "obj-elc-3"
+              ]
+            },
+            {
+              "id": "electric-potential-difference",
+              "title": "Electric Potential Energy and Potential Difference",
+              "status": "AVAILABLE",
+              "level": "Grades 10–11",
+              "teaches": [
+                "obj-elc-4"
+              ]
+            },
+            {
+              "id": "capacitors",
+              "title": "Capacitors",
+              "status": "AVAILABLE",
+              "teaches": [
+                "obj-elc-4"
+              ]
+            },
+            {
+              "id": "charges-in-uniform-fields",
+              "title": "Charged particles in uniform fields",
+              "status": "AVAILABLE",
+              "teaches": [
+                "obj-elc-4"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "electric-circuits",
+          "title": "Electric Circuits",
+          "summary": "Current, Ohm's law, series and parallel resistor networks, EMF, internal resistance and power",
+          "level": "Grades 10–12",
+          "planned": 5,
+          "assessment": {
+            "status": "AVAILABLE"
+          },
+          "objectives": [
+            {
+              "id": "obj-cir-1",
+              "text": "Calculate electric current I = Q / Δt and apply Ohm's law V = I × R to ohmic and non-ohmic conductors"
+            },
+            {
+              "id": "obj-cir-2",
+              "text": "Calculate equivalent resistance, branch currents, and voltage drops in series and parallel resistor networks"
+            },
+            {
+              "id": "obj-cir-3",
+              "text": "Distinguish EMF from terminal potential difference and solve circuits with internal resistance ε = I × (R + r)"
+            },
+            {
+              "id": "obj-cir-4",
+              "text": "Calculate electrical power P = V × I = I² × R = V² / R and energy consumption in joules and kWh"
+            }
+          ],
+          "lessons": [
+            {
+              "id": "current-voltage-and-ohms-law",
+              "title": "Electric Current, Potential Difference and Ohm's Law",
+              "status": "AVAILABLE",
+              "level": "Grades 10–11",
+              "teaches": [
+                "obj-cir-1"
+              ]
+            },
+            {
+              "id": "series-and-parallel-resistors",
+              "title": "Series and Parallel Resistor Networks",
+              "status": "AVAILABLE",
+              "level": "Grades 10–11",
+              "teaches": [
+                "obj-cir-2"
+              ]
+            },
+            {
+              "id": "internal-resistance-and-emf",
+              "title": "EMF, Internal Resistance and Lost Volts",
+              "status": "AVAILABLE",
+              "level": "Grade 12",
+              "teaches": [
+                "obj-cir-3"
+              ]
+            },
+            {
+              "id": "electrical-power-and-energy",
+              "title": "Electrical Power, Energy Dissipation and Cost",
+              "status": "AVAILABLE",
+              "level": "Grades 11–12",
+              "teaches": [
+                "obj-cir-4"
+              ]
+            },
+            {
+              "id": "kirchhoffs-laws",
+              "title": "Kirchhoff’s laws",
+              "status": "AVAILABLE",
+              "teaches": [
+                "obj-cir-2"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "magnetism-electromagnetism",
+          "title": "Magnetism and Electromagnetism",
+          "summary": "Permanent magnets, magnetic fields of currents, Faraday's and Lenz's laws, motors, generators and transformers",
+          "level": "Grades 10–12",
+          "planned": 7,
+          "assessment": {
+            "status": "AVAILABLE"
+          },
+          "objectives": [
+            {
+              "id": "obj-mag-1",
+              "text": "Describe magnetic poles, ferromagnetic domains, magnetic field lines, and Earth's magnetic field"
+            },
+            {
+              "id": "obj-mag-2",
+              "text": "Determine the direction of magnetic fields around straight wires and solenoids using right-hand rules"
+            },
+            {
+              "id": "obj-mag-3",
+              "text": "Calculate magnetic flux Φ = B × A × cos θ and apply Faraday's law ε = -N × (ΔΦ / Δt) and Lenz's law"
+            },
+            {
+              "id": "obj-mag-4",
+              "text": "Compare DC motors and AC generators and solve ideal transformer equations V_s / V_p = N_s / N_p"
+            }
+          ],
+          "lessons": [
+            {
+              "id": "permanent-magnets-and-magnetic-fields",
+              "title": "Permanent Magnets and Magnetic Fields",
+              "status": "AVAILABLE",
+              "level": "Grade 10",
+              "teaches": [
+                "obj-mag-1"
+              ]
+            },
+            {
+              "id": "magnetic-effect-of-current",
+              "title": "Magnetic Fields Around Current-Carrying Conductors",
+              "status": "AVAILABLE",
+              "level": "Grade 11",
+              "teaches": [
+                "obj-mag-2"
+              ]
+            },
+            {
+              "id": "faradays-law-of-induction",
+              "title": "Magnetic Flux and Faraday's Law of Electromagnetic Induction",
+              "status": "AVAILABLE",
+              "level": "Grade 11",
+              "teaches": [
+                "obj-mag-3"
+              ]
+            },
+            {
+              "id": "motors-generators-and-transformers",
+              "title": "DC Motors, AC Generators and Transformers",
+              "status": "AVAILABLE",
+              "level": "Grade 12",
+              "teaches": [
+                "obj-mag-4"
+              ]
+            },
+            {
+              "id": "magnetic-force",
+              "title": "Magnetic force on wires and charges",
+              "status": "AVAILABLE",
+              "teaches": [
+                "obj-mag-2"
+              ]
+            },
+            {
+              "id": "lenz-law-and-motional-emf",
+              "title": "Lenz’s law and motional emf",
+              "status": "AVAILABLE",
+              "teaches": [
+                "obj-mag-3"
+              ]
+            },
+            {
+              "id": "alternating-current-and-rms",
+              "title": "Alternating current and RMS values",
+              "status": "AVAILABLE",
+              "teaches": [
+                "obj-mag-4"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "matter",
+      "title": "Matter & Materials",
+      "level": "Grades 10–12",
+      "summary": "Atomic structure, states of matter, mechanical properties and materials",
+      "chapters": [
+        {
+          "id": "kinetic-theory-ideal-gases",
+          "title": "Kinetic Theory and Ideal Gases",
+          "summary": "States of matter, phase changes, Boyle's law, Charles's law, Kelvin temperature and the ideal gas law",
+          "level": "Grades 10–11",
+          "planned": 6,
+          "assessment": {
+            "status": "AVAILABLE"
+          },
+          "objectives": [
+            {
+              "id": "obj-mat-1",
+              "text": "Explain states of matter and phase changes in terms of particle motion, spacing, and intermolecular forces"
+            },
+            {
+              "id": "obj-mat-2",
+              "text": "Define gas pressure P = F / A and apply Boyle's law p₁ × V₁ = p₂ × V₂ at constant temperature"
+            },
+            {
+              "id": "obj-mat-3",
+              "text": "Convert between Celsius and Kelvin temperatures and apply Charles's law, the combined gas law, and p × V = n × R × T"
+            }
+          ],
+          "lessons": [
+            {
+              "id": "states-of-matter-and-kinetic-theory",
+              "title": "States of Matter and the Kinetic Molecular Theory",
+              "status": "AVAILABLE",
+              "level": "Grade 10",
+              "teaches": [
+                "obj-mat-1"
+              ]
+            },
+            {
+              "id": "gas-pressure-and-boyles-law",
+              "title": "Gas Pressure and Boyle's Law",
+              "status": "AVAILABLE",
+              "level": "Grade 11",
+              "teaches": [
+                "obj-mat-2"
+              ]
+            },
+            {
+              "id": "charles-law-and-ideal-gas-law",
+              "title": "Kelvin Temperature, Charles's Law and the Ideal Gas Law",
+              "status": "AVAILABLE",
+              "level": "Grade 11",
+              "teaches": [
+                "obj-mat-3"
+              ]
+            },
+            {
+              "id": "combined-gas-law-and-molecular-speeds",
+              "title": "Combined gas law and molecular speeds",
+              "status": "AVAILABLE",
+              "teaches": [
+                "obj-mat-3"
+              ]
+            },
+            {
+              "id": "specific-and-latent-heat",
+              "title": "Heat capacity, latent heat and calorimetry",
+              "status": "AVAILABLE",
+              "teaches": [
+                "obj-mat-1"
+              ]
+            },
+            {
+              "id": "thermal-expansion-and-conduction",
+              "title": "Thermal expansion and conduction",
+              "status": "AVAILABLE",
+              "teaches": [
+                "obj-mat-1"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "fluids-and-elasticity",
+          "title": "Fluids and Mechanical Properties of Solids",
+          "summary": "Density, hydrostatic pressure, Pascal's principle, Archimedes' buoyancy, Hooke's law and Young's modulus",
+          "level": "Grades 10–12",
+          "planned": 5,
+          "assessment": {
+            "status": "AVAILABLE"
+          },
+          "objectives": [
+            {
+              "id": "obj-fld-1",
+              "text": "Calculate mass density ρ = m / V and hydrostatic pressure P = ρ × g × h in liquids"
+            },
+            {
+              "id": "obj-fld-2",
+              "text": "Apply Pascal's principle to hydraulic lifts and Archimedes' principle F_b = ρ_fluid × g × V_sub to floating and submerged objects"
+            },
+            {
+              "id": "obj-fld-3",
+              "text": "Apply Hooke's law F = k × x and calculate tensile stress, strain, and Young's modulus Y = σ / ε"
+            }
+          ],
+          "lessons": [
+            {
+              "id": "density-and-hydrostatic-pressure",
+              "title": "Density and Pressure in a Fluid",
+              "status": "AVAILABLE",
+              "level": "Grade 11",
+              "teaches": [
+                "obj-fld-1"
+              ]
+            },
+            {
+              "id": "pascals-principle-and-buoyancy",
+              "title": "Pascal's Principle and Archimedes' Buoyancy",
+              "status": "AVAILABLE",
+              "level": "Grade 11",
+              "teaches": [
+                "obj-fld-2"
+              ]
+            },
+            {
+              "id": "stress-strain-and-hookes-law",
+              "title": "Elasticity, Hooke's Law, Stress and Strain",
+              "status": "AVAILABLE",
+              "level": "Grade 12",
+              "teaches": [
+                "obj-fld-3"
+              ]
+            },
+            {
+              "id": "elastic-energy-and-combined-springs",
+              "title": "Elastic energy and combined springs",
+              "status": "AVAILABLE",
+              "teaches": [
+                "obj-fld-3"
+              ]
+            },
+            {
+              "id": "youngs-modulus-and-stress-strain-graphs",
+              "title": "Young’s modulus and stress–strain graphs",
+              "status": "AVAILABLE",
+              "teaches": [
+                "obj-fld-3"
+              ]
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "thermal",
       "title": "Thermal & Statistical Physics",
       "summary": "Heat, temperature, thermodynamics and statistical behaviour",
-      "chapters": []
+      "chapters": [],
+      "level": "Post-Secondary · Planned"
     },
     {
       "id": "modern",
       "title": "Modern Physics",
       "summary": "Atoms, nuclear physics, quantum mechanics and relativity",
-      "chapters": []
+      "chapters": [],
+      "level": "Grade 12+ · Planned"
     },
     {
       "id": "theoretical",
       "title": "Advanced Theoretical Physics",
       "summary": "Lagrangian mechanics, general relativity, quantum field theory and cosmology",
-      "chapters": []
+      "chapters": [],
+      "level": "Advanced · Planned"
     }
   ]
 }

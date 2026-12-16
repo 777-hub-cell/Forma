@@ -1,0 +1,120 @@
+{
+  "id": "internal-resistance-and-emf",
+  "title": "EMF, Internal Resistance and Lost Volts",
+  "stage": "Electricity & Magnetism",
+  "blocks": [
+    {
+      "id": "cr3.s1",
+      "type": "section",
+      "text": "Real batteries: EMF versus terminal potential difference"
+    },
+    {
+      "id": "cr3.s1.p1",
+      "type": "text",
+      "text": "In elementary circuit problems, we often assume a battery is ideal and maintains one fixed voltage regardless of how much current it supplies. In reality, every battery, dry cell, or solar panel is made of chemicals and metal plates that possess their own internal resistance (symbol r, measured in ohms, Ω). When a real battery supplies current I to an external circuit of total resistance R, that current must also flow through the battery's own internal resistance r!"
+    },
+    {
+      "id": "cr3.s1.p2",
+      "type": "text",
+      "text": "Siyavula Physical Sciences distinguishes three key voltages in a real battery circuit: (1) Electromotive force (EMF, symbol ε, measured in volts, V) is the total electrical energy supplied by the battery per coulomb of charge passing through it. When the external switch is OPEN (I = 0 A), no current flows through r, so a voltmeter across the battery terminals reads the full EMF ε. (2) Lost volts (V_internal = I × r) is the potential difference dropped inside the battery itself due to its internal resistance; this energy dissipates as heat inside the battery rather than reaching the external load. (3) Terminal potential difference (V_load = I × R) is the actual voltage available across the battery terminals to drive the external circuit when current I is flowing."
+    },
+    {
+      "id": "cr3.s1.e1",
+      "latex": "ε = V_{load} + V_{internal} = I \\times R + I \\times r = I \\times (R + r)",
+      "caption": "Complete circuit equation including EMF ε, external resistance R, and internal resistance r.",
+      "type": "equation"
+    },
+    {
+      "id": "cr3.s1.q1",
+      "type": "exercise",
+      "question": "A battery has an EMF of 9.0 V and an internal resistance of 0.50 Ω. When the external circuit switch is OPEN (zero current), what does a high-resistance voltmeter connected across the battery terminals read?",
+      "options": [
+        "9.0 V",
+        "8.5 V",
+        "0 V"
+      ],
+      "answer": 0,
+      "right": "Correct. With I = 0 A, lost volts I × r = 0 V, so terminal potential difference equals the full EMF of 9.0 V.",
+      "wrong": "Not quite. Lost volts (I × r) occur only when current I flows; on an open circuit (I = 0), V_terminal = ε = 9.0 V."
+    },
+    {
+      "id": "cr3.s2",
+      "type": "section",
+      "text": "Calculating current, lost volts, and internal resistance"
+    },
+    {
+      "id": "cr3.s2.p1",
+      "type": "text",
+      "text": "Worked example 1 (finding current, terminal PD, and lost volts): A battery of EMF ε = 12.0 V and internal resistance r = 1.0 Ω is connected to an external resistor R = 5.0 Ω. First, find the total circuit resistance: R_total = R + r = 5.0 + 1.0 = 6.0 Ω. Second, calculate the circuit current: I = ε / (R + r) = 12.0 V / 6.0 Ω = 2.0 A. Third, calculate the terminal potential difference across the 5.0 Ω resistor: V_load = I × R = 2.0 A × 5.0 Ω = 10.0 V. Fourth, calculate the lost volts inside the battery: V_internal = I × r = 2.0 A × 1.0 Ω = 2.0 V—confirming 10.0 V + 2.0 V = 12.0 V!"
+    },
+    {
+      "id": "cr3.s2.p2",
+      "type": "text",
+      "text": "Worked example 2 (determining r experimentally): When a switch is open, a voltmeter across a cell reads 1.50 V (so ε = 1.50 V). When the switch is closed and a 2.8 Ω resistor is connected, the current is 0.50 A and the terminal voltmeter reading drops to 1.40 V. The lost volts are 1.50 V - 1.40 V = 0.10 V, so the cell's internal resistance is r = V_internal / I = 0.10 V / 0.50 A = 0.20 Ω."
+    },
+    {
+      "id": "cr3.s2.p3",
+      "type": "text",
+      "text": "Notice what happens when you add more resistors in PARALLEL to the external circuit: total external resistance R decreases, so total current I = ε / (R + r) INCREASES. Because I increases, lost volts I × r INCREASE, causing the terminal potential difference V_load = ε - I × r to DECREASE! That is why car headlights dim slightly for a second when you turn the starter motor—the starter draws a huge current, increasing I × r inside the car battery."
+    },
+    {
+      "id": "cr3.s2.q1",
+      "type": "exercise",
+      "question": "A cell with EMF 6.0 V and internal resistance 0.80 Ω is connected to an external resistor of 3.2 Ω. What are the circuit current and the terminal potential difference?",
+      "options": [
+        "Current = 1.5 A, terminal PD = 4.8 V",
+        "Current = 1.875 A, terminal PD = 6.0 V",
+        "Current = 1.5 A, terminal PD = 1.2 V"
+      ],
+      "answer": 0,
+      "right": "Correct. I = 6.0 / (3.2 + 0.80) = 6.0 / 4.0 = 1.5 A; terminal PD is V_load = 1.5 A × 3.2 Ω = 4.8 V (and lost volts = 1.2 V).",
+      "wrong": "Not quite. Divide EMF (6.0 V) by total resistance R + r (3.2 + 0.80 = 4.0 Ω) to get I = 1.5 A, then multiply I by R = 3.2 Ω."
+    },
+    {
+      "id": "cr3.s3",
+      "type": "section",
+      "text": "Short-circuit current and aging batteries"
+    },
+    {
+      "id": "cr3.s3.p1",
+      "type": "text",
+      "text": "As a dry cell ages, chemical changes cause its internal resistance r to rise dramatically even while its open-circuit EMF stays close to 1.5 V. Under load, high r causes large lost volts, leaving too little terminal voltage to power a torch or radio."
+    },
+    {
+      "id": "cr3.s3b",
+      "type": "section",
+      "text": "Worked example: Finding EMF and internal resistance from two load readings"
+    },
+    {
+      "id": "cr3.s3b.p1",
+      "type": "text",
+      "text": "In Grade 12 Siyavula practical investigations, students determine both ε and r of a battery by taking two pairs of voltmeter and ammeter readings with different external resistors. Suppose when I_1 = 0.50 A, the terminal voltmeter reads V_1 = 5.5 V, and when a smaller external resistor draws I_2 = 1.50 A, the terminal voltmeter drops to V_2 = 4.5 V. Using ε = V + I × r for both trials gives two simultaneous equations: ε = 5.5 + 0.50 r and ε = 4.5 + 1.50 r. Setting them equal yields 5.5 + 0.50 r = 4.5 + 1.50 r, so 1.0 = 1.00 r, giving internal resistance r = 1.0 Ω! Substituting back gives ε = 5.5 + 0.50 × 1.0 = 6.0 V."
+    },
+    {
+      "id": "cr3.s3.q1",
+      "type": "exercise",
+      "question": "An old 1.5 V cell reads 1.48 V on an open-circuit voltmeter, yet drops to 0.40 V as soon as a small bulb is connected. What explains this sharp drop?",
+      "options": [
+        "The cell's internal resistance r has become very large, causing large lost volts I × r",
+        "The bulb created new resistance inside the voltmeter",
+        "The cell's EMF permanently vanished when the switch closed"
+      ],
+      "answer": 0,
+      "right": "Correct. High internal resistance r inside an aging cell drops most of the EMF internally as lost volts once current flows.",
+      "wrong": "Not quite. Open-circuit voltage still shows nearly full EMF, proving the sharp drop under load comes from large internal lost volts I × r."
+    },
+    {
+      "id": "cr3.s3.q2",
+      "type": "exercise",
+      "question": "In a circuit powered by a battery with non-zero internal resistance r, an extra resistor is connected in parallel with the existing external load. How does the terminal potential difference across the battery change?",
+      "options": [
+        "It decreases because total current increases, raising lost volts I × r",
+        "It increases because total resistance decreases",
+        "It stays strictly constant equal to the EMF"
+      ],
+      "answer": 0,
+      "right": "Correct. Lower external resistance draws higher current I, which increases I × r and lowers V_load = ε - I × r.",
+      "wrong": "Not quite. Since V_load = ε - I × r, higher current I causes greater internal voltage loss and reduces terminal PD."
+    }
+  ]
+}

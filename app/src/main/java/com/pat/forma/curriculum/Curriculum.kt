@@ -36,6 +36,7 @@ data class LessonEntry(
     val id: String,
     val title: String,
     val status: LessonStatus,
+    val level: String? = null,
     /** Objective IDs this lesson teaches. Empty until objectives are authored. */
     val teaches: List<String> = emptyList()
 )
@@ -50,6 +51,7 @@ data class Chapter(
     val id: String,
     val title: String,
     val summary: String? = null,
+    val level: String? = null,
     /**
      * Total lessons this chapter will eventually have. If null, it's derived as
      * lessons.size (i.e. only defined lessons count, nothing is assumed).
@@ -89,6 +91,7 @@ data class Stage(
     val title: String,
     val summary: String,
     val description: String? = null,
+    val level: String? = null,
     val icon: String? = null,
     val chapters: List<Chapter> = emptyList(),
     val exam: StageExamInfo = StageExamInfo()
@@ -107,6 +110,7 @@ data class Subject(
     val headline: String? = null,
     val description: String? = null,
     val pathIntro: String? = null,
+    val level: String? = null,
     val stages: List<Stage> = emptyList()
 ) {
     /** First available lesson across the whole subject, for "Begin learning". */

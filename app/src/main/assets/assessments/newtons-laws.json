@@ -1,0 +1,470 @@
+{
+  "blueprint": {
+    "id": "bp-newtons-laws",
+    "scopeType": "chapter",
+    "scopeId": "newtons-laws",
+    "questionCount": 12,
+    "timeLimitMinutes": null,
+    "passMark": 9,
+    "sections": [
+      {
+        "title": "Conceptual Understanding",
+        "category": "CONCEPTUAL_UNDERSTANDING",
+        "count": 5,
+        "marksEach": 1
+      },
+      {
+        "title": "Calculations & Applications",
+        "category": "CALCULATION",
+        "count": 7,
+        "marksEach": 1
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "q-nl-01",
+      "version": 1,
+      "objectives": [
+        "obj-nl-1"
+      ],
+      "category": "CONCEPTUAL_UNDERSTANDING",
+      "answerFormat": "MULTIPLE_CHOICE",
+      "difficulty": "easy",
+      "marks": 1,
+      "uses": [
+        "PRACTICE",
+        "CHAPTER"
+      ],
+      "prompt": "Which statement about a free-body diagram of an object is correct?",
+      "answer": {
+        "options": [
+          {
+            "id": "a",
+            "text": "It shows only the forces acting on that object"
+          },
+          {
+            "id": "b",
+            "text": "It shows the forces the object exerts on other objects"
+          },
+          {
+            "id": "c",
+            "text": "It includes an arrow for the velocity of the object"
+          }
+        ],
+        "correctOptionId": "a"
+      },
+      "hints": [
+        "Think about which forces can change the motion of the chosen object."
+      ],
+      "solution": [
+        "A free-body diagram isolates one object and shows every force acting on it.",
+        "Forces the object exerts on others, and quantities such as velocity, are not drawn."
+      ]
+    },
+    {
+      "id": "q-nl-02",
+      "version": 1,
+      "objectives": [
+        "obj-nl-2"
+      ],
+      "category": "CONCEPTUAL_UNDERSTANDING",
+      "answerFormat": "MULTIPLE_CHOICE",
+      "difficulty": "easy",
+      "marks": 1,
+      "uses": [
+        "PRACTICE",
+        "CHAPTER"
+      ],
+      "prompt": "A car travels at a constant velocity along a straight, level road. How does the forward force from the engine compare with the total backward resistive force?",
+      "answer": {
+        "options": [
+          {
+            "id": "a",
+            "text": "They are equal in size"
+          },
+          {
+            "id": "b",
+            "text": "The engine force is larger"
+          },
+          {
+            "id": "c",
+            "text": "The engine force is smaller"
+          }
+        ],
+        "correctOptionId": "a"
+      },
+      "hints": [
+        "Constant velocity means zero acceleration."
+      ],
+      "solution": [
+        "Constant velocity means the net force is zero (Newton's first law).",
+        "So the forward engine force balances the backward resistive force exactly."
+      ]
+    },
+    {
+      "id": "q-nl-03",
+      "version": 1,
+      "objectives": [
+        "obj-nl-3"
+      ],
+      "category": "CONCEPTUAL_UNDERSTANDING",
+      "answerFormat": "MULTIPLE_CHOICE",
+      "difficulty": "medium",
+      "marks": 1,
+      "uses": [
+        "PRACTICE",
+        "CHAPTER"
+      ],
+      "prompt": "The same net force acts on a 2 kg object and on a 6 kg object. How do their accelerations compare?",
+      "answer": {
+        "options": [
+          {
+            "id": "a",
+            "text": "The 2 kg object accelerates three times as much"
+          },
+          {
+            "id": "b",
+            "text": "The 6 kg object accelerates three times as much"
+          },
+          {
+            "id": "c",
+            "text": "Both have the same acceleration"
+          }
+        ],
+        "correctOptionId": "a"
+      },
+      "hints": [
+        "Use a = F_net / m."
+      ],
+      "solution": [
+        "For the same F_net, acceleration is inversely proportional to mass.",
+        "The mass ratio is 6 : 2 = 3, so the 2 kg object has three times the acceleration."
+      ]
+    },
+    {
+      "id": "q-nl-04",
+      "version": 1,
+      "objectives": [
+        "obj-nl-4"
+      ],
+      "category": "CONCEPTUAL_UNDERSTANDING",
+      "answerFormat": "MULTIPLE_CHOICE",
+      "difficulty": "medium",
+      "marks": 1,
+      "uses": [
+        "PRACTICE",
+        "CHAPTER"
+      ],
+      "prompt": "An astronaut with a mass of 80 kg travels from Earth to the Moon, where gravity is weaker. What happens to the mass and the weight of the astronaut?",
+      "answer": {
+        "options": [
+          {
+            "id": "a",
+            "text": "Mass stays 80 kg and weight decreases"
+          },
+          {
+            "id": "b",
+            "text": "Mass decreases and weight stays the same"
+          },
+          {
+            "id": "c",
+            "text": "Both mass and weight decrease"
+          }
+        ],
+        "correctOptionId": "a"
+      },
+      "hints": [
+        "Mass is a property of the object; weight is a force that depends on g."
+      ],
+      "solution": [
+        "Mass is the same everywhere, so it stays 80 kg.",
+        "Weight W = m × g, and g is smaller on the Moon, so the weight decreases."
+      ]
+    },
+    {
+      "id": "q-nl-05",
+      "version": 1,
+      "objectives": [
+        "obj-nl-5"
+      ],
+      "category": "CONCEPTUAL_UNDERSTANDING",
+      "answerFormat": "MULTIPLE_CHOICE",
+      "difficulty": "medium",
+      "marks": 1,
+      "uses": [
+        "PRACTICE",
+        "CHAPTER"
+      ],
+      "prompt": "A book rests on a table. Which force is the third-law partner of the gravitational pull of Earth on the book?",
+      "answer": {
+        "options": [
+          {
+            "id": "a",
+            "text": "The gravitational pull of the book on Earth"
+          },
+          {
+            "id": "b",
+            "text": "The normal force of the table on the book"
+          },
+          {
+            "id": "c",
+            "text": "The force of the book on the table"
+          }
+        ],
+        "correctOptionId": "a"
+      },
+      "hints": [
+        "A third-law pair has the same type of force and acts on two different objects."
+      ],
+      "solution": [
+        "Earth pulls the book down, so the book pulls Earth up with an equal and opposite gravitational force.",
+        "The normal force acts on the same object (the book), so it is not the partner."
+      ]
+    },
+    {
+      "id": "q-nl-06",
+      "version": 1,
+      "objectives": [
+        "obj-nl-1"
+      ],
+      "category": "CALCULATION",
+      "answerFormat": "NUMERIC",
+      "difficulty": "easy",
+      "marks": 1,
+      "uses": [
+        "PRACTICE",
+        "CHAPTER"
+      ],
+      "prompt": "Three forces act on a box along a straight line, with right as positive: +45 N, -18 N, and -12 N. What is the net force in newtons?",
+      "params": {
+        "F1": 45.0,
+        "F2": -18.0,
+        "F3": -12.0
+      },
+      "answer": {
+        "valueExpression": "F1 + F2 + F3",
+        "unit": "N",
+        "tolerance": {
+          "relative": 0.01
+        }
+      },
+      "hints": [
+        "Add the three signed forces."
+      ],
+      "solution": [
+        "F_net = +45 N + (-18 N) + (-12 N).",
+        "F_net = +15 N."
+      ]
+    },
+    {
+      "id": "q-nl-07",
+      "version": 1,
+      "objectives": [
+        "obj-nl-3"
+      ],
+      "category": "CALCULATION",
+      "answerFormat": "NUMERIC",
+      "difficulty": "easy",
+      "marks": 1,
+      "uses": [
+        "PRACTICE",
+        "CHAPTER"
+      ],
+      "prompt": "A net force of 24 N acts on a 6.0 kg trolley. What is its acceleration in m·s⁻²?",
+      "params": {
+        "F": 24.0,
+        "m": 6.0
+      },
+      "answer": {
+        "valueExpression": "F / m",
+        "unit": "m·s⁻²",
+        "tolerance": {
+          "relative": 0.01
+        }
+      },
+      "hints": [
+        "Use a = F_net / m."
+      ],
+      "solution": [
+        "a = (24 N) / (6.0 kg).",
+        "a = 4.0 m·s⁻²."
+      ]
+    },
+    {
+      "id": "q-nl-08",
+      "version": 1,
+      "objectives": [
+        "obj-nl-4"
+      ],
+      "category": "CALCULATION",
+      "answerFormat": "NUMERIC",
+      "difficulty": "medium",
+      "marks": 1,
+      "uses": [
+        "PRACTICE",
+        "CHAPTER"
+      ],
+      "prompt": "An 8.0 kg box rests on a level table while a hand presses straight down on it with 30 N. Using g = 9.8 m·s⁻², what is the normal force from the table in newtons?",
+      "params": {
+        "m": 8.0,
+        "g": 9.8,
+        "P": 30.0
+      },
+      "answer": {
+        "valueExpression": "m * g + P",
+        "unit": "N",
+        "tolerance": {
+          "relative": 0.01
+        }
+      },
+      "hints": [
+        "The box is in equilibrium, so the table must support the weight plus the downward push."
+      ],
+      "solution": [
+        "Weight = (8.0 kg)(9.8 m·s⁻²) = 78.4 N.",
+        "N = 78.4 N + 30 N = 108.4 N."
+      ]
+    },
+    {
+      "id": "q-nl-09",
+      "version": 1,
+      "objectives": [
+        "obj-nl-6"
+      ],
+      "category": "CALCULATION",
+      "answerFormat": "NUMERIC",
+      "difficulty": "medium",
+      "marks": 1,
+      "uses": [
+        "PRACTICE",
+        "CHAPTER"
+      ],
+      "prompt": "A 25 kg crate slides on a level floor with a coefficient of kinetic friction of 0.20. Using g = 9.8 m·s⁻², what is the kinetic friction force in newtons?",
+      "params": {
+        "m": 25.0,
+        "mu": 0.2,
+        "g": 9.8
+      },
+      "answer": {
+        "valueExpression": "mu * m * g",
+        "unit": "N",
+        "tolerance": {
+          "relative": 0.01
+        }
+      },
+      "hints": [
+        "On a level floor N = m × g, and f_k = μ_k × N."
+      ],
+      "solution": [
+        "N = (25 kg)(9.8 m·s⁻²) = 245 N.",
+        "f_k = (0.20)(245 N) = 49 N."
+      ]
+    },
+    {
+      "id": "q-nl-10",
+      "version": 1,
+      "objectives": [
+        "obj-nl-7"
+      ],
+      "category": "CALCULATION",
+      "answerFormat": "NUMERIC",
+      "difficulty": "medium",
+      "marks": 1,
+      "uses": [
+        "PRACTICE",
+        "CHAPTER"
+      ],
+      "prompt": "A 70 kg person stands on a scale in a lift that accelerates upward at 1.5 m·s⁻². Using g = 9.8 m·s⁻², what force does the scale exert on the person, in newtons?",
+      "params": {
+        "m": 70.0,
+        "g": 9.8,
+        "a": 1.5
+      },
+      "answer": {
+        "valueExpression": "m * (g + a)",
+        "unit": "N",
+        "tolerance": {
+          "relative": 0.01
+        }
+      },
+      "hints": [
+        "Take up as positive: N - m × g = m × a."
+      ],
+      "solution": [
+        "N - (70)(9.8) = (70)(1.5), so N = 686 N + 105 N.",
+        "N = 791 N."
+      ]
+    },
+    {
+      "id": "q-nl-11",
+      "version": 1,
+      "objectives": [
+        "obj-nl-8"
+      ],
+      "category": "CALCULATION",
+      "answerFormat": "NUMERIC",
+      "difficulty": "medium",
+      "marks": 1,
+      "uses": [
+        "PRACTICE",
+        "CHAPTER"
+      ],
+      "prompt": "A 5.0 kg block slides down a frictionless slope that rises 3.0 m for every 5.0 m of slope length, so sin θ = 0.60. Using g = 9.8 m·s⁻², what is its acceleration in m·s⁻²?",
+      "params": {
+        "m": 5.0,
+        "g": 9.8,
+        "s": 0.6
+      },
+      "answer": {
+        "valueExpression": "g * s",
+        "unit": "m·s⁻²",
+        "tolerance": {
+          "relative": 0.01
+        }
+      },
+      "hints": [
+        "On a frictionless slope, a = g × sin θ; the mass cancels."
+      ],
+      "solution": [
+        "The force along the slope is m × g × sin θ, so a = g × sin θ.",
+        "a = (9.8 m·s⁻²)(0.60) = 5.88 m·s⁻²."
+      ]
+    },
+    {
+      "id": "q-nl-12",
+      "version": 1,
+      "objectives": [
+        "obj-nl-7"
+      ],
+      "category": "CALCULATION",
+      "answerFormat": "NUMERIC",
+      "difficulty": "hard",
+      "marks": 1,
+      "uses": [
+        "PRACTICE",
+        "CHAPTER"
+      ],
+      "prompt": "A 3.0 kg block and a 5.0 kg block touch on a frictionless table. A 16 N horizontal force pushes the 3.0 kg block toward the 5.0 kg block. What force does the 3.0 kg block exert on the 5.0 kg block, in newtons?",
+      "params": {
+        "F": 16.0,
+        "m1": 3.0,
+        "m2": 5.0
+      },
+      "answer": {
+        "valueExpression": "F * m2 / (m1 + m2)",
+        "unit": "N",
+        "tolerance": {
+          "relative": 0.01
+        }
+      },
+      "hints": [
+        "Find the acceleration of both blocks together first, then apply F = m × a to the 5.0 kg block."
+      ],
+      "solution": [
+        "Common acceleration: a = 16 N / (3.0 kg + 5.0 kg) = 2.0 m·s⁻².",
+        "Contact force on the 5.0 kg block: F = (5.0 kg)(2.0 m·s⁻²) = 10 N."
+      ]
+    }
+  ]
+}

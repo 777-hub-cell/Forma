@@ -25,6 +25,14 @@ sealed interface Block {
             "Diagram: from 0 m, walk forward to ${forward.tidy()} m, then back to ${finish.tidy()} m. " +
                 "Distance ${distance.tidy()} m, displacement ${finish.tidy()} m."
     }
+    /** A labelled drawing plus its explanation. See Diagrams.kt for the commands. */
+    data class Diagram(override val id: String, val shapes: String, val caption: String) : Block {
+        override val quote get() = "Diagram: $caption"
+    }
+    /** Draggable converging lens; focal length in cm. */
+    data class Lens(override val id: String, val focal: Float) : Block {
+        override val quote get() = "Interactive diagram: a converging lens with focal length ${focal.tidy()} cm"
+    }
     /** A vector split into horizontal and vertical components. Angle is in degrees from the horizontal. */
     data class VectorComponents(
         override val id: String, val magnitude: Float, val angle: Float,
@@ -134,6 +142,8 @@ fun loadLesson(context: Context, id: String): Lesson {
             "text" -> Block.Text(blockId, fill(blockId, b.getString("text")))
             "journey" -> journeyOf(blockId, b)
             "vector_components" -> vectorOf(blockId, b)
+            "lens" -> Block.Lens(blockId, b.getDouble("focal").toFloat().also { require(it in 10f..30f) { "Bad lens in $blockId" } })
+            "diagram" -> Block.Diagram(blockId, b.getString("shapes"), b.getString("caption"))
             "equation" -> equationOf(blockId, b, if (b.has("caption")) fill(blockId, b.getString("caption")) else null)
             "exercise" -> {
                 val list = b.getJSONArray("options")

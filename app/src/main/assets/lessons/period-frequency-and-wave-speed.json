@@ -1,0 +1,131 @@
+{
+  "id": "period-frequency-and-wave-speed",
+  "title": "Period, Frequency and the Wave Speed Equation",
+  "stage": "Waves, Sound & Optics",
+  "blocks": [
+    {
+      "id": "wv3.s1",
+      "type": "section",
+      "text": "Period and frequency"
+    },
+    {
+      "id": "wv3.s1.p1",
+      "type": "text",
+      "text": "To describe how rapidly a wave oscillates in time, physics uses two closely linked quantities: period and frequency. The period (symbol T, measured in seconds, s) is the time taken for one complete wave cycle—one full crest and one full trough—to pass a fixed point. The frequency (symbol f, measured in hertz, Hz, where 1 Hz = 1 s⁻¹) is the number of complete wave cycles that pass a fixed point per second."
+    },
+    {
+      "id": "wv3.s1.p2",
+      "type": "text",
+      "text": "Because period is seconds per cycle and frequency is cycles per second, they are exact mathematical reciprocals of each other: if a buoy bobs up and down once every 0.25 s, then four complete waves pass it each second (f = 1 / 0.25 = 4.0 Hz). Conversely, if a guitar string vibrates at 250 Hz, each individual vibration takes T = 1 / 250 = 0.0040 s (4.0 ms)."
+    },
+    {
+      "id": "wv3.s1.e1",
+      "type": "equation",
+      "latex": "f = 1 / T     and     T = 1 / f",
+      "caption": "Frequency and period are reciprocals: 1 Hz = 1 cycle per second."
+    },
+    {
+      "id": "wv3.s1.p3",
+      "type": "text",
+      "text": "Worked example 1 (counting waves with a stopwatch): A learner stands on a pier and counts 18 complete water waves passing a wooden piling in 12 s. What are the frequency and period of the waves? Divide cycles by time for frequency: f = 18 waves / 12 s = 1.5 Hz. Then take the reciprocal for period: T = 1 / 1.5 = 0.67 s (or directly T = 12 s / 18 waves = 0.67 s)."
+    },
+    {
+      "id": "wv3.s1.q1",
+      "type": "exercise",
+      "question": "A tuning fork vibrates 512 times in 2.0 s. What are its frequency and period?",
+      "options": [
+        "Frequency = 256 Hz, period = 0.0039 s",
+        "Frequency = 512 Hz, period = 2.0 s",
+        "Frequency = 1024 Hz, period = 0.00098 s"
+      ],
+      "answer": 0,
+      "right": "Correct. Frequency is f = 512 / 2.0 = 256 Hz, and period is T = 1 / 256 ≈ 0.0039 s.",
+      "wrong": "Not quite. Divide total oscillations (512) by elapsed time (2.0 s) to find frequency in Hz, then take 1 / f for period."
+    },
+    {
+      "id": "wv3.s2",
+      "type": "section",
+      "text": "Deriving and applying the wave speed equation"
+    },
+    {
+      "id": "wv3.s2.p1",
+      "type": "text",
+      "text": "In one complete period T, a wave advances forward by a distance equal to exactly one wavelength λ. Using the fundamental speed definition v = distance / time gives v = λ / T. Since 1 / T = f, substituting f in place of 1 / T produces the universal wave speed equation used across all of physics—for water waves, sound waves, seismic waves, and light alike:"
+    },
+    {
+      "id": "wv3.s2.e1",
+      "type": "equation",
+      "latex": "v = f \\times λ = λ / T",
+      "caption": "The wave speed equation linking speed (m·s⁻¹), frequency (Hz), and wavelength (m)."
+    },
+    {
+      "id": "wv3.s2.p2",
+      "type": "text",
+      "text": "Worked example 2 (calculating wave speed): A wave generator in a ripple tank oscillates at f = 15 Hz and produces crests separated by λ = 0.040 m (4.0 cm). What is the speed of the ripples? Substituting into v = f × λ gives v = 15 Hz × 0.040 m = 0.60 m·s⁻¹. Always convert wavelength from centimetres or millimetres into metres before multiplying by frequency in hertz so that speed comes out in SI units (m·s⁻¹)."
+    },
+    {
+      "id": "wv3.s2.p3",
+      "type": "text",
+      "text": "Worked example 3 (what stays constant when a wave enters a new medium?): A crucial rule in Siyavula Physical Sciences is that a wave's frequency f is set solely by the vibrating source and does NOT change when the wave crosses from one medium into another (such as deep water entering shallow water, or light entering glass). Instead, the wave speed v changes in the new medium, which forces the wavelength λ = v / f to change in direct proportion! If water waves travelling at 0.80 m·s⁻¹ with λ = 0.16 m slow to 0.50 m·s⁻¹ in shallower water, their frequency remains f = 0.80 / 0.16 = 5.0 Hz, while their new wavelength shortens to λ_new = 0.50 / 5.0 = 0.10 m."
+    },
+    {
+      "id": "wv3.s2.q1",
+      "type": "exercise",
+      "question": "A transverse wave on a string has a frequency of 40 Hz and a wavelength of 0.35 m. What is the wave speed?",
+      "options": [
+        "14 m·s⁻¹",
+        "114 m·s⁻¹",
+        "0.0088 m·s⁻¹"
+      ],
+      "answer": 0,
+      "right": "Correct. Using v = f × λ = 40 Hz × 0.35 m = 14 m·s⁻¹.",
+      "wrong": "Not quite. Multiply frequency (40 Hz) by wavelength (0.35 m): 40 × 0.35 = 14 m·s⁻¹."
+    },
+    {
+      "id": "wv3.s2.q2",
+      "type": "exercise",
+      "question": "A wave with a speed of 300 m·s⁻¹ has a wavelength of 0.60 m. What is its period T?",
+      "options": [
+        "0.0020 s",
+        "500 s",
+        "180 s"
+      ],
+      "answer": 0,
+      "right": "Correct. First find f = v / λ = 300 / 0.60 = 500 Hz, then T = 1 / 500 = 0.0020 s (or directly T = λ / v = 0.60 / 300 = 0.0020 s).",
+      "wrong": "Not quite. Since v = λ / T, rearrange to T = λ / v = 0.60 / 300 = 0.0020 s."
+    },
+    {
+      "id": "wv3.s3",
+      "type": "section",
+      "text": "Summary of wave parameters"
+    },
+    {
+      "id": "wv3.s3b",
+      "type": "section",
+      "text": "Worked example: Tracking a wave from source to receiver"
+    },
+    {
+      "id": "wv3.s3b.p1",
+      "type": "text",
+      "text": "A vibrating paddle at one end of a 4.8 m wave tank completes 24 oscillations in 6.0 s, generating water ripples whose crests are spaced 0.25 m apart. First, find the frequency: f = 24 oscillations / 6.0 s = 4.0 Hz, which means the period of one oscillation is T = 1 / 4.0 = 0.25 s. Second, calculate the wave speed using v = f × λ = 4.0 Hz × 0.25 m = 1.0 m·s⁻¹. Third, find how long a single crest takes to travel the full 4.8 m length of the tank: Δt = D / v = 4.8 m / 1.0 m·s⁻¹ = 4.8 s. Notice how v = f × λ connects time-domain measurements (f and T) with space-domain measurements (λ and D)."
+    },
+    {
+      "id": "wv3.s3.p1",
+      "type": "text",
+      "text": "Keep the physical causes of each wave quantity distinct: amplitude A is determined by the energy input of the source; frequency f and period T = 1 / f are fixed by the oscillation rate of the source; wave speed v is fixed by the properties of the medium; and wavelength λ = v / f adjusts automatically whenever v or f changes."
+    },
+    {
+      "id": "wv3.s3.q1",
+      "type": "exercise",
+      "question": "When a periodic wave slows down upon entering a denser medium, which quantity remains unchanged?",
+      "options": [
+        "Frequency",
+        "Wavelength",
+        "Wave speed"
+      ],
+      "answer": 0,
+      "right": "Correct. Frequency is determined by the oscillating source and remains constant across boundary transitions; wavelength decreases proportionally with speed.",
+      "wrong": "Not quite. Wave speed decreases and wavelength shortens (λ = v / f), while the frequency stays locked to the source."
+    }
+  ]
+}

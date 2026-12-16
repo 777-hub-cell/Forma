@@ -8,7 +8,7 @@ import kotlin.math.tan
 
 /**
  * Evaluates a small, closed arithmetic language: numbers, named variables, + - * / ^,
- * parentheses, unary minus, and the functions sqrt/sin/cos/tan (radians). Nothing else.
+ * parentheses, unary minus, and the functions sqrt/abs/sin/cos/tan/asin/acos/atan (radians). Nothing else.
  *
  * This never runs arbitrary code — not from authored content, and not from anything an
  * AI might propose. If an expression contains a token this grammar doesn't define,
@@ -158,6 +158,11 @@ object ExpressionEvaluator {
             "sin" -> sin(arg)
             "cos" -> cos(arg)
             "tan" -> tan(arg)
+            "asin", "acos" -> {
+                if (arg < -1 || arg > 1) throw EvaluationException("$name out of range")
+                if (name == "asin") kotlin.math.asin(arg) else kotlin.math.acos(arg)
+            }
+            "atan" -> kotlin.math.atan(arg)
             "abs" -> kotlin.math.abs(arg)
             else -> throw EvaluationException("Unknown function '$name'")
         }

@@ -1,0 +1,121 @@
+{
+  "id": "stress-strain-and-hookes-law",
+  "title": "Elasticity, Hooke's Law, Stress and Strain",
+  "stage": "Matter & Materials",
+  "blocks": [
+    {
+      "id": "fl3.s1",
+      "type": "section",
+      "text": "Elastic deformation and Hooke's Law"
+    },
+    {
+      "id": "fl3.s1.p1",
+      "type": "text",
+      "text": "Pull gently on a helical steel spring or a rubber band and it stretches; release it and it snaps right back to its original unstretched length. A material that returns completely to its original shape and size once the deforming load is removed is said to exhibit elastic behaviour. If you pull beyond a critical threshold called the elastic limit, the material suffers permanent plastic deformation (and eventually reaches its breaking point)."
+    },
+    {
+      "id": "fl3.s1.p2",
+      "type": "text",
+      "text": "Within the elastic proportionality limit, Robert Hooke discovered in 1676 that the extension (or compression) x of a spring or wire is directly proportional to the applied stretching force F. Hooke's law is written mathematically as:"
+    },
+    {
+      "id": "fl3.s1.e1",
+      "latex": "F = k \\times x",
+      "caption": "Hooke's law: F is the stretching force (N), k is the spring constant (N·m⁻¹), and x is the extension (m).",
+      "type": "equation"
+    },
+    {
+      "id": "fl3.s1.p3",
+      "type": "text",
+      "text": "Here, k (measured in newtons per metre, N·m⁻¹) is the spring constant (stiffness): a stiff car suspension spring has a large k (tens of thousands of N·m⁻¹), whereas a soft laboratory spring has a small k (10–50 N·m⁻¹). Watch out for the biggest trap in Hooke's law questions: x is the EXTENSION (ΔL = L - L_0), NOT the total stretched length L! If a 20 cm spring stretches to 26 cm under a load, the extension is x = 26 cm - 20 cm = 6.0 cm = 0.060 m."
+    },
+    {
+      "id": "fl3.s1.p4",
+      "type": "text",
+      "text": "Worked example 1 (Hooke's law): A spring of natural unstretched length 0.15 m stretches to a total length of 0.21 m when a 12 N weight is hung from it. First find the extension: x = 0.21 m - 0.15 m = 0.060 m. Then calculate the spring constant: k = F / x = 12 N / 0.060 m = 200 N·m⁻¹."
+    },
+    {
+      "id": "fl3.s1.q1",
+      "type": "exercise",
+      "question": "A spring of unstretched length 10.0 cm extends to 14.0 cm when a force of 20 N is applied. What is its spring constant k?",
+      "options": [
+        "500 N·m⁻¹",
+        "143 N·m⁻¹",
+        "200 N·m⁻¹"
+      ],
+      "answer": 0,
+      "right": "Correct. Extension is x = 14.0 - 10.0 = 4.0 cm = 0.040 m, so k = F / x = 20 N / 0.040 m = 500 N·m⁻¹.",
+      "wrong": "Not quite. Subtract the unstretched length (10.0 cm) from 14.0 cm to get extension x = 0.040 m before dividing 20 N by x."
+    },
+    {
+      "id": "fl3.s2",
+      "type": "section",
+      "text": "Tensile stress, tensile strain, and Young's Modulus"
+    },
+    {
+      "id": "fl3.s2.p1",
+      "type": "text",
+      "text": "While spring constant k depends on the geometry of a particular wire (a thicker wire is harder to stretch than a thin wire of the same metal), engineers need an intrinsic material stiffness that depends ONLY on the substance itself. To achieve this, we normalise force by cross-sectional area A and normalise extension by original length L_0: (1) Tensile stress (symbol σ, Greek sigma, measured in pascals, Pa = N·m⁻²) is the stretching force per unit cross-sectional area: σ = F / A. (2) Tensile strain (symbol ε, Greek epsilon, dimensionless—no units!) is the fractional change in length: ε = ΔL / L_0. (3) Within the elastic region, the ratio of tensile stress to tensile strain is a constant characteristic of the material called Young's modulus (symbol Y, measured in pascals, Pa):"
+    },
+    {
+      "id": "fl3.s2.e1",
+      "latex": "σ = F / A,     ε = \\Delta L / L_0,     Y = σ / ε = (F \\times L_0) / (A \\times \\Delta L)",
+      "caption": "Tensile stress, dimensionless strain, and Young's modulus Y (in Pa).",
+      "type": "equation"
+    },
+    {
+      "id": "fl3.s2.p2",
+      "type": "text",
+      "text": "Worked example 2 (Young's modulus of a steel cable): A steel wire of original length L_0 = 2.0 m and cross-sectional area A = 2.0 × 10⁻⁶ m² stretches by ΔL = 1.0 mm (1.0 × 10⁻³ m) when a tensile load of F = 200 N is applied. First, compute tensile stress: σ = F / A = 200 N / (2.0 × 10⁻⁶ m²) = 1.0 × 10⁸ Pa (100 MPa). Second, compute tensile strain: ε = ΔL / L_0 = (1.0 × 10⁻³ m) / 2.0 m = 5.0 × 10⁻⁴ (unitless). Third, divide stress by strain to obtain Young's modulus: Y = σ / ε = (1.0 × 10⁸ Pa) / (5.0 × 10⁻⁴) = 2.0 × 10¹¹ Pa (200 GPa)—the textbook stiffness of structural steel!"
+    },
+    {
+      "id": "fl3.s2.q1",
+      "type": "exercise",
+      "question": "A metal rod of cross-sectional area 4.0 × 10⁻⁵ m² supports a tensile force of 8000 N. What is the tensile stress in the rod?",
+      "options": [
+        "2.0 × 10⁸ Pa",
+        "0.32 Pa",
+        "5.0 × 10⁻⁹ Pa"
+      ],
+      "answer": 0,
+      "right": "Correct. σ = F / A = 8000 N / (4.0 × 10⁻⁵ m²) = 2.0 × 10⁸ Pa.",
+      "wrong": "Not quite. Divide the tensile force (8000 N) by the cross-sectional area (4.0 × 10⁻⁵ m²)."
+    },
+    {
+      "id": "fl3.s3",
+      "type": "section",
+      "text": "Units and properties of strain and Young's modulus"
+    },
+    {
+      "id": "fl3.s3.p1",
+      "type": "text",
+      "text": "Because strain ε = ΔL / L_0 divides length by length, it is a pure dimensionless number (with no units), which gives Young's modulus Y = σ / ε the exact same SI unit as stress: pascals (Pa or N·m⁻²). High Young's modulus (steel ~200 GPa) means a very stiff material that resists stretching."
+    },
+    {
+      "id": "fl3.s3.q1",
+      "type": "exercise",
+      "question": "A 2.5 m wire stretches by 5.0 mm (0.0050 m) under tension. What is the tensile strain ε?",
+      "options": [
+        "0.0020 (dimensionless)",
+        "0.0020 m",
+        "500"
+      ],
+      "answer": 0,
+      "right": "Correct. ε = ΔL / L_0 = 0.0050 m / 2.5 m = 0.0020, which has no units because metres cancel.",
+      "wrong": "Not quite. Convert 5.0 mm to 0.0050 m and divide by 2.5 m; strain is a unitless ratio."
+    },
+    {
+      "id": "fl3.s3.q2",
+      "type": "exercise",
+      "question": "What happens if a steel spring is stretched past its elastic limit?",
+      "options": [
+        "It undergoes permanent plastic deformation and does not return to its original length when unloaded",
+        "Its spring constant k increases to infinity",
+        "It obeys Hooke's law even more accurately"
+      ],
+      "answer": 0,
+      "right": "Correct. Beyond the elastic limit, atomic planes slip permanently, leaving a permanent deformation even after the force is removed.",
+      "wrong": "Not quite. Hooke's law only holds below the elastic limit; exceeding it causes permanent deformation."
+    }
+  ]
+}

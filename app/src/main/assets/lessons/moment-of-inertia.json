@@ -1,0 +1,228 @@
+{
+  "id": "moment-of-inertia",
+  "title": "Moment of inertia and rotational dynamics",
+  "stage": "Classical Mechanics",
+  "blocks": [
+    {
+      "id": "rt7.s0",
+      "type": "section",
+      "text": "Resistance to rotation"
+    },
+    {
+      "id": "rt7.s0.p1",
+      "type": "text",
+      "text": "A heavy wheel is harder to start spinning than a light one. The quantity that measures this resistance to changes in rotation is the moment of inertia, I. It plays the part in rotation that mass plays in straight-line motion."
+    },
+    {
+      "id": "rt7.s0.p2",
+      "type": "text",
+      "text": "The moment of inertia depends on the mass and also on where the mass is located. For a small object of mass m at distance r from the axis, I = m × r². For several objects, add them up. The SI unit is kg·m²."
+    },
+    {
+      "id": "rt7.s0.e1",
+      "type": "equation",
+      "latex": "I = m_1 × r_1^2 + m_2 × r_2^2 + ...",
+      "caption": "Moment of inertia of point masses."
+    },
+    {
+      "id": "rt7.s0.p3",
+      "type": "text",
+      "text": "Worked example 1 (a single mass): A 0.50 kg ball at 0.40 m from the axis has I = 0.50 × 0.40² = 0.080 kg·m²."
+    },
+    {
+      "id": "rt7.s0.q1",
+      "type": "exercise",
+      "question": "A 0.50 kg ball is 0.40 m from the axis. What is its moment of inertia?",
+      "options": [
+        "0.080 kg·m²",
+        "0.20 kg·m²",
+        "0.31 kg·m²"
+      ],
+      "answer": 0,
+      "right": "Correct. I = m × r² = 0.50 × 0.16 = 0.080 kg·m².",
+      "wrong": "Not quite. Square the distance first: 0.40² = 0.16, then multiply by 0.50 to get 0.080 kg·m²."
+    },
+    {
+      "id": "rt7.s1",
+      "type": "section",
+      "text": "Mass far from the axis counts more"
+    },
+    {
+      "id": "rt7.s1.p1",
+      "type": "text",
+      "text": "Because r is squared, mass far from the axis matters much more. If the distance doubles, I becomes four times larger. Worked example 2: Two 2.0 kg masses sit 0.50 m from the axis on opposite sides. Then I = 2 × 2.0 × 0.50² = 1.0 kg·m². Moving them to 1.0 m gives I = 2 × 2.0 × 1.0² = 4.0 kg·m²."
+    },
+    {
+      "id": "rt7.s1.q1",
+      "type": "exercise",
+      "question": "Two 2.0 kg masses are each 0.50 m from the axis. What is the moment of inertia?",
+      "options": [
+        "1.0 kg·m²",
+        "2.0 kg·m²",
+        "4.0 kg·m²"
+      ],
+      "answer": 0,
+      "right": "Correct. I = 2 × 2.0 × 0.25 = 1.0 kg·m².",
+      "wrong": "Not quite. Each mass gives 2.0 × 0.25 = 0.50 kg·m², and the two masses give 1.0 kg·m²."
+    },
+    {
+      "id": "rt7.s1.q2",
+      "type": "exercise",
+      "question": "The masses of a rotating object are moved to twice their distance from the axis. What happens to I?",
+      "options": [
+        "It becomes four times larger",
+        "It doubles",
+        "It is unchanged"
+      ],
+      "answer": 0,
+      "right": "Correct. I is proportional to r², so doubling r gives four times I.",
+      "wrong": "Not quite. Since I = m × r², doubling r multiplies I by 4."
+    },
+    {
+      "id": "rt7.s2",
+      "type": "section",
+      "text": "Newton's second law for rotation"
+    },
+    {
+      "id": "rt7.s2.p1",
+      "type": "text",
+      "text": "The net torque on an object produces an angular acceleration. The relation is the rotational form of F = m × a, and the pairs of quantities match: force with torque, mass with moment of inertia, and acceleration with angular acceleration."
+    },
+    {
+      "id": "rt7.s2.e1",
+      "type": "equation",
+      "latex": "τ_{net} = I × α",
+      "caption": "Newton's second law for rotation."
+    },
+    {
+      "id": "rt7.s2.p2",
+      "type": "text",
+      "text": "Worked example 3: A net torque of 6.0 N·m acts on an object with I = 1.5 kg·m². Then α = τ / I = 6.0 / 1.5 = 4.0 rad·s⁻²."
+    },
+    {
+      "id": "rt7.s2.q1",
+      "type": "exercise",
+      "question": "A net torque of 6.0 N·m acts on an object with I = 1.5 kg·m². What is the angular acceleration?",
+      "options": [
+        "4.0 rad·s⁻²",
+        "9.0 rad·s⁻²",
+        "0.25 rad·s⁻²"
+      ],
+      "answer": 0,
+      "right": "Correct. α = τ / I = 6.0 / 1.5 = 4.0 rad·s⁻².",
+      "wrong": "Not quite. Divide the torque by the moment of inertia: 6.0 / 1.5 = 4.0 rad·s⁻²."
+    },
+    {
+      "id": "rt7.s3",
+      "type": "section",
+      "text": "Solid objects"
+    },
+    {
+      "id": "rt7.s3.p1",
+      "type": "text",
+      "text": "For solid objects the mass is spread out, and the formula for I depends on the shape. For a solid disc of mass M and radius R turning about its centre, I = (1/2) × M × R². For a thin hoop, I = M × R². The hoop has the larger value because all its mass is at the rim."
+    },
+    {
+      "id": "rt7.s3.p2",
+      "type": "text",
+      "text": "Worked example 4 (a disc): A 4.0 kg disc of radius 0.50 m has I = 0.5 × 4.0 × 0.25 = 0.50 kg·m². A torque of 2.0 N·m gives α = 2.0 / 0.50 = 4.0 rad·s⁻². Starting from rest, it reaches 20 rad·s⁻¹ in t = 20 / 4.0 = 5.0 s."
+    },
+    {
+      "id": "rt7.s3.q1",
+      "type": "exercise",
+      "question": "A 4.0 kg solid disc of radius 0.50 m has I = (1/2) × M × R². What is its moment of inertia?",
+      "options": [
+        "0.50 kg·m²",
+        "1.0 kg·m²",
+        "2.0 kg·m²"
+      ],
+      "answer": 0,
+      "right": "Correct. I = 0.5 × 4.0 × 0.25 = 0.50 kg·m².",
+      "wrong": "Not quite. Use I = (1/2) × M × R² = 0.5 × 4.0 × 0.25 = 0.50 kg·m²."
+    },
+    {
+      "id": "rt7.s3.q2",
+      "type": "exercise",
+      "question": "A torque of 2.0 N·m acts on a disc with I = 0.50 kg·m², starting from rest. How long to reach 20 rad·s⁻¹?",
+      "options": [
+        "5.0 s",
+        "10 s",
+        "0.50 s"
+      ],
+      "answer": 0,
+      "right": "Correct. α = 4.0 rad·s⁻², so t = 20 / 4.0 = 5.0 s.",
+      "wrong": "Not quite. First find α = 2.0 / 0.50 = 4.0 rad·s⁻², then t = 20 / 4.0 = 5.0 s."
+    },
+    {
+      "id": "rt7.s4",
+      "type": "section",
+      "text": "Common mistakes"
+    },
+    {
+      "id": "rt7.s4.p1",
+      "type": "text",
+      "text": "Forgetting to square the distance is the most frequent error in I = m × r². Another is to measure r from the wrong place: it must be the distance from the axis, not from the centre of the object, unless these coincide. Finally, the moment of inertia depends on the axis, so I changes if the axis moves."
+    },
+    {
+      "id": "rt7.s4.q1",
+      "type": "exercise",
+      "question": "Which statement about the moment of inertia is correct?",
+      "options": [
+        "It depends on how the mass is distributed about the axis",
+        "It depends only on the total mass",
+        "It is the same for every axis"
+      ],
+      "answer": 0,
+      "right": "Correct. The same object has different I values about different axes.",
+      "wrong": "Not quite. I depends on both the mass and where that mass sits relative to the axis."
+    },
+    {
+      "id": "rt7.s4b",
+      "type": "section",
+      "text": "Comparing linear and rotational dynamics"
+    },
+    {
+      "id": "rt7.s4b.p1",
+      "type": "text",
+      "text": "Every translational dynamics equation has a direct rotational counterpart. In linear motion, mass m measures inertia—the reluctance of an object to change its linear velocity when pushed by a net force F_net = m × a. In rotational motion, moment of inertia I plays that exact role, measuring the reluctance of a rigid body to change its angular velocity when twisted by a net torque τ_net = I × α. Unlike mass, however, moment of inertia is not an intrinsic constant of the object alone: shifting the rotation axis or redistributing mass outward changes I even when total mass stays identical."
+    },
+    {
+      "id": "rt7.s4b.p2",
+      "type": "text",
+      "text": "Worked example 5 (comparing a solid cylinder and a hollow pipe): Suppose a solid metal cylinder and a thin-walled hollow pipe have the exact same mass M = 6.0 kg and outer radius R = 0.20 m. For the solid cylinder, I_solid = (1/2) × M × R² = 0.5 × 6.0 × 0.04 = 0.12 kg·m². For the hollow pipe, all the mass sits at distance R from the central axis, so I_hollow = M × R² = 6.0 × 0.04 = 0.24 kg·m²—twice as large! If an identical brake pad applies a retarding torque of -0.60 N·m to each while spinning at 10 rad·s⁻¹, the solid cylinder experiences an angular deceleration of α = -0.60 / 0.12 = -5.0 rad·s⁻² and stops in 2.0 s, whereas the hollow pipe decelerates at only α = -0.60 / 0.24 = -2.5 rad·s⁻² and takes 4.0 s to come to rest."
+    },
+    {
+      "id": "rt7.s4b.q1",
+      "type": "exercise",
+      "question": "A solid disc and a thin hoop have the same mass M and radius R and experience the same net torque about their central axes. Which object has the greater angular acceleration?",
+      "options": [
+        "The solid disc, because its moment of inertia is smaller",
+        "The thin hoop, because its mass is concentrated at the rim",
+        "Both have the exact same angular acceleration because their masses are equal"
+      ],
+      "answer": 0,
+      "right": "Correct. Because I_disc = (1/2) M R² is half of I_hoop = M R², the same net torque produces twice the angular acceleration on the solid disc.",
+      "wrong": "Not quite. Angular acceleration is α = τ_net / I. A smaller moment of inertia means less resistance to rotational acceleration."
+    },
+    {
+      "id": "rt7.s5",
+      "type": "section",
+      "text": "Summary"
+    },
+    {
+      "id": "rt7.s5.p1",
+      "type": "text",
+      "text": "The moment of inertia is I = m_1 × r_1² + m_2 × r_2² + ..., measured in kg·m², and it quantifies an object's rotational inertia—its resistance to changes in angular velocity about a chosen axis."
+    },
+    {
+      "id": "rt7.s5.p2",
+      "type": "text",
+      "text": "Newton's second law for rotational motion states that the net external torque equals the moment of inertia multiplied by the angular acceleration: τ_net = I × α."
+    },
+    {
+      "id": "rt7.s5.p3",
+      "type": "text",
+      "text": "Mass far from the axis increases I strongly, because I depends on r²."
+    }
+  ]
+}

@@ -1,0 +1,145 @@
+{
+  "id": "resonance-and-beats",
+  "title": "Resonance and beats",
+  "stage": "Waves, Sound & Optics",
+  "blocks": [
+    {
+      "id": "resonance-and-beats.s1",
+      "type": "section",
+      "text": "Resonance"
+    },
+    {
+      "id": "resonance-and-beats.s1.p1",
+      "type": "text",
+      "text": "Every object that can vibrate has natural frequencies. Driving it at one of them builds up a large amplitude, because each push adds energy in step. This is resonance."
+    },
+    {
+      "id": "resonance-and-beats.dia",
+      "type": "diagram",
+      "shapes": "W 5 95 18 9 16;W 5 95 45 9 14;T 50 4 note 1;T 50 31 note 2 (slightly lower)",
+      "caption": "The two waves start in step, drift out of step and come back. Where they agree the sound is loud, where they oppose it is quiet."
+    },
+    {
+      "id": "resonance-and-beats.s1.p2",
+      "type": "text",
+      "text": "A child on a swing is pushed once per swing. Damping, such as friction, limits how large the amplitude grows."
+    },
+    {
+      "id": "resonance-and-beats.s2",
+      "type": "section",
+      "text": "Beats"
+    },
+    {
+      "id": "resonance-and-beats.s2.p1",
+      "type": "text",
+      "text": "Two notes of slightly different frequency drift in and out of step, so the loudness rises and falls. These pulses are beats."
+    },
+    {
+      "id": "resonance-and-beats.s2.p2",
+      "type": "text",
+      "text": "The beat frequency is the difference: f_beat = "
+    },
+    {
+      "id": "resonance-and-beats.s2.p3",
+      "type": "text",
+      "text": "f₁ − f₂"
+    },
+    {
+      "id": "resonance-and-beats.s2.p4",
+      "type": "text",
+      "text": "."
+    },
+    {
+      "id": "resonance-and-beats.more1",
+      "type": "section",
+      "text": "Resonance in everyday life"
+    },
+    {
+      "id": "resonance-and-beats.more1.p1",
+      "type": "text",
+      "text": "A radio is tuned by matching the natural frequency of its circuit to one station. The body of a guitar helps transfer the strings’ vibration to the air. Resonance can also cause damage, so engineers add damping to tall buildings and bridges. Soldiers break step on some bridges to avoid driving them rhythmically."
+    },
+    {
+      "id": "resonance-and-beats.more2",
+      "type": "section",
+      "text": "Worked problem: measuring the speed of sound"
+    },
+    {
+      "id": "resonance-and-beats.more2.p1",
+      "type": "text",
+      "text": "Hold a 512 Hz fork over a tube standing in water and change the length of the air column. Loud resonances occur at 0.165 m and 0.500 m. These lengths differ by half a wavelength, so λ = 2 × 0.335 = 0.670 m. Then v = fλ = 343 m·s⁻¹. Using the difference removes the small end correction at the open end."
+    },
+    {
+      "id": "resonance-and-beats.more3",
+      "type": "section",
+      "text": "Why beats occur"
+    },
+    {
+      "id": "resonance-and-beats.more3.p1",
+      "type": "text",
+      "text": "When two waves are in step, their amplitudes add and the sound is loud. Because one has a slightly higher frequency, it gradually gets ahead. Half a beat later they are out of step and largely cancel. After gaining one whole cycle, they are in step again."
+    },
+    {
+      "id": "resonance-and-beats.more4",
+      "type": "section",
+      "text": "Worked problem: tuning"
+    },
+    {
+      "id": "resonance-and-beats.more4.p1",
+      "type": "text",
+      "text": "A string gives 4 beats per second against a 256 Hz fork, so it is at 252 Hz or 260 Hz. Tighten it slightly, which raises its frequency. If the beats slow down, it has moved towards 256 Hz, so it started at 252 Hz. If they speed up, it started at 260 Hz. Keep adjusting until the beats disappear."
+    },
+    {
+      "id": "resonance-and-beats.q1",
+      "type": "exercise",
+      "question": "When is the amplitude of a driven system largest?",
+      "options": [
+        "When the driving frequency is as high as possible",
+        "When the driving frequency matches a natural frequency",
+        "When damping is greatest"
+      ],
+      "answer": 1,
+      "right": "Correct. Matching the natural frequency adds energy in step.",
+      "wrong": "Not quite. Matching the natural frequency adds energy in step."
+    },
+    {
+      "id": "resonance-and-beats.q2",
+      "type": "exercise",
+      "question": "Forks of 256 Hz and 260 Hz sound together. What is the beat frequency?",
+      "options": [
+        "516 Hz",
+        "258 Hz",
+        "4 Hz"
+      ],
+      "answer": 2,
+      "right": "Correct. Subtract: 260 − 256 = 4 Hz.",
+      "wrong": "Not quite. Subtract: 260 − 256 = 4 Hz."
+    },
+    {
+      "id": "resonance-and-beats.q3",
+      "type": "exercise",
+      "question": "A string gives 3 beats per second against a 440 Hz fork. What could its frequency be?",
+      "options": [
+        "437 Hz or 443 Hz",
+        "Only 443 Hz",
+        "1320 Hz"
+      ],
+      "answer": 0,
+      "right": "Correct. The difference is 3 Hz in either direction.",
+      "wrong": "Not quite. The difference is 3 Hz in either direction."
+    },
+    {
+      "id": "resonance-and-beats.q4",
+      "type": "exercise",
+      "question": "Why do engineers add damping to a tall building?",
+      "options": [
+        "To raise the wind speed",
+        "To limit the amplitude near resonance",
+        "To remove its mass"
+      ],
+      "answer": 1,
+      "right": "Correct. Damping takes energy out of the oscillation.",
+      "wrong": "Not quite. Damping takes energy out of the oscillation."
+    }
+  ]
+}

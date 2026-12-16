@@ -1,0 +1,219 @@
+{
+  "id": "newtons-third-law",
+  "title": "Newton's third law",
+  "stage": "Classical Mechanics",
+  "blocks": [
+    {
+      "id": "nl5.s0",
+      "type": "section",
+      "text": "Forces come in pairs"
+    },
+    {
+      "id": "nl5.s0.p1",
+      "type": "text",
+      "text": "When you push on a wall, the wall pushes back on you. When a swimmer pushes water backward, the water pushes the swimmer forward. A single force never exists alone: every force is one half of an interaction between two objects."
+    },
+    {
+      "id": "nl5.s0.p2",
+      "type": "text",
+      "text": "Newton's third law states that if object A exerts a force on object B, then object B exerts a force on object A that is equal in size and opposite in direction."
+    },
+    {
+      "id": "nl5.s0.e1",
+      "type": "equation",
+      "latex": "F_{AB} = -F_{BA}",
+      "caption": "The force of A on B equals minus the force of B on A."
+    },
+    {
+      "id": "nl5.s0.q1",
+      "type": "exercise",
+      "question": "Object A pushes on object B with a force of 15 N to the right. What force does B exert on A?",
+      "options": [
+        "15 N to the left",
+        "15 N to the right",
+        "0 N"
+      ],
+      "answer": 0,
+      "right": "Correct. The partner force is equal in size and opposite in direction.",
+      "wrong": "Not quite. Third-law partners are equal in size and opposite in direction: 15 N to the left."
+    },
+    {
+      "id": "nl5.s1",
+      "type": "section",
+      "text": "What makes a third-law pair"
+    },
+    {
+      "id": "nl5.s1.p1",
+      "type": "text",
+      "text": "The two forces in a pair have four properties. They are equal in magnitude, opposite in direction, of the same type (both gravitational, or both contact, for example), and they act on different objects at the same time."
+    },
+    {
+      "id": "nl5.s1.p2",
+      "type": "text",
+      "text": "Because they act on different objects, the two forces of a pair never appear together in the same free-body diagram, and they never cancel each other out."
+    },
+    {
+      "id": "nl5.s1.q1",
+      "type": "exercise",
+      "question": "Why do the two forces of a third-law pair not cancel each other?",
+      "options": [
+        "They act on different objects",
+        "They are different in size",
+        "They act at different times"
+      ],
+      "answer": 0,
+      "right": "Correct. Cancellation only happens between forces acting on the same object.",
+      "wrong": "Not quite. The forces are equal in size and simultaneous; they act on different objects, so they cannot cancel."
+    },
+    {
+      "id": "nl5.s2",
+      "type": "section",
+      "text": "Spotting pairs correctly"
+    },
+    {
+      "id": "nl5.s2.p1",
+      "type": "text",
+      "text": "A book rests on a table. The weight of the book (Earth pulls the book down) and the normal force (table pushes the book up) are equal and opposite, but both act on the book, so they are not a third-law pair. They balance because of the first law."
+    },
+    {
+      "id": "nl5.s2.p2",
+      "type": "text",
+      "text": "The partner of the weight is the book pulling Earth upward. The partner of the normal force on the book is the book pushing down on the table."
+    },
+    {
+      "id": "nl5.s2.q1",
+      "type": "exercise",
+      "question": "A book rests on a table. Which force is the third-law partner of the normal force the table exerts on the book?",
+      "options": [
+        "The force of the book pushing down on the table",
+        "The weight of the book",
+        "The weight of the table"
+      ],
+      "answer": 0,
+      "right": "Correct. Same type (contact), equal size, opposite direction, and it acts on the table.",
+      "wrong": "Not quite. The partner acts on a different object: the book pushes down on the table."
+    },
+    {
+      "id": "nl5.s3",
+      "type": "section",
+      "text": "Equal forces, different accelerations"
+    },
+    {
+      "id": "nl5.s3.p1",
+      "type": "text",
+      "text": "Equal forces do not cause equal accelerations. Each object accelerates according to the second law, a = F / m, so the object with the smaller mass accelerates more."
+    },
+    {
+      "id": "nl5.s4",
+      "type": "section",
+      "text": "Worked examples"
+    },
+    {
+      "id": "nl5.s4.p1",
+      "type": "text",
+      "text": "Worked example 1 (a push on a wall): A person pushes on a wall with 80 N. The wall pushes back on the person with 80 N in the opposite direction."
+    },
+    {
+      "id": "nl5.s4.q1",
+      "type": "exercise",
+      "question": "A person pushes on a wall with 80 N to the east. What force does the wall exert on the person?",
+      "options": [
+        "80 N to the west",
+        "80 N to the east",
+        "0 N because the wall does not move"
+      ],
+      "answer": 0,
+      "right": "Correct. The third law applies even when the wall does not move.",
+      "wrong": "Not quite. The wall pushes back with an equal force, 80 N to the west."
+    },
+    {
+      "id": "nl5.s4.p2",
+      "type": "text",
+      "text": "Worked example 2 (car and truck): In a collision, a 4000 kg truck and a 1000 kg car exert forces of 8000 N on each other. The car has a = F / m = 8000 N / 1000 kg = 8.0 m·s⁻², and the truck has a = 8000 N / 4000 kg = 2.0 m·s⁻²."
+    },
+    {
+      "id": "nl5.s4.q2",
+      "type": "exercise",
+      "question": "During a collision a car (1000 kg) and a truck (4000 kg) exert 8000 N on each other. What is the magnitude of the car acceleration?",
+      "options": [
+        "8.0 m·s⁻²",
+        "2.0 m·s⁻²",
+        "32 m·s⁻²"
+      ],
+      "answer": 0,
+      "right": "Correct. 8000 N / 1000 kg = 8.0 m·s⁻². The truck accelerates less because its mass is larger.",
+      "wrong": "Not quite. Divide the 8000 N force by the car mass of 1000 kg to get 8.0 m·s⁻²."
+    },
+    {
+      "id": "nl5.s4.p3",
+      "type": "text",
+      "text": "Worked example 3 (two skaters): A 60 kg skater and a 40 kg skater, at rest on frictionless ice, push apart. Each exerts 120 N on the other. The 60 kg skater accelerates at 120 / 60 = 2.0 m·s⁻² and the 40 kg skater at 120 / 40 = 3.0 m·s⁻², in opposite directions."
+    },
+    {
+      "id": "nl5.s4.q3",
+      "type": "exercise",
+      "question": "Two skaters (60 kg and 40 kg) push apart, each exerting 120 N on the other. What is the acceleration magnitude of the 40 kg skater?",
+      "options": [
+        "3.0 m·s⁻²",
+        "2.0 m·s⁻²",
+        "4.8 m·s⁻²"
+      ],
+      "answer": 0,
+      "right": "Correct. 120 N / 40 kg = 3.0 m·s⁻².",
+      "wrong": "Not quite. Use a = F / m with the 40 kg mass: 120 / 40 = 3.0 m·s⁻²."
+    },
+    {
+      "id": "nl5.s5",
+      "type": "section",
+      "text": "Common mistakes"
+    },
+    {
+      "id": "nl5.s5.p1",
+      "type": "text",
+      "text": "Calling the weight and the normal force a third-law pair is the classic error. They act on the same object, so they are not partners."
+    },
+    {
+      "id": "nl5.s5.p2",
+      "type": "text",
+      "text": "Thinking that the larger object exerts a larger force misses the point of the law. The forces are always equal in size; the accelerations differ because the masses differ."
+    },
+    {
+      "id": "nl5.s5.p3",
+      "type": "text",
+      "text": "Believing that equal and opposite forces mean nothing can ever accelerate overlooks that they act on different objects."
+    },
+    {
+      "id": "nl5.s5.q1",
+      "type": "exercise",
+      "question": "A heavy truck hits a light car. How do the sizes of the forces compare?",
+      "options": [
+        "They are equal",
+        "The truck force is larger",
+        "The car force is larger"
+      ],
+      "answer": 0,
+      "right": "Correct. The third law says the two forces are always equal in size.",
+      "wrong": "Not quite. The forces are equal; the car accelerates more only because its mass is smaller."
+    },
+    {
+      "id": "nl5.s6",
+      "type": "section",
+      "text": "Summary"
+    },
+    {
+      "id": "nl5.s6.p1",
+      "type": "text",
+      "text": "Newton's third law: forces come in pairs of equal size and opposite direction, F_AB = -F_BA."
+    },
+    {
+      "id": "nl5.s6.p2",
+      "type": "text",
+      "text": "The two forces of a pair act on different objects, so they never cancel."
+    },
+    {
+      "id": "nl5.s6.p3",
+      "type": "text",
+      "text": "Equal forces on objects of different mass give different accelerations."
+    }
+  ]
+}

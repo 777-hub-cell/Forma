@@ -1,0 +1,230 @@
+{
+  "id": "physical-quantities",
+  "title": "Physical quantities and units",
+  "stage": "Foundations of Physics",
+  "blocks": [
+    {
+      "id": "pq.s0",
+      "type": "section",
+      "text": "Why one number is not always enough"
+    },
+    {
+      "id": "pq.s0.p1",
+      "type": "text",
+      "text": "Suppose a friend walks {pq.j1.forward} m forward along a straight path, then turns around and walks {pq.j1.back} m backward. How far did your friend travel, and where did they end up?"
+    },
+    {
+      "id": "pq.j1",
+      "type": "journey",
+      "forward": 6,
+      "back": 2
+    },
+    {
+      "id": "pq.s0.q1",
+      "type": "exercise",
+      "question": "In the walk shown above, how do total distance and final displacement compare?",
+      "options": [
+        "Distance is 4 m and displacement is 8 m",
+        "Distance is 8 m and displacement is 4 m",
+        "Both distance and displacement are 8 m"
+      ],
+      "answer": 1,
+      "right": "Correct. Distance adds path length to {pq.j1.distance} m, while displacement gives the net shift of {pq.j1.finish} m.",
+      "wrong": "Not quite. Check total path length ({pq.j1.distance} m) separately from net position change ({pq.j1.finish} m)."
+    },
+    {
+      "id": "pq.s1",
+      "type": "section",
+      "text": "Fundamental and derived quantities"
+    },
+    {
+      "id": "pq.s1.p1",
+      "type": "text",
+      "text": "A physical quantity is a property of a system that can be measured and expressed as a numerical value together with a unit. Measuring a length as 2.50 m or a time as 8 s gives a quantitative record rather than a vague impression."
+    },
+    {
+      "id": "pq.s1.p2",
+      "type": "text",
+      "text": "Fundamental quantities are basic independent quantities that are not defined in terms of other physical quantities. Length, time, and mass are familiar examples of fundamental quantities."
+    },
+    {
+      "id": "pq.s1.p3",
+      "type": "text",
+      "text": "Derived quantities are formed by combining fundamental quantities through multiplication, division, or other mathematical relations. Speed, velocity, and acceleration are derived quantities because they combine distance or displacement with time."
+    },
+    {
+      "id": "pq.s1.e1",
+      "type": "equation",
+      "latex": "v = \\Delta x / \\Delta t",
+      "caption": "Velocity is a derived quantity formed from displacement and time interval."
+    },
+    {
+      "id": "pq.s1.q1",
+      "type": "exercise",
+      "question": "Which quantity is a derived quantity rather than a fundamental quantity?",
+      "options": [
+        "Acceleration",
+        "Length",
+        "Time"
+      ],
+      "answer": 0,
+      "right": "Correct. Acceleration combines a change in velocity with a time interval.",
+      "wrong": "Not quite. Length and time are fundamental quantities, whereas acceleration is derived."
+    },
+    {
+      "id": "pq.s2",
+      "type": "section",
+      "text": "Scalar and vector quantities"
+    },
+    {
+      "id": "pq.s2.p1",
+      "type": "text",
+      "text": "Quantities are also grouped by whether direction matters. A scalar quantity has magnitude (size) only and no direction; distance is a scalar, so it is never negative."
+    },
+    {
+      "id": "pq.s2.p2",
+      "type": "text",
+      "text": "A vector quantity has both magnitude and direction. Displacement, velocity, and acceleration are vectors, so choosing a positive direction and a reference point lets signs show direction along a line."
+    },
+    {
+      "id": "pq.s2.p3",
+      "type": "text",
+      "text": "In two dimensions, a vector can be split into perpendicular parts called components. Below, a vector of magnitude {pq.v1.magnitude} m is angled at {pq.v1.angle} deg above the horizontal."
+    },
+    {
+      "id": "pq.v1",
+      "type": "vector_components",
+      "magnitude": 10,
+      "angle": 30,
+      "unit": "m",
+      "interactive": true
+    },
+    {
+      "id": "pq.s2.p4",
+      "type": "text",
+      "text": "At the starting angle, the horizontal component is {pq.v1.fx} m and the vertical component is {pq.v1.fy} m. Changing the angle changes how much of the vector lies along each axis."
+    },
+    {
+      "id": "pq.s2.q1",
+      "type": "exercise",
+      "question": "Which list contains only vector quantities?",
+      "options": [
+        "Distance, speed, and time",
+        "Displacement, velocity, and acceleration",
+        "Mass, distance, and temperature"
+      ],
+      "answer": 1,
+      "right": "Correct. Displacement, velocity, and acceleration each include direction as well as magnitude.",
+      "wrong": "Not quite. Distance and speed are scalars because they do not include direction."
+    },
+    {
+      "id": "pq.s3",
+      "type": "section",
+      "text": "Worked examples with units"
+    },
+    {
+      "id": "pq.s3.p1",
+      "type": "text",
+      "text": "Worked example 1 (finding displacement): A runner moves 12 m forward along a straight track, then moves 4 m back toward the start. Taking forward as positive, distance is 12 m + 4 m = 16 m, and displacement is 12 m - 4 m = +8 m."
+    },
+    {
+      "id": "pq.s3.p2",
+      "type": "text",
+      "text": "Notice how every term carries its unit (m). If the runner instead walks 8 m forward and 8 m back to the start, distance is 8 m + 8 m = 16 m while displacement is 8 m - 8 m = 0 m."
+    },
+    {
+      "id": "pq.s3.q1",
+      "type": "exercise",
+      "question": "A cyclist rides 50 m east, then 70 m west with east positive. What is the displacement?",
+      "options": [
+        "+120 m",
+        "+20 m",
+        "-20 m"
+      ],
+      "answer": 2,
+      "right": "Correct. With east positive, 50 m - 70 m = -20 m, meaning 20 m west of the start.",
+      "wrong": "Not quite. Subtract 70 m west from 50 m east to get -20 m."
+    },
+    {
+      "id": "pq.s3.p3",
+      "type": "text",
+      "text": "Worked example 2 (calculating derived acceleration): A train on a straight track changes velocity from +4 m·s⁻¹ to +20 m·s⁻¹ in 8 s. First find the velocity change: 20 m·s⁻¹ - 4 m·s⁻¹ = +16 m·s⁻¹."
+    },
+    {
+      "id": "pq.s3.p4",
+      "type": "text",
+      "text": "Next divide by the elapsed time with units included: a = (+16 m·s⁻¹) / (8 s) = +2 m·s⁻². Dividing m·s⁻¹ by s produces the derived unit m·s⁻²."
+    },
+    {
+      "id": "pq.s3.q2",
+      "type": "exercise",
+      "question": "A car's velocity changes from +6 m·s⁻¹ to +24 m·s⁻¹ in 6 s. What is its acceleration?",
+      "options": [
+        "+3 m·s⁻²",
+        "+18 m·s⁻²",
+        "+4 m·s⁻²"
+      ],
+      "answer": 0,
+      "right": "Correct. Change in velocity is +18 m·s⁻¹, and (+18 m·s⁻¹) / (6 s) = +3 m·s⁻².",
+      "wrong": "Not quite. First subtract +6 m·s⁻¹ from +24 m·s⁻¹, then divide by 6 s."
+    },
+    {
+      "id": "pq.s4",
+      "type": "section",
+      "text": "Common mistakes"
+    },
+    {
+      "id": "pq.s4.p1",
+      "type": "text",
+      "text": "Treating a number without a unit as a complete measurement is a common error. A value like 2.50 means little without its unit, such as 2.50 m."
+    },
+    {
+      "id": "pq.s4.p2",
+      "type": "text",
+      "text": "Confusing distance (scalar) with displacement (vector) often happens when an object reverses direction. Always add path lengths for distance, and subtract initial position from final position for displacement."
+    },
+    {
+      "id": "pq.s4.p3",
+      "type": "text",
+      "text": "Reversing the subtraction order in a change—such as writing initial minus final instead of final minus initial—flips the sign and gives the wrong direction for a vector result."
+    },
+    {
+      "id": "pq.s4.q1",
+      "type": "exercise",
+      "question": "Why is writing \"16\" instead of \"16 m\" a mistake when reporting a distance?",
+      "options": [
+        "A number alone does not state the unit of measurement",
+        "Distance can never be a whole number",
+        "Distances must always be negative"
+      ],
+      "answer": 0,
+      "right": "Correct. A measurement requires both a numerical value and a unit.",
+      "wrong": "Not quite. The issue is the missing unit, not the numerical value itself."
+    },
+    {
+      "id": "pq.s5",
+      "type": "section",
+      "text": "Summary"
+    },
+    {
+      "id": "pq.s5.p1",
+      "type": "text",
+      "text": "Physical quantities combine a numerical value with a unit to give clear, testable measurements."
+    },
+    {
+      "id": "pq.s5.p2",
+      "type": "text",
+      "text": "Fundamental quantities stand on their own, while derived quantities—such as speed, velocity, and acceleration—are built from other quantities."
+    },
+    {
+      "id": "pq.s5.p3",
+      "type": "text",
+      "text": "Scalars have magnitude only (like distance), whereas vectors have both magnitude and direction (like displacement, velocity, and acceleration) and can be resolved into components."
+    },
+    {
+      "id": "pq.s5.p4",
+      "type": "text",
+      "text": "Carrying units through every step and respecting sign conventions keeps calculations accurate and unambiguous."
+    }
+  ]
+}

@@ -1,0 +1,473 @@
+{
+  "blueprint": {
+    "id": "bp-momentum",
+    "scopeType": "chapter",
+    "scopeId": "momentum",
+    "questionCount": 12,
+    "timeLimitMinutes": null,
+    "passMark": 9,
+    "sections": [
+      {
+        "title": "Conceptual Understanding",
+        "category": "CONCEPTUAL_UNDERSTANDING",
+        "count": 5,
+        "marksEach": 1
+      },
+      {
+        "title": "Calculations & Applications",
+        "category": "CALCULATION",
+        "count": 7,
+        "marksEach": 1
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "q-mo-01",
+      "version": 1,
+      "objectives": [
+        "obj-mom-1"
+      ],
+      "category": "CONCEPTUAL_UNDERSTANDING",
+      "answerFormat": "MULTIPLE_CHOICE",
+      "difficulty": "easy",
+      "marks": 1,
+      "uses": [
+        "PRACTICE",
+        "CHAPTER"
+      ],
+      "prompt": "Two objects move at the same velocity. Object A has three times the mass of object B. How does the momentum of A compare with that of B?",
+      "answer": {
+        "options": [
+          {
+            "id": "a",
+            "text": "A has three times the momentum"
+          },
+          {
+            "id": "b",
+            "text": "A has the same momentum"
+          },
+          {
+            "id": "c",
+            "text": "A has nine times the momentum"
+          }
+        ],
+        "correctOptionId": "a"
+      },
+      "hints": [
+        "Momentum is mass times velocity."
+      ],
+      "solution": [
+        "p = m × v, and the velocities are equal.",
+        "Tripling the mass triples the momentum."
+      ]
+    },
+    {
+      "id": "q-mo-02",
+      "version": 1,
+      "objectives": [
+        "obj-mom-2"
+      ],
+      "category": "CONCEPTUAL_UNDERSTANDING",
+      "answerFormat": "MULTIPLE_CHOICE",
+      "difficulty": "medium",
+      "marks": 1,
+      "uses": [
+        "PRACTICE",
+        "CHAPTER"
+      ],
+      "prompt": "A ball hits a wall and bounces straight back at the same speed. Compared with the ball simply stopping at the wall, the size of its change in momentum is",
+      "answer": {
+        "options": [
+          {
+            "id": "a",
+            "text": "twice as large"
+          },
+          {
+            "id": "b",
+            "text": "the same"
+          },
+          {
+            "id": "c",
+            "text": "half as large"
+          }
+        ],
+        "correctOptionId": "a"
+      },
+      "hints": [
+        "Find the change in velocity in each case."
+      ],
+      "solution": [
+        "Stopping: the velocity changes from +v to 0, so |Δv| = v.",
+        "Bouncing: the velocity changes from +v to -v, so |Δv| = 2v.",
+        "With the same mass, |Δp| is twice as large."
+      ]
+    },
+    {
+      "id": "q-mo-03",
+      "version": 1,
+      "objectives": [
+        "obj-mom-3"
+      ],
+      "category": "CONCEPTUAL_UNDERSTANDING",
+      "answerFormat": "MULTIPLE_CHOICE",
+      "difficulty": "medium",
+      "marks": 1,
+      "uses": [
+        "PRACTICE",
+        "CHAPTER"
+      ],
+      "prompt": "Why do crumple zones reduce injuries in a car crash?",
+      "answer": {
+        "options": [
+          {
+            "id": "a",
+            "text": "They lengthen the collision time, so the average force is smaller"
+          },
+          {
+            "id": "b",
+            "text": "They reduce the change in momentum of the passengers"
+          },
+          {
+            "id": "c",
+            "text": "They increase the mass of the car"
+          }
+        ],
+        "correctOptionId": "a"
+      },
+      "hints": [
+        "Think about F = Δp / Δt."
+      ],
+      "solution": [
+        "The change in momentum is fixed by the speed and mass.",
+        "A longer collision time Δt gives a smaller average force F = Δp / Δt."
+      ]
+    },
+    {
+      "id": "q-mo-04",
+      "version": 1,
+      "objectives": [
+        "obj-mom-4"
+      ],
+      "category": "CONCEPTUAL_UNDERSTANDING",
+      "answerFormat": "MULTIPLE_CHOICE",
+      "difficulty": "medium",
+      "marks": 1,
+      "uses": [
+        "PRACTICE",
+        "CHAPTER"
+      ],
+      "prompt": "Two objects collide in an isolated system. Object A gains 8.0 kg·m·s⁻¹ of momentum. What happens to the momentum of object B?",
+      "answer": {
+        "options": [
+          {
+            "id": "a",
+            "text": "It decreases by 8.0 kg·m·s⁻¹"
+          },
+          {
+            "id": "b",
+            "text": "It increases by 8.0 kg·m·s⁻¹"
+          },
+          {
+            "id": "c",
+            "text": "It does not change"
+          }
+        ],
+        "correctOptionId": "a"
+      },
+      "hints": [
+        "The total momentum of an isolated system is constant."
+      ],
+      "solution": [
+        "The total momentum is conserved.",
+        "A gains 8.0 kg·m·s⁻¹, so B must lose 8.0 kg·m·s⁻¹."
+      ]
+    },
+    {
+      "id": "q-mo-05",
+      "version": 1,
+      "objectives": [
+        "obj-mom-6"
+      ],
+      "category": "CONCEPTUAL_UNDERSTANDING",
+      "answerFormat": "MULTIPLE_CHOICE",
+      "difficulty": "medium",
+      "marks": 1,
+      "uses": [
+        "PRACTICE",
+        "CHAPTER"
+      ],
+      "prompt": "A rifle fires a bullet. Why does the rifle recoil much more slowly than the bullet moves?",
+      "answer": {
+        "options": [
+          {
+            "id": "a",
+            "text": "The rifle has much more mass, so the same momentum gives a smaller speed"
+          },
+          {
+            "id": "b",
+            "text": "The rifle receives a much smaller force"
+          },
+          {
+            "id": "c",
+            "text": "The rifle has no momentum"
+          }
+        ],
+        "correctOptionId": "a"
+      },
+      "hints": [
+        "Compare the momenta of the bullet and the rifle."
+      ],
+      "solution": [
+        "The bullet and rifle have momenta equal in size and opposite in direction.",
+        "Since p = m × v, the larger mass must have the smaller speed."
+      ]
+    },
+    {
+      "id": "q-mo-06",
+      "version": 1,
+      "objectives": [
+        "obj-mom-1"
+      ],
+      "category": "CALCULATION",
+      "answerFormat": "NUMERIC",
+      "difficulty": "easy",
+      "marks": 1,
+      "uses": [
+        "PRACTICE",
+        "CHAPTER"
+      ],
+      "prompt": "What is the momentum, in kg·m·s⁻¹, of a 0.40 kg ball moving at 30 m·s⁻¹?",
+      "params": {
+        "m": 0.4,
+        "v": 30.0
+      },
+      "answer": {
+        "valueExpression": "m * v",
+        "unit": "kg·m·s⁻¹",
+        "tolerance": {
+          "relative": 0.01
+        }
+      },
+      "hints": [
+        "Use p = m × v."
+      ],
+      "solution": [
+        "p = (0.40 kg)(30 m·s⁻¹).",
+        "p = 12 kg·m·s⁻¹."
+      ]
+    },
+    {
+      "id": "q-mo-07",
+      "version": 1,
+      "objectives": [
+        "obj-mom-2"
+      ],
+      "category": "CALCULATION",
+      "answerFormat": "NUMERIC",
+      "difficulty": "easy",
+      "marks": 1,
+      "uses": [
+        "PRACTICE",
+        "CHAPTER"
+      ],
+      "prompt": "A 0.25 kg ball hits a wall at 8.0 m·s⁻¹ and rebounds at 6.0 m·s⁻¹. Taking the direction toward the wall as positive, what is its change in momentum in kg·m·s⁻¹?",
+      "params": {
+        "m": 0.25,
+        "vi": 8.0,
+        "vf": -6.0
+      },
+      "answer": {
+        "valueExpression": "m * (vf - vi)",
+        "unit": "kg·m·s⁻¹",
+        "tolerance": {
+          "relative": 0.01
+        }
+      },
+      "hints": [
+        "Use Δp = m × (v_f - v_i), with v_f negative."
+      ],
+      "solution": [
+        "Δp = 0.25 × (-6.0 - 8.0).",
+        "Δp = -3.5 kg·m·s⁻¹."
+      ]
+    },
+    {
+      "id": "q-mo-08",
+      "version": 1,
+      "objectives": [
+        "obj-mom-3"
+      ],
+      "category": "CALCULATION",
+      "answerFormat": "NUMERIC",
+      "difficulty": "medium",
+      "marks": 1,
+      "uses": [
+        "PRACTICE",
+        "CHAPTER"
+      ],
+      "prompt": "A 0.060 kg ball travelling at 40 m·s⁻¹ is stopped by a glove in 0.0050 s. What is the size of the average force on the ball in newtons?",
+      "params": {
+        "m": 0.06,
+        "v": 40.0,
+        "t": 0.005
+      },
+      "answer": {
+        "valueExpression": "m * v / t",
+        "unit": "N",
+        "tolerance": {
+          "relative": 0.01
+        }
+      },
+      "hints": [
+        "The size of the momentum change is m × v, and F = Δp / Δt."
+      ],
+      "solution": [
+        "|Δp| = 0.060 × 40 = 2.4 kg·m·s⁻¹.",
+        "F = 2.4 / 0.0050 = 480 N."
+      ]
+    },
+    {
+      "id": "q-mo-09",
+      "version": 1,
+      "objectives": [
+        "obj-mom-4"
+      ],
+      "category": "CALCULATION",
+      "answerFormat": "NUMERIC",
+      "difficulty": "medium",
+      "marks": 1,
+      "uses": [
+        "PRACTICE",
+        "CHAPTER"
+      ],
+      "prompt": "A 0.40 kg ball moving at 6.0 m·s⁻¹ hits a 0.60 kg ball at rest and stops. What is the speed of the second ball afterward, in m·s⁻¹?",
+      "params": {
+        "m1": 0.4,
+        "v1": 6.0,
+        "m2": 0.6
+      },
+      "answer": {
+        "valueExpression": "m1 * v1 / m2",
+        "unit": "m·s⁻¹",
+        "tolerance": {
+          "relative": 0.01
+        }
+      },
+      "hints": [
+        "The total momentum before equals the total momentum after."
+      ],
+      "solution": [
+        "Before: 0.40 × 6.0 = 2.4 kg·m·s⁻¹.",
+        "After: 2.4 = 0.60 × v, so v = 4.0 m·s⁻¹."
+      ]
+    },
+    {
+      "id": "q-mo-10",
+      "version": 1,
+      "objectives": [
+        "obj-mom-5"
+      ],
+      "category": "CALCULATION",
+      "answerFormat": "NUMERIC",
+      "difficulty": "medium",
+      "marks": 1,
+      "uses": [
+        "PRACTICE",
+        "CHAPTER"
+      ],
+      "prompt": "A 1500 kg car moving at 12 m·s⁻¹ hits the back of a 2500 kg truck moving at 4.0 m·s⁻¹ in the same direction, and they lock together. What is their common speed in m·s⁻¹?",
+      "params": {
+        "m1": 1500.0,
+        "v1": 12.0,
+        "m2": 2500.0,
+        "v2": 4.0
+      },
+      "answer": {
+        "valueExpression": "(m1 * v1 + m2 * v2) / (m1 + m2)",
+        "unit": "m·s⁻¹",
+        "tolerance": {
+          "relative": 0.01
+        }
+      },
+      "hints": [
+        "Use m₁v₁ + m₂v₂ = (m₁ + m₂) × v."
+      ],
+      "solution": [
+        "Total momentum = 1500 × 12 + 2500 × 4.0 = 28 000 kg·m·s⁻¹.",
+        "v = 28 000 / 4000 = 7.0 m·s⁻¹."
+      ]
+    },
+    {
+      "id": "q-mo-11",
+      "version": 1,
+      "objectives": [
+        "obj-mom-5"
+      ],
+      "category": "CALCULATION",
+      "answerFormat": "NUMERIC",
+      "difficulty": "medium",
+      "marks": 1,
+      "uses": [
+        "PRACTICE",
+        "CHAPTER"
+      ],
+      "prompt": "A 3.0 kg cart moving at 5.0 m·s⁻¹ hits a 2.0 kg cart at rest and they stick together. How much kinetic energy is lost in the collision, in joules?",
+      "params": {
+        "m1": 3.0,
+        "v1": 5.0,
+        "m2": 2.0
+      },
+      "answer": {
+        "valueExpression": "0.5 * m1 * v1^2 - 0.5 * (m1 + m2) * (m1 * v1 / (m1 + m2))^2",
+        "unit": "J",
+        "tolerance": {
+          "relative": 0.01
+        }
+      },
+      "hints": [
+        "Find the common velocity first, then compare the kinetic energy before and after."
+      ],
+      "solution": [
+        "Common velocity: v = (3.0 × 5.0) / 5.0 = 3.0 m·s⁻¹.",
+        "Before: ½ × 3.0 × 5.0² = 37.5 J. After: ½ × 5.0 × 3.0² = 22.5 J.",
+        "Lost: 37.5 - 22.5 = 15 J."
+      ]
+    },
+    {
+      "id": "q-mo-12",
+      "version": 1,
+      "objectives": [
+        "obj-mom-6"
+      ],
+      "category": "CALCULATION",
+      "answerFormat": "NUMERIC",
+      "difficulty": "hard",
+      "marks": 1,
+      "uses": [
+        "PRACTICE",
+        "CHAPTER"
+      ],
+      "prompt": "A 0.015 kg bullet leaves a 3.0 kg rifle at 400 m·s⁻¹. What is the recoil speed of the rifle in m·s⁻¹?",
+      "params": {
+        "m": 0.015,
+        "v": 400.0,
+        "M": 3.0
+      },
+      "answer": {
+        "valueExpression": "m * v / M",
+        "unit": "m·s⁻¹",
+        "tolerance": {
+          "relative": 0.01
+        }
+      },
+      "hints": [
+        "The system starts at rest, so the total momentum after is zero."
+      ],
+      "solution": [
+        "0 = 0.015 × 400 + 3.0 × v_rifle.",
+        "v_rifle = -6.0 / 3.0 = -2.0 m·s⁻¹, so the speed is 2.0 m·s⁻¹."
+      ]
+    }
+  ]
+}

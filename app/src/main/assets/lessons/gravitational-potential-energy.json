@@ -1,0 +1,253 @@
+{
+  "id": "gravitational-potential-energy",
+  "title": "Gravitational potential energy",
+  "stage": "Classical Mechanics",
+  "blocks": [
+    {
+      "id": "we4.s0",
+      "type": "section",
+      "text": "Energy stored by height"
+    },
+    {
+      "id": "we4.s0.p1",
+      "type": "text",
+      "text": "A book on a high shelf can do work if it falls, for example by driving a nail into a board below it. The energy an object has because of its position in a gravitational field is its gravitational potential energy."
+    },
+    {
+      "id": "we4.s0.e1",
+      "type": "equation",
+      "latex": "E_p = m \\times g \\times h",
+      "caption": "Gravitational potential energy of mass m at height h above a chosen reference level (g = 9.8 m·s⁻²)."
+    },
+    {
+      "id": "we4.s0.p2",
+      "type": "text",
+      "text": "Here h is the height above a reference level that you choose. The reference level is where we set E_p = 0. Only changes in potential energy have physical meaning, so the choice does not affect the results of a problem as long as you stay consistent."
+    },
+    {
+      "id": "we4.s0.q1",
+      "type": "exercise",
+      "question": "What does h measure in E_p = m × g × h?",
+      "options": [
+        "Height above a chosen reference level",
+        "The length of the path travelled",
+        "The speed of the object"
+      ],
+      "answer": 0,
+      "right": "Correct. h is the vertical height above the reference level.",
+      "wrong": "Not quite. Potential energy depends on vertical height, not the path length or speed."
+    },
+    {
+      "id": "we4.s1",
+      "type": "section",
+      "text": "Lifting and lowering"
+    },
+    {
+      "id": "we4.s1.p1",
+      "type": "text",
+      "text": "Lifting an object at constant speed requires a force equal to its weight, so the work done is m × g × h. That work is stored as potential energy. Lowering the object gives the energy back, so ΔE_p = m × g × Δh, which is negative when the object goes down."
+    },
+    {
+      "id": "we4.s1.q1",
+      "type": "exercise",
+      "question": "A mass is lowered by 2 m. What is the sign of its change in gravitational potential energy?",
+      "options": [
+        "Negative",
+        "Positive",
+        "Zero"
+      ],
+      "answer": 0,
+      "right": "Correct. Δh is negative, so ΔE_p is negative.",
+      "wrong": "Not quite. A decrease in height means a decrease in potential energy."
+    },
+    {
+      "id": "we4.s2",
+      "type": "section",
+      "text": "Worked examples"
+    },
+    {
+      "id": "we4.s2.p1",
+      "type": "text",
+      "text": "Worked example 1 (finding E_p): A 2.0 kg object is 5.0 m above the ground, taken as the reference level. E_p = (2.0 kg)(9.8 m·s⁻²)(5.0 m) = 98 J."
+    },
+    {
+      "id": "we4.s2.q1",
+      "type": "exercise",
+      "question": "What is the gravitational potential energy of a 2.0 kg object 5.0 m above the ground?",
+      "options": [
+        "98 J",
+        "10 J",
+        "19.6 J"
+      ],
+      "answer": 0,
+      "right": "Correct. 2.0 × 9.8 × 5.0 = 98 J.",
+      "wrong": "Not quite. Multiply m × g × h: 2.0 × 9.8 × 5.0 = 98 J."
+    },
+    {
+      "id": "we4.s2.p2",
+      "type": "text",
+      "text": "Worked example 2 (change in E_p): A 3.0 kg box is raised from 2.0 m to 6.0 m. ΔE_p = (3.0)(9.8)(6.0 - 2.0) = 117.6 J."
+    },
+    {
+      "id": "we4.s2.q2",
+      "type": "exercise",
+      "question": "A 3.0 kg box is lifted from 2.0 m to 6.0 m. By how much does its potential energy increase?",
+      "options": [
+        "117.6 J",
+        "176.4 J",
+        "58.8 J"
+      ],
+      "answer": 0,
+      "right": "Correct. ΔE_p = 3.0 × 9.8 × 4.0 = 117.6 J.",
+      "wrong": "Not quite. Use the change in height, 4.0 m: 3.0 × 9.8 × 4.0 = 117.6 J."
+    },
+    {
+      "id": "we4.s2.p3",
+      "type": "text",
+      "text": "Worked example 3 (finding mass): An object at a height of 3.0 m has E_p = 147 J relative to the ground. Then m = E_p / (g × h) = 147 / (9.8 × 3.0) = 5.0 kg."
+    },
+    {
+      "id": "we4.s2.q3",
+      "type": "exercise",
+      "question": "An object at 3.0 m has E_p = 147 J relative to the ground. What is its mass?",
+      "options": [
+        "5.0 kg",
+        "15 kg",
+        "50 kg"
+      ],
+      "answer": 0,
+      "right": "Correct. m = 147 / (9.8 × 3.0) = 5.0 kg.",
+      "wrong": "Not quite. Rearrange to m = E_p / (g × h) = 147 / 29.4."
+    },
+    {
+      "id": "we4.s2.p4",
+      "type": "text",
+      "text": "Worked example 4 (falling): A 1.5 kg book falls 0.80 m from a table to the floor. ΔE_p = (1.5)(9.8)(-0.80) = -11.76 J. The book loses 11.76 J of gravitational potential energy."
+    },
+    {
+      "id": "we4.s2.q4",
+      "type": "exercise",
+      "question": "A 1.5 kg book falls 0.80 m. What is its change in gravitational potential energy?",
+      "options": [
+        "-11.76 J",
+        "+11.76 J",
+        "-1.2 J"
+      ],
+      "answer": 0,
+      "right": "Correct. ΔE_p = 1.5 × 9.8 × (-0.80) = -11.76 J.",
+      "wrong": "Not quite. The height decreases, so ΔE_p is negative: -11.76 J."
+    },
+    {
+      "id": "we4.s2.p5",
+      "type": "text",
+      "text": "Worked example 5 (a ramp): A 10 kg crate is pushed up a smooth ramp 5.0 m long that rises 2.0 m. The gain in potential energy depends only on the vertical rise: ΔE_p = (10)(9.8)(2.0) = 196 J. A longer or shorter ramp that reaches the same height gives the same gain."
+    },
+    {
+      "id": "we4.s2.q5",
+      "type": "exercise",
+      "question": "A 10 kg crate ends up 2.0 m higher after being pushed up a 5.0 m ramp. What is its gain in potential energy?",
+      "options": [
+        "196 J",
+        "490 J",
+        "98 J"
+      ],
+      "answer": 0,
+      "right": "Correct. Only the vertical rise counts: 10 × 9.8 × 2.0 = 196 J.",
+      "wrong": "Not quite. Use the vertical height of 2.0 m, not the 5.0 m length of the ramp."
+    },
+    {
+      "id": "we4.s2.p6",
+      "type": "text",
+      "text": "Worked example 6 (work done lifting): A crane lifts a 500 kg load through 12 m at constant speed. The work done by the crane equals the gain in potential energy: W = (500)(9.8)(12) = 58 800 J."
+    },
+    {
+      "id": "we4.s2.q6",
+      "type": "exercise",
+      "question": "A crane lifts a 500 kg load 12 m at constant speed. How much work does the crane do?",
+      "options": [
+        "58 800 J",
+        "6000 J",
+        "4900 J"
+      ],
+      "answer": 0,
+      "right": "Correct. W = ΔE_p = 500 × 9.8 × 12 = 58 800 J.",
+      "wrong": "Not quite. At constant speed the work equals m × g × h = 500 × 9.8 × 12."
+    },
+    {
+      "id": "we4.s3",
+      "type": "section",
+      "text": "Choosing a reference level"
+    },
+    {
+      "id": "we4.s3.p1",
+      "type": "text",
+      "text": "Suppose a 2.0 kg object is 1.2 m above a table, and the table is 0.8 m above the floor. Relative to the table, E_p = (2.0)(9.8)(1.2) = 23.52 J. Relative to the floor, the height is 2.0 m, so E_p = (2.0)(9.8)(2.0) = 39.2 J. The two values differ, but the object loses 23.52 J whichever level you choose if it drops down to the table."
+    },
+    {
+      "id": "we4.s3.q1",
+      "type": "exercise",
+      "question": "A 2.0 kg object is 1.2 m above a table, and the table is 0.8 m above the floor. What is its potential energy relative to the floor?",
+      "options": [
+        "39.2 J",
+        "23.52 J",
+        "15.68 J"
+      ],
+      "answer": 0,
+      "right": "Correct. The height above the floor is 2.0 m: 2.0 × 9.8 × 2.0 = 39.2 J.",
+      "wrong": "Not quite. Add the heights to get 2.0 m above the floor, then use m × g × h."
+    },
+    {
+      "id": "we4.s4",
+      "type": "section",
+      "text": "Common mistakes"
+    },
+    {
+      "id": "we4.s4.p1",
+      "type": "text",
+      "text": "Using the length of a slope instead of the vertical height is a frequent error. Only the vertical height h matters, not the path taken."
+    },
+    {
+      "id": "we4.s4.p2",
+      "type": "text",
+      "text": "Using weight and mass interchangeably gives wrong values. E_p = m × g × h uses mass in kilograms; (m × g) is the weight in newtons."
+    },
+    {
+      "id": "we4.s4.p3",
+      "type": "text",
+      "text": "Changing the reference level partway through a problem causes inconsistencies. Choose one reference level at the start and keep it."
+    },
+    {
+      "id": "we4.s4.q1",
+      "type": "exercise",
+      "question": "Which quantity does the gravitational potential energy of an object near Earth depend on?",
+      "options": [
+        "Its mass and its height above the reference level",
+        "Its speed only",
+        "The length of the path taken to reach that height"
+      ],
+      "answer": 0,
+      "right": "Correct. E_p = m × g × h depends on mass and height.",
+      "wrong": "Not quite. Potential energy depends on mass and vertical height, not on speed or path."
+    },
+    {
+      "id": "we4.s5",
+      "type": "section",
+      "text": "Summary"
+    },
+    {
+      "id": "we4.s5.p1",
+      "type": "text",
+      "text": "Gravitational potential energy near Earth is E_p = m × g × h, in joules."
+    },
+    {
+      "id": "we4.s5.p2",
+      "type": "text",
+      "text": "Only changes in E_p matter, so any consistent reference level works."
+    },
+    {
+      "id": "we4.s5.p3",
+      "type": "text",
+      "text": "Lifting increases E_p; falling decreases it."
+    }
+  ]
+}

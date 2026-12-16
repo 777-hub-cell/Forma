@@ -1,0 +1,270 @@
+{
+  "id": "forces-and-free-body-diagrams",
+  "title": "Forces and free-body diagrams",
+  "stage": "Classical Mechanics",
+  "blocks": [
+    {
+      "id": "nl1.s0",
+      "type": "section",
+      "text": "What a force is"
+    },
+    {
+      "id": "nl1.s0.p1",
+      "type": "text",
+      "text": "A force is a push or a pull that one object exerts on another. Forces can start an object moving, stop it, change its speed, change its direction, or change its shape."
+    },
+    {
+      "id": "nl1.s0.p2",
+      "type": "text",
+      "text": "Force is a vector: it has a size and a direction. The SI unit of force is the newton (N), defined so that 1 N = 1 kg·m·s⁻², the force that gives a 1 kg mass an acceleration of 1 m·s⁻²."
+    },
+    {
+      "id": "nl1.s0.q1",
+      "type": "exercise",
+      "question": "Which is the correct SI unit equivalent to 1 newton?",
+      "options": [
+        "1 kg·m·s⁻²",
+        "1 kg·m·s⁻¹",
+        "1 kg·m²·s⁻²"
+      ],
+      "answer": 0,
+      "right": "Correct. A newton is 1 kg·m·s⁻²: the force that accelerates 1 kg at 1 m·s⁻².",
+      "wrong": "Not quite. Force is mass times acceleration, so 1 N = 1 kg × 1 m·s⁻² = 1 kg·m·s⁻²."
+    },
+    {
+      "id": "nl1.s1",
+      "type": "section",
+      "text": "Contact forces and field forces"
+    },
+    {
+      "id": "nl1.s1.p1",
+      "type": "text",
+      "text": "Contact forces need the objects to touch. Examples are a push or pull from a hand, the tension in a rope, friction between surfaces, and the normal force from a surface pressing back on an object."
+    },
+    {
+      "id": "nl1.s1.p2",
+      "type": "text",
+      "text": "Field forces act across empty space. Gravity is the main example in this chapter: Earth pulls on every object near it without touching it, and this pull is called the weight of the object."
+    },
+    {
+      "id": "nl1.s1.q1",
+      "type": "exercise",
+      "question": "Which of these is a field (non-contact) force?",
+      "options": [
+        "The gravitational pull of Earth on a falling apple",
+        "The tension in a rope pulling a sled",
+        "The push of a floor on a standing person"
+      ],
+      "answer": 0,
+      "right": "Correct. Gravity acts across a distance without contact.",
+      "wrong": "Not quite. Rope tension and the push of a floor both need contact; gravity does not."
+    },
+    {
+      "id": "nl1.s2",
+      "type": "section",
+      "text": "Forces as vectors"
+    },
+    {
+      "id": "nl1.s2.p1",
+      "type": "text",
+      "text": "Because forces are vectors, they can be split into perpendicular components just like displacement. Below, a force of magnitude {nl1.v1.magnitude} N acts at {nl1.v1.angle} degrees above the horizontal."
+    },
+    {
+      "id": "nl1.v1",
+      "type": "vector_components",
+      "magnitude": 10,
+      "angle": 30,
+      "unit": "N",
+      "interactive": true
+    },
+    {
+      "id": "nl1.s2.p2",
+      "type": "text",
+      "text": "Its horizontal component is {nl1.v1.fx} N and its vertical component is {nl1.v1.fy} N. In a straight-line problem we skip the angles and use signs: a force along the chosen positive direction is positive, and a force opposite to it is negative."
+    },
+    {
+      "id": "nl1.s3",
+      "type": "section",
+      "text": "Net force"
+    },
+    {
+      "id": "nl1.s3.p1",
+      "type": "text",
+      "text": "Several forces can act on one object at once. The net force is their vector sum. On a straight line, add the signed forces."
+    },
+    {
+      "id": "nl1.s3.e1",
+      "type": "equation",
+      "latex": "F_{net} = F_1 + F_2 + F_3",
+      "caption": "Net force is the vector sum of all forces acting on the object."
+    },
+    {
+      "id": "nl1.s3.q1",
+      "type": "exercise",
+      "question": "Taking right as positive, a box is pushed with +6 N to the right and with -4 N (4 N to the left). What is the net force?",
+      "options": [
+        "+2 N",
+        "+10 N",
+        "-2 N"
+      ],
+      "answer": 0,
+      "right": "Correct. +6 N + (-4 N) = +2 N, directed to the right.",
+      "wrong": "Not quite. Keep the signs: +6 N - 4 N = +2 N."
+    },
+    {
+      "id": "nl1.s4",
+      "type": "section",
+      "text": "Free-body diagrams"
+    },
+    {
+      "id": "nl1.s4.p1",
+      "type": "text",
+      "text": "A free-body diagram shows one object as a dot or box, with an arrow for every force acting on that object. Each arrow starts on the object, points in the direction of the force, and is labelled (weight, normal force, friction, tension, applied force)."
+    },
+    {
+      "id": "nl1.s4.p2",
+      "type": "text",
+      "text": "Only forces acting on the chosen object appear in its diagram. Forces that the object exerts on something else, and quantities such as velocity or acceleration, are not drawn as force arrows."
+    },
+    {
+      "id": "nl1.s4.q1",
+      "type": "exercise",
+      "question": "A book rests on a table. Which forces belong in the free-body diagram of the book?",
+      "options": [
+        "Weight (down) and normal force from the table (up)",
+        "Weight of the book and the weight of the table",
+        "Weight (down), normal force (up), and a force in the direction of motion"
+      ],
+      "answer": 0,
+      "right": "Correct. Only forces acting on the book appear, and a book at rest has no motion force.",
+      "wrong": "Not quite. Draw only forces acting on the book itself: its weight and the table pushing up on it."
+    },
+    {
+      "id": "nl1.s5",
+      "type": "section",
+      "text": "Worked examples"
+    },
+    {
+      "id": "nl1.s5.p1",
+      "type": "text",
+      "text": "Worked example 1 (net force on a line): A crate is pulled with +20 N to the right while friction acts with -8 N to the left. Take right as positive."
+    },
+    {
+      "id": "nl1.s5.p2",
+      "type": "text",
+      "text": "F_net = +20 N + (-8 N) = +12 N. The net force is 12 N to the right."
+    },
+    {
+      "id": "nl1.s5.q1",
+      "type": "exercise",
+      "question": "A crate is pulled with +20 N to the right while friction acts with 8 N to the left. What is the net force?",
+      "options": [
+        "+12 N",
+        "+28 N",
+        "-12 N"
+      ],
+      "answer": 0,
+      "right": "Correct. +20 N - 8 N = +12 N.",
+      "wrong": "Not quite. Friction acts opposite to the pull, so subtract: +20 N - 8 N = +12 N."
+    },
+    {
+      "id": "nl1.s5.p3",
+      "type": "text",
+      "text": "Worked example 2 (forces that balance): A book on a table has a weight of 10 N downward and a normal force of 10 N upward. Take up as positive."
+    },
+    {
+      "id": "nl1.s5.p4",
+      "type": "text",
+      "text": "F_net = +10 N + (-10 N) = 0 N. The forces balance, so the book has no net force on it."
+    },
+    {
+      "id": "nl1.s5.q2",
+      "type": "exercise",
+      "question": "Taking up as positive, a book has weight -10 N and normal force +10 N. What is the net force on the book?",
+      "options": [
+        "0 N",
+        "+20 N",
+        "-10 N"
+      ],
+      "answer": 0,
+      "right": "Correct. -10 N + 10 N = 0 N.",
+      "wrong": "Not quite. Add the signed forces: -10 N + 10 N = 0 N."
+    },
+    {
+      "id": "nl1.s5.p5",
+      "type": "text",
+      "text": "Worked example 3 (perpendicular forces): One force of 3 N acts east and another of 4 N acts north on the same object."
+    },
+    {
+      "id": "nl1.s5.p6",
+      "type": "text",
+      "text": "The forces are perpendicular, so the size of the net force comes from the Pythagorean theorem: F_net = √(3² + 4²) N = √25 N = 5 N, directed about 53° north of east."
+    },
+    {
+      "id": "nl1.s5.q3",
+      "type": "exercise",
+      "question": "Forces of 3 N east and 4 N north act on an object. What is the size of the net force?",
+      "options": [
+        "5 N",
+        "7 N",
+        "12 N"
+      ],
+      "answer": 0,
+      "right": "Correct. √(3² + 4²) = √25 = 5 N.",
+      "wrong": "Not quite. Perpendicular forces do not add directly; use √(3² + 4²) = 5 N."
+    },
+    {
+      "id": "nl1.s6",
+      "type": "section",
+      "text": "Common mistakes"
+    },
+    {
+      "id": "nl1.s6.p1",
+      "type": "text",
+      "text": "Drawing a force that the object exerts on something else is a frequent error. The free-body diagram of a book includes the table pushing on the book, not the book pushing on the table."
+    },
+    {
+      "id": "nl1.s6.p2",
+      "type": "text",
+      "text": "Treating velocity or acceleration as a force is another mistake. An arrow for velocity does not belong in a free-body diagram, because velocity is not a push or a pull."
+    },
+    {
+      "id": "nl1.s6.p3",
+      "type": "text",
+      "text": "Adding forces without regard to direction gives wrong answers. Choose a positive direction first and give each force its sign."
+    },
+    {
+      "id": "nl1.s6.q1",
+      "type": "exercise",
+      "question": "Which quantity should NOT appear as an arrow in a free-body diagram?",
+      "options": [
+        "Velocity of the object",
+        "Weight of the object",
+        "Friction on the object"
+      ],
+      "answer": 0,
+      "right": "Correct. Velocity describes motion; it is not a force.",
+      "wrong": "Not quite. Weight and friction are forces acting on the object; velocity is not."
+    },
+    {
+      "id": "nl1.s7",
+      "type": "section",
+      "text": "Summary"
+    },
+    {
+      "id": "nl1.s7.p1",
+      "type": "text",
+      "text": "A force is a push or pull measured in newtons (1 N = 1 kg·m·s⁻²), and it is a vector."
+    },
+    {
+      "id": "nl1.s7.p2",
+      "type": "text",
+      "text": "The net force is the vector sum of all forces on an object; on a line, add forces with signs."
+    },
+    {
+      "id": "nl1.s7.p3",
+      "type": "text",
+      "text": "A free-body diagram shows only the forces acting on one chosen object."
+    }
+  ]
+}

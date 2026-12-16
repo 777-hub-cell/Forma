@@ -1,0 +1,130 @@
+{
+  "id": "doppler-effect",
+  "title": "The Doppler Effect",
+  "stage": "Waves, Sound & Optics",
+  "blocks": [
+    {
+      "id": "sn4.s1",
+      "type": "section",
+      "text": "Why the pitch of a passing siren drops"
+    },
+    {
+      "id": "sn4.s1.p1",
+      "type": "text",
+      "text": "Stand beside a busy road as an ambulance speeds past with its siren blaring. As the ambulance races toward you, the siren sounds noticeably higher in pitch; the instant it passes you and speeds away, the pitch drops abruptly to a lower tone—even though the driver inside the ambulance hears one steady, unchanging pitch the entire time! This apparent change in frequency (and pitch) detected by a listener whenever there is relative motion between a wave source and a listener is called the Doppler effect."
+    },
+    {
+      "id": "sn4.s1.p2",
+      "type": "text",
+      "text": "Why does this happen? Imagine a stationary siren emitting spherical sound crests at regular intervals. When the source moves toward a stationary listener, each new wavefront is emitted from a position closer to the listener than the previous one. Consequently, the wavefronts in front of the moving source get bunched closer together, shortening the observed wavelength λ_obs. Since the speed of sound v through the air is unchanged, more wave crests arrive at the listener's ear every second, raising the observed frequency f_L = v / λ_obs."
+    },
+    {
+      "id": "sn4.s1.p3",
+      "type": "text",
+      "text": "Conversely, behind the receding ambulance, each new wavefront is emitted farther away from the listener, stretching the wavefronts apart into a longer observed wavelength. Fewer crests reach the listener per second, lowering the observed frequency and producing a lower pitch."
+    },
+    {
+      "id": "sn4.s1.q1",
+      "type": "exercise",
+      "question": "A train sounding a constant-frequency horn approaches a stationary passenger on a platform. Compared with the horn's true emitted sound, what does the passenger observe?",
+      "options": [
+        "Shorter wavelength and higher frequency (higher pitch)",
+        "Longer wavelength and lower frequency (lower pitch)",
+        "Faster sound wave speed through the air and unchanged frequency"
+      ],
+      "answer": 0,
+      "right": "Correct. Relative approach compresses the wavefronts in front of the train, shortening λ and increasing the observed frequency f_L.",
+      "wrong": "Not quite. The speed of sound in air stays fixed; approaching motion crowds wavefronts closer together, decreasing λ and raising f_L."
+    },
+    {
+      "id": "sn4.s2",
+      "type": "section",
+      "text": "The Siyavula Doppler equation and sign conventions"
+    },
+    {
+      "id": "sn4.s2.p1",
+      "type": "text",
+      "text": "In Siyavula Physical Sciences (Grade 12), the observed frequency f_L heard by a listener is calculated using the unified Doppler formula:"
+    },
+    {
+      "id": "sn4.s2.e1",
+      "type": "equation",
+      "latex": "f_L = ((v \\pm v_L) / (v \\pm v_s)) \\times f_s",
+      "caption": "Doppler equation: v = speed of sound, v_L = listener speed, v_s = source speed, f_s = source frequency."
+    },
+    {
+      "id": "sn4.s2.p2",
+      "type": "text",
+      "text": "Choosing the + or - signs in the numerator and denominator is simple and foolproof when you remember the physical direction of motion: (1) If the listener moves TOWARD the source, the listener intercepts more crests per second, so use +v_L in the numerator; if the listener moves AWAY from the source, use -v_L. (2) If the source moves TOWARD the listener, wavefronts compress and frequency rises, so the denominator must become smaller—use -v_s; if the source moves AWAY from the listener, the denominator must become larger—use +v_s. Notice that when the listener is stationary (v_L = 0), the numerator is simply v."
+    },
+    {
+      "id": "sn4.s2.p3",
+      "type": "text",
+      "text": "Worked example 1 (moving source, stationary listener): A fire engine approaches a stationary pedestrian at v_s = 20 m·s⁻¹ while sounding a 640 Hz siren. Taking v = 340 m·s⁻¹, what frequency does the pedestrian hear? Here v_L = 0 and the source approaches, so use -v_s in the denominator: f_L = (340 / (340 - 20)) × 640 = (340 / 320) × 640 = 680 Hz. After the fire engine passes and moves away at 20 m·s⁻¹, switch to +v_s: f_L = (340 / (340 + 20)) × 640 = (340 / 360) × 640 ≈ 604 Hz."
+    },
+    {
+      "id": "sn4.s2.p4",
+      "type": "text",
+      "text": "Worked example 2 (stationary source, moving listener): A stationary factory whistle emits a 500 Hz tone (v = 340 m·s⁻¹). A cyclist rides toward the factory at v_L = 17 m·s⁻¹. Here v_s = 0 and the listener approaches, so use +v_L in the numerator: f_L = ((340 + 17) / 340) × 500 = (357 / 340) × 500 = 525 Hz."
+    },
+    {
+      "id": "sn4.s2.q1",
+      "type": "exercise",
+      "question": "An ambulance siren emits sound at f_s = 700 Hz and moves away from a stationary observer at 10 m·s⁻¹. Taking the speed of sound as 340 m·s⁻¹, what frequency does the observer hear?",
+      "options": [
+        "680 Hz",
+        "721 Hz",
+        "700 Hz"
+      ],
+      "answer": 0,
+      "right": "Correct. With v_L = 0 and source receding (+v_s): f_L = (340 / (340 + 10)) × 700 = (340 / 350) × 700 = 680 Hz.",
+      "wrong": "Not quite. Since the source moves away, the observed frequency must decrease: use f_L = (v / (v + v_s)) × f_s."
+    },
+    {
+      "id": "sn4.s3",
+      "type": "section",
+      "text": "Applications in medicine and astronomy"
+    },
+    {
+      "id": "sn4.s3.p1",
+      "type": "text",
+      "text": "Beyond sound in air, the Doppler effect applies to all waves. In hospitals, Doppler ultrasound flowmeters bounce high-frequency sound waves off moving red blood cells to measure blood velocity and detect narrowed arteries. In astronomy, light from distant galaxies is shifted toward longer, redder wavelengths (redshift), providing key evidence that the universe is expanding."
+    },
+    {
+      "id": "sn4.s3b",
+      "type": "section",
+      "text": "Worked example: Finding source speed from observed Doppler frequencies"
+    },
+    {
+      "id": "sn4.s3b.p1",
+      "type": "text",
+      "text": "In many Grade 12 Siyavula problems, you are given the frequency heard by a stationary listener and asked to find the speed of the moving vehicle. Suppose a stationary traffic officer measures the siren of an approaching police car at f_L = 850 Hz, while the siren's true stationary frequency is f_s = 800 Hz (v_sound = 340 m·s⁻¹). Since the listener is stationary (v_L = 0) and the source approaches (-v_s), substitute into f_L = (v / (v - v_s)) × f_s: 850 = (340 / (340 - v_s)) × 800. Rearranging gives 340 - v_s = 340 × (800 / 850) = 320 m·s⁻¹, so the police car's speed is v_s = 340 - 320 = 20 m·s⁻¹ (72 km·h⁻¹)."
+    },
+    {
+      "id": "sn4.s3.q1",
+      "type": "exercise",
+      "question": "A stationary alarm rings at 600 Hz (v_sound = 340 m·s⁻¹). A runner sprints directly toward the alarm at 8.5 m·s⁻¹. What frequency does the runner hear?",
+      "options": [
+        "615 Hz",
+        "585 Hz",
+        "600 Hz"
+      ],
+      "answer": 0,
+      "right": "Correct. Listener moves toward stationary source: f_L = ((340 + 8.5) / 340) × 600 = (348.5 / 340) × 600 = 615 Hz.",
+      "wrong": "Not quite. Use +v_L in the numerator when the listener moves toward the source: ((340 + 8.5) / 340) × 600."
+    },
+    {
+      "id": "sn4.s3.q2",
+      "type": "exercise",
+      "question": "What does the redshift of light from distant galaxies indicate about their motion relative to Earth?",
+      "options": [
+        "They are moving away from Earth",
+        "They are moving rapidly toward Earth",
+        "They are stationary relative to Earth"
+      ],
+      "answer": 0,
+      "right": "Correct. Redshift means observed light wavelengths are stretched to longer values, which occurs when a light source moves away from the observer.",
+      "wrong": "Not quite. Red light has a longer wavelength and lower frequency than blue light, indicating recession away from Earth."
+    }
+  ]
+}

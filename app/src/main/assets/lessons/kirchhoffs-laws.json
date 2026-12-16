@@ -1,0 +1,135 @@
+{
+  "id": "kirchhoffs-laws",
+  "title": "Kirchhoff’s laws",
+  "stage": "Electricity & Magnetism",
+  "blocks": [
+    {
+      "id": "kirchhoffs-laws.s1",
+      "type": "section",
+      "text": "Junction law"
+    },
+    {
+      "id": "kirchhoffs-laws.s1.p1",
+      "type": "text",
+      "text": "The total current into a junction equals the total current out. Charge is conserved."
+    },
+    {
+      "id": "kirchhoffs-laws.dia",
+      "type": "diagram",
+      "shapes": "L 10 10 90 10;L 10 50 90 50;L 10 10 10 24;L 6 24 14 24;L 8 29 12 29;L 10 29 10 50;R 30 6 16 8;L 65 10 65 20;R 61 20 8 20;L 65 40 65 50;L 90 10 90 20;R 86 20 8 20;L 90 40 90 50;P 65 10;T 19 27 12 V;T 38 19 2 Ω;T 57 30 6 Ω;T 81 30 3 Ω;T 66 5 junction",
+      "caption": "The circuit from the worked problem. Current splits at the junction and the two parts recombine below."
+    },
+    {
+      "id": "kirchhoffs-laws.s2",
+      "type": "section",
+      "text": "Loop law"
+    },
+    {
+      "id": "kirchhoffs-laws.s2.p1",
+      "type": "text",
+      "text": "Around any closed loop, the emfs add up to the potential drops. Energy is conserved."
+    },
+    {
+      "id": "kirchhoffs-laws.s2.p2",
+      "type": "text",
+      "text": "Choose a direction round the loop and keep signs consistent."
+    },
+    {
+      "id": "kirchhoffs-laws.more1",
+      "type": "section",
+      "text": "A method that always works"
+    },
+    {
+      "id": "kirchhoffs-laws.more1.p1",
+      "type": "text",
+      "text": "Label a current in every branch and draw an arrow for each. Guess the directions; a wrong guess simply gives a negative answer. Write the junction equation, then loop equations until you have as many equations as unknowns. Going through a resistor with the current is a drop of IR. Going through a cell from negative to positive is a rise."
+    },
+    {
+      "id": "kirchhoffs-laws.more2",
+      "type": "section",
+      "text": "Worked problem: series and parallel"
+    },
+    {
+      "id": "kirchhoffs-laws.more2.p1",
+      "type": "text",
+      "text": "A 12 V cell is connected to 2 Ω in series with a parallel pair of 6 Ω and 3 Ω. The pair equals 2 Ω, so the total is 4 Ω and the current is 3.0 A. The pair has 12 − 3.0 × 2 = 6.0 V across it, giving 1.0 A and 2.0 A. These add to 3.0 A, as the junction law requires."
+    },
+    {
+      "id": "kirchhoffs-laws.more3",
+      "type": "section",
+      "text": "Worked problem: two cells"
+    },
+    {
+      "id": "kirchhoffs-laws.more3.p1",
+      "type": "text",
+      "text": "A 10 V cell with 2 Ω and a 4 V cell with 4 Ω both feed a junction, which connects through a shared 4 Ω resistor back to the cells. Let the junction be at voltage V. Then (10 − V)/2 + (4 − V)/4 = V/4, so V = 6.0 V."
+    },
+    {
+      "id": "kirchhoffs-laws.more3.p2",
+      "type": "text",
+      "text": "The branch currents are 2.0 A and −0.50 A, and the shared resistor carries 1.5 A. The negative sign shows that current is really being pushed backwards through the 4 V cell, as happens when a battery is charged."
+    },
+    {
+      "id": "kirchhoffs-laws.more4",
+      "type": "section",
+      "text": "Check your answer"
+    },
+    {
+      "id": "kirchhoffs-laws.more4.p1",
+      "type": "text",
+      "text": "Test a loop you did not use. The rises and drops should cancel. Also check that the power delivered by the sources equals the power used or stored elsewhere."
+    },
+    {
+      "id": "kirchhoffs-laws.q1",
+      "type": "exercise",
+      "question": "3.0 A enters a junction and 1.0 A leaves by one branch. What leaves by the other?",
+      "options": [
+        "4.0 A",
+        "2.0 A",
+        "3.0 A"
+      ],
+      "answer": 1,
+      "right": "Correct. Current in equals current out.",
+      "wrong": "Not quite. Current in equals current out."
+    },
+    {
+      "id": "kirchhoffs-laws.q2",
+      "type": "exercise",
+      "question": "A 12 V cell drives three series resistors. Two drop 5 V and 3 V. What does the third drop?",
+      "options": [
+        "8 V",
+        "20 V",
+        "4 V"
+      ],
+      "answer": 2,
+      "right": "Correct. 12 − 5 − 3 = 4 V.",
+      "wrong": "Not quite. 12 − 5 − 3 = 4 V."
+    },
+    {
+      "id": "kirchhoffs-laws.q3",
+      "type": "exercise",
+      "question": "Cells of 9 V and 3 V oppose each other in a loop with 6 Ω. What current flows?",
+      "options": [
+        "1.0 A",
+        "2.0 A",
+        "0.50 A"
+      ],
+      "answer": 0,
+      "right": "Correct. (9 − 3)/6 = 1.0 A.",
+      "wrong": "Not quite. (9 − 3)/6 = 1.0 A."
+    },
+    {
+      "id": "kirchhoffs-laws.q4",
+      "type": "exercise",
+      "question": "You solve a circuit and find a current of −0.40 A. What does this mean?",
+      "options": [
+        "The calculation is impossible",
+        "0.40 A flows opposite to your arrow",
+        "No current flows"
+      ],
+      "answer": 1,
+      "right": "Correct. The sign only shows direction.",
+      "wrong": "Not quite. The sign only shows direction."
+    }
+  ]
+}

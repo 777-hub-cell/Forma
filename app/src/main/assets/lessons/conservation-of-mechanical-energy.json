@@ -1,0 +1,199 @@
+{
+  "id": "conservation-of-mechanical-energy",
+  "title": "Conservation of mechanical energy",
+  "stage": "Classical Mechanics",
+  "blocks": [
+    {
+      "id": "we5.s0",
+      "type": "section",
+      "text": "Energy changes form but is not lost"
+    },
+    {
+      "id": "we5.s0.p1",
+      "type": "text",
+      "text": "A ball thrown upward slows as it rises and speeds up as it falls. Its kinetic energy is converted into gravitational potential energy on the way up, and back again on the way down. The total of the two stays the same."
+    },
+    {
+      "id": "we5.s0.p2",
+      "type": "text",
+      "text": "The sum of kinetic and potential energy is the mechanical energy. When only gravity (a conservative force) does work, and air resistance and friction are negligible, the mechanical energy is conserved."
+    },
+    {
+      "id": "we5.s0.e1",
+      "type": "equation",
+      "latex": "E_{mech} = E_k + E_p",
+      "caption": "Mechanical energy is the sum of kinetic and potential energy; it is constant when only gravity does work."
+    },
+    {
+      "id": "we5.s0.q1",
+      "type": "exercise",
+      "question": "A ball falls freely with negligible air resistance. What happens to its kinetic and potential energy?",
+      "options": [
+        "Potential energy decreases and kinetic energy increases by the same amount",
+        "Both increase",
+        "Both decrease"
+      ],
+      "answer": 0,
+      "right": "Correct. The total mechanical energy stays constant.",
+      "wrong": "Not quite. The ball loses height (E_p falls) and gains speed (E_k rises) by an equal amount."
+    },
+    {
+      "id": "we5.s1",
+      "type": "section",
+      "text": "Using conservation"
+    },
+    {
+      "id": "we5.s1.p1",
+      "type": "text",
+      "text": "Compare two points, 1 and 2. Conservation gives E_k1 + E_p1 = E_k2 + E_p2, or (1/2) m v₁² + m g h₁ = (1/2) m v₂² + m g h₂. The mass m appears in every term and cancels, so the speed at a given height does not depend on the mass."
+    },
+    {
+      "id": "we5.s1.p2",
+      "type": "text",
+      "text": "For an object released from rest that falls through a height h, the equation reduces to (1/2) v² = g × h, so v = √(2 × g × h)."
+    },
+    {
+      "id": "we5.s1.q1",
+      "type": "exercise",
+      "question": "A stone is dropped from rest and falls through a height h. Which expression gives its speed (air resistance negligible)?",
+      "options": [
+        "v = √(2 × g × h)",
+        "v = g × h",
+        "v = 2 × g × h"
+      ],
+      "answer": 0,
+      "right": "Correct. From (1/2) m v² = m g h, v = √(2 g h).",
+      "wrong": "Not quite. Set (1/2) v² = g × h and take the square root."
+    },
+    {
+      "id": "we5.s2",
+      "type": "section",
+      "text": "Worked examples"
+    },
+    {
+      "id": "we5.s2.p1",
+      "type": "text",
+      "text": "Worked example 1 (dropped object): A ball is dropped from rest from 20 m. v = √(2 × 9.8 × 20) = √392 ≈ 19.8 m·s⁻¹ just before it lands."
+    },
+    {
+      "id": "we5.s2.q1",
+      "type": "exercise",
+      "question": "A ball is dropped from rest from a height of 20 m. What is its speed just before it reaches the ground (g = 9.8 m·s⁻², no air resistance)?",
+      "options": [
+        "19.8 m·s⁻¹",
+        "14.0 m·s⁻¹",
+        "39.2 m·s⁻¹"
+      ],
+      "answer": 0,
+      "right": "Correct. √(2 × 9.8 × 20) = √392 ≈ 19.8 m·s⁻¹.",
+      "wrong": "Not quite. Use v = √(2 × g × h) = √(2 × 9.8 × 20)."
+    },
+    {
+      "id": "we5.s2.p2",
+      "type": "text",
+      "text": "Worked example 2 (thrown upward): A ball is thrown upward at 14 m·s⁻¹. At its highest point v = 0, so (1/2)(14)² = (9.8) × h and h = 98 / 9.8 = 10 m."
+    },
+    {
+      "id": "we5.s2.q2",
+      "type": "exercise",
+      "question": "A ball is thrown straight up at 14 m·s⁻¹. What maximum height does it reach (g = 9.8 m·s⁻², no air resistance)?",
+      "options": [
+        "10 m",
+        "14 m",
+        "20 m"
+      ],
+      "answer": 0,
+      "right": "Correct. h = v² / (2g) = 196 / 19.6 = 10 m.",
+      "wrong": "Not quite. At the top all kinetic energy is potential: h = v² / (2g) = 196 / 19.6 = 10 m."
+    },
+    {
+      "id": "we5.s2.p3",
+      "type": "text",
+      "text": "Worked example 3 (a roller coaster): A car starts from rest at the top of a hill 40 m high. At a point 10 m above the ground, it has lost 30 m of height. (1/2) v² = (9.8)(30) = 294, so v² = 588 and v ≈ 24.2 m·s⁻¹."
+    },
+    {
+      "id": "we5.s2.q3",
+      "type": "exercise",
+      "question": "A roller coaster car starts at rest 40 m above the ground. What is its speed at 10 m above the ground (g = 9.8 m·s⁻², no friction)?",
+      "options": [
+        "24.2 m·s⁻¹",
+        "19.8 m·s⁻¹",
+        "29.4 m·s⁻¹"
+      ],
+      "answer": 0,
+      "right": "Correct. The drop in height is 30 m: v = √(2 × 9.8 × 30) ≈ 24.2 m·s⁻¹.",
+      "wrong": "Not quite. Use the height difference (40 - 10 = 30 m) in v = √(2 g Δh)."
+    },
+    {
+      "id": "we5.s2.p4",
+      "type": "text",
+      "text": "Worked example 4 (a pendulum): A pendulum bob is released from rest 0.20 m above the lowest point of its swing. At the lowest point, v = √(2 × 9.8 × 0.20) = √3.92 ≈ 2.0 m·s⁻¹. The mass of the bob does not matter."
+    },
+    {
+      "id": "we5.s2.q4",
+      "type": "exercise",
+      "question": "A pendulum bob is released from rest 0.20 m above the lowest point of its swing. About how fast is it moving at the bottom?",
+      "options": [
+        "2.0 m·s⁻¹",
+        "0.20 m·s⁻¹",
+        "4.0 m·s⁻¹"
+      ],
+      "answer": 0,
+      "right": "Correct. √(2 × 9.8 × 0.20) ≈ 2.0 m·s⁻¹.",
+      "wrong": "Not quite. Convert the 0.20 m drop into kinetic energy: v = √(2 × 9.8 × 0.20)."
+    },
+    {
+      "id": "we5.s3",
+      "type": "section",
+      "text": "Common mistakes"
+    },
+    {
+      "id": "we5.s3.p1",
+      "type": "text",
+      "text": "Applying conservation of mechanical energy when friction or air resistance is significant overestimates the final speed. Those forces remove mechanical energy."
+    },
+    {
+      "id": "we5.s3.p2",
+      "type": "text",
+      "text": "Using the path length instead of the vertical height gives the wrong potential energy. The speed depends only on the height difference."
+    },
+    {
+      "id": "we5.s3.p3",
+      "type": "text",
+      "text": "Thinking that a heavier object ends up faster misses the cancellation of mass. In the absence of air resistance, the mass cancels from the equation."
+    },
+    {
+      "id": "we5.s3.q1",
+      "type": "exercise",
+      "question": "Why is the speed at the bottom of a frictionless slope independent of the mass of the sliding block?",
+      "options": [
+        "The mass cancels from both sides of the energy equation",
+        "Heavier blocks are slowed more",
+        "Mass has no effect on energy"
+      ],
+      "answer": 0,
+      "right": "Correct. m appears in both m g h and (1/2) m v², so it cancels.",
+      "wrong": "Not quite. Both energies are proportional to mass, so the mass cancels."
+    },
+    {
+      "id": "we5.s4",
+      "type": "section",
+      "text": "Summary"
+    },
+    {
+      "id": "we5.s4.p1",
+      "type": "text",
+      "text": "When only gravity does work, E_mech = E_k + E_p stays constant."
+    },
+    {
+      "id": "we5.s4.p2",
+      "type": "text",
+      "text": "Equate E_k + E_p at two points to find speeds or heights without using time or forces."
+    },
+    {
+      "id": "we5.s4.p3",
+      "type": "text",
+      "text": "An object released from rest through a height h reaches v = √(2 g h), independent of its mass."
+    }
+  ]
+}

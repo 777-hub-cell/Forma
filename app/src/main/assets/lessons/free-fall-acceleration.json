@@ -11,12 +11,12 @@
     {
       "id": "s1.p1",
       "type": "text",
-      "text": "When an object moves near Earth's surface under the influence of gravity alone\u2014with air resistance negligible\u2014it is in free fall. Regardless of its mass, every freely falling object near Earth experiences the same constant downward acceleration."
+      "text": "When an object moves near Earth's surface under the influence of gravity alone—with air resistance negligible—it is in free fall. Regardless of its mass, every freely falling object near Earth experiences the same constant downward acceleration."
     },
     {
       "id": "s1.p2",
       "type": "text",
-      "text": "This gravitational acceleration is denoted by the symbol g and has a standard magnitude of 9.8 m\u00b7s\u207b\u00b2 directed vertically downward toward the centre of Earth."
+      "text": "This gravitational acceleration is denoted by the symbol g and has a standard magnitude of 9.8 m·s⁻² directed vertically downward toward the centre of Earth."
     },
     {
       "id": "s1.e1",
@@ -32,38 +32,94 @@
     {
       "id": "s2.p1",
       "type": "text",
-      "text": "Because g always points downward, its sign depends on which vertical direction you choose as positive. If upward is chosen as positive, then a = -9.8 m\u00b7s\u207b\u00b2. If downward is chosen as positive, then a = +9.8 m\u00b7s\u207b\u00b2."
+      "text": "Because g always points downward, its sign depends on which vertical direction you choose as positive. If upward is chosen as positive, then a = -9.8 m·s⁻². If downward is chosen as positive, then a = +9.8 m·s⁻²."
     },
     {
       "id": "s2.p2",
       "type": "text",
-      "text": "Even when a ball is thrown straight upward and momentarily stops at its highest point (where v = 0 m\u00b7s\u207b\u00b9), its acceleration is still 9.8 m\u00b7s\u207b\u00b2 downward\u2014gravity never switches off at the peak."
+      "text": "Even when a ball is thrown straight upward and momentarily stops at its highest point (where v = 0 m·s⁻¹), its acceleration is still 9.8 m·s⁻² downward—gravity never switches off at the peak."
     },
     {
       "id": "s2.q1",
       "type": "exercise",
       "question": "A stone is dropped from rest off a bridge. Taking downward as positive and neglecting air resistance, what is its velocity after 2 s?",
       "options": [
-        "+19.6 m\u00b7s\u207b\u00b9",
-        "+9.8 m\u00b7s\u207b\u00b9",
-        "+4.9 m\u00b7s\u207b\u00b9"
+        "+19.6 m·s⁻¹",
+        "+9.8 m·s⁻¹",
+        "+4.9 m·s⁻¹"
       ],
       "answer": 0,
-      "right": "Correct. With downward positive, a = +9.8 m\u00b7s\u207b\u00b2, so v_f = 0 + (9.8)(2) = +19.6 m\u00b7s\u207b\u00b9.",
-      "wrong": "Not quite. Use v_f = v_i + a \u00d7 \u0394t with v_i = 0 m\u00b7s\u207b\u00b9, a = +9.8 m\u00b7s\u207b\u00b2, and \u0394t = 2 s."
+      "right": "Correct. With downward positive, a = +9.8 m·s⁻², so v_f = 0 + (9.8)(2) = +19.6 m·s⁻¹.",
+      "wrong": "Not quite. Use v_f = v_i + a × Δt with v_i = 0 m·s⁻¹, a = +9.8 m·s⁻², and Δt = 2 s."
     },
     {
       "id": "s2.q2",
       "type": "exercise",
       "question": "A ball is thrown vertically upward. At the very top of its path, what are its velocity and acceleration?",
       "options": [
-        "Velocity is 0 m\u00b7s\u207b\u00b9 and acceleration is 9.8 m\u00b7s\u207b\u00b2 downward",
-        "Velocity is 0 m\u00b7s\u207b\u00b9 and acceleration is 0 m\u00b7s\u207b\u00b2",
-        "Velocity is 9.8 m\u00b7s\u207b\u00b9 upward and acceleration is 0 m\u00b7s\u207b\u00b2"
+        "Velocity is 0 m·s⁻¹ and acceleration is 9.8 m·s⁻² downward",
+        "Velocity is 0 m·s⁻¹ and acceleration is 0 m·s⁻²",
+        "Velocity is 9.8 m·s⁻¹ upward and acceleration is 0 m·s⁻²"
       ],
       "answer": 0,
-      "right": "Correct. The ball stops instantaneously at the peak (v = 0 m\u00b7s\u207b\u00b9), while gravity continues to accelerate it downward at 9.8 m\u00b7s\u207b\u00b2.",
-      "wrong": "Not quite. Although velocity reaches zero for an instant at the top, velocity is still changing from upward to downward, so g = 9.8 m\u00b7s\u207b\u00b2 downward."
+      "right": "Correct. The ball stops instantaneously at the peak (v = 0 m·s⁻¹), while gravity continues to accelerate it downward at 9.8 m·s⁻².",
+      "wrong": "Not quite. Although velocity reaches zero for an instant at the top, velocity is still changing from upward to downward, so g = 9.8 m·s⁻² downward."
+    },
+    {
+      "id": "ext.s1",
+      "type": "section",
+      "text": "Galileo's insight, air resistance, and projectile symmetry"
+    },
+    {
+      "id": "ext.s1.p1",
+      "type": "text",
+      "text": "Near Earth's surface, every object released in a vacuum experiences the exact same downward gravitational acceleration, g = 9.8 m·s⁻², regardless of its mass, shape, or composition. In everyday air, a flat sheet of paper flutters down much more slowly than a compact stone—not because Earth pulls harder per kilogram on the stone, but because upward air drag is large relative to the paper's small weight. When you crumple that same sheet of paper into a tight ball to reduce air resistance, or drop a feather and a hammer inside an evacuated vacuum chamber (as demonstrated on the Moon during Apollo 15), both objects fall side by side and strike the ground at the exact same instant."
+    },
+    {
+      "id": "ext.s1.p2",
+      "type": "text",
+      "text": "Worked example 1 (dropped from rest): Suppose a bolt falls off a bridge with initial velocity v_i = 0 m·s⁻¹. Choosing downward as the positive direction gives a = +9.8 m·s⁻². After 1.0 s, its downward speed is v = 0 + 9.8 × 1.0 = 9.8 m·s⁻¹; after 2.0 s, v = 19.6 m·s⁻¹; and after 3.0 s, v = 29.4 m·s⁻¹. Notice that the speed increases by 9.8 m·s⁻¹ during every single second of free fall."
+    },
+    {
+      "id": "ext.s1.p3",
+      "type": "text",
+      "text": "Worked example 2 (thrown straight upward): Now take upward as the positive direction, so a = -9.8 m·s⁻² throughout the entire flight. A ball is launched straight up at v_i = +19.6 m·s⁻¹. How long does it take to reach its highest point? At the maximum height, the ball momentarily stops before reversing direction, so v_f = 0 m·s⁻¹. Using v_f = v_i + a × Δt gives 0 = 19.6 + (-9.8) × Δt, so Δt = 19.6 / 9.8 = 2.0 s to rise to the peak. By symmetry, it takes another 2.0 s to fall back to the launch height, returning at v = -19.6 m·s⁻¹ after a total flight time of 4.0 s."
+    },
+    {
+      "id": "ext.s1.q1",
+      "type": "exercise",
+      "question": "A stone is thrown straight upward at +14.7 m·s⁻¹ (taking upward as positive, g = 9.8 m·s⁻²). What are its velocity and acceleration at the very top of its path?",
+      "options": [
+        "Velocity = 0 m·s⁻¹, acceleration = -9.8 m·s⁻²",
+        "Velocity = 0 m·s⁻¹, acceleration = 0 m·s⁻²",
+        "Velocity = -9.8 m·s⁻¹, acceleration = 0 m·s⁻²"
+      ],
+      "answer": 0,
+      "right": "Correct. At the turning point its instantaneous velocity is 0 m·s⁻¹, while gravitational acceleration remains -9.8 m·s⁻² downward.",
+      "wrong": "Not quite. If acceleration were zero at the top, the stone would hover stationary in mid-air instead of falling back down!"
+    },
+    {
+      "id": "ext.s2",
+      "type": "section",
+      "text": "Choosing upward vs downward as positive in free fall"
+    },
+    {
+      "id": "ext.s2.p1",
+      "type": "text",
+      "text": "In Siyavula Physical Sciences, you are free to choose either upward or downward as your positive direction for free-fall problems—as long as you stay 100% consistent for every vector in that problem (displacement, initial velocity, final velocity, and gravitational acceleration). If you choose downward as positive, then g = +9.8 m·s⁻² and downward velocities are positive; if you choose upward as positive, then a = -9.8 m·s⁻² and upward velocities are positive. Writing your chosen sign convention at the top of your solution prevents sign flips halfway through."
+    },
+    {
+      "id": "ext.s2.q1",
+      "type": "exercise",
+      "question": "Downward is chosen as the positive direction. A pebble is dropped from rest (v_i = 0 m·s⁻¹) from a cliff. What is its velocity after 2.5 s (g = 9.8 m·s⁻²)?",
+      "options": [
+        "+24.5 m·s⁻¹",
+        "-24.5 m·s⁻¹",
+        "+9.8 m·s⁻¹"
+      ],
+      "answer": 0,
+      "right": "Correct. With downward positive, a = +9.8 m·s⁻², so v_f = 0 + (+9.8)(2.5) = +24.5 m·s⁻¹.",
+      "wrong": "Not quite. Since downward is defined as positive, both a and v_f carry a positive sign: +9.8 × 2.5 = +24.5 m·s⁻¹."
     }
   ]
 }

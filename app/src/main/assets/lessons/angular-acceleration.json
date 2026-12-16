@@ -1,0 +1,230 @@
+{
+  "id": "angular-acceleration",
+  "title": "Angular acceleration",
+  "stage": "Classical Mechanics",
+  "blocks": [
+    {
+      "id": "rt5.s0",
+      "type": "section",
+      "text": "Speeding up a rotation"
+    },
+    {
+      "id": "rt5.s0.p1",
+      "type": "text",
+      "text": "When the angular velocity of a rotating object changes, it has an angular acceleration. It is defined like linear acceleration, as the change in velocity divided by the time. Its symbol is α and its SI unit is rad·s⁻²."
+    },
+    {
+      "id": "rt5.s0.e1",
+      "type": "equation",
+      "latex": "α = Δω / Δt",
+      "caption": "Angular acceleration is the rate of change of angular velocity."
+    },
+    {
+      "id": "rt5.s0.p2",
+      "type": "text",
+      "text": "A positive α means ω increases in the anticlockwise direction. As with straight-line motion, a negative α combined with a positive ω means the object is slowing down."
+    },
+    {
+      "id": "rt5.s0.p3",
+      "type": "text",
+      "text": "Worked example 1 (a fan): A fan starts from rest and reaches 30 rad·s⁻¹ in 5.0 s. Then α = (30 - 0) / 5.0 = 6.0 rad·s⁻²."
+    },
+    {
+      "id": "rt5.s0.q1",
+      "type": "exercise",
+      "question": "A fan starts from rest and reaches 30 rad·s⁻¹ in 5.0 s. What is its angular acceleration?",
+      "options": [
+        "6.0 rad·s⁻²",
+        "150 rad·s⁻²",
+        "0.17 rad·s⁻²"
+      ],
+      "answer": 0,
+      "right": "Correct. α = Δω / Δt = 30 / 5.0 = 6.0 rad·s⁻².",
+      "wrong": "Not quite. Divide the change in ω by the time: 30 / 5.0 = 6.0 rad·s⁻²."
+    },
+    {
+      "id": "rt5.s0.p4",
+      "type": "text",
+      "text": "Angular acceleration is linked to how fast the edge of a wheel is speeding up. The tangential acceleration of a point at distance r from the axis is a = α × r. A point near the rim therefore speeds up faster than a point near the centre, just as it moves faster at constant ω."
+    },
+    {
+      "id": "rt5.s0.p5",
+      "type": "text",
+      "text": "Worked example (checking the link): A wheel of radius 0.40 m has α = 6.0 rad·s⁻². A point on its rim has tangential acceleration a = 6.0 × 0.40 = 2.4 m·s⁻²."
+    },
+    {
+      "id": "rt5.s0.q2",
+      "type": "exercise",
+      "question": "A wheel of radius 0.40 m has α = 6.0 rad·s⁻². What is the tangential acceleration of a point on its rim?",
+      "options": [
+        "2.4 m·s⁻²",
+        "15 m·s⁻²",
+        "6.4 m·s⁻²"
+      ],
+      "answer": 0,
+      "right": "Correct. a = α × r = 6.0 × 0.40 = 2.4 m·s⁻².",
+      "wrong": "Not quite. Multiply the angular acceleration by the radius: 6.0 × 0.40 = 2.4 m·s⁻²."
+    },
+    {
+      "id": "rt5.s1",
+      "type": "section",
+      "text": "Equations for constant α"
+    },
+    {
+      "id": "rt5.s1.p1",
+      "type": "text",
+      "text": "When α is constant, the equations of motion in a straight line carry over. Replace displacement with angle θ, velocity with ω and acceleration with α. The three equations are shown below."
+    },
+    {
+      "id": "rt5.s1.e1",
+      "type": "equation",
+      "latex": "ω_f = ω_i + α × t",
+      "caption": "Final angular velocity."
+    },
+    {
+      "id": "rt5.s1.e2",
+      "type": "equation",
+      "latex": "θ = ω_i × t + (1/2) × α × t^2",
+      "caption": "Angle turned."
+    },
+    {
+      "id": "rt5.s1.e3",
+      "type": "equation",
+      "latex": "ω_f^2 = ω_i^2 + 2 × α × θ",
+      "caption": "Final angular velocity from the angle."
+    },
+    {
+      "id": "rt5.s1.q1",
+      "type": "exercise",
+      "question": "Which equation gives the final angular velocity when ω_i, α and t are known?",
+      "options": [
+        "ω_f = ω_i + α × t",
+        "θ = ω_i × t + (1/2) × α × t²",
+        "ω_f² = ω_i² + 2 × α × θ"
+      ],
+      "answer": 0,
+      "right": "Correct. It is the rotational form of v = u + a × t.",
+      "wrong": "Not quite. The equation that links ω_f, ω_i, α and t is ω_f = ω_i + α × t."
+    },
+    {
+      "id": "rt5.s2",
+      "type": "section",
+      "text": "Worked examples"
+    },
+    {
+      "id": "rt5.s2.p1",
+      "type": "text",
+      "text": "Worked example 2 (a speeding wheel): A wheel has ω_i = 8.0 rad·s⁻¹ and α = 2.0 rad·s⁻² for 4.0 s. Then ω_f = 8.0 + 2.0 × 4.0 = 16 rad·s⁻¹, and the angle turned is θ = 8.0 × 4.0 + (1/2) × 2.0 × 4.0² = 32 + 16 = 48 rad."
+    },
+    {
+      "id": "rt5.s2.q1",
+      "type": "exercise",
+      "question": "A wheel with ω_i = 8.0 rad·s⁻¹ accelerates at 2.0 rad·s⁻² for 4.0 s. What is its final angular velocity?",
+      "options": [
+        "16 rad·s⁻¹",
+        "10 rad·s⁻¹",
+        "32 rad·s⁻¹"
+      ],
+      "answer": 0,
+      "right": "Correct. ω_f = 8.0 + 2.0 × 4.0 = 16 rad·s⁻¹.",
+      "wrong": "Not quite. Add α × t to the initial value: 8.0 + 8.0 = 16 rad·s⁻¹."
+    },
+    {
+      "id": "rt5.s2.q2",
+      "type": "exercise",
+      "question": "For the same wheel, through what angle does it turn in the 4.0 s?",
+      "options": [
+        "48 rad",
+        "32 rad",
+        "16 rad"
+      ],
+      "answer": 0,
+      "right": "Correct. θ = 8.0 × 4.0 + (1/2) × 2.0 × 16 = 48 rad.",
+      "wrong": "Not quite. Add the two parts: 32 rad from the initial velocity and 16 rad from the acceleration, giving 48 rad."
+    },
+    {
+      "id": "rt5.s2.p2",
+      "type": "text",
+      "text": "Worked example 3 (a slowing flywheel): A flywheel turning at 20 rad·s⁻¹ stops in 8.0 s. Then α = (0 - 20) / 8.0 = -2.5 rad·s⁻². The angle turned is θ = average ω × t = 10 × 8.0 = 80 rad, which is 80 / 2π ≈ 12.7 revolutions."
+    },
+    {
+      "id": "rt5.s2.q3",
+      "type": "exercise",
+      "question": "A flywheel turning at 20 rad·s⁻¹ stops in 8.0 s. What is its angular acceleration?",
+      "options": [
+        "-2.5 rad·s⁻²",
+        "+2.5 rad·s⁻²",
+        "-160 rad·s⁻²"
+      ],
+      "answer": 0,
+      "right": "Correct. α = (0 - 20) / 8.0 = -2.5 rad·s⁻².",
+      "wrong": "Not quite. The change in ω is -20, so α = -20 / 8.0 = -2.5 rad·s⁻²."
+    },
+    {
+      "id": "rt5.s3",
+      "type": "section",
+      "text": "Finding ω from the angle"
+    },
+    {
+      "id": "rt5.s3.p1",
+      "type": "text",
+      "text": "Worked example 4: A wheel starts from rest with α = 3.0 rad·s⁻². After turning through 24 rad, ω_f² = 0 + 2 × 3.0 × 24 = 144, so ω_f = 12 rad·s⁻¹. This equation is handy when the time is not given."
+    },
+    {
+      "id": "rt5.s3.q1",
+      "type": "exercise",
+      "question": "A wheel starts from rest with α = 3.0 rad·s⁻² and turns through 24 rad. What is its final angular velocity?",
+      "options": [
+        "12 rad·s⁻¹",
+        "72 rad·s⁻¹",
+        "144 rad·s⁻¹"
+      ],
+      "answer": 0,
+      "right": "Correct. ω² = 2 × 3.0 × 24 = 144, so ω = 12 rad·s⁻¹.",
+      "wrong": "Not quite. Find ω² = 2αθ = 144 first, then take the square root to get 12 rad·s⁻¹."
+    },
+    {
+      "id": "rt5.s4",
+      "type": "section",
+      "text": "Common mistakes"
+    },
+    {
+      "id": "rt5.s4.p1",
+      "type": "text",
+      "text": "Using rpm or degrees in these equations gives wrong answers, so convert to rad·s⁻¹ and radians first. Another error is forgetting to take the square root at the end of the ω² equation. Also check the sign of α: slowing a positive rotation needs a negative α."
+    },
+    {
+      "id": "rt5.s4.q1",
+      "type": "exercise",
+      "question": "A student has a rotation speed in rpm. What should they do before using the equations?",
+      "options": [
+        "Convert it to rad·s⁻¹",
+        "Use it directly",
+        "Convert it to degrees per minute"
+      ],
+      "answer": 0,
+      "right": "Correct. The equations require radians and seconds.",
+      "wrong": "Not quite. The equations are in SI units, so convert rpm to rad·s⁻¹ first."
+    },
+    {
+      "id": "rt5.s5",
+      "type": "section",
+      "text": "Summary"
+    },
+    {
+      "id": "rt5.s5.p1",
+      "type": "text",
+      "text": "Angular acceleration is α = Δω / Δt, in rad·s⁻²."
+    },
+    {
+      "id": "rt5.s5.p2",
+      "type": "text",
+      "text": "For constant α: ω_f = ω_i + α × t, θ = ω_i × t + (1/2) × α × t², and ω_f² = ω_i² + 2 × α × θ."
+    },
+    {
+      "id": "rt5.s5.p3",
+      "type": "text",
+      "text": "These match the straight-line equations, with θ, ω and α in place of x, v and a."
+    }
+  ]
+}

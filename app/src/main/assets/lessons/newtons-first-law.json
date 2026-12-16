@@ -1,0 +1,252 @@
+{
+  "id": "newtons-first-law",
+  "title": "Newton's first law and equilibrium",
+  "stage": "Classical Mechanics",
+  "blocks": [
+    {
+      "id": "nl2.s0",
+      "type": "section",
+      "text": "Objects keep doing what they are doing"
+    },
+    {
+      "id": "nl2.s0.p1",
+      "type": "text",
+      "text": "A puck sliding on ice slows down very slowly, and the smoother the ice, the farther it travels. Imagine ice with no friction at all: the puck would keep moving at the same velocity forever."
+    },
+    {
+      "id": "nl2.s0.p2",
+      "type": "text",
+      "text": "Newton's first law states that an object stays at rest, or keeps moving at constant velocity along a straight line, unless a non-zero net force acts on it. This tendency to resist changes in motion is called inertia."
+    },
+    {
+      "id": "nl2.s0.q1",
+      "type": "exercise",
+      "question": "According to Newton's first law, what happens to a moving object with zero net force on it?",
+      "options": [
+        "It keeps moving at constant velocity",
+        "It gradually slows to a stop",
+        "It speeds up steadily"
+      ],
+      "answer": 0,
+      "right": "Correct. With zero net force the velocity stays constant, in both size and direction.",
+      "wrong": "Not quite. Slowing down needs a force such as friction; with zero net force, velocity does not change."
+    },
+    {
+      "id": "nl2.s1",
+      "type": "section",
+      "text": "Zero net force means zero acceleration"
+    },
+    {
+      "id": "nl2.s1.p1",
+      "type": "text",
+      "text": "Constant velocity means zero acceleration. So the first law can be written as a statement about net force and acceleration."
+    },
+    {
+      "id": "nl2.s1.e1",
+      "type": "equation",
+      "latex": "F_{net} = 0",
+      "caption": "When the net force is zero, acceleration is zero and velocity stays constant."
+    },
+    {
+      "id": "nl2.s1.p2",
+      "type": "text",
+      "text": "An object in this situation is in equilibrium. Rest is one kind of equilibrium; moving at constant velocity in a straight line is another."
+    },
+    {
+      "id": "nl2.s1.q1",
+      "type": "exercise",
+      "question": "Which situation describes an object in equilibrium?",
+      "options": [
+        "A car moving at a steady 20 m·s⁻¹ along a straight level road",
+        "A ball at the top of its path after being thrown upward",
+        "A car speeding up from a traffic light"
+      ],
+      "answer": 0,
+      "right": "Correct. A steady velocity means zero acceleration, so the net force is zero.",
+      "wrong": "Not quite. The ball at the top and the speeding car are both accelerating, so their net force is not zero."
+    },
+    {
+      "id": "nl2.s2",
+      "type": "section",
+      "text": "Inertia and mass"
+    },
+    {
+      "id": "nl2.s2.p1",
+      "type": "text",
+      "text": "Mass measures inertia. A larger mass is harder to start moving, harder to stop, and harder to turn. This is why an empty shopping trolley is easier to push than a full one."
+    },
+    {
+      "id": "nl2.s2.p2",
+      "type": "text",
+      "text": "A common misconception is that a force is needed to keep an object moving. A force is needed to change motion. A car at constant speed needs a forward force from the engine only to balance the backward drag; the net force is still zero."
+    },
+    {
+      "id": "nl2.s2.q1",
+      "type": "exercise",
+      "question": "A car cruises at constant velocity. What can you say about the forward engine force and the backward resistive forces?",
+      "options": [
+        "They balance, so the net force is zero",
+        "The engine force is greater than the resistive forces",
+        "The resistive forces are zero"
+      ],
+      "answer": 0,
+      "right": "Correct. Constant velocity means zero net force, so the forces are equal in size and opposite.",
+      "wrong": "Not quite. If the engine force were larger, the car would accelerate."
+    },
+    {
+      "id": "nl2.s3",
+      "type": "section",
+      "text": "Equilibrium in practice"
+    },
+    {
+      "id": "nl2.s3.p1",
+      "type": "text",
+      "text": "To solve an equilibrium problem, choose a positive direction, write the sum of the signed forces, and set it equal to zero. This lets you find an unknown force."
+    },
+    {
+      "id": "nl2.s4",
+      "type": "section",
+      "text": "Worked examples"
+    },
+    {
+      "id": "nl2.s4.p1",
+      "type": "text",
+      "text": "Worked example 1 (a hanging lamp): A 5.0 kg lamp hangs at rest from a cable. Its weight is (5.0 kg)(9.8 m·s⁻²) = 49 N downward. Find the tension in the cable."
+    },
+    {
+      "id": "nl2.s4.p2",
+      "type": "text",
+      "text": "The lamp is at rest, so the net force is zero. Taking up as positive: T + (-49 N) = 0, so T = +49 N."
+    },
+    {
+      "id": "nl2.s4.q1",
+      "type": "exercise",
+      "question": "A 5.0 kg lamp (weight 49 N) hangs at rest from a cable. What is the tension in the cable?",
+      "options": [
+        "49 N",
+        "5.0 N",
+        "98 N"
+      ],
+      "answer": 0,
+      "right": "Correct. At rest, T balances the 49 N weight.",
+      "wrong": "Not quite. For equilibrium the upward tension must equal the 49 N weight."
+    },
+    {
+      "id": "nl2.s4.p3",
+      "type": "text",
+      "text": "Worked example 2 (constant velocity): A crate is pushed across a floor at constant velocity. Friction on the crate is 30 N opposite to its motion. Find the push."
+    },
+    {
+      "id": "nl2.s4.p4",
+      "type": "text",
+      "text": "Constant velocity means zero net force. Taking the motion direction as positive: F_push + (-30 N) = 0, so F_push = +30 N."
+    },
+    {
+      "id": "nl2.s4.q2",
+      "type": "exercise",
+      "question": "A crate slides at constant velocity while friction on it is 30 N. How large is the push?",
+      "options": [
+        "30 N",
+        "0 N",
+        "60 N"
+      ],
+      "answer": 0,
+      "right": "Correct. The push equals the friction, so the net force is zero.",
+      "wrong": "Not quite. Constant velocity requires the push to balance friction exactly: 30 N."
+    },
+    {
+      "id": "nl2.s4.p5",
+      "type": "text",
+      "text": "Worked example 3 (finding a missing force): Three forces act on an object in equilibrium along a line: +12 N, -5 N, and an unknown force F."
+    },
+    {
+      "id": "nl2.s4.p6",
+      "type": "text",
+      "text": "The net force is zero: +12 N + (-5 N) + F = 0, so +7 N + F = 0 and F = -7 N. The unknown force is 7 N in the negative direction."
+    },
+    {
+      "id": "nl2.s4.q3",
+      "type": "exercise",
+      "question": "Forces of +12 N, -5 N, and an unknown force F act on an object in equilibrium. What is F?",
+      "options": [
+        "-7 N",
+        "+7 N",
+        "-17 N"
+      ],
+      "answer": 0,
+      "right": "Correct. 12 - 5 + F = 0 gives F = -7 N.",
+      "wrong": "Not quite. Add the known forces (+7 N) and choose F so the total is zero: F = -7 N."
+    },
+    {
+      "id": "nl2.s4.p7",
+      "type": "text",
+      "text": "Worked example 4 (inertia in daily life): A bus brakes suddenly and passengers lurch forward. No force pushes them forward. Their bodies tend to keep moving at the old velocity while the bus slows beneath them."
+    },
+    {
+      "id": "nl2.s4.q4",
+      "type": "exercise",
+      "question": "Why do passengers lurch forward when a bus brakes suddenly?",
+      "options": [
+        "Their bodies tend to keep their original velocity because of inertia",
+        "A forward force pushes them",
+        "Their mass increases when the bus brakes"
+      ],
+      "answer": 0,
+      "right": "Correct. Inertia keeps them moving forward while the bus slows down.",
+      "wrong": "Not quite. No new forward force appears; inertia keeps their velocity unchanged until a force acts."
+    },
+    {
+      "id": "nl2.s5",
+      "type": "section",
+      "text": "Common mistakes"
+    },
+    {
+      "id": "nl2.s5.p1",
+      "type": "text",
+      "text": "Saying that a moving object must have a net force on it is the most common error. Constant velocity means zero net force."
+    },
+    {
+      "id": "nl2.s5.p2",
+      "type": "text",
+      "text": "Saying that zero net force means the object is at rest ignores constant-velocity motion. Zero net force allows both rest and constant velocity."
+    },
+    {
+      "id": "nl2.s5.p3",
+      "type": "text",
+      "text": "Forgetting to give forces signs causes balancing errors. Choose a positive direction and write each force with its sign before adding."
+    },
+    {
+      "id": "nl2.s5.q1",
+      "type": "exercise",
+      "question": "A hockey puck slides on frictionless ice at constant velocity. What is the net force on it along its direction of motion?",
+      "options": [
+        "Zero",
+        "Equal to its weight",
+        "Equal to its mass"
+      ],
+      "answer": 0,
+      "right": "Correct. Constant velocity means zero net force.",
+      "wrong": "Not quite. Without friction nothing changes its velocity, so the net force is zero."
+    },
+    {
+      "id": "nl2.s6",
+      "type": "section",
+      "text": "Summary"
+    },
+    {
+      "id": "nl2.s6.p1",
+      "type": "text",
+      "text": "Newton's first law: with zero net force, an object stays at rest or keeps a constant velocity."
+    },
+    {
+      "id": "nl2.s6.p2",
+      "type": "text",
+      "text": "Mass measures inertia, the resistance to a change in motion."
+    },
+    {
+      "id": "nl2.s6.p3",
+      "type": "text",
+      "text": "To use equilibrium, choose a positive direction and set the sum of the signed forces to zero."
+    }
+  ]
+}

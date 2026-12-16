@@ -1,0 +1,137 @@
+{
+  "id": "refraction-and-snells-law",
+  "title": "Refraction and Snell's Law",
+  "stage": "Waves, Sound & Optics",
+  "blocks": [
+    {
+      "id": "op2.s1",
+      "type": "section",
+      "text": "Optical density and refractive index"
+    },
+    {
+      "id": "op2.s1.p1",
+      "type": "text",
+      "text": "Place a straight pencil diagonally in a clear glass of water and look from the side: the pencil appears sharply bent or broken right at the water surface. This bending of light as it passes obliquely from one transparent medium into another is called refraction, and it occurs because light changes speed when entering a medium of different optical density."
+    },
+    {
+      "id": "refraction-and-snells-law.dia",
+      "type": "diagram",
+      "shapes": "L 5 30 95 30;D 50 5 50 55;A 22 5 50 30;A 50 30 64 55;T 15 25 air;T 15 36 water;T 43 14 θ1;T 54 47 θ2",
+      "caption": "Entering the slower medium, the ray bends towards the normal."
+    },
+    {
+      "id": "op2.s1.p2",
+      "type": "text",
+      "text": "In a vacuum, light travels at its universal maximum speed c = 3.00 × 10⁸ m·s⁻¹. Inside transparent materials such as air, water, glass, or diamond, interactions with atoms slow light down to a lower speed v. The refractive index (symbol n, a dimensionless number always ≥ 1) measures how much a material slows light down relative to a vacuum:"
+    },
+    {
+      "id": "op2.s1.e1",
+      "type": "equation",
+      "latex": "n = c / v",
+      "caption": "Refractive index n equals speed of light in vacuum divided by speed of light in the medium."
+    },
+    {
+      "id": "op2.s1.p3",
+      "type": "text",
+      "text": "Common refractive indices in Siyavula Physical Sciences include: vacuum n = 1.000, air n ≈ 1.00 (1.0003), water n = 1.33, crown glass n = 1.50–1.52, perspex n = 1.49, and diamond n = 2.42. Worked example 1 (speed of light in glass): In crown glass with n = 1.50, light travels at v = c / n = (3.00 × 10⁸ m·s⁻¹) / 1.50 = 2.00 × 10⁸ m·s⁻¹. Remember that as light enters glass from air, its speed v decreases and its wavelength λ = v / f shortens proportionally, while its frequency f (and colour) remains unchanged!"
+    },
+    {
+      "id": "op2.s1.q1",
+      "type": "exercise",
+      "question": "Diamond has a refractive index of n = 2.42. What is the speed of light inside a diamond (c = 3.00 × 10⁸ m·s⁻¹)?",
+      "options": [
+        "1.24 × 10⁸ m·s⁻¹",
+        "7.26 × 10⁸ m·s⁻¹",
+        "2.42 × 10⁸ m·s⁻¹"
+      ],
+      "answer": 0,
+      "right": "Correct. Using v = c / n = (3.00 × 10⁸) / 2.42 ≈ 1.24 × 10⁸ m·s⁻¹.",
+      "wrong": "Not quite. Divide the vacuum speed of light (3.00 × 10⁸ m·s⁻¹) by the refractive index (2.42)."
+    },
+    {
+      "id": "op2.s2",
+      "type": "section",
+      "text": "Snell's Law and bending direction"
+    },
+    {
+      "id": "op2.s2.p1",
+      "type": "text",
+      "text": "When a light ray crosses a boundary between medium 1 (refractive index n_1) and medium 2 (refractive index n_2), the angle of incidence θ_1 and the angle of refraction θ_2—both measured from the normal—obey Snell's law:"
+    },
+    {
+      "id": "op2.s2.e1",
+      "type": "equation",
+      "latex": "n_1 \\times \\sin θ_1 = n_2 \\times \\sin θ_2",
+      "caption": "Snell's law of refraction across a boundary between two optical media."
+    },
+    {
+      "id": "op2.s2.p2",
+      "type": "text",
+      "text": "Snell's law immediately gives two intuitive directional rules: (1) Optically less dense to optically denser (n_1 < n_2, such as air into water or glass): light slows down and bends TOWARD the normal (θ_2 < θ_1). (2) Optically denser to optically less dense (n_1 > n_2, such as water or glass into air): light speeds up and bends AWAY from the normal (θ_2 > θ_1). (3) Normal incidence (θ_1 = 0°): a ray hitting the boundary straight along the normal passes straight through without bending (θ_2 = 0°), although its speed and wavelength still change!"
+    },
+    {
+      "id": "op2.s2.p3",
+      "type": "text",
+      "text": "Worked example 2 (air into glass): A ray of light in air (n_1 = 1.00) strikes a flat glass block (n_2 = 1.50) at an angle of incidence θ_1 = 30.0° to the normal. Find the angle of refraction θ_2 inside the glass. Apply Snell's law: 1.00 × sin 30.0° = 1.50 × sin θ_2. Since sin 30.0° = 0.500, we get 0.500 = 1.50 × sin θ_2, so sin θ_2 = 0.500 / 1.50 = 0.3333. Taking the inverse sine gives θ_2 = 19.5°. Because glass is optically denser than air, θ_2 (19.5°) is smaller than θ_1 (30.0°), confirming the ray bent toward the normal."
+    },
+    {
+      "id": "op2.s2.q1",
+      "type": "exercise",
+      "question": "A ray of light passes from water (n_1 = 1.33) into air (n_2 = 1.00) at an angle of incidence θ_1 = 22.0° to the normal. How does the refracted ray behave in air?",
+      "options": [
+        "It speeds up and bends away from the normal (θ_2 ≈ 29.9°)",
+        "It slows down and bends toward the normal (θ_2 ≈ 16.4°)",
+        "It travels straight along the normal without bending"
+      ],
+      "answer": 0,
+      "right": "Correct. Entering a lower refractive index medium speeds light up and bends it away from the normal: sin θ_2 = 1.33 × sin 22.0° ≈ 0.498, so θ_2 ≈ 29.9°.",
+      "wrong": "Not quite. Air has a lower refractive index (1.00) than water (1.33), so light speeds up and bends away from the normal (θ_2 > θ_1)."
+    },
+    {
+      "id": "op2.s3",
+      "type": "section",
+      "text": "Apparent depth"
+    },
+    {
+      "id": "op2.s3.p1",
+      "type": "text",
+      "text": "Refraction also explains why a swimming pool looks shallower than it really is. Light rays rising from a coin at the bottom of a pool bend away from the normal as they exit the water into air; your eyes trace those rays back to a higher virtual position, making the apparent depth roughly three-quarters of the true depth in water."
+    },
+    {
+      "id": "op2.s3b",
+      "type": "section",
+      "text": "Worked example: Tracing a ray through a parallel-sided glass slab"
+    },
+    {
+      "id": "op2.s3b.p1",
+      "type": "text",
+      "text": "When a light ray in air (n_1 = 1.00) enters a flat, parallel-sided rectangular block of glass (n_2 = 1.50) at θ_1 = 40.0°, it bends toward the normal at sin θ_2 = (1.00 × sin 40.0°) / 1.50 = 0.6428 / 1.50 = 0.4285, giving θ_2 = 25.4°. When that internal ray strikes the opposite parallel face of the glass block to exit back into air, alternate interior angles make its new angle of incidence inside the glass equal to 25.4°. Applying Snell's law again gives 1.50 × sin 25.4° = 1.00 × sin θ_exit, so θ_exit = 40.0°—the emerging ray is parallel to the original incoming ray, simply shifted sideways (laterally displaced)!"
+    },
+    {
+      "id": "op2.s3.q1",
+      "type": "exercise",
+      "question": "A light ray travels from air (n = 1.00) into an unknown liquid at θ_1 = 45.0° and refracts at θ_2 = 30.0°. Given sin 45° ≈ 0.707 and sin 30° = 0.500, what is the refractive index of the liquid?",
+      "options": [
+        "1.41",
+        "0.71",
+        "1.50"
+      ],
+      "answer": 0,
+      "right": "Correct. Using n_2 = (n_1 × sin 45°) / sin 30° = (1.00 × 0.707) / 0.500 = 1.41.",
+      "wrong": "Not quite. Rearrange Snell's law: n_2 = n_1 × sin θ_1 / sin θ_2 = 0.707 / 0.500 = 1.41."
+    },
+    {
+      "id": "op2.s3.q2",
+      "type": "exercise",
+      "question": "A ray of light strikes a water surface perpendicularly along the normal (θ_1 = 0°). What happens as it enters the water?",
+      "options": [
+        "It slows down and its wavelength shortens, but its direction does not bend (θ_2 = 0°)",
+        "It reflects completely back into the air",
+        "It bends by 45° from the normal"
+      ],
+      "answer": 0,
+      "right": "Correct. Since sin 0° = 0, Snell's law gives sin θ_2 = 0 (θ_2 = 0°)—no change in direction, though speed and wavelength both decrease.",
+      "wrong": "Not quite. At normal incidence (θ_1 = 0°), sin 0° = 0 forces θ_2 = 0°, so the ray continues straight without bending."
+    }
+  ]
+}

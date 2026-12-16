@@ -1,0 +1,120 @@
+{
+  "id": "states-of-matter-and-kinetic-theory",
+  "title": "States of Matter and the Kinetic Molecular Theory",
+  "stage": "Matter & Materials",
+  "blocks": [
+    {
+      "id": "mt1.s1",
+      "type": "section",
+      "text": "The Kinetic Molecular Theory of Matter"
+    },
+    {
+      "id": "mt1.s1.p1",
+      "type": "text",
+      "text": "Every substance around you—whether a block of ice, a glass of liquid water, or invisible steam in the air—is built from vast numbers of microscopic particles (atoms, ions, or molecules) in perpetual motion. In Siyavula Physical Sciences, the kinetic molecular theory (KMT) explains the macroscopic properties of solids, liquids, and gases using four foundational postulates: (1) All matter consists of tiny particles with empty spaces between them. (2) These particles are in continuous, random motion and therefore possess kinetic energy. (3) The average kinetic energy of the particles is directly proportional to the absolute (Kelvin) temperature of the substance—heating a substance makes its particles move faster. (4) Intermolecular forces of attraction act between particles, pulling them closer together as separation decreases."
+    },
+    {
+      "id": "mt1.s1.p2",
+      "type": "text",
+      "text": "Comparing the three classical states of matter shows how particle spacing, motion, and intermolecular forces determine physical behaviour: (1) In a solid, strong intermolecular forces hold particles tightly packed in a fixed, orderly crystal lattice; particles vibrate back and forth around fixed equilibrium positions, giving solids a definite shape, definite volume, and near-incompressibility. (2) In a liquid, particles remain closely packed together (so liquids still have a definite volume and are nearly incompressible), yet intermolecular forces are weak enough to let particles slide and roll past one another, allowing liquids to flow and take the shape of their container. (3) In a gas, particles are separated by vast empty spaces compared with their own size, intermolecular forces are negligible, and particles dart at high speeds in straight lines between elastic collisions—allowing gases to expand to fill any container and compress easily under pressure."
+    },
+    {
+      "id": "mt1.s1.q1",
+      "type": "exercise",
+      "question": "According to the kinetic molecular theory, what happens to the particles of a substance when its absolute temperature increases?",
+      "options": [
+        "The average kinetic energy and speed of the particles increase",
+        "The individual atoms expand to double their physical diameter",
+        "Intermolecular attractive forces grow stronger and lock particles in place"
+      ],
+      "answer": 0,
+      "right": "Correct. Temperature is a macroscopic measure of the average translational kinetic energy of the particles in a substance.",
+      "wrong": "Not quite. Heating increases the average kinetic energy (motion) of the particles; the individual atoms themselves do not swell in size."
+    },
+    {
+      "id": "mt1.s2",
+      "type": "section",
+      "text": "Phase changes, heating curves, and latent heat"
+    },
+    {
+      "id": "mt1.s2.p1",
+      "type": "text",
+      "text": "When heat energy is supplied steadily to a block of ice starting at -20 °C until it becomes steam at 120 °C, plotting temperature against time produces a stepped heating curve with flat horizontal plateaus at 0 °C (melting) and 100 °C (boiling). During the sloped segments, added heat increases the average kinetic energy of the water molecules, raising the temperature. During the flat horizontal plateaus at 0 °C and 100 °C, however, temperature remains completely constant even though heat is still flowing into the substance!"
+    },
+    {
+      "id": "mt1.s2.p2",
+      "type": "text",
+      "text": "Where does that added energy go during a phase change if kinetic energy stays constant? It is absorbed as intermolecular potential energy (latent heat) to overcome and break the attractive intermolecular bonds holding particles in a rigid solid lattice (melting/fusion) or holding liquid molecules together against atmospheric pressure (boiling/vaporisation). Conversely, during freezing or condensation, particles lock closer together and release latent heat into the surroundings while temperature stays constant."
+    },
+    {
+      "id": "mt1.s2.e1",
+      "type": "equation",
+      "latex": "E_{total} = E_k + E_p",
+      "caption": "Internal energy equals particle kinetic energy (temperature) plus intermolecular potential energy (phase)."
+    },
+    {
+      "id": "mt1.s2.p3",
+      "type": "text",
+      "text": "Worked example (evaporation cooling): Why does dabbing rubbing alcohol or water onto your skin make you feel cool as it evaporates? Even below the boiling point, molecules in a liquid have a wide spread of speeds. The fastest-moving, highest-kinetic-energy molecules near the surface escape into the air as vapour, lowering the average kinetic energy—and therefore the temperature—of the remaining liquid on your skin."
+    },
+    {
+      "id": "mt1.s2.q1",
+      "type": "exercise",
+      "question": "During the melting of pure ice at 0 °C, heat is continuously supplied yet the temperature remains constant at 0 °C. What happens to the energy absorbed?",
+      "options": [
+        "It increases intermolecular potential energy by breaking rigid bonds in the crystal lattice",
+        "It increases the average kinetic energy of the water molecules",
+        "It is destroyed without changing the internal energy of the ice"
+      ],
+      "answer": 0,
+      "right": "Correct. During a phase change, absorbed latent heat goes into breaking intermolecular attractions (raising potential energy) rather than increasing kinetic energy (temperature).",
+      "wrong": "Not quite. Constant temperature means average kinetic energy stays constant; the absorbed heat overcomes intermolecular forces to convert solid to liquid."
+    },
+    {
+      "id": "mt1.s3",
+      "type": "section",
+      "text": "Diffusion and Brownian motion"
+    },
+    {
+      "id": "mt1.s3.p1",
+      "type": "text",
+      "text": "Brownian motion—the erratic jittering of microscopic pollen grains suspended in water—and diffusion—the spontaneous spreading of perfume scent across a quiet room—provide direct visual evidence that fluid molecules are in constant, random thermal motion. Gases diffuse much faster than liquids because gas molecules move faster and travel farther between collisions."
+    },
+    {
+      "id": "mt1.s3b",
+      "type": "section",
+      "text": "Worked example: Interpreting a complete heating curve from ice to steam"
+    },
+    {
+      "id": "mt1.s3b.p1",
+      "type": "text",
+      "text": "Trace five distinct stages on the temperature-versus-time heating graph of 100 g of pure water heated at a steady rate at standard atmospheric pressure: Stage AB (-15 °C to 0 °C): solid ice warms up as vibrational kinetic energy rises. Stage BC (flat at 0 °C): ice melts into liquid water; temperature stays fixed at 0 °C while absorbed latent heat of fusion breaks rigid hydrogen-bond lattice positions. Stage CD (0 °C to 100 °C): liquid water warms up as molecular translational kinetic energy rises. Stage DE (flat at 100 °C): liquid water boils into steam; temperature stays fixed at 100 °C while a much larger latent heat of vaporisation separates molecules completely against atmospheric pressure. Stage EF (above 100 °C): steam heats further as gas molecules move even faster."
+    },
+    {
+      "id": "mt1.s3.q1",
+      "type": "exercise",
+      "question": "Why are gases easily compressed into a small cylinder whereas liquids and solids are virtually incompressible?",
+      "options": [
+        "Gas particles are separated by large empty spaces compared with their size, whereas liquid and solid particles are already packed tightly together",
+        "Gas molecules shrink when squeezed, whereas solid atoms are rigid",
+        "Gas particles exert strong repulsive forces only at large distances"
+      ],
+      "answer": 0,
+      "right": "Correct. Compressing a gas simply reduces the large empty gaps between widely separated molecules.",
+      "wrong": "Not quite. Particles in solids and liquids are already touching closely, leaving almost no empty space to squeeze out."
+    },
+    {
+      "id": "mt1.s3.q2",
+      "type": "exercise",
+      "question": "Which phase change releases latent heat to the surroundings while temperature remains constant?",
+      "options": [
+        "Condensation of steam into liquid water at 100 °C",
+        "Boiling of liquid water into steam at 100 °C",
+        "Sublimation of dry ice directly into carbon dioxide gas"
+      ],
+      "answer": 0,
+      "right": "Correct. Condensing gas into liquid forms closer intermolecular bonds, releasing latent heat into the surroundings at constant temperature.",
+      "wrong": "Not quite. Melting, boiling, and sublimation all absorb energy to separate particles; condensation and freezing release energy."
+    }
+  ]
+}

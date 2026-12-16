@@ -1,0 +1,126 @@
+{
+  "id": "electric-charge-and-quantisation",
+  "title": "Electric Charge, Conservation and Quantisation",
+  "stage": "Electricity & Magnetism",
+  "blocks": [
+    {
+      "id": "el1.s1",
+      "type": "section",
+      "text": "Electric charge and methods of charging"
+    },
+    {
+      "id": "el1.s1.p1",
+      "type": "text",
+      "text": "Rub a dry plastic ruler vigorously with a woollen cloth and hold it near tiny scraps of paper: the scraps leap upward and cling to the ruler. This everyday effect reveals a fundamental property of matter called electric charge (symbol Q, measured in coulombs, C). Every atom contains positively charged protons fixed inside its dense nucleus, neutral neutrons, and negatively charged electrons orbiting outside the nucleus. In a neutral object, the number of protons equals the number of electrons, so the net charge is zero."
+    },
+    {
+      "id": "el1.s1.p2",
+      "type": "text",
+      "text": "Objects become electrically charged solely by the transfer of negatively charged electrons—protons remain locked inside atomic nuclei in solids. An object that gains excess electrons becomes negatively charged, while an object that loses electrons is left with an excess of positive protons and becomes positively charged. Like charges repel each other (positive repels positive; negative repels negative), whereas opposite charges attract each other (positive attracts negative). A charged object can also attract a small neutral insulator through polarisation: the external charge slightly shifts the electron clouds inside the neutral molecules, pulling the opposite-sign side closer."
+    },
+    {
+      "id": "el1.s1.p3",
+      "type": "text",
+      "text": "Siyavula Physical Sciences highlights three ways to charge objects: (1) Charging by friction (triboelectric charging): rubbing two different insulators together transfers electrons from the material with weaker electron affinity to the material with stronger electron affinity—for example, rubbing a Perspex rod with silk transfers electrons from the Perspex onto the silk, leaving the Perspex positive and the silk negative. (2) Charging by conduction (contact): touching a charged conductor to a neutral conductor allows electrons to flow directly until both share the same sign of charge. (3) Charging by induction: bringing a charged rod near (without touching) a neutral insulated conductor separates charges inside it; briefly earthing (grounding) the far side lets electrons enter or leave from Earth, leaving the conductor permanently charged with the OPPOSITE sign once the earth wire and rod are removed."
+    },
+    {
+      "id": "el1.s1.q1",
+      "type": "exercise",
+      "question": "When a glass rod is rubbed with a silk cloth, the glass rod acquires a net positive charge. What happened at the atomic level?",
+      "options": [
+        "Electrons were transferred from the glass rod onto the silk cloth",
+        "Protons moved from the silk cloth onto the glass rod",
+        "New positive charges were created inside the glass by friction"
+      ],
+      "answer": 0,
+      "right": "Correct. Only electrons move during friction charging; losing negatively charged electrons leaves the glass with an excess of positive protons.",
+      "wrong": "Not quite. Protons stay fixed in atomic nuclei, and charge cannot be created from nothing—electrons transferred from the glass to the silk."
+    },
+    {
+      "id": "el1.s2",
+      "type": "section",
+      "text": "Principle of Conservation of Electric Charge"
+    },
+    {
+      "id": "el1.s2.p1",
+      "type": "text",
+      "text": "The principle of conservation of electric charge states that the net electric charge of an isolated system remains constant during any physical process—charge cannot be created or destroyed, only transferred from one object to another. When two identical conducting spheres carrying initial charges Q_1 and Q_2 touch each other and are then separated, electrons flow between them until both spheres reach the exact same electrostatic potential and share the total charge equally:"
+    },
+    {
+      "id": "el1.s2.e1",
+      "type": "equation",
+      "latex": "Q_{new} = (Q_1 + Q_2) / 2",
+      "caption": "Final charge on each of two identical conducting spheres after touching and separating."
+    },
+    {
+      "id": "el1.s2.p2",
+      "type": "text",
+      "text": "Worked example 1 (touching identical spheres): Two identical metal spheres on insulated stands carry charges Q_1 = +6.0 μC and Q_2 = -2.0 μC. They are brought into contact and separated. First, compute the total conserved charge: Q_total = +6.0 μC + (-2.0 μC) = +4.0 μC. After separation, each sphere carries Q_new = +4.0 μC / 2 = +2.0 μC. Notice which way electrons moved: sphere 2 went from -2.0 μC to +2.0 μC, meaning it LOST ΔQ = +4.0 μC of negative charge (electrons flowed from sphere 2 onto sphere 1)."
+    },
+    {
+      "id": "el1.s2.q1",
+      "type": "exercise",
+      "question": "Two identical conducting spheres carry charges of +8.0 nC and -12.0 nC. They touch and are separated. What is the final charge on each sphere?",
+      "options": [
+        "-2.0 nC",
+        "+10.0 nC",
+        "-4.0 nC"
+      ],
+      "answer": 0,
+      "right": "Correct. Total charge is +8.0 + (-12.0) = -4.0 nC, which splits equally between the two identical spheres to give -2.0 nC each.",
+      "wrong": "Not quite. Add the signed charges first (+8.0 - 12.0 = -4.0 nC) and divide by 2 for two identical spheres."
+    },
+    {
+      "id": "el1.s3",
+      "type": "section",
+      "text": "Principle of Quantisation of Charge"
+    },
+    {
+      "id": "el1.s3.p1",
+      "type": "text",
+      "text": "Electric charge is not a continuous fluid; it comes in indivisible discrete packets equal to the elementary charge e = 1.6 × 10⁻¹⁹ C (the magnitude of charge on a single electron or proton). The principle of quantisation of charge states that every observable charge Q in nature is an integer multiple n of the elementary charge:"
+    },
+    {
+      "id": "el1.s3.e1",
+      "latex": "Q = n \\times q_e     (q_e = 1.6 \\times 10^{-19}\\,C)",
+      "caption": "Quantisation of charge: n is a whole number of transferred electrons.",
+      "type": "equation"
+    },
+    {
+      "id": "el1.s3.p2",
+      "type": "text",
+      "text": "Worked example 2 (counting transferred electrons): A polythene strip acquires a net charge of Q = -4.8 × 10⁻⁹ C (-4.8 nC) after being rubbed with wool. How many excess electrons did it gain? Dividing the magnitude of charge by q_e gives n = (4.8 × 10⁻⁹ C) / (1.6 × 10⁻¹⁹ C) = 3.0 × 10¹⁰ electrons. Because n must always be an integer, a charge such as 2.4 × 10⁻¹⁹ C (which corresponds to n = 1.5 electrons) can never exist in isolation."
+    },
+    {
+      "id": "el1.s3.p3",
+      "type": "text",
+      "text": "Remember common metric prefixes for charge: 1 mC = 10⁻³ C, 1 μC = 10⁻⁶ C, 1 nC = 10⁻⁹ C, and 1 pC = 10⁻¹² C. Converting into coulombs before dividing by 1.6 × 10⁻¹⁹ C guarantees accurate powers of ten."
+    },
+    {
+      "id": "el1.s3.q1",
+      "type": "exercise",
+      "question": "A metal sphere has a net positive charge of +3.2 × 10⁻¹² C. How many electrons were removed from the neutral sphere?",
+      "options": [
+        "2.0 × 10⁷ electrons",
+        "5.12 × 10⁻³¹ electrons",
+        "2.0 × 10⁻⁷ electrons"
+      ],
+      "answer": 0,
+      "right": "Correct. n = Q / q_e = (3.2 × 10⁻¹²) / (1.6 × 10⁻¹⁹) = 2.0 × 10⁷ electrons removed.",
+      "wrong": "Not quite. Divide the total charge (3.2 × 10⁻¹² C) by the elementary charge (1.6 × 10⁻¹⁹ C)."
+    },
+    {
+      "id": "el1.s3.q2",
+      "type": "exercise",
+      "question": "Which of the following net electric charges is physically IMPOSSIBLE on an isolated oil drop?",
+      "options": [
+        "2.4 × 10⁻¹⁹ C",
+        "3.2 × 10⁻¹⁹ C",
+        "8.0 × 10⁻¹⁹ C"
+      ],
+      "answer": 0,
+      "right": "Correct. Dividing 2.4 × 10⁻¹⁹ C by 1.6 × 10⁻¹⁹ C gives n = 1.5, which violates charge quantisation because fractional electrons cannot exist.",
+      "wrong": "Not quite. Divide each value by 1.6 × 10⁻¹⁹ C: valid charges must yield a whole-number integer n."
+    }
+  ]
+}

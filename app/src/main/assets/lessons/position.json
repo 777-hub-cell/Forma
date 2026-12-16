@@ -90,6 +90,45 @@
       "answer": 0,
       "right": "Correct. The negative sign means 3 m in the opposite direction to positive (to the left).",
       "wrong": "Not quite. Position is measured from the origin (x = 0 m), and the minus sign indicates left."
+    },
+    {
+      "id": "ext.s1",
+      "type": "section",
+      "text": "Frames of reference and coordinate axes"
+    },
+    {
+      "id": "ext.s1.p1",
+      "type": "text",
+      "text": "In Siyavula Physical Sciences, describing where an object is located always begins with choosing a frame of reference. A frame of reference consists of an origin (the zero point, x = 0 m) and a set of chosen directions—usually positive to the right or east, and negative to the left or west. Without an agreed origin and positive direction, a statement like 'the taxi is 40 m away' is incomplete because we do not know 40 m from what landmark or in which direction. Two observers using different origins will assign different position coordinates to the exact same stationary lamppost, yet both descriptions are completely valid as long as each observer stays consistent with their own coordinate axis."
+    },
+    {
+      "id": "ext.s1.e1",
+      "type": "equation",
+      "latex": "x = +25\\,m     or     x = -25\\,m",
+      "caption": "The sign (+ or -) tells us which side of the reference point the object occupies."
+    },
+    {
+      "id": "ext.s1.p2",
+      "type": "text",
+      "text": "Worked example (choosing an origin along a straight street): Imagine a school gate is chosen as the origin x = 0 m along a straight east-west road, with east defined as the positive direction. A tuck shop 35 m east of the gate has position x = +35 m. A bus stop 20 m west of the gate has position x = -20 m. Notice that the minus sign does not mean 'less than zero value'—it is a directional label showing that the bus stop lies on the westward side of the gate. If we instead shift our origin to the bus stop while keeping east positive, the school gate is at x = +20 m and the tuck shop is at x = +55 m. Even though every individual coordinate shifts by +20 m, the separation between the bus stop and the tuck shop remains 55 m in both coordinate systems."
+    },
+    {
+      "id": "ext.s1.p3",
+      "type": "text",
+      "text": "Everyday navigation relies on reference points constantly. When a highway distance board reads 'Polokwane 120 km', the sign post itself is acting as the temporary origin, and the direction along the N1 north defines the positive axis. In laboratory experiments, students often set the photogate or starting line of a dynamics track as x = 0.00 m so that all subsequent measurements along the track are positive numbers. Whenever you solve a kinematics problem, explicitly write down which point is x = 0 and which direction is positive before substituting a single number."
+    },
+    {
+      "id": "ext.s1.q1",
+      "type": "exercise",
+      "question": "Along a straight north-south road, north is chosen as positive and a clinic is at x = 0 m. A library is 80 m south of the clinic, and a stadium is 150 m north of the clinic. What are the positions of the library and stadium?",
+      "options": [
+        "Library: x = -80 m; Stadium: x = +150 m",
+        "Library: x = +80 m; Stadium: x = -150 m",
+        "Library: x = 0 m; Stadium: x = +230 m"
+      ],
+      "answer": 0,
+      "right": "Correct. South is opposite to the positive north direction, so 80 m south is x = -80 m and 150 m north is x = +150 m.",
+      "wrong": "Not quite. Since north is positive and the clinic is x = 0 m, positions south of the clinic carry a negative sign."
     }
   ]
 }

@@ -1,0 +1,588 @@
+{
+  "blueprint": {
+    "id": "bp-transverse-longitudinal-waves",
+    "scopeType": "chapter",
+    "scopeId": "transverse-longitudinal-waves",
+    "questionCount": 12,
+    "timeLimitMinutes": null,
+    "passMark": 9,
+    "sections": [
+      {
+        "title": "Conceptual Understanding",
+        "category": "CONCEPTUAL_UNDERSTANDING",
+        "count": 5,
+        "marksEach": 1
+      },
+      {
+        "title": "Calculations & Applications",
+        "category": "CALCULATION",
+        "count": 7,
+        "marksEach": 1
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "q-wav-01",
+      "version": 1,
+      "objectives": [
+        "obj-wav-1"
+      ],
+      "category": "CONCEPTUAL_UNDERSTANDING",
+      "answerFormat": "MULTIPLE_CHOICE",
+      "difficulty": "easy",
+      "marks": 1,
+      "uses": [
+        "PRACTICE",
+        "CHAPTER"
+      ],
+      "prompt": "Two pulses travelling in opposite directions along the same stretched string overlap briefly. What happens after they pass through each other?",
+      "answer": {
+        "options": [
+          {
+            "id": "a",
+            "text": "Both pulses continue with their original shapes, amplitudes, and speeds unchanged"
+          },
+          {
+            "id": "b",
+            "text": "Both pulses reflect back in the directions they came from"
+          },
+          {
+            "id": "c",
+            "text": "The smaller pulse is destroyed by the larger pulse"
+          }
+        ],
+        "correctOptionId": "a"
+      },
+      "hints": [
+        "Pulses pass through one another without altering each other."
+      ],
+      "solution": [
+        "By the principle of superposition, displacements add only while the pulses overlap.",
+        "Once separated, each pulse resumes its original shape, amplitude, and velocity."
+      ]
+    },
+    {
+      "id": "q-wav-02",
+      "version": 1,
+      "objectives": [
+        "obj-wav-2"
+      ],
+      "category": "CONCEPTUAL_UNDERSTANDING",
+      "answerFormat": "MULTIPLE_CHOICE",
+      "difficulty": "easy",
+      "marks": 1,
+      "uses": [
+        "PRACTICE",
+        "CHAPTER"
+      ],
+      "prompt": "In a transverse wave, how do particles of the medium vibrate relative to the direction of wave propagation?",
+      "answer": {
+        "options": [
+          {
+            "id": "a",
+            "text": "Perpendicular to the direction in which the wave travels"
+          },
+          {
+            "id": "b",
+            "text": "Parallel to the direction in which the wave travels"
+          },
+          {
+            "id": "c",
+            "text": "In circles around the source without returning to equilibrium"
+          }
+        ],
+        "correctOptionId": "a"
+      },
+      "hints": [
+        "Think of a wave moving horizontally along a rope while a ribbon on the rope moves up and down."
+      ],
+      "solution": [
+        "In a transverse wave, particle disturbance is at right angles (perpendicular) to energy transfer."
+      ]
+    },
+    {
+      "id": "q-wav-03",
+      "version": 1,
+      "objectives": [
+        "obj-wav-2"
+      ],
+      "category": "CONCEPTUAL_UNDERSTANDING",
+      "answerFormat": "MULTIPLE_CHOICE",
+      "difficulty": "medium",
+      "marks": 1,
+      "uses": [
+        "PRACTICE",
+        "CHAPTER"
+      ],
+      "prompt": "Which two points on a continuous transverse wave are guaranteed to be in phase?",
+      "answer": {
+        "options": [
+          {
+            "id": "a",
+            "text": "Two adjacent crests separated by one full wavelength λ"
+          },
+          {
+            "id": "b",
+            "text": "A crest and the next trough separated by λ / 2"
+          },
+          {
+            "id": "c",
+            "text": "An upward-moving equilibrium point and a downward-moving equilibrium point"
+          }
+        ],
+        "correctOptionId": "a"
+      },
+      "hints": [
+        "Points in phase move in the same direction with the same displacement from rest."
+      ],
+      "solution": [
+        "Adjacent crests are one full wavelength apart and share identical displacement and motion."
+      ]
+    },
+    {
+      "id": "q-wav-04",
+      "version": 1,
+      "objectives": [
+        "obj-wav-3"
+      ],
+      "category": "CONCEPTUAL_UNDERSTANDING",
+      "answerFormat": "MULTIPLE_CHOICE",
+      "difficulty": "medium",
+      "marks": 1,
+      "uses": [
+        "PRACTICE",
+        "CHAPTER"
+      ],
+      "prompt": "A wave generator's frequency is doubled while the wave travels in the same uniform medium. How do the wave speed and wavelength change?",
+      "answer": {
+        "options": [
+          {
+            "id": "a",
+            "text": "Wave speed stays constant and wavelength is halved"
+          },
+          {
+            "id": "b",
+            "text": "Wave speed doubles and wavelength stays constant"
+          },
+          {
+            "id": "c",
+            "text": "Both wave speed and wavelength double"
+          }
+        ],
+        "correctOptionId": "a"
+      },
+      "hints": [
+        "Wave speed depends on the medium, and v = f × λ."
+      ],
+      "solution": [
+        "Because the medium is unchanged, v remains constant.",
+        "From λ = v / f, doubling f halves λ."
+      ]
+    },
+    {
+      "id": "q-wav-05",
+      "version": 1,
+      "objectives": [
+        "obj-wav-4"
+      ],
+      "category": "CONCEPTUAL_UNDERSTANDING",
+      "answerFormat": "MULTIPLE_CHOICE",
+      "difficulty": "easy",
+      "marks": 1,
+      "uses": [
+        "PRACTICE",
+        "CHAPTER"
+      ],
+      "prompt": "What is a rarefaction in a longitudinal wave?",
+      "answer": {
+        "options": [
+          {
+            "id": "a",
+            "text": "A region where particles of the medium are spread farther apart than normal at lower pressure"
+          },
+          {
+            "id": "b",
+            "text": "A region where particles are pushed closest together at maximum pressure"
+          },
+          {
+            "id": "c",
+            "text": "The maximum upward displacement of a rope above its rest line"
+          }
+        ],
+        "correctOptionId": "a"
+      },
+      "hints": [
+        "Contrast compressions (high density) with rarefactions (low density)."
+      ],
+      "solution": [
+        "A rarefaction is a low-density, low-pressure region where particles are spread apart."
+      ]
+    },
+    {
+      "id": "q-wav-06",
+      "version": 1,
+      "objectives": [
+        "obj-wav-1"
+      ],
+      "category": "CALCULATION",
+      "answerFormat": "NUMERIC",
+      "difficulty": "easy",
+      "marks": 1,
+      "uses": [
+        "PRACTICE",
+        "CHAPTER"
+      ],
+      "prompt": "A crest pulse of amplitude +6.5 cm meets a trough pulse of amplitude -2.5 cm on a slinky. What is the resultant displacement at the instant their centres coincide?",
+      "params": {
+        "a1": 6.5,
+        "a2": -2.5
+      },
+      "answer": {
+        "valueExpression": "a1 + a2",
+        "unit": "cm",
+        "tolerance": {
+          "relative": 0.01
+        }
+      },
+      "hints": [
+        "Add the two signed displacements algebraically."
+      ],
+      "solution": [
+        "Resultant displacement y = y₁ + y₂ = +6.5 + (-2.5) = 4.0 cm."
+      ]
+    },
+    {
+      "id": "q-wav-07",
+      "version": 1,
+      "objectives": [
+        "obj-wav-2"
+      ],
+      "category": "CALCULATION",
+      "answerFormat": "NUMERIC",
+      "difficulty": "easy",
+      "marks": 1,
+      "uses": [
+        "PRACTICE",
+        "CHAPTER"
+      ],
+      "prompt": "The vertical distance from a trough to a crest on a water wave is 0.48 m. What is the amplitude of the wave?",
+      "params": {
+        "h": 0.48
+      },
+      "answer": {
+        "valueExpression": "h / 2",
+        "unit": "m",
+        "tolerance": {
+          "relative": 0.01
+        }
+      },
+      "hints": [
+        "Trough-to-crest height equals twice the amplitude."
+      ],
+      "solution": [
+        "Amplitude A = (trough-to-crest height) / 2 = 0.48 / 2 = 0.24 m."
+      ]
+    },
+    {
+      "id": "q-wav-08",
+      "version": 1,
+      "objectives": [
+        "obj-wav-2"
+      ],
+      "category": "CALCULATION",
+      "answerFormat": "NUMERIC",
+      "difficulty": "medium",
+      "marks": 1,
+      "uses": [
+        "PRACTICE",
+        "CHAPTER"
+      ],
+      "prompt": "Five consecutive crests of a water wave pass a post, spanning a total distance of 12.0 m from the first crest to the fifth crest. What is the wavelength?",
+      "params": {
+        "d": 12.0,
+        "n": 4.0
+      },
+      "answer": {
+        "valueExpression": "d / n",
+        "unit": "m",
+        "tolerance": {
+          "relative": 0.01
+        }
+      },
+      "hints": [
+        "Count the number of full wavelengths between the 1st and 5th crests."
+      ],
+      "solution": [
+        "From the 1st to the 5th crest there are 5 - 1 = 4 wavelengths.",
+        "λ = 12.0 / 4 = 3.0 m."
+      ]
+    },
+    {
+      "id": "q-wav-09",
+      "version": 1,
+      "objectives": [
+        "obj-wav-3"
+      ],
+      "category": "CALCULATION",
+      "answerFormat": "NUMERIC",
+      "difficulty": "easy",
+      "marks": 1,
+      "uses": [
+        "PRACTICE",
+        "CHAPTER"
+      ],
+      "prompt": "A cork on a pond completes 20 full oscillations in 8.0 s. What is the frequency of the water wave?",
+      "params": {
+        "n": 20.0,
+        "t": 8.0
+      },
+      "answer": {
+        "valueExpression": "n / t",
+        "unit": "Hz",
+        "tolerance": {
+          "relative": 0.01
+        }
+      },
+      "hints": [
+        "Frequency is the number of complete cycles per second: f = N / t."
+      ],
+      "solution": [
+        "f = 20 / 8.0 = 2.5 Hz."
+      ]
+    },
+    {
+      "id": "q-wav-10",
+      "version": 1,
+      "objectives": [
+        "obj-wav-3"
+      ],
+      "category": "CALCULATION",
+      "answerFormat": "NUMERIC",
+      "difficulty": "easy",
+      "marks": 1,
+      "uses": [
+        "PRACTICE",
+        "CHAPTER"
+      ],
+      "prompt": "A periodic wave has a frequency of 40 Hz and a wavelength of 0.35 m. Calculate its speed.",
+      "params": {
+        "f": 40.0,
+        "lam": 0.35
+      },
+      "answer": {
+        "valueExpression": "f * lam",
+        "unit": "m·s⁻¹",
+        "tolerance": {
+          "relative": 0.01
+        }
+      },
+      "hints": [
+        "Use v = f × λ."
+      ],
+      "solution": [
+        "v = 40 × 0.35 = 14 m·s⁻¹."
+      ]
+    },
+    {
+      "id": "q-wav-11",
+      "version": 1,
+      "objectives": [
+        "obj-wav-3"
+      ],
+      "category": "CALCULATION",
+      "answerFormat": "NUMERIC",
+      "difficulty": "medium",
+      "marks": 1,
+      "uses": [
+        "PRACTICE",
+        "CHAPTER"
+      ],
+      "prompt": "A wave travels at 320 m·s⁻¹ with a wavelength of 0.80 m. What is the period of the wave?",
+      "params": {
+        "v": 320.0,
+        "lam": 0.8
+      },
+      "answer": {
+        "valueExpression": "lam / v",
+        "unit": "s",
+        "tolerance": {
+          "relative": 0.01
+        }
+      },
+      "hints": [
+        "First find frequency f = v / λ, then take T = 1 / f."
+      ],
+      "solution": [
+        "f = 320 / 0.80 = 400 Hz.",
+        "T = 1 / 400 = 0.0025 s."
+      ]
+    },
+    {
+      "id": "q-wav-12",
+      "version": 1,
+      "objectives": [
+        "obj-wav-4"
+      ],
+      "category": "CALCULATION",
+      "answerFormat": "NUMERIC",
+      "difficulty": "medium",
+      "marks": 1,
+      "uses": [
+        "PRACTICE",
+        "CHAPTER"
+      ],
+      "prompt": "In a longitudinal wave along a spring, the distance between a compression centre and the very next rarefaction centre is 0.18 m. If the wave speed is 5.4 m·s⁻¹, calculate its frequency.",
+      "params": {
+        "half_lam": 0.18,
+        "v": 5.4
+      },
+      "answer": {
+        "valueExpression": "v / (2 * half_lam)",
+        "unit": "Hz",
+        "tolerance": {
+          "relative": 0.01
+        }
+      },
+      "hints": [
+        "A compression to the adjacent rarefaction is half a wavelength (λ / 2)."
+      ],
+      "solution": [
+        "λ = 2 × 0.18 = 0.36 m.",
+        "f = v / λ = 5.4 / 0.36 = 15 Hz."
+      ]
+    },
+    {
+      "id": "q-standing-waves-and-harmonics-1",
+      "version": 1,
+      "objectives": [
+        "obj-wav-3"
+      ],
+      "category": "CALCULATION",
+      "answerFormat": "NUMERIC",
+      "difficulty": "easy",
+      "marks": 1,
+      "uses": [
+        "PRACTICE",
+        "CHAPTER"
+      ],
+      "prompt": "A 0.8 m string carries waves at 320 m·s⁻¹. Find its fundamental frequency.",
+      "params": {
+        "L": 0.8,
+        "v": 320.0
+      },
+      "answer": {
+        "valueExpression": "v/(2*L)",
+        "unit": "Hz",
+        "tolerance": {
+          "relative": 0.01
+        }
+      },
+      "hints": [
+        "Review the lesson formula and check your units."
+      ],
+      "solution": [
+        "v/(2*L) with the given values = 200 Hz"
+      ]
+    },
+    {
+      "id": "q-standing-waves-and-harmonics-2",
+      "version": 1,
+      "objectives": [
+        "obj-wav-3"
+      ],
+      "category": "CALCULATION",
+      "answerFormat": "NUMERIC",
+      "difficulty": "medium",
+      "marks": 1,
+      "uses": [
+        "PRACTICE",
+        "CHAPTER"
+      ],
+      "prompt": "A pipe closed at one end is 0.75 m long. With sound at 342 m·s⁻¹, find the third harmonic.",
+      "params": {
+        "L": 0.75,
+        "v": 342.0
+      },
+      "answer": {
+        "valueExpression": "3*v/(4*L)",
+        "unit": "Hz",
+        "tolerance": {
+          "relative": 0.01
+        }
+      },
+      "hints": [
+        "Review the lesson formula and check your units."
+      ],
+      "solution": [
+        "3*v/(4*L) with the given values = 342 Hz"
+      ]
+    },
+    {
+      "id": "q-springs-and-pendulums-1",
+      "version": 1,
+      "objectives": [
+        "obj-wav-3"
+      ],
+      "category": "CALCULATION",
+      "answerFormat": "NUMERIC",
+      "difficulty": "easy",
+      "marks": 1,
+      "uses": [
+        "PRACTICE",
+        "CHAPTER"
+      ],
+      "prompt": "A 0.8 kg mass oscillates on a spring with k = 50 N·m⁻¹. Find the period.",
+      "params": {
+        "m": 0.8,
+        "k": 50.0
+      },
+      "answer": {
+        "valueExpression": "2*3.14159265*sqrt(m/k)",
+        "unit": "s",
+        "tolerance": {
+          "relative": 0.01
+        }
+      },
+      "hints": [
+        "Review the lesson formula and check your units."
+      ],
+      "solution": [
+        "2*3.14159265*sqrt(m/k) with the given values = 0.7948 s"
+      ]
+    },
+    {
+      "id": "q-springs-and-pendulums-2",
+      "version": 1,
+      "objectives": [
+        "obj-wav-3"
+      ],
+      "category": "CALCULATION",
+      "answerFormat": "NUMERIC",
+      "difficulty": "medium",
+      "marks": 1,
+      "uses": [
+        "PRACTICE",
+        "CHAPTER"
+      ],
+      "prompt": "Find the period of a 2.5 m simple pendulum (g = 9.8 m·s⁻²).",
+      "params": {
+        "L": 2.5,
+        "g": 9.8
+      },
+      "answer": {
+        "valueExpression": "2*3.14159265*sqrt(L/g)",
+        "unit": "s",
+        "tolerance": {
+          "relative": 0.01
+        }
+      },
+      "hints": [
+        "Review the lesson formula and check your units."
+      ],
+      "solution": [
+        "2*3.14159265*sqrt(L/g) with the given values = 3.173 s"
+      ]
+    }
+  ]
+}

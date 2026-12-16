@@ -1,0 +1,177 @@
+{
+  "id": "elastic-energy-and-combined-springs",
+  "title": "Elastic energy and combined springs",
+  "stage": "Matter & Materials",
+  "blocks": [
+    {
+      "id": "elastic-energy-and-combined-springs.s1",
+      "type": "section",
+      "text": "Elastic energy"
+    },
+    {
+      "id": "elastic-energy-and-combined-springs.s1.p1",
+      "type": "text",
+      "text": "A spring obeying Hooke’s law stores E = ½kx²."
+    },
+    {
+      "id": "elastic-energy-and-combined-springs.dia",
+      "type": "diagram",
+      "shapes": "L 5 5 40 5;L 15 5 15 40;L 30 5 30 40;R 12 40 21 8;L 75 5 75 22;R 71 22 8 8;L 75 30 75 40;R 70 40 10 8;T 22 55 parallel: k1 + k2;T 75 55 series: softer",
+      "caption": "Left, both springs share one load. Right, each spring carries the whole load, so their extensions add."
+    },
+    {
+      "id": "elastic-energy-and-combined-springs.s2",
+      "type": "section",
+      "text": "Combining springs"
+    },
+    {
+      "id": "elastic-energy-and-combined-springs.s2.p1",
+      "type": "text",
+      "text": "In parallel, k = k₁ + k₂. In series, 1/k = 1/k₁ + 1/k₂."
+    },
+    {
+      "id": "elastic-energy-and-combined-springs.more1",
+      "type": "section",
+      "text": "Where the energy comes from"
+    },
+    {
+      "id": "elastic-energy-and-combined-springs.more1.p1",
+      "type": "text",
+      "text": "When you stretch a spring you do work on it. The force is not constant: it starts at zero and rises steadily to kx as the extension reaches x. The work done is therefore the average force, half of kx, multiplied by the distance x. That gives ½kx²."
+    },
+    {
+      "id": "elastic-energy-and-combined-springs.more1.p2",
+      "type": "text",
+      "text": "On a graph of force against extension, this is the area of the triangle under the straight line. The area method is worth remembering because it still works when the graph is curved: count or estimate the area underneath."
+    },
+    {
+      "id": "elastic-energy-and-combined-springs.more1.p3",
+      "type": "text",
+      "text": "Because the extension is squared, doubling the stretch stores four times the energy. Compression counts in the same way as stretching, since the square of a negative displacement is positive."
+    },
+    {
+      "id": "elastic-energy-and-combined-springs.more2",
+      "type": "section",
+      "text": "Getting the energy back"
+    },
+    {
+      "id": "elastic-energy-and-combined-springs.more2.p1",
+      "type": "text",
+      "text": "An elastic spring returns its stored energy when released. A toy dart launcher turns elastic potential energy into kinetic energy. If losses are ignored, ½kx² = ½mv². A vertical launcher turns it into gravitational potential energy, so ½kx² = mgh."
+    },
+    {
+      "id": "elastic-energy-and-combined-springs.more2.p2",
+      "type": "text",
+      "text": "Real springs and rubber bands lose a little energy as heat, so the measured speed or height is slightly lower than the ideal value."
+    },
+    {
+      "id": "elastic-energy-and-combined-springs.more3",
+      "type": "section",
+      "text": "Worked example: a launcher"
+    },
+    {
+      "id": "elastic-energy-and-combined-springs.more3.p1",
+      "type": "text",
+      "text": "A spring with k = 400 N·m⁻¹ is compressed by 0.050 m and fires a 0.020 kg ball horizontally. The stored energy is ½ × 400 × 0.050² = 0.50 J."
+    },
+    {
+      "id": "elastic-energy-and-combined-springs.more3.p2",
+      "type": "text",
+      "text": "Setting ½mv² equal to 0.50 J gives v² = 2 × 0.50 / 0.020 = 50, so v is about 7.1 m·s⁻¹. Always convert centimetres to metres before squaring."
+    },
+    {
+      "id": "elastic-energy-and-combined-springs.more4",
+      "type": "section",
+      "text": "Springs side by side and end to end"
+    },
+    {
+      "id": "elastic-energy-and-combined-springs.more4.p1",
+      "type": "text",
+      "text": "In parallel, both springs stretch by the same amount and share the load. The total force is k₁x + k₂x, so the combined constant is k₁ + k₂. The pair is stiffer than either spring. Car suspensions and mattresses use many springs in parallel to support large loads."
+    },
+    {
+      "id": "elastic-energy-and-combined-springs.more4.p2",
+      "type": "text",
+      "text": "In series, each spring carries the full force, and their extensions add. The total extension is F/k₁ + F/k₂, which gives 1/k = 1/k₁ + 1/k₂. The pair is softer than either spring."
+    },
+    {
+      "id": "elastic-energy-and-combined-springs.more5",
+      "type": "section",
+      "text": "Worked example: a combination"
+    },
+    {
+      "id": "elastic-energy-and-combined-springs.more5.p1",
+      "type": "text",
+      "text": "Springs of 300 N·m⁻¹ and 600 N·m⁻¹ hold a 12 N load. In series, 1/k = 1/300 + 1/600, so k = 200 N·m⁻¹ and the total extension is 0.060 m. The individual extensions are 0.040 m and 0.020 m, which add correctly."
+    },
+    {
+      "id": "elastic-energy-and-combined-springs.more5.p2",
+      "type": "text",
+      "text": "In parallel, k = 900 N·m⁻¹ and each spring stretches about 0.013 m. The softer spring then carries 4 N and the stiffer one 8 N."
+    },
+    {
+      "id": "elastic-energy-and-combined-springs.more6",
+      "type": "section",
+      "text": "Common mistakes"
+    },
+    {
+      "id": "elastic-energy-and-combined-springs.more6.p1",
+      "type": "text",
+      "text": "Do not use E = Fx for a spring, because the force changes during the stretch. Do not add spring constants for a series pair. As a quick check, a series answer must be smaller than the smallest spring, and a parallel answer larger than the biggest. These rules also assume every spring stays within its limit of proportionality."
+    },
+    {
+      "id": "elastic-energy-and-combined-springs.extra",
+      "type": "section",
+      "text": "Finding k by experiment"
+    },
+    {
+      "id": "elastic-energy-and-combined-springs.extra.p1",
+      "type": "text",
+      "text": "Hang a spring beside a ruler and record its unloaded length. Add masses one at a time, and for each one calculate the force mg and the extension, which is the new length minus the original length. Plot force on the vertical axis against extension. The gradient of the straight section is the spring constant, and a line through the origin confirms Hooke’s law."
+    },
+    {
+      "id": "elastic-energy-and-combined-springs.extra.p2",
+      "type": "text",
+      "text": "Repeat the readings while unloading. If the spring does not return to its original length, it has been stretched beyond its elastic limit. Read the ruler at eye level to avoid parallax error, and wait for the masses to stop bouncing."
+    },
+    {
+      "id": "elastic-energy-and-combined-springs.q1",
+      "type": "exercise",
+      "question": "How much energy is stored in a 200 N·m⁻¹ spring stretched 0.10 m?",
+      "options": [
+        "10 J",
+        "1.0 J",
+        "2.0 J"
+      ],
+      "answer": 1,
+      "right": "Correct. ½ × 200 × 0.01.",
+      "wrong": "Not quite. ½ × 200 × 0.01."
+    },
+    {
+      "id": "elastic-energy-and-combined-springs.q2",
+      "type": "exercise",
+      "question": "Two 200 N·m⁻¹ springs are in series. Combined constant?",
+      "options": [
+        "400 N·m⁻¹",
+        "200 N·m⁻¹",
+        "100 N·m⁻¹"
+      ],
+      "answer": 2,
+      "right": "Correct. Series springs are softer.",
+      "wrong": "Not quite. Series springs are softer."
+    },
+    {
+      "id": "elastic-energy-and-combined-springs.q3",
+      "type": "exercise",
+      "question": "The same two are in parallel. Combined constant?",
+      "options": [
+        "400 N·m⁻¹",
+        "100 N·m⁻¹",
+        "200 N·m⁻¹"
+      ],
+      "answer": 0,
+      "right": "Correct. The constants add.",
+      "wrong": "Not quite. The constants add."
+    }
+  ]
+}

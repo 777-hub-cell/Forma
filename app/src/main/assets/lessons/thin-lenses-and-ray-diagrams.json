@@ -1,0 +1,120 @@
+{
+  "id": "thin-lenses-and-ray-diagrams",
+  "title": "Thin Lenses and Image Formation",
+  "stage": "Waves, Sound & Optics",
+  "blocks": [
+    {
+      "id": "op4.s1",
+      "type": "section",
+      "text": "Converging and diverging lenses"
+    },
+    {
+      "id": "op4.s1.p1",
+      "type": "text",
+      "text": "A lens is a shaped piece of transparent glass or plastic that uses refraction at its two curved faces to focus or spread light rays. In Siyavula Physical Sciences, lenses fall into two main families: (1) A converging (convex) lens is thicker at its centre than at its edges. Parallel light rays entering a converging lens refract inward and meet at a real focal point F on the far side of the lens. (2) A diverging (concave) lens is thinner at its centre than at its edges. Parallel light rays entering a diverging lens spread outward as though diverging from a virtual focal point F on the incoming side of the lens."
+    },
+    {
+      "id": "thin-lenses-and-ray-diagrams.lens",
+      "type": "lens",
+      "focal": 15
+    },
+    {
+      "id": "op4.s1.p2",
+      "type": "text",
+      "text": "Every thin lens has an optical centre O at its geometric midpoint, a principal axis passing straight through O perpendicular to the lens, and two symmetric focal points F at a distance called the focal length f from O. By standard sign convention, a converging lens has a positive focal length (f > 0), while a diverging lens has a negative focal length (f < 0). In ray diagrams, we locate any image by tracing two or three principal rays from the top of the object: (1) A ray parallel to the principal axis refracts through (or away from) F. (2) A ray passing straight through the optical centre O continues undeviated. (3) A ray passing through (or aimed toward) F emerges parallel to the principal axis."
+    },
+    {
+      "id": "op4.s1.q1",
+      "type": "exercise",
+      "question": "How does a diverging (concave) lens affect a beam of parallel light rays travelling parallel to its principal axis?",
+      "options": [
+        "It spreads the rays outward so they appear to originate from a virtual focal point on the incoming side",
+        "It focuses all rays to a real point on the opposite side of the lens",
+        "It reflects all rays straight back toward the light source"
+      ],
+      "answer": 0,
+      "right": "Correct. A diverging lens bends parallel rays outward away from the principal axis, making them appear to diverge from its virtual focal point.",
+      "wrong": "Not quite. Converging lenses focus parallel rays to a real focal point; diverging lenses spread parallel rays outward."
+    },
+    {
+      "id": "op4.s2",
+      "type": "section",
+      "text": "The thin-lens and magnification equations"
+    },
+    {
+      "id": "op4.s2.p1",
+      "type": "text",
+      "text": "To calculate the exact image position d_i, image height h_i, and magnification m algebraically, we use the thin-lens equation and the magnification formula:"
+    },
+    {
+      "id": "op4.s2.e1",
+      "latex": "1 / f = 1 / d_o + 1 / d_i     and     m = h_i / h_o = -d_i / d_o",
+      "caption": "Thin-lens and lateral magnification equations (d_o = object distance, d_i = image distance).",
+      "type": "equation"
+    },
+    {
+      "id": "op4.s2.p2",
+      "type": "text",
+      "text": "Follow these clear sign rules: object distance d_o > 0 for a real object in front of the lens; f > 0 for a converging lens and f < 0 for a diverging lens; d_i > 0 indicates a real, inverted image on the far side of the lens (which can be projected onto a screen), whereas d_i < 0 indicates a virtual, upright image on the same side as the object. Similarly, m < 0 means an inverted image, m > 0 means an upright image, |m| > 1 means enlarged, and |m| < 1 means diminished."
+    },
+    {
+      "id": "op4.s2.p3",
+      "type": "text",
+      "text": "Worked example 1 (camera/projector real image): An object 4.0 cm tall sits d_o = 30 cm in front of a converging lens of focal length f = +10 cm. Find d_i and h_i. Substitute into 1 / f = 1 / d_o + 1 / d_i: 1 / 10 = 1 / 30 + 1 / d_i, so 1 / d_i = 1 / 10 - 1 / 30 = 3 / 30 - 1 / 30 = 2 / 30 = 1 / 15. Inverting gives d_i = +15 cm (real image 15 cm behind the lens). Magnification is m = -15 / 30 = -0.50, so h_i = -0.50 × 4.0 cm = -2.0 cm (inverted and half as tall)."
+    },
+    {
+      "id": "op4.s2.p4",
+      "type": "text",
+      "text": "Worked example 2 (magnifying glass virtual image): Now move the same object inside the focal point to d_o = 6.0 cm in front of the f = +10 cm converging lens. Then 1 / d_i = 1 / 10 - 1 / 6.0 = (3 - 5) / 30 = -2 / 30 = -1 / 15, so d_i = -15 cm (virtual image 15 cm on the object side), and m = -(-15) / 6.0 = +2.5 (upright and 2.5 times enlarged!). A diverging lens (f < 0) ALWAYS produces a virtual, upright, diminished image for any real object."
+    },
+    {
+      "id": "op4.s2.q1",
+      "type": "exercise",
+      "question": "An object is placed 20 cm in front of a converging lens of focal length +12 cm. Where is the image formed, and is it real or virtual?",
+      "options": [
+        "d_i = +30 cm (real image on the opposite side of the lens)",
+        "d_i = -30 cm (virtual image on the object side)",
+        "d_i = +7.5 cm (real image)"
+      ],
+      "answer": 0,
+      "right": "Correct. 1 / d_i = 1 / 12 - 1 / 20 = (5 - 3) / 60 = 2 / 60 = 1 / 30, so d_i = +30 cm (real and inverted).",
+      "wrong": "Not quite. Subtract 1 / 20 from 1 / 12 using common denominator 60: 5/60 - 3/60 = 2/60 = 1/30, giving d_i = +30 cm."
+    },
+    {
+      "id": "op4.s3",
+      "type": "section",
+      "text": "Summary of image cases"
+    },
+    {
+      "id": "op4.s3.p1",
+      "type": "text",
+      "text": "For a converging lens: placing an object beyond F (d_o > f) always produces a real, inverted image; placing an object at 2F (d_o = 2f) gives a real, inverted image of the exact same size (d_i = 2f, m = -1); placing an object inside F (d_o < f) acts as a magnifying glass, yielding a virtual, upright, enlarged image."
+    },
+    {
+      "id": "op4.s3.q1",
+      "type": "exercise",
+      "question": "What type of image does a single diverging (concave) lens always form for a real object?",
+      "options": [
+        "Virtual, upright, and diminished",
+        "Real, inverted, and enlarged",
+        "Real, upright, and same size"
+      ],
+      "answer": 0,
+      "right": "Correct. With f < 0 and d_o > 0, 1 / d_i = 1 / f - 1 / d_o is always negative with |d_i| < d_o, producing a virtual, upright, reduced image.",
+      "wrong": "Not quite. A diverging lens spreads light rays apart, so rays never converge to a real image; the virtual image is always upright and smaller."
+    },
+    {
+      "id": "op4.s3.q2",
+      "type": "exercise",
+      "question": "An object 3.0 cm high is placed 24 cm from a converging lens and produces a real image at d_i = +12 cm. What is the height of the image?",
+      "options": [
+        "1.5 cm (inverted)",
+        "6.0 cm (upright)",
+        "3.0 cm (inverted)"
+      ],
+      "answer": 0,
+      "right": "Correct. Magnification is m = -d_i / d_o = -12 / 24 = -0.50, so h_i = -0.50 × 3.0 cm = -1.5 cm (1.5 cm tall, inverted).",
+      "wrong": "Not quite. Compute magnification m = -d_i / d_o = -12 / 24 = -0.50, then multiply by object height 3.0 cm."
+    }
+  ]
+}

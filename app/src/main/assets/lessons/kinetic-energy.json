@@ -1,0 +1,258 @@
+{
+  "id": "kinetic-energy",
+  "title": "Kinetic energy",
+  "stage": "Classical Mechanics",
+  "blocks": [
+    {
+      "id": "we2.s0",
+      "type": "section",
+      "text": "Energy of motion"
+    },
+    {
+      "id": "we2.s0.p1",
+      "type": "text",
+      "text": "A moving object can do work on whatever it hits. A fast cricket ball dents a pad, and a moving car crumples a barrier. The energy an object has because of its motion is called kinetic energy."
+    },
+    {
+      "id": "we2.s0.e1",
+      "type": "equation",
+      "latex": "E_k = (1 / 2) \\times m \\times v^2",
+      "caption": "Kinetic energy depends on mass m and speed v."
+    },
+    {
+      "id": "we2.s0.p2",
+      "type": "text",
+      "text": "Kinetic energy is measured in joules. With m in kilograms and v in m·s⁻¹, (1/2) m v² comes out in kg·m²·s⁻², which is the joule. Kinetic energy is a scalar and is never negative."
+    },
+    {
+      "id": "we2.s0.q1",
+      "type": "exercise",
+      "question": "What are the SI units of kinetic energy?",
+      "options": [
+        "Joules (J)",
+        "Newtons (N)",
+        "Watts (W)"
+      ],
+      "answer": 0,
+      "right": "Correct. Energy is measured in joules.",
+      "wrong": "Not quite. Newtons measure force and watts measure power; energy is in joules."
+    },
+    {
+      "id": "we2.s1",
+      "type": "section",
+      "text": "Why speed matters most"
+    },
+    {
+      "id": "we2.s1.p1",
+      "type": "text",
+      "text": "Because speed is squared, kinetic energy is very sensitive to speed. Doubling the mass doubles the kinetic energy, but doubling the speed makes it four times larger."
+    },
+    {
+      "id": "we2.s1.q1",
+      "type": "exercise",
+      "question": "If the speed of an object doubles and its mass stays the same, what happens to its kinetic energy?",
+      "options": [
+        "It becomes four times larger",
+        "It doubles",
+        "It becomes half as large"
+      ],
+      "answer": 0,
+      "right": "Correct. E_k is proportional to v², so doubling v multiplies E_k by 4.",
+      "wrong": "Not quite. The speed is squared, so doubling it gives a factor of 2² = 4."
+    },
+    {
+      "id": "we2.s2",
+      "type": "section",
+      "text": "Worked examples"
+    },
+    {
+      "id": "we2.s2.p1",
+      "type": "text",
+      "text": "Worked example 1 (finding E_k): A 2.0 kg trolley moves at 3.0 m·s⁻¹. E_k = (1/2)(2.0 kg)(3.0 m·s⁻¹)² = (1/2)(2.0)(9.0) = 9.0 J."
+    },
+    {
+      "id": "we2.s2.q1",
+      "type": "exercise",
+      "question": "What is the kinetic energy of a 2.0 kg trolley moving at 3.0 m·s⁻¹?",
+      "options": [
+        "9.0 J",
+        "18 J",
+        "6.0 J"
+      ],
+      "answer": 0,
+      "right": "Correct. (1/2)(2.0)(3.0)² = 9.0 J.",
+      "wrong": "Not quite. Square the speed first (9.0), then multiply by (1/2) × 2.0 = 1.0."
+    },
+    {
+      "id": "we2.s2.p2",
+      "type": "text",
+      "text": "Worked example 2 (a car): A 1000 kg car travels at 20 m·s⁻¹. E_k = (1/2)(1000 kg)(20 m·s⁻¹)² = (500)(400) = 200 000 J, or 200 kJ."
+    },
+    {
+      "id": "we2.s2.q2",
+      "type": "exercise",
+      "question": "What is the kinetic energy of a 1000 kg car moving at 20 m·s⁻¹?",
+      "options": [
+        "200 000 J",
+        "20 000 J",
+        "400 000 J"
+      ],
+      "answer": 0,
+      "right": "Correct. (1/2)(1000)(400) = 200 000 J.",
+      "wrong": "Not quite. Use (1/2) × 1000 × 20² = 500 × 400 = 200 000 J."
+    },
+    {
+      "id": "we2.s2.p3",
+      "type": "text",
+      "text": "Worked example 3 (finding speed): A 0.50 kg ball has a kinetic energy of 25 J. From E_k = (1/2) m v²: v² = 2 E_k / m = 2(25 J) / (0.50 kg) = 100 (m·s⁻¹)², so v = 10 m·s⁻¹."
+    },
+    {
+      "id": "we2.s2.q3",
+      "type": "exercise",
+      "question": "A 0.50 kg ball has 25 J of kinetic energy. What is its speed?",
+      "options": [
+        "10 m·s⁻¹",
+        "50 m·s⁻¹",
+        "100 m·s⁻¹"
+      ],
+      "answer": 0,
+      "right": "Correct. v² = 2 × 25 / 0.50 = 100, so v = 10 m·s⁻¹.",
+      "wrong": "Not quite. Rearrange to v² = 2 E_k / m = 100, then take the square root."
+    },
+    {
+      "id": "we2.s2.p4",
+      "type": "text",
+      "text": "Worked example 4 (the effect of speed): A 5.0 kg object moves at 2.0 m·s⁻¹, giving E_k = (1/2)(5.0)(2.0)² = 10 J. At 4.0 m·s⁻¹, E_k = (1/2)(5.0)(4.0)² = 40 J, four times as much."
+    },
+    {
+      "id": "we2.s2.q4",
+      "type": "exercise",
+      "question": "A 5.0 kg object has 10 J of kinetic energy at 2.0 m·s⁻¹. What is its kinetic energy at 4.0 m·s⁻¹?",
+      "options": [
+        "40 J",
+        "20 J",
+        "80 J"
+      ],
+      "answer": 0,
+      "right": "Correct. Doubling the speed multiplies E_k by 4: 40 J.",
+      "wrong": "Not quite. The speed is squared, so doubling it gives four times the energy."
+    },
+    {
+      "id": "we2.s2.p5",
+      "type": "text",
+      "text": "Worked example 5 (comparing two objects): A 0.15 kg ball thrown at 40 m·s⁻¹ has E_k = (1/2)(0.15)(40)² = 120 J. A 70 kg runner at 5.0 m·s⁻¹ has E_k = (1/2)(70)(5.0)² = 875 J. The runner is far slower, yet has more than seven times the kinetic energy, because of the much larger mass."
+    },
+    {
+      "id": "we2.s2.q5",
+      "type": "exercise",
+      "question": "Which has more kinetic energy: a 0.15 kg ball at 40 m·s⁻¹ (120 J) or a 70 kg runner at 5.0 m·s⁻¹?",
+      "options": [
+        "The runner, with 875 J",
+        "The ball, because it is faster",
+        "They have equal energy"
+      ],
+      "answer": 0,
+      "right": "Correct. (1/2)(70)(5.0)² = 875 J, which is larger than 120 J.",
+      "wrong": "Not quite. Calculate both: the ball has 120 J and the runner has 875 J."
+    },
+    {
+      "id": "we2.s2.p6",
+      "type": "text",
+      "text": "Worked example 6 (converting units first): A 1000 kg car travels at 72 km·h⁻¹. Convert the speed: 72 / 3.6 = 20 m·s⁻¹. Then E_k = (1/2)(1000)(20)² = 200 000 J."
+    },
+    {
+      "id": "we2.s2.q6",
+      "type": "exercise",
+      "question": "A 1000 kg car travels at 72 km·h⁻¹. What is its kinetic energy?",
+      "options": [
+        "200 000 J",
+        "2 592 000 J",
+        "20 000 J"
+      ],
+      "answer": 0,
+      "right": "Correct. 72 km·h⁻¹ = 20 m·s⁻¹, so E_k = (1/2)(1000)(20)² = 200 000 J.",
+      "wrong": "Not quite. Convert 72 km·h⁻¹ to 20 m·s⁻¹ before squaring the speed."
+    },
+    {
+      "id": "we2.s3",
+      "type": "section",
+      "text": "Kinetic energy and stopping distance"
+    },
+    {
+      "id": "we2.s3.p1",
+      "type": "text",
+      "text": "To stop a moving object, a braking force must remove all of its kinetic energy. With a constant braking force F acting over a stopping distance d, the work done is F × d, so F × d = E_k. For the same force, the stopping distance is proportional to the kinetic energy, and so to the square of the speed."
+    },
+    {
+      "id": "we2.s3.p2",
+      "type": "text",
+      "text": "A 1000 kg car at 10 m·s⁻¹ has E_k = 50 000 J, so a 5000 N braking force stops it in d = 50 000 / 5000 = 10 m. At 20 m·s⁻¹, E_k = 200 000 J, so the same force needs d = 200 000 / 5000 = 40 m."
+    },
+    {
+      "id": "we2.s3.q1",
+      "type": "exercise",
+      "question": "A car brakes with a constant force. If its speed doubles, how does the stopping distance change?",
+      "options": [
+        "It becomes four times longer",
+        "It doubles",
+        "It stays the same"
+      ],
+      "answer": 0,
+      "right": "Correct. E_k is four times larger, so the stopping distance is four times longer.",
+      "wrong": "Not quite. The distance is proportional to E_k, which is proportional to v², giving a factor of 4."
+    },
+    {
+      "id": "we2.s4",
+      "type": "section",
+      "text": "Common mistakes"
+    },
+    {
+      "id": "we2.s4.p1",
+      "type": "text",
+      "text": "Forgetting to square the speed is the most frequent slip. The speed v is squared, not the mass or the product m × v."
+    },
+    {
+      "id": "we2.s4.p2",
+      "type": "text",
+      "text": "Using km·h⁻¹ without converting gives results that are far too large. Convert speeds to m·s⁻¹ (divide by 3.6) first."
+    },
+    {
+      "id": "we2.s4.p3",
+      "type": "text",
+      "text": "Giving a kinetic energy a direction or a negative sign is wrong. Energy is a scalar, and (1/2) m v² is always zero or positive."
+    },
+    {
+      "id": "we2.s4.q1",
+      "type": "exercise",
+      "question": "Which expression is correct for the kinetic energy of an object?",
+      "options": [
+        "(1/2) × m × v²",
+        "(1/2) × m² × v",
+        "m × v²"
+      ],
+      "answer": 0,
+      "right": "Correct. E_k = (1/2) m v².",
+      "wrong": "Not quite. Only the speed is squared, and the factor 1/2 must be included."
+    },
+    {
+      "id": "we2.s5",
+      "type": "section",
+      "text": "Summary"
+    },
+    {
+      "id": "we2.s5.p1",
+      "type": "text",
+      "text": "Kinetic energy is E_k = (1/2) m v², measured in joules, and is never negative."
+    },
+    {
+      "id": "we2.s5.p2",
+      "type": "text",
+      "text": "Kinetic energy is proportional to mass but to the square of speed."
+    },
+    {
+      "id": "we2.s5.p3",
+      "type": "text",
+      "text": "Convert speeds to m·s⁻¹ before using the equation."
+    }
+  ]
+}

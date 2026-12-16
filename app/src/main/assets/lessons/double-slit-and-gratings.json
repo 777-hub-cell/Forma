@@ -1,0 +1,130 @@
+{
+  "id": "double-slit-and-gratings",
+  "title": "Double slits and diffraction gratings",
+  "stage": "Waves, Sound & Optics",
+  "blocks": [
+    {
+      "id": "double-slit-and-gratings.s1",
+      "type": "section",
+      "text": "Double slit"
+    },
+    {
+      "id": "double-slit-and-gratings.s1.p1",
+      "type": "text",
+      "text": "Light through two narrow slits overlaps to give bright and dark fringes. Bright fringes occur where the path difference is a whole number of wavelengths."
+    },
+    {
+      "id": "double-slit-and-gratings.dia",
+      "type": "diagram",
+      "shapes": "L 20 5 20 24;L 20 28 20 32;L 20 36 20 55;L 90 5 90 55;A 3 30 17 30;L 20 26 90 18;L 20 34 90 18;D 20 30 90 30;P 90 30;P 90 18;T 80 34 centre;T 75 12 next bright;T 20 58 slits;T 90 58 screen",
+      "caption": "The paths to the next bright fringe differ in length by exactly one wavelength."
+    },
+    {
+      "id": "double-slit-and-gratings.s1.p2",
+      "type": "text",
+      "text": "For small angles the fringe spacing is y = λL/d, with screen distance L and slit separation d."
+    },
+    {
+      "id": "double-slit-and-gratings.s2",
+      "type": "section",
+      "text": "Gratings"
+    },
+    {
+      "id": "double-slit-and-gratings.s2.p1",
+      "type": "text",
+      "text": "A grating has many equally spaced slits and gives sharp maxima where d sin θ = nλ. The spacing d is one divided by the number of lines per metre."
+    },
+    {
+      "id": "double-slit-and-gratings.more1",
+      "type": "section",
+      "text": "Why fringes appear"
+    },
+    {
+      "id": "double-slit-and-gratings.more1.p1",
+      "type": "text",
+      "text": "At a point on the screen, waves from the two slits have travelled different distances. If the difference is zero or a whole number of wavelengths, crests arrive with crests and the point is bright. If it is an odd number of half wavelengths, crests meet troughs and the point is dark. The slits must be coherent, keeping a constant phase relationship, which is why one source usually illuminates both."
+    },
+    {
+      "id": "double-slit-and-gratings.more2",
+      "type": "section",
+      "text": "Worked problem: finding a wavelength"
+    },
+    {
+      "id": "double-slit-and-gratings.more2.p1",
+      "type": "text",
+      "text": "Fringes 3.2 mm apart appear on a screen 1.5 m from slits 0.25 mm apart. Then λ = yd/L = (3.2 × 10⁻³ × 0.25 × 10⁻³) / 1.5, about 530 nm. Measure across ten fringe spacings and divide by ten to reduce error."
+    },
+    {
+      "id": "double-slit-and-gratings.more3",
+      "type": "section",
+      "text": "Worked problem: counting maxima"
+    },
+    {
+      "id": "double-slit-and-gratings.more3.p1",
+      "type": "text",
+      "text": "A grating has 600 lines per mm, so d = 1.67 × 10⁻⁶ m. For 500 nm light, sin θ = 0.30n. The orders n = 1, 2 and 3 appear at about 17°, 37° and 64°. A fourth order would need sin θ = 1.2, which is impossible. Counting both sides and the centre gives seven maxima."
+    },
+    {
+      "id": "double-slit-and-gratings.more4",
+      "type": "section",
+      "text": "White light"
+    },
+    {
+      "id": "double-slit-and-gratings.more4.p1",
+      "type": "text",
+      "text": "The central maximum stays white because every wavelength arrives in step there. In other orders, longer wavelengths leave at larger angles, so a grating spreads white light into a spectrum, with red furthest out. Astronomers use this to identify elements in starlight."
+    },
+    {
+      "id": "double-slit-and-gratings.q1",
+      "type": "exercise",
+      "question": "λ = 600 nm, d = 0.30 mm and L = 2.0 m. What is the fringe spacing?",
+      "options": [
+        "0.40 mm",
+        "4.0 mm",
+        "9.0 mm"
+      ],
+      "answer": 1,
+      "right": "Correct. y = λL/d = 4.0 × 10⁻³ m.",
+      "wrong": "Not quite. y = λL/d = 4.0 × 10⁻³ m."
+    },
+    {
+      "id": "double-slit-and-gratings.q2",
+      "type": "exercise",
+      "question": "A grating has 500 lines per mm. At what angle is the first maximum for 600 nm light?",
+      "options": [
+        "0.30°",
+        "36.9°",
+        "17.5°"
+      ],
+      "answer": 2,
+      "right": "Correct. d = 2.0 × 10⁻⁶ m, so sin θ = 0.30.",
+      "wrong": "Not quite. d = 2.0 × 10⁻⁶ m, so sin θ = 0.30."
+    },
+    {
+      "id": "double-slit-and-gratings.q3",
+      "type": "exercise",
+      "question": "What happens to double-slit fringes if the slits move closer together?",
+      "options": [
+        "They spread further apart",
+        "They crowd together",
+        "Nothing changes"
+      ],
+      "answer": 0,
+      "right": "Correct. y is inversely proportional to d.",
+      "wrong": "Not quite. y is inversely proportional to d."
+    },
+    {
+      "id": "double-slit-and-gratings.q4",
+      "type": "exercise",
+      "question": "Red light replaces blue in a double slit experiment. What happens to the fringes?",
+      "options": [
+        "They move closer",
+        "They move further apart",
+        "They do not change"
+      ],
+      "answer": 1,
+      "right": "Correct. y is proportional to wavelength.",
+      "wrong": "Not quite. y is proportional to wavelength."
+    }
+  ]
+}

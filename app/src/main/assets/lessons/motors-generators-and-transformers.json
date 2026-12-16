@@ -1,0 +1,120 @@
+{
+  "id": "motors-generators-and-transformers",
+  "title": "DC Motors, AC Generators and Transformers",
+  "stage": "Electricity & Magnetism",
+  "blocks": [
+    {
+      "id": "mg4.s1",
+      "type": "section",
+      "text": "DC electric motors versus AC generators"
+    },
+    {
+      "id": "mg4.s1.p1",
+      "type": "text",
+      "text": "Electric motors and electric generators look remarkably similar—both contain a wire coil (armature) rotating between the poles of a magnet—yet they perform opposite energy conversions: (1) An electric motor converts ELECTRICAL energy into MECHANICAL rotational energy. When current flows through a rectangular coil placed in a magnetic field, opposite sides of the coil experience opposite magnetic forces (predicted by Fleming's left-hand motor rule), creating a turning torque that spins the shaft. In a DC motor, a split-ring commutator reverses the current direction in the coil every half-turn so the torque continues pushing the coil in the same rotational direction."
+    },
+    {
+      "id": "mg4.s1.p2",
+      "type": "text",
+      "text": "Conversely, (2) an electric generator (dynamo/alternator) converts MECHANICAL rotational energy into ELECTRICAL energy using Faraday's law of electromagnetic induction. As a turbine (turned by wind, falling water, or steam) rotates the wire coil inside a magnetic field, the angle θ between the coil normal and the magnetic field changes continuously, causing magnetic flux Φ = B × A × cos θ to oscillate between +B × A and -B × A. In an AC generator, the two ends of the rotating coil connect to two full circular slip rings and carbon brushes, delivering a sinusoidal alternating current (AC) that reverses direction every half-revolution (at 50 Hz in South Africa and Europe, or 60 Hz in North America). Replacing slip rings with a split-ring commutator converts the output into pulsed direct current (DC)."
+    },
+    {
+      "id": "mg4.s1.q1",
+      "type": "exercise",
+      "question": "What is the primary energy conversion and key commutator component in a simple DC electric motor?",
+      "options": [
+        "Electrical energy to mechanical energy, using a split-ring commutator to keep rotation in one direction",
+        "Mechanical energy to electrical energy, using full slip rings",
+        "Thermal energy to nuclear energy, using a permanent iron core"
+      ],
+      "answer": 0,
+      "right": "Correct. A DC motor converts electrical input into mechanical rotation and uses a split-ring commutator to reverse coil current every half-turn.",
+      "wrong": "Not quite. Motors take electrical energy in to produce mechanical motion, and DC motors require a split-ring commutator (whereas AC generators use slip rings)."
+    },
+    {
+      "id": "mg4.s2",
+      "type": "section",
+      "text": "Transformers and high-voltage power transmission"
+    },
+    {
+      "id": "mg4.s2.p1",
+      "type": "text",
+      "text": "A transformer is an electromagnetic device that steps alternating voltage up or down without moving parts. It consists of two insulated wire coils—a primary coil with N_p turns and a secondary coil with N_s turns—wound around a shared laminated soft iron core. When an alternating voltage V_p drives an alternating current in the primary coil, it creates a continuously changing magnetic flux in the iron core, inducing an alternating voltage V_s in the secondary coil directly proportional to the turns ratio:"
+    },
+    {
+      "id": "mg4.s2.e1",
+      "latex": "V_s / V_p = N_s / N_p     and     V_p \\times I_p = V_s \\times I_s",
+      "caption": "Ideal transformer equations: voltage ratio equals turns ratio, and input power equals output power.",
+      "type": "equation"
+    },
+    {
+      "id": "mg4.s2.p2",
+      "type": "text",
+      "text": "If N_s > N_p, the transformer is a step-up transformer (V_s > V_p); if N_s < N_p, it is a step-down transformer (V_s < V_p). Crucially, a transformer ONLY works with alternating current (AC)—a steady direct current (DC) creates a constant magnetic flux (ΔΦ = 0), inducing zero voltage in the secondary coil! Furthermore, by conservation of energy, an ideal transformer cannot create extra power (P_in = P_out, so V_p × I_p = V_s × I_s): stepping voltage UP by a factor of 10 automatically steps current DOWN by a factor of 10."
+    },
+    {
+      "id": "mg4.s2.p3",
+      "type": "text",
+      "text": "Worked example (laptop step-down transformer): A laptop charger contains an ideal step-down transformer with N_p = 1150 primary turns and N_s = 100 secondary turns connected to V_p = 230 V AC mains. First, find the secondary output voltage: V_s = V_p × (N_s / N_p) = 230 V × (100 / 1150) = 20.0 V. Second, if the laptop draws a secondary current of I_s = 2.30 A (power P = 20.0 × 2.30 = 46 W), the primary current drawn from the wall socket is I_p = (V_s × I_s) / V_p = 46 W / 230 V = 0.20 A."
+    },
+    {
+      "id": "mg4.s2.q1",
+      "type": "exercise",
+      "question": "An ideal transformer has 400 turns on its primary coil and 2000 turns on its secondary coil. If an alternating voltage of 120 V is applied to the primary coil, what is the secondary voltage?",
+      "options": [
+        "600 V (step-up transformer)",
+        "24 V (step-down transformer)",
+        "0 V because DC cannot induce EMF"
+      ],
+      "answer": 0,
+      "right": "Correct. V_s = V_p × (N_s / N_p) = 120 V × (2000 / 400) = 120 × 5 = 600 V.",
+      "wrong": "Not quite. Since N_s > N_p (2000 > 400), this is a step-up transformer: multiply 120 V by the turns ratio 2000 / 400 = 5."
+    },
+    {
+      "id": "mg4.s3",
+      "type": "section",
+      "text": "Why power grids transmit electricity at ultra-high voltages"
+    },
+    {
+      "id": "mg4.s3.p1",
+      "type": "text",
+      "text": "Power stations use step-up transformers to boost transmission voltage to 400 kV before sending electricity across long cables. Because P = V × I, raising V by 1000 times reduces transmission current I by 1000 times, slashing resistive heating losses P_loss = I² × R_cable by a factor of a million!"
+    },
+    {
+      "id": "mg4.s3b",
+      "type": "section",
+      "text": "Worked example: Power loss reduction in high-voltage transmission lines"
+    },
+    {
+      "id": "mg4.s3b.p1",
+      "type": "text",
+      "text": "Consider a power station delivering P = 500 kW (5.0 × 10⁵ W) of electrical power to a town through transmission cables of total resistance R = 4.0 Ω. Compare two transmission voltages: (1) At low voltage V = 2500 V, the current in the cables must be I = P / V = 500 000 / 2500 = 200 A, causing resistive heating power loss in the wires of P_loss = I² × R = (200)² × 4.0 = 160 000 W = 160 kW (32% of all generated power wasted as heat!). (2) Now use a step-up transformer (turns ratio 1 : 20) to boost voltage to V = 50 000 V (50 kV). The cable current drops to I = 500 000 / 50 000 = 10 A, slashing cable power loss to P_loss = (10)² × 4.0 = 400 W (less than 0.1% loss)!"
+    },
+    {
+      "id": "mg4.s3.q1",
+      "type": "exercise",
+      "question": "Why will an ideal transformer produce zero output voltage if its primary coil is connected to a 12 V DC car battery?",
+      "options": [
+        "Steady DC produces a constant magnetic flux (ΔΦ = 0), so no EMF is induced in the secondary coil",
+        "Car batteries have too little internal resistance",
+        "Soft iron cores block direct current magnetic fields"
+      ],
+      "answer": 0,
+      "right": "Correct. Electromagnetic induction requires a changing magnetic flux (ΔΦ / Δt ≠ 0), which steady DC cannot provide.",
+      "wrong": "Not quite. Faraday's law requires a changing flux; constant DC creates a static flux with ΔΦ / Δt = 0."
+    },
+    {
+      "id": "mg4.s3.q2",
+      "type": "exercise",
+      "question": "An ideal step-up transformer increases AC voltage from 250 V to 5000 V. If the secondary current is 1.5 A, what is the primary current?",
+      "options": [
+        "30 A",
+        "0.075 A",
+        "1.5 A"
+      ],
+      "answer": 0,
+      "right": "Correct. By power conservation V_p × I_p = V_s × I_s: I_p = (5000 V × 1.5 A) / 250 V = 7500 / 250 = 30 A.",
+      "wrong": "Not quite. Stepping voltage up by 20 times steps current down by 20 times, so primary current is 20 × 1.5 A = 30 A."
+    }
+  ]
+}

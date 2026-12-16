@@ -1,0 +1,192 @@
+{
+  "id": "capacitors",
+  "title": "Capacitors",
+  "stage": "Electricity & Magnetism",
+  "blocks": [
+    {
+      "id": "capacitors.s1",
+      "type": "section",
+      "text": "Storing charge"
+    },
+    {
+      "id": "capacitors.s1.p1",
+      "type": "text",
+      "text": "A capacitor is two conductors separated by an insulator. Its capacitance is C = Q/V, measured in farads."
+    },
+    {
+      "id": "capacitors.dia",
+      "type": "diagram",
+      "shapes": "L 10 30 38 30;L 38 12 38 48;L 62 12 62 48;L 62 30 90 30;A 41 20 59 20;A 41 30 59 30;A 41 40 59 40;T 32 12 +;T 68 12 −;T 50 54 separation d",
+      "caption": "Equal and opposite charges sit on the plates. The field between them points from + to −, and no charge crosses the gap."
+    },
+    {
+      "id": "capacitors.s1.p2",
+      "type": "text",
+      "text": "For parallel plates, C is proportional to plate area and inversely proportional to separation."
+    },
+    {
+      "id": "capacitors.s2",
+      "type": "section",
+      "text": "Energy"
+    },
+    {
+      "id": "capacitors.s2.p1",
+      "type": "text",
+      "text": "The stored energy is E = ½CV²."
+    },
+    {
+      "id": "capacitors.more1",
+      "type": "section",
+      "text": "How a capacitor charges"
+    },
+    {
+      "id": "capacitors.more1.p1",
+      "type": "text",
+      "text": "Connect a capacitor to a battery and electrons flow onto one plate and off the other. The plates end up with equal and opposite charges. No charge crosses the insulating gap. The current is largest at the start and falls towards zero as the voltage across the capacitor approaches the battery voltage."
+    },
+    {
+      "id": "capacitors.more1.p2",
+      "type": "text",
+      "text": "The charge Q in C = Q/V means the size of the charge on one plate, not the sum of both."
+    },
+    {
+      "id": "capacitors.more2",
+      "type": "section",
+      "text": "Units"
+    },
+    {
+      "id": "capacitors.more2.p1",
+      "type": "text",
+      "text": "One farad is one coulomb per volt, which is very large. Practical values are usually in microfarads (10⁻⁶ F), nanofarads (10⁻⁹ F) or picofarads (10⁻¹² F). Convert before substituting."
+    },
+    {
+      "id": "capacitors.more2.p2",
+      "type": "text",
+      "text": "Capacitance describes the component itself. Doubling the voltage doubles the charge, but the capacitance stays the same."
+    },
+    {
+      "id": "capacitors.more3",
+      "type": "section",
+      "text": "What sets the capacitance"
+    },
+    {
+      "id": "capacitors.more3.p1",
+      "type": "text",
+      "text": "For parallel plates, C = εA/d. A larger area A gives more room for charge. A smaller separation d means the opposite charges attract more strongly, so more can be stored at the same voltage. An insulating material between the plates, called a dielectric, raises ε and therefore raises C."
+    },
+    {
+      "id": "capacitors.more4",
+      "type": "section",
+      "text": "Why the energy has a half"
+    },
+    {
+      "id": "capacitors.more4.p1",
+      "type": "text",
+      "text": "The first bit of charge moves onto an empty capacitor with almost no opposition. Later charge is pushed against a growing voltage. The average voltage during charging is V/2, so the energy stored is ½QV. Substituting Q = CV gives ½CV², and substituting V = Q/C gives Q²/2C."
+    },
+    {
+      "id": "capacitors.more4.p2",
+      "type": "text",
+      "text": "Because the voltage is squared, doubling it stores four times the energy."
+    },
+    {
+      "id": "capacitors.more5",
+      "type": "section",
+      "text": "Worked example"
+    },
+    {
+      "id": "capacitors.more5.p1",
+      "type": "text",
+      "text": "A 470 μF capacitor is charged to 16 V. The charge is 470 × 10⁻⁶ × 16 = 7.5 × 10⁻³ C. The energy is ½ × 470 × 10⁻⁶ × 16² = 0.060 J."
+    },
+    {
+      "id": "capacitors.more5.p2",
+      "type": "text",
+      "text": "If it discharges through a lamp in 0.020 s, the average power is 0.060 / 0.020 = 3.0 W. A small amount of energy can give a large power when it is released quickly."
+    },
+    {
+      "id": "capacitors.more6",
+      "type": "section",
+      "text": "Connected or disconnected"
+    },
+    {
+      "id": "capacitors.more6.p1",
+      "type": "text",
+      "text": "If a capacitor stays connected to its battery, V is fixed. Moving the plates apart lowers C, so Q and the stored energy fall. If it is disconnected first, Q is fixed. Moving the plates apart lowers C, so V rises and the stored energy increases. The extra energy comes from the work you do pulling the attracting plates apart."
+    },
+    {
+      "id": "capacitors.more7",
+      "type": "section",
+      "text": "Uses and safety"
+    },
+    {
+      "id": "capacitors.more7.p1",
+      "type": "text",
+      "text": "Camera flashes charge slowly and discharge quickly. Power supplies use capacitors to smooth a varying voltage. Defibrillators store energy and release it in a brief pulse. Large capacitors can stay charged after the power is off, so they must be discharged safely before anyone handles the circuit."
+    },
+    {
+      "id": "capacitors.more8",
+      "type": "section",
+      "text": "Common mistakes"
+    },
+    {
+      "id": "capacitors.more8.p1",
+      "type": "text",
+      "text": "Decide first whether charge or voltage is held constant. Do not forget the half in the energy formula. Check the power of ten on microfarads, since it is the most frequent source of wrong answers."
+    },
+    {
+      "id": "capacitors.extra",
+      "type": "section",
+      "text": "Capacitors together"
+    },
+    {
+      "id": "capacitors.extra.p1",
+      "type": "text",
+      "text": "Capacitors in parallel share the same voltage, and their charges add, so the total capacitance is C₁ + C₂. In series, each holds the same charge and the voltages add, so 1/C = 1/C₁ + 1/C₂. These rules are the reverse of those for resistors."
+    },
+    {
+      "id": "capacitors.extra.p2",
+      "type": "text",
+      "text": "For example, 6 μF and 3 μF give 9 μF in parallel but only 2 μF in series. A series answer must be smaller than the smallest capacitor, which is a useful check."
+    },
+    {
+      "id": "capacitors.q1",
+      "type": "exercise",
+      "question": "A 100 μF capacitor is at 12 V. What charge does it hold?",
+      "options": [
+        "8.3 μC",
+        "1.2 mC",
+        "12 mC"
+      ],
+      "answer": 1,
+      "right": "Correct. Q = CV = 1.2 × 10⁻³ C.",
+      "wrong": "Not quite. Q = CV = 1.2 × 10⁻³ C."
+    },
+    {
+      "id": "capacitors.q2",
+      "type": "exercise",
+      "question": "How much energy does it store?",
+      "options": [
+        "14.4 mJ",
+        "0.60 mJ",
+        "7.2 mJ"
+      ],
+      "answer": 2,
+      "right": "Correct. E = ½ × 100 × 10⁻⁶ × 144.",
+      "wrong": "Not quite. E = ½ × 100 × 10⁻⁶ × 144."
+    },
+    {
+      "id": "capacitors.q3",
+      "type": "exercise",
+      "question": "What happens to capacitance if the plate separation doubles?",
+      "options": [
+        "It halves",
+        "It doubles",
+        "It is unchanged"
+      ],
+      "answer": 0,
+      "right": "Correct. C is inversely proportional to separation.",
+      "wrong": "Not quite. C is inversely proportional to separation."
+    }
+  ]
+}

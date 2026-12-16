@@ -1,0 +1,127 @@
+{
+  "id": "reflection-and-plane-mirrors",
+  "title": "Reflection of Light and Plane Mirrors",
+  "stage": "Waves, Sound & Optics",
+  "blocks": [
+    {
+      "id": "op1.s1",
+      "type": "section",
+      "text": "Light rays and the laws of reflection"
+    },
+    {
+      "id": "op1.s1.p1",
+      "type": "text",
+      "text": "In a uniform transparent medium such as air or clear water, light travels in straight lines called rays. When a light ray strikes a smooth, shiny boundary such as a silvered plane mirror, it bounces back into the original medium—a phenomenon called reflection. To measure reflection angles consistently, optics always draws a reference line called the normal: an imaginary line perpendicular (at 90°) to the reflecting surface at the exact point where the incoming ray strikes."
+    },
+    {
+      "id": "reflection-and-plane-mirrors.dia",
+      "type": "diagram",
+      "shapes": "L 5 50 95 50;D 50 50 50 8;A 15 15 50 50;A 50 50 85 15;T 41 27 i;T 59 27 r;T 50 4 normal;T 50 56 mirror",
+      "caption": "Both angles are measured from the normal, and they are equal."
+    },
+    {
+      "id": "op1.s1.p2",
+      "type": "text",
+      "text": "The angle between the incident (incoming) ray and the normal is the angle of incidence θ_i, and the angle between the reflected ray and the normal is the angle of reflection θ_r. Watch out for a classic exam trap: always measure both angles from the NORMAL, never from the mirror surface itself! If a ray strikes a mirror at 35° to the mirror surface, then its angle of incidence from the normal is θ_i = 90° - 35° = 55°."
+    },
+    {
+      "id": "op1.s1.e1",
+      "type": "equation",
+      "latex": "θ_i = θ_r",
+      "caption": "Law of reflection: the angle of incidence equals the angle of reflection (both measured from the normal)."
+    },
+    {
+      "id": "op1.s1.p3",
+      "type": "text",
+      "text": "The two laws of reflection state that: (1) the incident ray, the reflected ray, and the normal at the point of incidence all lie in the same flat plane; and (2) the angle of incidence equals the angle of reflection (θ_i = θ_r). When parallel rays hit a smooth flat mirror, they reflect parallel to one another, producing a clear specular reflection. When parallel rays hit a rough surface like paper or concrete, each tiny facet has a differently tilted normal, scattering rays in many directions (diffuse reflection)—which is why you can read a book from any angle without glare."
+    },
+    {
+      "id": "op1.s1.q1",
+      "type": "exercise",
+      "question": "A ray of light strikes a flat plane mirror at an angle of 28° to the mirror surface. What is the angle of reflection θ_r?",
+      "options": [
+        "62°",
+        "28°",
+        "56°"
+      ],
+      "answer": 0,
+      "right": "Correct. Subtract from 90° to get the angle from the normal: θ_i = 90° - 28° = 62°, so θ_r = 62°.",
+      "wrong": "Not quite. Angles of incidence and reflection are measured from the perpendicular normal (90° to the mirror), not from the mirror surface."
+    },
+    {
+      "id": "op1.s2",
+      "type": "section",
+      "text": "Image formation in plane mirrors"
+    },
+    {
+      "id": "op1.s2.p1",
+      "type": "text",
+      "text": "When you stand 1.5 m in front of a bathroom plane mirror, where does your reflection appear to be? Rays diverging from your nose bounce off the mirror obeying θ_i = θ_r and enter your eyes. Your brain traces those diverging rays straight backward behind the glass to the point where they appear to originate. Because the reflected rays do not actually pass through that point behind the mirror (they cannot be projected onto a screen placed behind the glass), the image is called a virtual image."
+    },
+    {
+      "id": "op1.s2.p2",
+      "type": "text",
+      "text": "Every image formed by a flat plane mirror shares five exact characteristics: (1) It is virtual (formed by apparent backward extensions of reflected rays). (2) It is upright (erect, right-side up). (3) It is the same size as the object (magnification m = 1). (4) Its image distance behind the mirror equals the object distance in front of the mirror (d_i = d_o). (5) It is laterally inverted (left and right appear reversed relative to the mirror's front-back axis, which is why the word 'AMBULANCE' is painted mirror-reversed on the front hood of emergency vehicles so drivers see it reading normally in their rear-view mirror)."
+    },
+    {
+      "id": "op1.s2.e1",
+      "type": "equation",
+      "latex": "d_{image} = d_{object}     and     h_{image} = h_{object}",
+      "caption": "In a plane mirror, image distance behind the glass equals object distance in front."
+    },
+    {
+      "id": "op1.s2.p3",
+      "type": "text",
+      "text": "Worked example (person walking toward a plane mirror): A student stands 2.4 m in front of a vertical plane mirror. Initially, her image is 2.4 m behind the mirror, making the total distance between the student and her image 2.4 m + 2.4 m = 4.8 m. If she walks 0.9 m directly toward the mirror, her new object distance is 2.4 - 0.9 = 1.5 m, her image is now 1.5 m behind the mirror, and the separation between her and her image shrinks to 1.5 + 1.5 = 3.0 m."
+    },
+    {
+      "id": "op1.s2.q1",
+      "type": "exercise",
+      "question": "A candle stands 0.85 m in front of a plane mirror. What is the distance between the candle and its virtual image?",
+      "options": [
+        "1.70 m",
+        "0.85 m",
+        "0.425 m"
+      ],
+      "answer": 0,
+      "right": "Correct. The image sits 0.85 m behind the mirror, so the total separation is 0.85 m + 0.85 m = 1.70 m.",
+      "wrong": "Not quite. The image is 0.85 m behind the mirror while the candle is 0.85 m in front, giving a total separation of 2 × 0.85 m."
+    },
+    {
+      "id": "op1.s3",
+      "type": "section",
+      "text": "Periscopes and multiple reflections"
+    },
+    {
+      "id": "op1.s3.p1",
+      "type": "text",
+      "text": "A simple periscope uses two parallel plane mirrors tilted at 45° to the vertical tube. Horizontal light entering the top window hits the upper mirror at θ_i = 45°, reflects straight downward at θ_r = 45°, hits the lower parallel mirror at 45°, and emerges horizontally into the viewer's eye, producing an upright, non-inverted image."
+    },
+    {
+      "id": "op1.s3.q1",
+      "type": "exercise",
+      "question": "Which combination accurately describes the image formed by a plane mirror?",
+      "options": [
+        "Virtual, upright, same size as the object, and laterally inverted",
+        "Real, inverted, and smaller than the object",
+        "Virtual, inverted, and magnified"
+      ],
+      "answer": 0,
+      "right": "Correct. Plane mirrors always form virtual, upright, unmagnified, laterally inverted images at equal distance behind the mirror.",
+      "wrong": "Not quite. A flat mirror never forms a real or magnified image; it forms a virtual, upright, same-size image."
+    },
+    {
+      "id": "op1.s3.q2",
+      "type": "exercise",
+      "question": "What is the angle between an incident ray and its reflected ray when the angle of incidence is 38°?",
+      "options": [
+        "76°",
+        "38°",
+        "52°"
+      ],
+      "answer": 0,
+      "right": "Correct. Both θ_i = 38° and θ_r = 38° lie on opposite sides of the normal, so the total angle between the two rays is 38° + 38° = 76°.",
+      "wrong": "Not quite. Add the angle of incidence (38°) and the angle of reflection (38°) measured on either side of the normal."
+    }
+  ]
+}

@@ -1,0 +1,199 @@
+{
+  "id": "gravitational-field-strength",
+  "title": "Gravitational field strength",
+  "stage": "Classical Mechanics",
+  "blocks": [
+    {
+      "id": "gr3.s0",
+      "type": "section",
+      "text": "The field around a mass"
+    },
+    {
+      "id": "gr3.s0.p1",
+      "type": "text",
+      "text": "A large mass such as a planet affects the space around it. Any other mass placed nearby feels a gravitational force. We describe this effect with the gravitational field strength g, defined as the force per unit mass: g = F / m."
+    },
+    {
+      "id": "gr3.s0.p2",
+      "type": "text",
+      "text": "The unit is the newton per kilogram, N·kg⁻¹, which is the same as m·s⁻². The field strength is also the acceleration of a freely falling object. The field strength g does not depend on the mass of the object that feels it."
+    },
+    {
+      "id": "gr3.s0.q1",
+      "type": "exercise",
+      "question": "What is the unit of gravitational field strength?",
+      "options": [
+        "N·kg⁻¹",
+        "N·kg",
+        "kg·m⁻¹"
+      ],
+      "answer": 0,
+      "right": "Correct. g = F / m, so its unit is N·kg⁻¹, which equals m·s⁻².",
+      "wrong": "Not quite. Force divided by mass gives N·kg⁻¹."
+    },
+    {
+      "id": "gr3.s1",
+      "type": "section",
+      "text": "The field of a planet"
+    },
+    {
+      "id": "gr3.s1.p1",
+      "type": "text",
+      "text": "Combining g = F / m with the law of universal gravitation, the mass m of the object cancels. The field strength at a distance r from the centre of a planet of mass M is given below."
+    },
+    {
+      "id": "gr3.s1.e1",
+      "type": "equation",
+      "latex": "g = G × M / r^2",
+      "caption": "Gravitational field strength at distance r from the centre of mass M."
+    },
+    {
+      "id": "gr3.s1.p2",
+      "type": "text",
+      "text": "Worked example 1 (the Earth): At the surface, r equals the Earth's radius. So g = 6.67 × 10⁻¹¹ × 5.97 × 10²⁴ / (6.37 × 10⁶)² ≈ 9.8 N·kg⁻¹. This is the familiar value 9.8 m·s⁻²."
+    },
+    {
+      "id": "gr3.s1.q1",
+      "type": "exercise",
+      "question": "Using M = 5.97 × 10²⁴ kg and R = 6.37 × 10⁶ m, what is g at the Earth's surface?",
+      "options": [
+        "About 9.8 N·kg⁻¹",
+        "About 98 N·kg⁻¹",
+        "About 0.98 N·kg⁻¹"
+      ],
+      "answer": 0,
+      "right": "Correct. g = G M / R² ≈ 9.8 N·kg⁻¹.",
+      "wrong": "Not quite. Evaluate G M / R² with the given values to get about 9.8 N·kg⁻¹."
+    },
+    {
+      "id": "gr3.s2",
+      "type": "section",
+      "text": "Other worlds"
+    },
+    {
+      "id": "gr3.s2.p1",
+      "type": "text",
+      "text": "The same equation works for any planet or moon. Worked example 2 (the Moon): With M = 7.35 × 10²² kg and R = 1.74 × 10⁶ m, g = 6.67 × 10⁻¹¹ × 7.35 × 10²² / (1.74 × 10⁶)² ≈ 1.6 N·kg⁻¹. This is about one sixth of the value on Earth."
+    },
+    {
+      "id": "gr3.s2.q1",
+      "type": "exercise",
+      "question": "The Moon has M = 7.35 × 10²² kg and R = 1.74 × 10⁶ m. What is g at its surface?",
+      "options": [
+        "About 1.6 N·kg⁻¹",
+        "About 9.8 N·kg⁻¹",
+        "About 16 N·kg⁻¹"
+      ],
+      "answer": 0,
+      "right": "Correct. g = G M / R² ≈ 1.6 N·kg⁻¹.",
+      "wrong": "Not quite. Calculate G M / R² for the Moon to get about 1.6 N·kg⁻¹."
+    },
+    {
+      "id": "gr3.s2.p2",
+      "type": "text",
+      "text": "Worked example 3 (Mars): With M = 6.42 × 10²³ kg and R = 3.39 × 10⁶ m, g = 6.67 × 10⁻¹¹ × 6.42 × 10²³ / (3.39 × 10⁶)² ≈ 3.7 N·kg⁻¹."
+    },
+    {
+      "id": "gr3.s2.q2",
+      "type": "exercise",
+      "question": "Mars has M = 6.42 × 10²³ kg and R = 3.39 × 10⁶ m. What is g at its surface?",
+      "options": [
+        "About 3.7 N·kg⁻¹",
+        "About 9.8 N·kg⁻¹",
+        "About 0.37 N·kg⁻¹"
+      ],
+      "answer": 0,
+      "right": "Correct. g = G M / R² ≈ 3.7 N·kg⁻¹.",
+      "wrong": "Not quite. Evaluate G M / R² to get about 3.7 N·kg⁻¹."
+    },
+    {
+      "id": "gr3.s3",
+      "type": "section",
+      "text": "Weight and mass again"
+    },
+    {
+      "id": "gr3.s3.p1",
+      "type": "text",
+      "text": "The weight of an object is the gravitational force on it, W = m × g. The mass stays the same everywhere, but the weight depends on the local field strength. Worked example 4: A 70 kg astronaut weighs about 70 × 9.8 = 686 N on Earth, but only 70 × 1.6 = 112 N on the Moon."
+    },
+    {
+      "id": "gr3.s3.q1",
+      "type": "exercise",
+      "question": "A 70 kg astronaut stands on the Moon, where g = 1.6 N·kg⁻¹. What is the astronaut's weight?",
+      "options": [
+        "112 N",
+        "686 N",
+        "44 N"
+      ],
+      "answer": 0,
+      "right": "Correct. W = m × g = 70 × 1.6 = 112 N.",
+      "wrong": "Not quite. Multiply the mass by the local field strength: 70 × 1.6 = 112 N."
+    },
+    {
+      "id": "gr3.s3.q2",
+      "type": "exercise",
+      "question": "The astronaut travels from the Earth to the Moon. What happens to the astronaut's mass?",
+      "options": [
+        "It stays the same",
+        "It falls to one sixth",
+        "It becomes zero"
+      ],
+      "answer": 0,
+      "right": "Correct. Mass does not depend on location; only the weight changes.",
+      "wrong": "Not quite. Mass is a property of the object, so it is the same on the Moon. Only the weight changes."
+    },
+    {
+      "id": "gr3.s4",
+      "type": "section",
+      "text": "Why the mass of the object cancels"
+    },
+    {
+      "id": "gr3.s4.p1",
+      "type": "text",
+      "text": "The field strength g depends on the mass M of the planet and on the distance r, but not on the object's own mass. This explains why a heavy stone and a light feather would fall with the same acceleration in the absence of air. The larger force on the heavy stone is exactly balanced by its larger inertia."
+    },
+    {
+      "id": "gr3.s5",
+      "type": "section",
+      "text": "Common mistakes"
+    },
+    {
+      "id": "gr3.s5.p1",
+      "type": "text",
+      "text": "A common mistake is to use the mass of the falling object instead of the mass of the planet in g = G M / r². Another is to confuse g, the field strength in N·kg⁻¹, with G, the universal constant. G is the same everywhere, but g changes from place to place."
+    },
+    {
+      "id": "gr3.s5.q1",
+      "type": "exercise",
+      "question": "Which symbol is a universal constant that has the same value everywhere?",
+      "options": [
+        "G",
+        "g",
+        "M"
+      ],
+      "answer": 0,
+      "right": "Correct. G = 6.67 × 10⁻¹¹ N·m²·kg⁻² everywhere; g depends on the planet and the distance.",
+      "wrong": "Not quite. The constant G is universal, while g depends on the planet and the position."
+    },
+    {
+      "id": "gr3.s6",
+      "type": "section",
+      "text": "Summary"
+    },
+    {
+      "id": "gr3.s6.p1",
+      "type": "text",
+      "text": "The gravitational field strength is g = F / m = G × M / r², in N·kg⁻¹ or m·s⁻²."
+    },
+    {
+      "id": "gr3.s6.p2",
+      "type": "text",
+      "text": "It depends on the mass of the planet and the distance from its centre, not on the object's mass."
+    },
+    {
+      "id": "gr3.s6.p3",
+      "type": "text",
+      "text": "Weight is W = m × g, so it varies between worlds, but mass does not."
+    }
+  ]
+}

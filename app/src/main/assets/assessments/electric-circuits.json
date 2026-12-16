@@ -1,0 +1,526 @@
+{
+  "blueprint": {
+    "id": "bp-electric-circuits",
+    "scopeType": "chapter",
+    "scopeId": "electric-circuits",
+    "questionCount": 12,
+    "timeLimitMinutes": null,
+    "passMark": 9,
+    "sections": [
+      {
+        "title": "Conceptual Understanding",
+        "category": "CONCEPTUAL_UNDERSTANDING",
+        "count": 5,
+        "marksEach": 1
+      },
+      {
+        "title": "Calculations & Applications",
+        "category": "CALCULATION",
+        "count": 7,
+        "marksEach": 1
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "q-cir-01",
+      "version": 1,
+      "objectives": [
+        "obj-cir-1"
+      ],
+      "category": "CONCEPTUAL_UNDERSTANDING",
+      "answerFormat": "MULTIPLE_CHOICE",
+      "difficulty": "easy",
+      "marks": 1,
+      "uses": [
+        "PRACTICE",
+        "CHAPTER"
+      ],
+      "prompt": "How must an ideal ammeter and an ideal voltmeter be connected to measure the current through and voltage across a resistor?",
+      "answer": {
+        "options": [
+          {
+            "id": "a",
+            "text": "Ammeter in series with the resistor; voltmeter in parallel across the resistor"
+          },
+          {
+            "id": "b",
+            "text": "Ammeter in parallel across the resistor; voltmeter in series with the resistor"
+          },
+          {
+            "id": "c",
+            "text": "Both meters in series with the resistor"
+          }
+        ],
+        "correctOptionId": "a"
+      },
+      "hints": [
+        "Ammeters have near-zero resistance; voltmeters have very high resistance."
+      ],
+      "solution": [
+        "An ammeter is connected in series so all circuit current flows through it, while a voltmeter is connected in parallel across the two points."
+      ]
+    },
+    {
+      "id": "q-cir-02",
+      "version": 1,
+      "objectives": [
+        "obj-cir-1"
+      ],
+      "category": "CONCEPTUAL_UNDERSTANDING",
+      "answerFormat": "MULTIPLE_CHOICE",
+      "difficulty": "medium",
+      "marks": 1,
+      "uses": [
+        "PRACTICE",
+        "CHAPTER"
+      ],
+      "prompt": "A metal conductor obeys Ohm's law at constant temperature. If the potential difference across it is doubled, what happens to its resistance and current?",
+      "answer": {
+        "options": [
+          {
+            "id": "a",
+            "text": "Resistance stays constant and current doubles"
+          },
+          {
+            "id": "b",
+            "text": "Both resistance and current double"
+          },
+          {
+            "id": "c",
+            "text": "Resistance halves and current quadruples"
+          }
+        ],
+        "correctOptionId": "a"
+      },
+      "hints": [
+        "An ohmic conductor has a constant ratio R = V / I."
+      ],
+      "solution": [
+        "For an ohmic conductor at constant temperature, R is constant, so I = V / R doubles when V doubles."
+      ]
+    },
+    {
+      "id": "q-cir-03",
+      "version": 1,
+      "objectives": [
+        "obj-cir-2"
+      ],
+      "category": "CONCEPTUAL_UNDERSTANDING",
+      "answerFormat": "MULTIPLE_CHOICE",
+      "difficulty": "easy",
+      "marks": 1,
+      "uses": [
+        "PRACTICE",
+        "CHAPTER"
+      ],
+      "prompt": "When an additional resistor is connected in parallel across an existing resistor powered by an ideal battery, what happens to the total equivalent resistance of the circuit?",
+      "answer": {
+        "options": [
+          {
+            "id": "a",
+            "text": "The total resistance decreases because another path for charge flow is provided"
+          },
+          {
+            "id": "b",
+            "text": "The total resistance increases because more resistors are added"
+          },
+          {
+            "id": "c",
+            "text": "The total resistance stays unchanged"
+          }
+        ],
+        "correctOptionId": "a"
+      },
+      "hints": [
+        "Recall 1 / R_p = 1 / R₁ + 1 / R₂."
+      ],
+      "solution": [
+        "Adding a parallel branch adds a new conducting path, reducing equivalent resistance below the smallest individual branch resistor."
+      ]
+    },
+    {
+      "id": "q-cir-04",
+      "version": 1,
+      "objectives": [
+        "obj-cir-3"
+      ],
+      "category": "CONCEPTUAL_UNDERSTANDING",
+      "answerFormat": "MULTIPLE_CHOICE",
+      "difficulty": "medium",
+      "marks": 1,
+      "uses": [
+        "PRACTICE",
+        "CHAPTER"
+      ],
+      "prompt": "A battery with EMF ε and internal resistance r delivers current I to an external circuit. Why is the terminal potential difference V less than ε?",
+      "answer": {
+        "options": [
+          {
+            "id": "a",
+            "text": "Energy per unit charge I × r ('lost volts') is dissipated across the battery's internal resistance"
+          },
+          {
+            "id": "b",
+            "text": "The battery's EMF drops permanently whenever a switch is closed"
+          },
+          {
+            "id": "c",
+            "text": "Charge is destroyed inside the connecting wires"
+          }
+        ],
+        "correctOptionId": "a"
+      },
+      "hints": [
+        "Apply ε = V_terminal + I × r."
+      ],
+      "solution": [
+        "Because V_terminal = ε - I × r, whenever current flows, a potential drop I × r occurs across the internal resistance."
+      ]
+    },
+    {
+      "id": "q-cir-05",
+      "version": 1,
+      "objectives": [
+        "obj-cir-4"
+      ],
+      "category": "CONCEPTUAL_UNDERSTANDING",
+      "answerFormat": "MULTIPLE_CHOICE",
+      "difficulty": "medium",
+      "marks": 1,
+      "uses": [
+        "PRACTICE",
+        "CHAPTER"
+      ],
+      "prompt": "Two identical 60 W bulbs are connected first in parallel and then in series across the same 230 V mains supply. In which arrangement are the bulbs brighter?",
+      "answer": {
+        "options": [
+          {
+            "id": "a",
+            "text": "In parallel, because each bulb receives the full 230 V and dissipates P = V² / R"
+          },
+          {
+            "id": "b",
+            "text": "In series, because the total resistance is higher"
+          },
+          {
+            "id": "c",
+            "text": "Equally bright in both arrangements"
+          }
+        ],
+        "correctOptionId": "a"
+      },
+      "hints": [
+        "Compare the voltage across each bulb in parallel (230 V) vs series (115 V)."
+      ],
+      "solution": [
+        "In parallel each bulb gets full supply voltage V, whereas in series each gets V / 2, giving one-quarter the power per bulb."
+      ]
+    },
+    {
+      "id": "q-cir-06",
+      "version": 1,
+      "objectives": [
+        "obj-cir-1"
+      ],
+      "category": "CALCULATION",
+      "answerFormat": "NUMERIC",
+      "difficulty": "easy",
+      "marks": 1,
+      "uses": [
+        "PRACTICE",
+        "CHAPTER"
+      ],
+      "prompt": "A steady charge of 180 C flows past a cross-section of a wire in 45 s. What is the electric current in the wire?",
+      "params": {
+        "q": 180.0,
+        "t": 45.0
+      },
+      "answer": {
+        "valueExpression": "q / t",
+        "unit": "A",
+        "tolerance": {
+          "relative": 0.01
+        }
+      },
+      "hints": [
+        "Use I = Q / Δt."
+      ],
+      "solution": [
+        "I = 180 / 45 = 4.0 A."
+      ]
+    },
+    {
+      "id": "q-cir-07",
+      "version": 1,
+      "objectives": [
+        "obj-cir-1"
+      ],
+      "category": "CALCULATION",
+      "answerFormat": "NUMERIC",
+      "difficulty": "easy",
+      "marks": 1,
+      "uses": [
+        "PRACTICE",
+        "CHAPTER"
+      ],
+      "prompt": "A potential difference of 9.0 V is applied across a 15 Ω ohmic resistor. Calculate the current through the resistor.",
+      "params": {
+        "v": 9.0,
+        "r": 15.0
+      },
+      "answer": {
+        "valueExpression": "v / r",
+        "unit": "A",
+        "tolerance": {
+          "relative": 0.01
+        }
+      },
+      "hints": [
+        "Use Ohm's law: I = V / R."
+      ],
+      "solution": [
+        "I = 9.0 / 15 = 0.60 A."
+      ]
+    },
+    {
+      "id": "q-cir-08",
+      "version": 1,
+      "objectives": [
+        "obj-cir-2"
+      ],
+      "category": "CALCULATION",
+      "answerFormat": "NUMERIC",
+      "difficulty": "medium",
+      "marks": 1,
+      "uses": [
+        "PRACTICE",
+        "CHAPTER"
+      ],
+      "prompt": "A 6.0 Ω resistor and a 12.0 Ω resistor are connected in parallel, and this combination is connected in series with a 4.0 Ω resistor. What is the total equivalent resistance?",
+      "params": {
+        "r1": 6.0,
+        "r2": 12.0,
+        "r3": 4.0
+      },
+      "answer": {
+        "valueExpression": "(r1 * r2) / (r1 + r2) + r3",
+        "unit": "Ω",
+        "tolerance": {
+          "relative": 0.01
+        }
+      },
+      "hints": [
+        "First find R_p = (R₁ × R₂) / (R₁ + R₂), then add R₃ in series."
+      ],
+      "solution": [
+        "R_p = (6.0 × 12.0) / (6.0 + 12.0) = 72 / 18 = 4.0 Ω.",
+        "R_total = 4.0 + 4.0 = 8.0 Ω."
+      ]
+    },
+    {
+      "id": "q-cir-09",
+      "version": 1,
+      "objectives": [
+        "obj-cir-2"
+      ],
+      "category": "CALCULATION",
+      "answerFormat": "NUMERIC",
+      "difficulty": "medium",
+      "marks": 1,
+      "uses": [
+        "PRACTICE",
+        "CHAPTER"
+      ],
+      "prompt": "A 24 V ideal battery is connected across a 3.0 Ω resistor and a 9.0 Ω resistor in series. What is the potential difference across the 9.0 Ω resistor?",
+      "params": {
+        "v": 24.0,
+        "r1": 3.0,
+        "r2": 9.0
+      },
+      "answer": {
+        "valueExpression": "v * r2 / (r1 + r2)",
+        "unit": "V",
+        "tolerance": {
+          "relative": 0.01
+        }
+      },
+      "hints": [
+        "Find total current I = V / (R₁ + R₂), then multiply by 9.0 Ω."
+      ],
+      "solution": [
+        "R_total = 3.0 + 9.0 = 12.0 Ω, so I = 24 / 12.0 = 2.0 A.",
+        "V₂ = I × R₂ = 2.0 × 9.0 = 18 V."
+      ]
+    },
+    {
+      "id": "q-cir-10",
+      "version": 1,
+      "objectives": [
+        "obj-cir-3"
+      ],
+      "category": "CALCULATION",
+      "answerFormat": "NUMERIC",
+      "difficulty": "hard",
+      "marks": 1,
+      "uses": [
+        "PRACTICE",
+        "CHAPTER"
+      ],
+      "prompt": "A cell of EMF 12.0 V and internal resistance 0.50 Ω is connected to an external 5.5 Ω resistor. Calculate the terminal potential difference across the cell.",
+      "params": {
+        "emf": 12.0,
+        "r_int": 0.5,
+        "r_ext": 5.5
+      },
+      "answer": {
+        "valueExpression": "emf * r_ext / (r_ext + r_int)",
+        "unit": "V",
+        "tolerance": {
+          "relative": 0.01
+        }
+      },
+      "hints": [
+        "First calculate current I = ε / (R + r), then V = I × R = ε - I × r."
+      ],
+      "solution": [
+        "I = 12.0 / (5.5 + 0.50) = 2.0 A.",
+        "V = 12.0 - (2.0 × 0.50) = 11.0 V."
+      ]
+    },
+    {
+      "id": "q-cir-11",
+      "version": 1,
+      "objectives": [
+        "obj-cir-4"
+      ],
+      "category": "CALCULATION",
+      "answerFormat": "NUMERIC",
+      "difficulty": "easy",
+      "marks": 1,
+      "uses": [
+        "PRACTICE",
+        "CHAPTER"
+      ],
+      "prompt": "An electric kettle draws a current of 8.5 A when connected to a 220 V supply. What is its electrical power rating?",
+      "params": {
+        "v": 220.0,
+        "i": 8.5
+      },
+      "answer": {
+        "valueExpression": "v * i",
+        "unit": "W",
+        "tolerance": {
+          "relative": 0.01
+        }
+      },
+      "hints": [
+        "Use P = V × I."
+      ],
+      "solution": [
+        "P = 220 × 8.5 = 1870 W."
+      ]
+    },
+    {
+      "id": "q-cir-12",
+      "version": 1,
+      "objectives": [
+        "obj-cir-4"
+      ],
+      "category": "CALCULATION",
+      "answerFormat": "NUMERIC",
+      "difficulty": "medium",
+      "marks": 1,
+      "uses": [
+        "PRACTICE",
+        "CHAPTER"
+      ],
+      "prompt": "A 2.4 kW space heater runs continuously for 3.5 hours. How much electrical energy does it consume in kilowatt-hours (kWh)?",
+      "params": {
+        "p_kw": 2.4,
+        "t_h": 3.5
+      },
+      "answer": {
+        "valueExpression": "p_kw * t_h",
+        "unit": "kWh",
+        "tolerance": {
+          "relative": 0.01
+        }
+      },
+      "hints": [
+        "Energy in kWh = power in kW × time in hours."
+      ],
+      "solution": [
+        "E = 2.4 kW × 3.5 h = 8.4 kWh."
+      ]
+    },
+    {
+      "id": "q-kirchhoffs-laws-1",
+      "version": 1,
+      "objectives": [
+        "obj-cir-2"
+      ],
+      "category": "CALCULATION",
+      "answerFormat": "NUMERIC",
+      "difficulty": "easy",
+      "marks": 1,
+      "uses": [
+        "PRACTICE",
+        "CHAPTER"
+      ],
+      "prompt": "Currents of 2.5 A and 1.5 A enter a junction and 1.2 A leaves by one wire. Find the current in the only other wire.",
+      "params": {
+        "a": 2.5,
+        "b": 1.5,
+        "c": 1.2
+      },
+      "answer": {
+        "valueExpression": "a+b-c",
+        "unit": "A",
+        "tolerance": {
+          "relative": 0.01
+        }
+      },
+      "hints": [
+        "Review the lesson formula and check your units."
+      ],
+      "solution": [
+        "a+b-c with the given values = 2.8 A"
+      ]
+    },
+    {
+      "id": "q-kirchhoffs-laws-2",
+      "version": 1,
+      "objectives": [
+        "obj-cir-2"
+      ],
+      "category": "CALCULATION",
+      "answerFormat": "NUMERIC",
+      "difficulty": "medium",
+      "marks": 1,
+      "uses": [
+        "PRACTICE",
+        "CHAPTER"
+      ],
+      "prompt": "Cells of 12 V and 4.5 V oppose each other in a loop of total resistance 15 Ω. Find the current.",
+      "params": {
+        "a": 12.0,
+        "b": 4.5,
+        "R": 15.0
+      },
+      "answer": {
+        "valueExpression": "(a-b)/R",
+        "unit": "A",
+        "tolerance": {
+          "relative": 0.01
+        }
+      },
+      "hints": [
+        "Review the lesson formula and check your units."
+      ],
+      "solution": [
+        "(a-b)/R with the given values = 0.5 A"
+      ]
+    }
+  ]
+}

@@ -11,13 +11,13 @@
     {
       "id": "s1.p1",
       "type": "text",
-      "text": "When an object moves along a straight line and its velocity changes by equal amounts in equal intervals of time, it has uniform (constant) acceleration. To calculate it, subtract the initial velocity v_i from the final velocity v_f, then divide by the time interval \u0394t."
+      "text": "When an object moves along a straight line and its velocity changes by equal amounts in equal intervals of time, it has uniform (constant) acceleration. To calculate it, subtract the initial velocity v_i from the final velocity v_f, then divide by the time interval Δt."
     },
     {
       "id": "s1.e1",
       "type": "equation",
       "latex": "a = (v_f - v_i) / \\Delta t",
-      "caption": "Uniform acceleration from initial velocity v_i, final velocity v_f, and time interval \u0394t."
+      "caption": "Uniform acceleration from initial velocity v_i, final velocity v_f, and time interval Δt."
     },
     {
       "id": "s1.p2",
@@ -32,25 +32,25 @@
     {
       "id": "s2.p1",
       "type": "text",
-      "text": "Suppose a train travelling east at +4 m\u00b7s\u207b\u00b9 speeds up uniformly to +20 m\u00b7s\u207b\u00b9 in 8 s. Taking east as the positive direction: v_i = +4 m\u00b7s\u207b\u00b9, v_f = +20 m\u00b7s\u207b\u00b9, and \u0394t = 8 s."
+      "text": "Suppose a train travelling east at +4 m·s⁻¹ speeds up uniformly to +20 m·s⁻¹ in 8 s. Taking east as the positive direction: v_i = +4 m·s⁻¹, v_f = +20 m·s⁻¹, and Δt = 8 s."
     },
     {
       "id": "s2.p2",
       "type": "text",
-      "text": "Substituting into the formula gives \u0394v = 20 - 4 = +16 m\u00b7s\u207b\u00b9, and a = +16 / 8 = +2 m\u00b7s\u207b\u00b2 (2 m\u00b7s\u207b\u00b2 east)."
+      "text": "Substituting into the formula gives Δv = 20 - 4 = +16 m·s⁻¹, and a = +16 / 8 = +2 m·s⁻² (2 m·s⁻² east)."
     },
     {
       "id": "s2.q1",
       "type": "exercise",
-      "question": "A car accelerates uniformly along a straight road from +6 m\u00b7s\u207b\u00b9 to +24 m\u00b7s\u207b\u00b9 in 6 s. What is its acceleration?",
+      "question": "A car accelerates uniformly along a straight road from +6 m·s⁻¹ to +24 m·s⁻¹ in 6 s. What is its acceleration?",
       "options": [
-        "+3 m\u00b7s\u207b\u00b2",
-        "+4 m\u00b7s\u207b\u00b2",
-        "+5 m\u00b7s\u207b\u00b2"
+        "+3 m·s⁻²",
+        "+4 m·s⁻²",
+        "+5 m·s⁻²"
       ],
       "answer": 0,
-      "right": "Correct. \u0394v = 24 - 6 = +18 m\u00b7s\u207b\u00b9, and a = 18 / 6 = +3 m\u00b7s\u207b\u00b2.",
-      "wrong": "Not quite. First find \u0394v = v_f - v_i = 24 - 6 = 18 m\u00b7s\u207b\u00b9, then divide by 6 s."
+      "right": "Correct. Δv = 24 - 6 = +18 m·s⁻¹, and a = 18 / 6 = +3 m·s⁻².",
+      "wrong": "Not quite. First find Δv = v_f - v_i = 24 - 6 = 18 m·s⁻¹, then divide by 6 s."
     },
     {
       "id": "s3",
@@ -60,25 +60,86 @@
     {
       "id": "s3.p1",
       "type": "text",
-      "text": "If velocities are given in km\u00b7h\u207b\u00b9 and time is given in seconds, convert the velocities to m\u00b7s\u207b\u00b9 (divide by 3.6) before calculating acceleration so all quantities share consistent SI units."
+      "text": "If velocities are given in km·h⁻¹ and time is given in seconds, convert the velocities to m·s⁻¹ (divide by 3.6) before calculating acceleration so all quantities share consistent SI units."
     },
     {
       "id": "s3.p2",
       "type": "text",
-      "text": "For example, if a car accelerates from rest (0 km\u00b7h\u207b\u00b9) to 108 km\u00b7h\u207b\u00b9 in 10 s, first convert 108 / 3.6 = 30 m\u00b7s\u207b\u00b9. Then a = (30 - 0) / 10 = +3 m\u00b7s\u207b\u00b2."
+      "text": "For example, if a car accelerates from rest (0 km·h⁻¹) to 108 km·h⁻¹ in 10 s, first convert 108 / 3.6 = 30 m·s⁻¹. Then a = (30 - 0) / 10 = +3 m·s⁻²."
     },
     {
       "id": "s3.q2",
       "type": "exercise",
-      "question": "A motorcycle speeds up uniformly from 36 km\u00b7h\u207b\u00b9 to 72 km\u00b7h\u207b\u00b9 in 5 s. What is its acceleration in m\u00b7s\u207b\u00b2?",
+      "question": "A motorcycle speeds up uniformly from 36 km·h⁻¹ to 72 km·h⁻¹ in 5 s. What is its acceleration in m·s⁻²?",
       "options": [
-        "+2 m\u00b7s\u207b\u00b2",
-        "+7.2 m\u00b7s\u207b\u00b2",
-        "+10 m\u00b7s\u207b\u00b2"
+        "+2 m·s⁻²",
+        "+7.2 m·s⁻²",
+        "+10 m·s⁻²"
       ],
       "answer": 0,
-      "right": "Correct. 36 km\u00b7h\u207b\u00b9 = 10 m\u00b7s\u207b\u00b9 and 72 km\u00b7h\u207b\u00b9 = 20 m\u00b7s\u207b\u00b9, so a = (20 - 10) / 5 = +2 m\u00b7s\u207b\u00b2.",
-      "wrong": "Not quite. Divide both speeds by 3.6 to get 10 m\u00b7s\u207b\u00b9 and 20 m\u00b7s\u207b\u00b9 before dividing \u0394v by 5 s."
+      "right": "Correct. 36 km·h⁻¹ = 10 m·s⁻¹ and 72 km·h⁻¹ = 20 m·s⁻¹, so a = (20 - 10) / 5 = +2 m·s⁻².",
+      "wrong": "Not quite. Divide both speeds by 3.6 to get 10 m·s⁻¹ and 20 m·s⁻¹ before dividing Δv by 5 s."
+    },
+    {
+      "id": "ext.s1",
+      "type": "section",
+      "text": "Step-by-step worked examples and rearranged forms"
+    },
+    {
+      "id": "ext.s1.p1",
+      "type": "text",
+      "text": "To calculate acceleration accurately in one dimension, always write out the full definition a = (v_f - v_i) / Δt and respect the order of subtraction: final velocity minus initial velocity. Swapping v_f and v_i flips the sign of your answer and leads to the wrong physical direction. Let us work through three distinct cases using east as the positive direction."
+    },
+    {
+      "id": "ext.s1.p2",
+      "type": "text",
+      "text": "Worked example 1 (speeding up): A bakkie enters a highway on-ramp moving east at v_i = +12 m·s⁻¹ and accelerates uniformly for Δt = 6.0 s until reaching v_f = +27 m·s⁻¹. Substituting into the equation gives a = (+27 - 12) / 6.0 = +15 / 6.0 = +2.5 m·s⁻². The positive sign confirms the acceleration points east, in the same direction as the bakkie's motion."
+    },
+    {
+      "id": "ext.s1.p3",
+      "type": "text",
+      "text": "Worked example 2 (slowing down and rearranging for time): A train travelling east at v_i = +24 m·s⁻¹ applies its brakes, producing a uniform acceleration of a = -1.5 m·s⁻², until its speed drops to v_f = +6.0 m·s⁻¹. How long does this braking take? Rearranging a = (v_f - v_i) / Δt for Δt yields Δt = (v_f - v_i) / a = (+6.0 - 24) / (-1.5) = -18 / (-1.5) = 12 s. Notice how both numerator and denominator are negative, so the elapsed time Δt is positive, as time must always be! Similarly, if you know v_i, a, and Δt, you can rearrange to find final velocity: v_f = v_i + a × Δt."
+    },
+    {
+      "id": "ext.s1.p4",
+      "type": "text",
+      "text": "Worked example 3 (reversing direction): A tennis ball rolls east toward a wall at v_i = +5.0 m·s⁻¹, strikes the wall, and rebounds west at v_f = -4.0 m·s⁻¹. If contact with the wall lasts Δt = 0.050 s, the change in velocity is Δv = -4.0 - (+5.0) = -9.0 m·s⁻¹ (not 1.0 m·s⁻¹!), and the average acceleration during impact is a = -9.0 / 0.050 = -180 m·s⁻²."
+    },
+    {
+      "id": "ext.s1.q1",
+      "type": "exercise",
+      "question": "A puck slides east on ice at +8.0 m·s⁻¹, hits a cushion, and bounces back west at -6.0 m·s⁻¹ after a contact time of 0.20 s. Taking east as positive, what is its average acceleration during the collision?",
+      "options": [
+        "-70 m·s⁻²",
+        "-10 m·s⁻²",
+        "+70 m·s⁻²"
+      ],
+      "answer": 0,
+      "right": "Correct. Δv = v_f - v_i = -6.0 - (+8.0) = -14.0 m·s⁻¹, so a = -14.0 / 0.20 = -70 m·s⁻².",
+      "wrong": "Not quite. Remember that westward rebound velocity is negative (-6.0 m·s⁻¹), so Δv = -6.0 - 8.0 = -14.0 m·s⁻¹."
+    },
+    {
+      "id": "ext.s2",
+      "type": "section",
+      "text": "Checking units and signs before concluding"
+    },
+    {
+      "id": "ext.s2.p1",
+      "type": "text",
+      "text": "Before plugging numbers into a = (v_f - v_i) / Δt, verify that both velocities are in m·s⁻¹ and the time interval is in seconds. A classic exam trick gives initial and final speeds in km·h⁻¹ while giving time in seconds; divide both speeds by 3.6 first so your acceleration emerges cleanly in SI units (m·s⁻²). Finally, check that your sign matches the physical story: if an object moving in the positive direction slows down, your acceleration must carry a minus sign."
+    },
+    {
+      "id": "ext.s2.q1",
+      "type": "exercise",
+      "question": "A car accelerates uniformly from 36 km·h⁻¹ (10 m·s⁻¹) to 90 km·h⁻¹ (25 m·s⁻¹) in 5.0 s along a straight road. What is the magnitude of its acceleration?",
+      "options": [
+        "3.0 m·s⁻²",
+        "10.8 m·s⁻²",
+        "5.0 m·s⁻²"
+      ],
+      "answer": 0,
+      "right": "Correct. Converting to SI units gives v_i = 10 m·s⁻¹ and v_f = 25 m·s⁻¹, so a = (25 - 10) / 5.0 = 3.0 m·s⁻².",
+      "wrong": "Not quite. Subtract the SI speeds (25 - 10 = 15 m·s⁻¹) and divide by 5.0 s to get 3.0 m·s⁻²."
     }
   ]
 }

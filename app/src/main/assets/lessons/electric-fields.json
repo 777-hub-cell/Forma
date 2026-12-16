@@ -1,0 +1,125 @@
+{
+  "id": "electric-fields",
+  "title": "Electric Fields and Field Strength",
+  "stage": "Electricity & Magnetism",
+  "blocks": [
+    {
+      "id": "el3.s1",
+      "type": "section",
+      "text": "Electric field patterns and field lines"
+    },
+    {
+      "id": "el3.s1.p1",
+      "type": "text",
+      "text": "How does one electric charge exert a force on another charge across empty space without touching it? Michael Faraday introduced the concept of an electric field: a region of space surrounding an electric charge in which any other electric charge experiences an electrostatic force. To map an electric field visually, we draw electric field lines showing the path a tiny positive test charge would follow if placed in the field."
+    },
+    {
+      "id": "el3.s1.p2",
+      "type": "text",
+      "text": "Every electric field diagram follows four strict rules: (1) Field lines always point AWAY from positive charges and TOWARD negative charges. (2) Field lines never cross one another (because a test charge at any point can feel only one unique net force direction). (3) The density (closeness) of the lines indicates the strength of the field—lines are tightly packed near a charge where the field is strong and spread apart far away where the field is weak. (4) Between two parallel oppositely charged plates, the field lines are parallel, straight, and evenly spaced, representing a uniform electric field of constant magnitude and direction everywhere between the plates."
+    },
+    {
+      "id": "el3.s1.q1",
+      "type": "exercise",
+      "question": "By international convention, how is the direction of an electric field at any point defined?",
+      "options": [
+        "The direction of the electrostatic force experienced by a small positive test charge placed at that point",
+        "The direction a free electron would accelerate at that point",
+        "Always horizontally from left to right"
+      ],
+      "answer": 0,
+      "right": "Correct. Electric field direction is defined by the force on a positive test charge—pointing radially outward from positive sources and inward toward negative sources.",
+      "wrong": "Not quite. A negative electron moves opposite to the electric field; field direction is always defined using a positive test charge."
+    },
+    {
+      "id": "el3.s2",
+      "type": "section",
+      "text": "Calculating electric field strength"
+    },
+    {
+      "id": "el3.s2.p1",
+      "type": "text",
+      "text": "The electric field strength (or electric field intensity, symbol E, measured in newtons per coulomb, N·C⁻¹) at any point in space is defined as the electrostatic force per unit positive charge placed at that point:"
+    },
+    {
+      "id": "el3.s2.e1",
+      "latex": "E = F / q     and     E = (k \\times Q) / r^2",
+      "caption": "Electric field strength defined by test charge force (E = F / q) and around a point charge Q.",
+      "type": "equation"
+    },
+    {
+      "id": "el3.s2.p2",
+      "type": "text",
+      "text": "Look carefully at the difference between Q and q in those two equations: E = F / q measures the field using a test charge q placed AT the point (so F = q × E), whereas E = (k × Q) / r² calculates the field CREATED BY a source point charge Q at distance r away from Q. Notice that the electric field at distance r depends ONLY on the source charge Q and the distance r—it exists there whether or not a test charge is present to feel it!"
+    },
+    {
+      "id": "el3.s2.p3",
+      "type": "text",
+      "text": "Worked example 1 (force on a charge in a known field): A dust particle carrying a charge of q = -2.5 × 10⁻⁹ C sits inside a downward uniform electric field of strength E = 4.0 × 10⁴ N·C⁻¹. What is the magnitude and direction of the electrostatic force on the dust particle? Magnitude: F = |q| × E = (2.5 × 10⁻⁹ C) × (4.0 × 10⁴ N·C⁻¹) = 1.0 × 10⁻⁴ N. Because the particle is negatively charged, the force acts OPPOSITE to the downward field—that is, straight upward!"
+    },
+    {
+      "id": "el3.s2.p4",
+      "type": "text",
+      "text": "Worked example 2 (field strength at distance r from a point charge): Calculate the electric field strength 0.30 m to the right of a point charge Q = -5.0 μC (-5.0 × 10⁻⁶ C). Magnitude: E = (k × |Q|) / r² = (9.0 × 10⁹ × 5.0 × 10⁻⁶) / (0.30)² = 4.5 × 10⁴ / 0.090 = 5.0 × 10⁵ N·C⁻¹. Because Q is negative, the electric field points TOWARD Q—that is, to the left."
+    },
+    {
+      "id": "el3.s2.q1",
+      "type": "exercise",
+      "question": "A positive test charge of +3.0 × 10⁻⁶ C experiences an eastward electrostatic force of 0.015 N at point P. What is the magnitude and direction of the electric field at P?",
+      "options": [
+        "5.0 × 10³ N·C⁻¹ east",
+        "4.5 × 10⁻⁸ N·C⁻¹ east",
+        "5.0 × 10³ N·C⁻¹ west"
+      ],
+      "answer": 0,
+      "right": "Correct. E = F / q = 0.015 N / (3.0 × 10⁻⁶ C) = 5.0 × 10³ N·C⁻¹, pointing east (same direction as the force on a positive charge).",
+      "wrong": "Not quite. Divide force (0.015 N) by test charge (+3.0 × 10⁻⁶ C), and keep the same direction since the test charge is positive."
+    },
+    {
+      "id": "el3.s3",
+      "type": "section",
+      "text": "Net electric field from two point charges"
+    },
+    {
+      "id": "el3.s3.p1",
+      "type": "text",
+      "text": "Just like electrostatic forces, electric fields are vector quantities. To find the net electric field at a point P due to two charges along a line, imagine placing a positive test charge at P, find the magnitude and direction of E_1 and E_2 separately using E = k × |Q| / r², and add them using + and - signs along your chosen axis."
+    },
+    {
+      "id": "el3.s3b",
+      "type": "section",
+      "text": "Worked example: Finding the zero-field null point between two charges"
+    },
+    {
+      "id": "el3.s3b.p1",
+      "type": "text",
+      "text": "Suppose two positive point charges Q_1 = +1.0 μC and Q_2 = +4.0 μC are fixed 0.30 m apart along a straight line. Where between them is the net electric field equal to zero? At a null point located at distance x from Q_1 (and distance 0.30 - x from Q_2), the two opposing fields must have equal magnitudes: (k × Q_1) / x² = (k × Q_2) / (0.30 - x)². Cancelling k and substituting Q_1 = 1.0 μC and Q_2 = 4.0 μC gives 1 / x² = 4 / (0.30 - x)². Taking the positive square root of both sides yields 1 / x = 2 / (0.30 - x), so 0.30 - x = 2x, giving 3x = 0.30 m and x = 0.10 m from the smaller charge Q_1 (and 0.20 m from the larger charge Q_2)."
+    },
+    {
+      "id": "el3.s3.q1",
+      "type": "exercise",
+      "question": "What is the magnitude of the electric field 0.20 m away from a point charge of +4.0 × 10⁻⁸ C (k = 9.0 × 10⁹ N·m²·C⁻²)?",
+      "options": [
+        "9.0 × 10³ N·C⁻¹",
+        "1.8 × 10³ N·C⁻¹",
+        "4.5 × 10⁴ N·C⁻¹"
+      ],
+      "answer": 0,
+      "right": "Correct. E = (9.0 × 10⁹ × 4.0 × 10⁻⁸) / 0.20² = 360 / 0.040 = 9.0 × 10³ N·C⁻¹.",
+      "wrong": "Not quite. Use E = k × Q / r² = (9.0 × 10⁹ × 4.0 × 10⁻⁸) / (0.20)²."
+    },
+    {
+      "id": "el3.s3.q2",
+      "type": "exercise",
+      "question": "Midway between two equal positive point charges (+Q and +Q), what is the net electric field strength?",
+      "options": [
+        "Zero, because the two equal fields point in opposite directions and cancel",
+        "Double the field of a single charge",
+        "Directed perpendicular to the line joining the charges"
+      ],
+      "answer": 0,
+      "right": "Correct. At the midpoint, the left +Q pushes a positive test charge right while the right +Q pushes it left with equal magnitude, giving E_net = 0.",
+      "wrong": "Not quite. Remember that electric field is a vector: equal magnitudes pointing in opposite directions sum to zero."
+    }
+  ]
+}

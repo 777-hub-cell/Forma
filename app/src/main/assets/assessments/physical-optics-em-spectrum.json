@@ -1,0 +1,587 @@
+{
+  "blueprint": {
+    "id": "bp-physical-optics-em-spectrum",
+    "scopeType": "chapter",
+    "scopeId": "physical-optics-em-spectrum",
+    "questionCount": 12,
+    "timeLimitMinutes": null,
+    "passMark": 9,
+    "sections": [
+      {
+        "title": "Conceptual Understanding",
+        "category": "CONCEPTUAL_UNDERSTANDING",
+        "count": 5,
+        "marksEach": 1
+      },
+      {
+        "title": "Calculations & Applications",
+        "category": "CALCULATION",
+        "count": 7,
+        "marksEach": 1
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "q-pop-01",
+      "version": 1,
+      "objectives": [
+        "obj-pop-1"
+      ],
+      "category": "CONCEPTUAL_UNDERSTANDING",
+      "answerFormat": "MULTIPLE_CHOICE",
+      "difficulty": "easy",
+      "marks": 1,
+      "uses": [
+        "PRACTICE",
+        "CHAPTER"
+      ],
+      "prompt": "According to Huygens' principle, how does a wavefront advance through space?",
+      "answer": {
+        "options": [
+          {
+            "id": "a",
+            "text": "Every point on a wavefront acts as a source of secondary spherical wavelets, and the new wavefront is tangent to them"
+          },
+          {
+            "id": "b",
+            "text": "Only the edges of a wavefront emit wavelets while the centre remains stationary"
+          },
+          {
+            "id": "c",
+            "text": "Wavefronts advance only when particles of space collide elastically"
+          }
+        ],
+        "correctOptionId": "a"
+      },
+      "hints": [
+        "Think of secondary wavelets spreading forward at speed v."
+      ],
+      "solution": [
+        "Huygens' principle states that every point on a primary wavefront is a source of secondary wavelets whose common tangent envelope forms the next wavefront."
+      ]
+    },
+    {
+      "id": "q-pop-02",
+      "version": 1,
+      "objectives": [
+        "obj-pop-1"
+      ],
+      "category": "CONCEPTUAL_UNDERSTANDING",
+      "answerFormat": "MULTIPLE_CHOICE",
+      "difficulty": "medium",
+      "marks": 1,
+      "uses": [
+        "PRACTICE",
+        "CHAPTER"
+      ],
+      "prompt": "Monochromatic light passes through a single narrow slit. If the slit width w is made narrower while keeping the wavelength λ constant, how does the diffraction pattern change?",
+      "answer": {
+        "options": [
+          {
+            "id": "a",
+            "text": "The central bright fringe becomes wider as diffraction spreading increases"
+          },
+          {
+            "id": "b",
+            "text": "The central bright fringe becomes narrower because less light gets through"
+          },
+          {
+            "id": "c",
+            "text": "The fringe width stays identical because λ did not change"
+          }
+        ],
+        "correctOptionId": "a"
+      },
+      "hints": [
+        "Diffraction angle scales with λ / w."
+      ],
+      "solution": [
+        "Because diffraction spreading is proportional to λ / w, narrowing the slit w increases the angular width of the central maximum."
+      ]
+    },
+    {
+      "id": "q-pop-03",
+      "version": 1,
+      "objectives": [
+        "obj-pop-2"
+      ],
+      "category": "CONCEPTUAL_UNDERSTANDING",
+      "answerFormat": "MULTIPLE_CHOICE",
+      "difficulty": "easy",
+      "marks": 1,
+      "uses": [
+        "PRACTICE",
+        "CHAPTER"
+      ],
+      "prompt": "Which arrangement lists regions of the electromagnetic spectrum in order of INCREASING frequency?",
+      "answer": {
+        "options": [
+          {
+            "id": "a",
+            "text": "Radio waves → Infrared → Visible light → Ultraviolet → X-rays → Gamma rays"
+          },
+          {
+            "id": "b",
+            "text": "Gamma rays → X-rays → Ultraviolet → Visible light → Infrared → Radio waves"
+          },
+          {
+            "id": "c",
+            "text": "Visible light → Radio waves → Microwaves → X-rays → Gamma rays"
+          }
+        ],
+        "correctOptionId": "a"
+      },
+      "hints": [
+        "Longer wavelength corresponds to lower frequency (c = f × λ)."
+      ],
+      "solution": [
+        "Radio waves have the lowest frequencies and longest wavelengths, while gamma rays have the highest frequencies."
+      ]
+    },
+    {
+      "id": "q-pop-04",
+      "version": 1,
+      "objectives": [
+        "obj-pop-2"
+      ],
+      "category": "CONCEPTUAL_UNDERSTANDING",
+      "answerFormat": "MULTIPLE_CHOICE",
+      "difficulty": "easy",
+      "marks": 1,
+      "uses": [
+        "PRACTICE",
+        "CHAPTER"
+      ],
+      "prompt": "What do all electromagnetic waves in a vacuum have in common?",
+      "answer": {
+        "options": [
+          {
+            "id": "a",
+            "text": "They are transverse oscillating electric and magnetic fields travelling at c = 3.00 × 10⁸ m·s⁻¹"
+          },
+          {
+            "id": "b",
+            "text": "They are longitudinal pressure waves travelling at 340 m·s⁻¹"
+          },
+          {
+            "id": "c",
+            "text": "They carry electric charge and require air to propagate"
+          }
+        ],
+        "correctOptionId": "a"
+      },
+      "hints": [
+        "EM waves need no medium and share the speed of light in vacuum."
+      ],
+      "solution": [
+        "All EM waves consist of mutually perpendicular oscillating E and B fields propagating at c in vacuum."
+      ]
+    },
+    {
+      "id": "q-pop-05",
+      "version": 1,
+      "objectives": [
+        "obj-pop-3"
+      ],
+      "category": "CONCEPTUAL_UNDERSTANDING",
+      "answerFormat": "MULTIPLE_CHOICE",
+      "difficulty": "medium",
+      "marks": 1,
+      "uses": [
+        "PRACTICE",
+        "CHAPTER"
+      ],
+      "prompt": "In the photoelectric effect, increasing the intensity (brightness) of monochromatic light above the threshold frequency increases which quantity?",
+      "answer": {
+        "options": [
+          {
+            "id": "a",
+            "text": "The number of photoelectrons emitted per second, without changing the energy of each photon"
+          },
+          {
+            "id": "b",
+            "text": "The energy E = h × f of every individual photon"
+          },
+          {
+            "id": "c",
+            "text": "The speed of the photons in vacuum"
+          }
+        ],
+        "correctOptionId": "a"
+      },
+      "hints": [
+        "Intensity counts photons per second; frequency sets energy per photon."
+      ],
+      "solution": [
+        "Higher intensity at fixed frequency delivers more photons per second, ejecting more electrons, while each photon still has energy E = h × f."
+      ]
+    },
+    {
+      "id": "q-pop-06",
+      "version": 1,
+      "objectives": [
+        "obj-pop-2"
+      ],
+      "category": "CALCULATION",
+      "answerFormat": "NUMERIC",
+      "difficulty": "easy",
+      "marks": 1,
+      "uses": [
+        "PRACTICE",
+        "CHAPTER"
+      ],
+      "prompt": "An FM radio station broadcasts at 100 MHz (1.00 × 10⁸ Hz). Taking c = 3.00 × 10⁸ m·s⁻¹, calculate the wavelength of the radio wave.",
+      "params": {
+        "c": 300000000.0,
+        "f": 100000000.0
+      },
+      "answer": {
+        "valueExpression": "c / f",
+        "unit": "m",
+        "tolerance": {
+          "relative": 0.01
+        }
+      },
+      "hints": [
+        "Use λ = c / f."
+      ],
+      "solution": [
+        "λ = (3.00 × 10⁸) / (1.00 × 10⁸) = 3.00 m."
+      ]
+    },
+    {
+      "id": "q-pop-07",
+      "version": 2,
+      "objectives": [
+        "obj-pop-2"
+      ],
+      "category": "CALCULATION",
+      "answerFormat": "NUMERIC",
+      "difficulty": "medium",
+      "marks": 1,
+      "uses": [
+        "PRACTICE",
+        "CHAPTER"
+      ],
+      "prompt": "Green laser light has a wavelength of 500 nm. Calculate its frequency in THz (1 THz = 10¹² Hz; c = 3.00 × 10⁸ m·s⁻¹).",
+      "params": {
+        "c": 300000000.0,
+        "lam": 5e-07
+      },
+      "answer": {
+        "valueExpression": "(c / lam) / (10 ^ 12)",
+        "unit": "THz",
+        "tolerance": {
+          "relative": 0.01
+        }
+      },
+      "hints": [
+        "Convert 500 nm to 5.00 × 10⁻⁷ m and compute f = c / λ."
+      ],
+      "solution": [
+        "f = c / λ = 6.00 × 10¹⁴ Hz = 600 THz."
+      ]
+    },
+    {
+      "id": "q-pop-08",
+      "version": 2,
+      "objectives": [
+        "obj-pop-3"
+      ],
+      "category": "CALCULATION",
+      "answerFormat": "NUMERIC",
+      "difficulty": "easy",
+      "marks": 1,
+      "uses": [
+        "PRACTICE",
+        "CHAPTER"
+      ],
+      "prompt": "A microwave photon has a frequency of 25 GHz. Calculate its energy in μeV (h = 6.63 × 10⁻³⁴ J·s, 1 eV = 1.60 × 10⁻¹⁹ J).",
+      "params": {
+        "h": 6.63e-34,
+        "f": 25000000000.0,
+        "e": 1.6e-19
+      },
+      "answer": {
+        "valueExpression": "(h * f) / e * (10 ^ 6)",
+        "unit": "μeV",
+        "tolerance": {
+          "relative": 0.01
+        }
+      },
+      "hints": [
+        "Use E = h × f."
+      ],
+      "solution": [
+        "E = hf = 1.66 × 10⁻²³ J ≈ 104 μeV."
+      ]
+    },
+    {
+      "id": "q-pop-09",
+      "version": 2,
+      "objectives": [
+        "obj-pop-3"
+      ],
+      "category": "CALCULATION",
+      "answerFormat": "NUMERIC",
+      "difficulty": "medium",
+      "marks": 1,
+      "uses": [
+        "PRACTICE",
+        "CHAPTER"
+      ],
+      "prompt": "Calculate the energy of a 400 nm violet photon in eV (h = 6.63 × 10⁻³⁴ J·s, c = 3.00 × 10⁸ m·s⁻¹, 1 eV = 1.60 × 10⁻¹⁹ J).",
+      "params": {
+        "h": 6.63e-34,
+        "c": 300000000.0,
+        "lam": 4e-07,
+        "e": 1.6e-19
+      },
+      "answer": {
+        "valueExpression": "(h * c / lam) / e",
+        "unit": "eV",
+        "tolerance": {
+          "relative": 0.01
+        }
+      },
+      "hints": [
+        "Use E = (h × c) / λ."
+      ],
+      "solution": [
+        "E = hc / λ = 4.97 × 10⁻¹⁹ J ≈ 3.11 eV."
+      ]
+    },
+    {
+      "id": "q-pop-10",
+      "version": 2,
+      "objectives": [
+        "obj-pop-3"
+      ],
+      "category": "CALCULATION",
+      "answerFormat": "NUMERIC",
+      "difficulty": "medium",
+      "marks": 1,
+      "uses": [
+        "PRACTICE",
+        "CHAPTER"
+      ],
+      "prompt": "Photons from a light source each carry 3.315 × 10⁻¹⁹ J. Using h = 6.63 × 10⁻³⁴ J·s, find the frequency in THz (1 THz = 10¹² Hz).",
+      "params": {
+        "e": 3.315e-19,
+        "h": 6.63e-34
+      },
+      "answer": {
+        "valueExpression": "(e / h) / (10 ^ 12)",
+        "unit": "THz",
+        "tolerance": {
+          "relative": 0.01
+        }
+      },
+      "hints": [
+        "Rearrange E = h × f to f = E / h."
+      ],
+      "solution": [
+        "f = E / h = 5.00 × 10¹⁴ Hz = 500 THz."
+      ]
+    },
+    {
+      "id": "q-pop-11",
+      "version": 2,
+      "objectives": [
+        "obj-pop-1"
+      ],
+      "category": "CALCULATION",
+      "answerFormat": "NUMERIC",
+      "difficulty": "medium",
+      "marks": 1,
+      "uses": [
+        "PRACTICE",
+        "CHAPTER"
+      ],
+      "prompt": "Light of wavelength 600 nm passes through a single slit 0.12 mm wide. Find the angle of the first diffraction minimum in degrees (sin θ = λ / w).",
+      "params": {
+        "lam": 6e-07,
+        "w": 0.00012
+      },
+      "answer": {
+        "valueExpression": "asin(lam / w) * 180/3.14159265",
+        "unit": "°",
+        "tolerance": {
+          "relative": 0.01
+        }
+      },
+      "hints": [
+        "Convert both λ = 600 × 10⁻⁹ m and w = 0.12 × 10⁻³ m to metres first."
+      ],
+      "solution": [
+        "sin θ = 5.00 × 10⁻³, so θ ≈ 0.286°."
+      ]
+    },
+    {
+      "id": "q-pop-12",
+      "version": 2,
+      "objectives": [
+        "obj-pop-3"
+      ],
+      "category": "CALCULATION",
+      "answerFormat": "NUMERIC",
+      "difficulty": "hard",
+      "marks": 1,
+      "uses": [
+        "PRACTICE",
+        "CHAPTER"
+      ],
+      "prompt": "A 2.0 mW red laser emits photons of energy 3.20 × 10⁻¹⁹ J each. How many photons does it emit in one picosecond (10⁻¹² s)?",
+      "params": {
+        "p": 0.002,
+        "ep": 3.2e-19
+      },
+      "answer": {
+        "valueExpression": "(p / ep) * (10 ^ -12)",
+        "unit": "photons",
+        "tolerance": {
+          "relative": 0.01
+        }
+      },
+      "hints": [
+        "Power P is total energy per second: N / t = P / E_photon."
+      ],
+      "solution": [
+        "N = Pt / E = 6250 photons."
+      ]
+    },
+    {
+      "id": "q-double-slit-and-gratings-1",
+      "version": 1,
+      "objectives": [
+        "obj-pop-1"
+      ],
+      "category": "CALCULATION",
+      "answerFormat": "NUMERIC",
+      "difficulty": "easy",
+      "marks": 1,
+      "uses": [
+        "PRACTICE",
+        "CHAPTER"
+      ],
+      "prompt": "Light of 500 nm passes through slits 0.25 mm apart onto a screen 1.5 m away. Find the fringe spacing in mm.",
+      "params": {
+        "l": 500.0,
+        "d": 0.25,
+        "D": 1.5
+      },
+      "answer": {
+        "valueExpression": "l*D/d/1000",
+        "unit": "mm",
+        "tolerance": {
+          "relative": 0.01
+        }
+      },
+      "hints": [
+        "Review the lesson formula and check your units."
+      ],
+      "solution": [
+        "l*D/d/1000 with the given values = 3 mm"
+      ]
+    },
+    {
+      "id": "q-double-slit-and-gratings-2",
+      "version": 1,
+      "objectives": [
+        "obj-pop-1"
+      ],
+      "category": "CALCULATION",
+      "answerFormat": "NUMERIC",
+      "difficulty": "medium",
+      "marks": 1,
+      "uses": [
+        "PRACTICE",
+        "CHAPTER"
+      ],
+      "prompt": "A grating has 300 lines per mm. Find the first-order angle for 650 nm light.",
+      "params": {
+        "N": 300.0,
+        "l": 650.0
+      },
+      "answer": {
+        "valueExpression": "asin(N*l/1000000)*180/3.14159265",
+        "unit": "°",
+        "tolerance": {
+          "relative": 0.01
+        }
+      },
+      "hints": [
+        "Review the lesson formula and check your units."
+      ],
+      "solution": [
+        "asin(N*l/1000000)*180/3.14159265 with the given values = 11.24 °"
+      ]
+    },
+    {
+      "id": "q-polarisation-1",
+      "version": 1,
+      "objectives": [
+        "obj-pop-2"
+      ],
+      "category": "CALCULATION",
+      "answerFormat": "NUMERIC",
+      "difficulty": "easy",
+      "marks": 1,
+      "uses": [
+        "PRACTICE",
+        "CHAPTER"
+      ],
+      "prompt": "Unpolarised light of 20 W·m⁻² passes one ideal polariser. Find the transmitted intensity.",
+      "params": {
+        "I": 20.0
+      },
+      "answer": {
+        "valueExpression": "I/2",
+        "unit": "W·m⁻²",
+        "tolerance": {
+          "relative": 0.01
+        }
+      },
+      "hints": [
+        "Review the lesson formula and check your units."
+      ],
+      "solution": [
+        "I/2 with the given values = 10 W·m⁻²"
+      ]
+    },
+    {
+      "id": "q-polarisation-2",
+      "version": 1,
+      "objectives": [
+        "obj-pop-2"
+      ],
+      "category": "CALCULATION",
+      "answerFormat": "NUMERIC",
+      "difficulty": "medium",
+      "marks": 1,
+      "uses": [
+        "PRACTICE",
+        "CHAPTER"
+      ],
+      "prompt": "Polarised light of 12 W·m⁻² meets a polariser at 30°. Find the transmitted intensity.",
+      "params": {
+        "I": 12.0,
+        "a": 30.0
+      },
+      "answer": {
+        "valueExpression": "I*cos(a*3.14159265/180)^2",
+        "unit": "W·m⁻²",
+        "tolerance": {
+          "relative": 0.01
+        }
+      },
+      "hints": [
+        "Review the lesson formula and check your units."
+      ],
+      "solution": [
+        "I*cos(a*3.14159265/180)^2 with the given values = 9 W·m⁻²"
+      ]
+    }
+  ]
+}

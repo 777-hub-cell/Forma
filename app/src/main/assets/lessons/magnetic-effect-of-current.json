@@ -1,0 +1,119 @@
+{
+  "id": "magnetic-effect-of-current",
+  "title": "Magnetic Fields Around Current-Carrying Conductors",
+  "stage": "Electricity & Magnetism",
+  "blocks": [
+    {
+      "id": "mg2.s1",
+      "type": "section",
+      "text": "Oersted's discovery and the right-hand wire rule"
+    },
+    {
+      "id": "mg2.s1.p1",
+      "type": "text",
+      "text": "In 1820, Danish physics professor Hans Christian Oersted noticed during a lecture that switching on an electric current in a wire caused a nearby magnetic compass needle to deflect sharply. This landmark discovery unified electricity and magnetism: every moving electric charge (every electric current) generates a magnetic field around itself!"
+    },
+    {
+      "id": "mg2.s1.p2",
+      "type": "text",
+      "text": "Around a long, straight current-carrying wire, the magnetic field lines form concentric circles centred on the wire in a plane perpendicular to the wire. The field is strongest close to the wire (circles packed closely) and weakens rapidly with distance from the wire (circles spaced wider apart). To find the direction of the circular magnetic field lines, Siyavula Physical Sciences uses the right-hand thumb rule: grip the wire with your RIGHT hand so your thumb points in the direction of conventional current (+ to -); your curled fingers then point in the direction of the magnetic field lines circling the wire!"
+    },
+    {
+      "id": "mg2.s1.p3",
+      "type": "text",
+      "text": "In two-dimensional diagrams, we use two standard symbols for vectors pointing perpendicular to the page: a dot inside a circle (⊙, like the tip of an approaching arrow) means 'out of the page toward you', and a cross inside a circle (⊗, like the tail feathers of a departing arrow) means 'into the page away from you'. If a vertical wire carries conventional current straight upward, your right thumb points up, so your fingers curl anticlockwise when viewed from above—meaning the magnetic field points into the page (⊗) on the right side of the wire and out of the page (⊙) on the left side."
+    },
+    {
+      "id": "mg2.s1.q1",
+      "type": "exercise",
+      "question": "A vertical straight wire carries conventional current straight downward. Viewed from directly above the wire, in which direction do the magnetic field lines circle the wire?",
+      "options": [
+        "Clockwise",
+        "Anticlockwise",
+        "Straight upward parallel to the wire"
+      ],
+      "answer": 0,
+      "right": "Correct. Pointing your right thumb downward along the current curls your fingers clockwise when viewed from above.",
+      "wrong": "Not quite. Apply the right-hand thumb rule: point your right thumb downward and observe which way your fingers curl from above."
+    },
+    {
+      "id": "mg2.s2",
+      "type": "section",
+      "text": "Circular loops, solenoids, and electromagnets"
+    },
+    {
+      "id": "mg2.s2.p1",
+      "type": "text",
+      "text": "Bending a current-carrying wire into a circular loop concentrates all the circular magnetic field lines through the centre of the loop in the same direction. Winding many closely spaced turns of insulated wire into a long cylindrical coil creates a solenoid. When current flows through a solenoid, the magnetic fields of all the individual turns add together to produce a strong, nearly uniform magnetic field straight through the hollow interior of the coil, and an external field pattern identical to that of a permanent bar magnet!"
+    },
+    {
+      "id": "mg2.s2.p2",
+      "type": "text",
+      "text": "To find which end of a solenoid is its north pole, use the right-hand solenoid rule: curl the fingers of your RIGHT hand around the coil in the direction of the conventional current flowing through the loops; your extended right thumb points straight toward the NORTH pole of the solenoid. Inserting a soft iron core inside the solenoid multiplies the magnetic field strength hundreds of times—creating a controllable electromagnet used in scrapyard cranes, electric bells, circuit breakers, and MRI scanners."
+    },
+    {
+      "id": "mg2.s2.p3",
+      "type": "text",
+      "text": "Three ways make an electromagnet stronger: (1) increasing the electric current I in the coil, (2) increasing the number of turns N of wire per unit length, and (3) inserting a soft iron core inside the solenoid."
+    },
+    {
+      "id": "mg2.s2.q1",
+      "type": "exercise",
+      "question": "How does the magnetic field inside the central core of a long current-carrying solenoid behave?",
+      "options": [
+        "It is strong, straight, and nearly uniform, pointing from the solenoid's south end toward its north end",
+        "It is zero inside the coil and exists only outside",
+        "It circulates randomly in changing directions"
+      ],
+      "answer": 0,
+      "right": "Correct. Inside a solenoid, field lines are parallel, evenly spaced, and point internally from S to N (emerging out of the N pole).",
+      "wrong": "Not quite. Overlapping fields from all the coil turns reinforce inside the solenoid to form a strong, uniform axial field."
+    },
+    {
+      "id": "mg2.s3",
+      "type": "section",
+      "text": "Comparing permanent magnets and electromagnets"
+    },
+    {
+      "id": "mg2.s3.p1",
+      "type": "text",
+      "text": "Unlike a permanent magnet, an electromagnet can be switched on and off instantaneously, its magnetic strength can be adjusted by varying the current, and its north and south poles can be reversed simply by reversing the battery connections."
+    },
+    {
+      "id": "mg2.s3b",
+      "type": "section",
+      "text": "Worked example: Determining solenoid polarity and resultant fields"
+    },
+    {
+      "id": "mg2.s3b.p1",
+      "type": "text",
+      "text": "Suppose you look directly at the circular end face of a cylindrical solenoid and observe conventional current flowing CLOCKWISE around the loops. According to the right-hand solenoid rule, curling your right fingers clockwise around that face points your right thumb straight AWAY from you into the coil—meaning the face you are looking at is a SOUTH pole, and the far end of the solenoid is its NORTH pole! Notice the neat visual memory aid: drawing arrows on the tips of the letter 'S' shows clockwise rotation, while drawing arrows on the tips of the letter 'N' shows anticlockwise rotation. If a plotting compass is placed right outside the north end of this solenoid, its north needle points straight away from that north face."
+    },
+    {
+      "id": "mg2.s3.q1",
+      "type": "exercise",
+      "question": "Which change will INCREASE the magnetic field strength of an electromagnet?",
+      "options": [
+        "Increasing the current through the coil and inserting a soft iron core",
+        "Replacing the soft iron core with a wooden dowel",
+        "Reducing the number of wire turns on the solenoid"
+      ],
+      "answer": 0,
+      "right": "Correct. Higher current and a ferromagnetic soft iron core both strongly amplify the magnetic flux density inside the solenoid.",
+      "wrong": "Not quite. Wood is non-magnetic and fewer turns weaken the field; increasing current and adding a soft iron core strengthen it."
+    },
+    {
+      "id": "mg2.s3.q2",
+      "type": "exercise",
+      "question": "In physics diagrams, what does the symbol ⊗ represent for a magnetic field or current?",
+      "options": [
+        "A vector pointing perpendicularly INTO the page away from the viewer",
+        "A vector pointing perpendicularly OUT of the page toward the viewer",
+        "Zero magnetic field"
+      ],
+      "answer": 0,
+      "right": "Correct. The cross (⊗) represents the tail feathers of an arrow moving straight into the page, whereas a dot (⊙) represents the tip pointing out of the page.",
+      "wrong": "Not quite. Think of an arrow: ⊗ shows the tail feathers going into the page, while ⊙ shows the point coming out toward you."
+    }
+  ]
+}

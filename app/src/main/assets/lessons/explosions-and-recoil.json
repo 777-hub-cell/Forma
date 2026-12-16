@@ -1,0 +1,199 @@
+{
+  "id": "explosions-and-recoil",
+  "title": "Explosions and recoil",
+  "stage": "Classical Mechanics",
+  "blocks": [
+    {
+      "id": "mo6.s0",
+      "type": "section",
+      "text": "Starting from rest"
+    },
+    {
+      "id": "mo6.s0.p1",
+      "type": "text",
+      "text": "Some interactions run a collision in reverse. Two objects that start together at rest push apart, or one object breaks into pieces. Examples are a skater pushing off a partner, a gun firing a bullet and a firework bursting."
+    },
+    {
+      "id": "mo6.s0.p2",
+      "type": "text",
+      "text": "If the system starts at rest, its total momentum is zero. If no net external force acts, the total stays zero afterward. So the pieces must move in opposite directions, with momenta that add to zero."
+    },
+    {
+      "id": "mo6.s0.p3",
+      "type": "text",
+      "text": "The same reasoning works for a firework that bursts at rest at the top of its flight. Before the burst the total momentum is zero, so the fragments fly outward in such a way that their momenta cancel."
+    },
+    {
+      "id": "mo6.s0.e1",
+      "type": "equation",
+      "latex": "0 = m_1 v_1 + m_2 v_2",
+      "caption": "Total momentum after is zero when the system starts at rest."
+    },
+    {
+      "id": "mo6.s0.q1",
+      "type": "exercise",
+      "question": "Two objects at rest push apart in an isolated system. What is their total momentum afterward?",
+      "options": [
+        "Zero",
+        "Equal to the heavier object's momentum",
+        "Equal to the lighter object's momentum"
+      ],
+      "answer": 0,
+      "right": "Correct. The total was zero before, so it is zero after.",
+      "wrong": "Not quite. Conservation of momentum keeps the total at its starting value of zero."
+    },
+    {
+      "id": "mo6.s1",
+      "type": "section",
+      "text": "Lighter object, higher speed"
+    },
+    {
+      "id": "mo6.s1.p1",
+      "type": "text",
+      "text": "Because the momenta are equal in size and opposite in direction, the lighter object ends with the greater speed. Worked example 1 (two skaters): A 60 kg skater and a 40 kg skater push apart on frictionless ice. If the 60 kg skater moves at +2.0 m·s⁻¹, then 0 = 60 × 2.0 + 40 × v, so v = -120 / 40 = -3.0 m·s⁻¹."
+    },
+    {
+      "id": "mo6.s1.q1",
+      "type": "exercise",
+      "question": "A 60 kg skater moves off at +2.0 m·s⁻¹ after pushing a 40 kg skater. What is the velocity of the 40 kg skater?",
+      "options": [
+        "-3.0 m·s⁻¹",
+        "+3.0 m·s⁻¹",
+        "-1.3 m·s⁻¹"
+      ],
+      "answer": 0,
+      "right": "Correct. 0 = 120 + 40v gives v = -3.0 m·s⁻¹.",
+      "wrong": "Not quite. Their momenta must cancel: 40 × v = -120, so v = -3.0 m·s⁻¹."
+    },
+    {
+      "id": "mo6.s1.q2",
+      "type": "exercise",
+      "question": "After two objects of different mass push apart from rest, which one has the greater speed?",
+      "options": [
+        "The lighter object",
+        "The heavier object",
+        "They have equal speeds"
+      ],
+      "answer": 0,
+      "right": "Correct. Equal momentum size with a smaller mass means a larger speed.",
+      "wrong": "Not quite. Since m × v is the same size for both, the smaller mass must have the greater speed."
+    },
+    {
+      "id": "mo6.s2",
+      "type": "section",
+      "text": "Recoil"
+    },
+    {
+      "id": "mo6.s2.p1",
+      "type": "text",
+      "text": "The backward kick of a gun is called recoil. Worked example 2 (a rifle): A 0.020 kg bullet leaves a 4.0 kg rifle at +300 m·s⁻¹. Then 0 = 0.020 × 300 + 4.0 × v, so v = -6.0 / 4.0 = -1.5 m·s⁻¹. The rifle moves backward at 1.5 m·s⁻¹, much slower than the bullet because its mass is 200 times larger."
+    },
+    {
+      "id": "mo6.s2.p2",
+      "type": "text",
+      "text": "A shooter who holds the rifle firmly against the shoulder makes the rifle and the shooter move together. The recoil momentum is shared by a larger mass, so the recoil speed is smaller."
+    },
+    {
+      "id": "mo6.s2.q1",
+      "type": "exercise",
+      "question": "A 0.020 kg bullet is fired at +300 m·s⁻¹ from a 4.0 kg rifle. What is the recoil velocity of the rifle?",
+      "options": [
+        "-1.5 m·s⁻¹",
+        "-300 m·s⁻¹",
+        "+1.5 m·s⁻¹"
+      ],
+      "answer": 0,
+      "right": "Correct. The rifle momentum is -6.0 kg·m·s⁻¹, so v = -6.0 / 4.0 = -1.5 m·s⁻¹.",
+      "wrong": "Not quite. The bullet has +6.0 kg·m·s⁻¹, so the rifle needs -6.0 kg·m·s⁻¹, giving v = -1.5 m·s⁻¹."
+    },
+    {
+      "id": "mo6.s2.p3",
+      "type": "text",
+      "text": "Worked example 3 (a boat): A 50 kg student on a 150 kg boat, both at rest, steps off the boat at +2.0 m·s⁻¹. Then 0 = 50 × 2.0 + 150 × v, so v = -100 / 150 ≈ -0.67 m·s⁻¹. The boat drifts backward."
+    },
+    {
+      "id": "mo6.s2.q2",
+      "type": "exercise",
+      "question": "A 50 kg student steps off a 150 kg boat at +2.0 m·s⁻¹, both initially at rest. What is the boat's velocity?",
+      "options": [
+        "-0.67 m·s⁻¹",
+        "-2.0 m·s⁻¹",
+        "-6.0 m·s⁻¹"
+      ],
+      "answer": 0,
+      "right": "Correct. 0 = 100 + 150v gives v ≈ -0.67 m·s⁻¹.",
+      "wrong": "Not quite. The boat needs -100 kg·m·s⁻¹, so v = -100 / 150 ≈ -0.67 m·s⁻¹."
+    },
+    {
+      "id": "mo6.s3",
+      "type": "section",
+      "text": "Where does the energy come from?"
+    },
+    {
+      "id": "mo6.s3.p1",
+      "type": "text",
+      "text": "In an explosion the total kinetic energy increases, because energy stored in chemical or elastic form is released. In worked example 1 the skaters start with zero kinetic energy. Afterward they have ½ × 60 × 2.0² + ½ × 40 × 3.0² = 120 + 180 = 300 J. The momentum stays at zero, but the kinetic energy rises, which is the reverse of a perfectly inelastic collision."
+    },
+    {
+      "id": "mo6.s3.q1",
+      "type": "exercise",
+      "question": "In worked example 1, how much kinetic energy do the two skaters have after pushing apart?",
+      "options": [
+        "300 J",
+        "0 J",
+        "120 J"
+      ],
+      "answer": 0,
+      "right": "Correct. 120 J + 180 J = 300 J, supplied by the skaters' muscles.",
+      "wrong": "Not quite. Add the two kinetic energies: ½ × 60 × 2.0² + ½ × 40 × 3.0² = 120 + 180 = 300 J."
+    },
+    {
+      "id": "mo6.s4",
+      "type": "section",
+      "text": "Common mistakes"
+    },
+    {
+      "id": "mo6.s4.p1",
+      "type": "text",
+      "text": "The usual error is to forget the minus sign for the second piece. If one piece moves in the positive direction, the other must have a negative velocity when the system starts at rest."
+    },
+    {
+      "id": "mo6.s4.p2",
+      "type": "text",
+      "text": "Another error is to say that the forces on the two pieces are different. By the third law they are equal in size. The velocities differ because the masses differ."
+    },
+    {
+      "id": "mo6.s4.q1",
+      "type": "exercise",
+      "question": "A rocket expels gas backward. What happens to the rocket?",
+      "options": [
+        "It gains forward momentum equal to the gas's backward momentum",
+        "It gains backward momentum",
+        "Its momentum is unchanged"
+      ],
+      "answer": 0,
+      "right": "Correct. The gas and rocket gain equal and opposite momenta, which pushes the rocket forward.",
+      "wrong": "Not quite. Total momentum is conserved, so the rocket gains the forward momentum that balances the gas."
+    },
+    {
+      "id": "mo6.s5",
+      "type": "section",
+      "text": "Summary"
+    },
+    {
+      "id": "mo6.s5.p1",
+      "type": "text",
+      "text": "If a system starts at rest, the total momentum stays zero, so m₁v₁ + m₂v₂ = 0."
+    },
+    {
+      "id": "mo6.s5.p2",
+      "type": "text",
+      "text": "The lighter piece moves faster, and the two pieces move in opposite directions."
+    },
+    {
+      "id": "mo6.s5.p3",
+      "type": "text",
+      "text": "In an explosion, kinetic energy increases because stored energy is released."
+    }
+  ]
+}

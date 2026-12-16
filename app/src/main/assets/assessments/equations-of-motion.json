@@ -1,0 +1,473 @@
+{
+  "blueprint": {
+    "id": "bp-equations-of-motion",
+    "scopeType": "chapter",
+    "scopeId": "equations-of-motion",
+    "questionCount": 12,
+    "timeLimitMinutes": null,
+    "passMark": 9,
+    "sections": [
+      {
+        "title": "Conceptual Understanding",
+        "category": "CONCEPTUAL_UNDERSTANDING",
+        "count": 5,
+        "marksEach": 1
+      },
+      {
+        "title": "Calculations & Applications",
+        "category": "CALCULATION",
+        "count": 7,
+        "marksEach": 1
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "q-eom-01",
+      "version": 1,
+      "objectives": [
+        "obj-eom-1"
+      ],
+      "category": "CONCEPTUAL_UNDERSTANDING",
+      "answerFormat": "MULTIPLE_CHOICE",
+      "difficulty": "easy",
+      "marks": 1,
+      "uses": [
+        "PRACTICE",
+        "CHAPTER"
+      ],
+      "prompt": "Along a straight road, east is chosen as positive. A car moves west at 15 m·s⁻¹ while slowing down. Which set of signs describes its velocity and acceleration?",
+      "answer": {
+        "options": [
+          {
+            "id": "a",
+            "text": "Velocity is negative and acceleration is positive"
+          },
+          {
+            "id": "b",
+            "text": "Velocity is positive and acceleration is negative"
+          },
+          {
+            "id": "c",
+            "text": "Both velocity and acceleration are negative"
+          },
+          {
+            "id": "d",
+            "text": "Both velocity and acceleration are positive"
+          }
+        ],
+        "correctOptionId": "a"
+      },
+      "hints": [
+        "West is negative, and slowing down means acceleration points opposite to velocity."
+      ],
+      "solution": [
+        "With east positive, moving west gives a negative velocity (-15 m·s⁻¹).",
+        "Because the car is slowing down in the negative direction, acceleration points east (positive)."
+      ]
+    },
+    {
+      "id": "q-eom-02",
+      "version": 1,
+      "objectives": [
+        "obj-eom-2"
+      ],
+      "category": "CONCEPTUAL_UNDERSTANDING",
+      "answerFormat": "MULTIPLE_CHOICE",
+      "difficulty": "easy",
+      "marks": 1,
+      "uses": [
+        "PRACTICE",
+        "CHAPTER"
+      ],
+      "prompt": "Which equation relates final velocity v_f, initial velocity v_i, constant acceleration a, and time t?",
+      "answer": {
+        "options": [
+          {
+            "id": "a",
+            "text": "v_f = v_i + a × t"
+          },
+          {
+            "id": "b",
+            "text": "v_f = v_i / (a × t)"
+          },
+          {
+            "id": "c",
+            "text": "v_f = (v_i + a) / t"
+          }
+        ],
+        "correctOptionId": "a"
+      },
+      "hints": [
+        "Acceleration is change in velocity per unit time, so velocity changes by a × t."
+      ],
+      "solution": [
+        "Starting from a = (v_f - v_i) / t and multiplying by t gives v_f = v_i + a × t."
+      ]
+    },
+    {
+      "id": "q-eom-03",
+      "version": 1,
+      "objectives": [
+        "obj-eom-3"
+      ],
+      "category": "CONCEPTUAL_UNDERSTANDING",
+      "answerFormat": "MULTIPLE_CHOICE",
+      "difficulty": "medium",
+      "marks": 1,
+      "uses": [
+        "PRACTICE",
+        "CHAPTER"
+      ],
+      "prompt": "When is the average velocity of an object moving along a straight line equal to (v_i + v_f) / 2?",
+      "answer": {
+        "options": [
+          {
+            "id": "a",
+            "text": "Only when initial velocity is zero"
+          },
+          {
+            "id": "b",
+            "text": "When acceleration is constant"
+          },
+          {
+            "id": "c",
+            "text": "Whenever total distance equals zero"
+          }
+        ],
+        "correctOptionId": "b"
+      },
+      "hints": [
+        "Think about how velocity changes over time when acceleration is uniform."
+      ],
+      "solution": [
+        "For motion with constant (uniform) acceleration, velocity changes steadily from v_i to v_f, so average velocity is (v_i + v_f) / 2."
+      ]
+    },
+    {
+      "id": "q-eom-04",
+      "version": 1,
+      "objectives": [
+        "obj-eom-7"
+      ],
+      "category": "CONCEPTUAL_UNDERSTANDING",
+      "answerFormat": "MULTIPLE_CHOICE",
+      "difficulty": "medium",
+      "marks": 1,
+      "uses": [
+        "PRACTICE",
+        "CHAPTER"
+      ],
+      "prompt": "A ball is thrown straight upward and momentarily stops at its highest point (v = 0 m·s⁻¹). Neglecting air resistance, what is its acceleration at that instant?",
+      "answer": {
+        "options": [
+          {
+            "id": "a",
+            "text": "0 m·s⁻² because velocity is zero at the peak"
+          },
+          {
+            "id": "b",
+            "text": "9.8 m·s⁻² upward"
+          },
+          {
+            "id": "c",
+            "text": "9.8 m·s⁻² downward"
+          }
+        ],
+        "correctOptionId": "c"
+      },
+      "hints": [
+        "Gravity continues acting on the ball even when its upward speed reaches zero for an instant."
+      ],
+      "solution": [
+        "At the peak, velocity is momentarily 0 m·s⁻¹, but free-fall acceleration due to gravity remains 9.8 m·s⁻² downward."
+      ]
+    },
+    {
+      "id": "q-eom-05",
+      "version": 1,
+      "objectives": [
+        "obj-eom-8"
+      ],
+      "category": "CONCEPTUAL_UNDERSTANDING",
+      "answerFormat": "MULTIPLE_CHOICE",
+      "difficulty": "medium",
+      "marks": 1,
+      "uses": [
+        "PRACTICE",
+        "CHAPTER"
+      ],
+      "prompt": "On a velocity-time graph, a motion has an area of +18 m above the time axis and an area of -6 m below the time axis. How do total distance and net displacement compare?",
+      "answer": {
+        "options": [
+          {
+            "id": "a",
+            "text": "Total distance is 24 m and net displacement is +12 m"
+          },
+          {
+            "id": "b",
+            "text": "Total distance is +12 m and net displacement is 24 m"
+          },
+          {
+            "id": "c",
+            "text": "Total distance is 18 m and net displacement is -6 m"
+          }
+        ],
+        "correctOptionId": "a"
+      },
+      "hints": [
+        "Distance adds the magnitudes of areas, while net displacement adds signed areas."
+      ],
+      "solution": [
+        "Total distance adds magnitudes: 18 m + 6 m = 24 m.",
+        "Net displacement sums signed areas: +18 m + (-6 m) = +12 m."
+      ]
+    },
+    {
+      "id": "q-eom-06",
+      "version": 1,
+      "objectives": [
+        "obj-eom-2"
+      ],
+      "category": "CALCULATION",
+      "answerFormat": "NUMERIC",
+      "difficulty": "easy",
+      "marks": 1,
+      "uses": [
+        "PRACTICE",
+        "CHAPTER"
+      ],
+      "prompt": "A train travels along a straight track with initial velocity 4 m·s⁻¹ and constant acceleration 2 m·s⁻² for 8 s. What is its final velocity in m·s⁻¹?",
+      "params": {
+        "vi": 4.0,
+        "a": 2.0,
+        "t": 8.0
+      },
+      "answer": {
+        "valueExpression": "vi + a * t",
+        "unit": "m·s⁻¹",
+        "tolerance": {
+          "relative": 0.01
+        }
+      },
+      "hints": [
+        "Use v_f = v_i + a × t with v_i = 4 m·s⁻¹, a = 2 m·s⁻², and t = 8 s."
+      ],
+      "solution": [
+        "Multiply acceleration and time: (2 m·s⁻²)(8 s) = 16 m·s⁻¹.",
+        "Add initial velocity: 4 m·s⁻¹ + 16 m·s⁻¹ = 20 m·s⁻¹."
+      ]
+    },
+    {
+      "id": "q-eom-07",
+      "version": 1,
+      "objectives": [
+        "obj-eom-3"
+      ],
+      "category": "CALCULATION",
+      "answerFormat": "NUMERIC",
+      "difficulty": "easy",
+      "marks": 1,
+      "uses": [
+        "PRACTICE",
+        "CHAPTER"
+      ],
+      "prompt": "A truck slows uniformly from 10 m·s⁻¹ to 0 m·s⁻¹ in 8 s along a straight road. What is its displacement in metres?",
+      "params": {
+        "vi": 10.0,
+        "vf": 0.0,
+        "t": 8.0
+      },
+      "answer": {
+        "valueExpression": "((vi + vf) / 2) * t",
+        "unit": "m",
+        "tolerance": {
+          "relative": 0.01
+        }
+      },
+      "hints": [
+        "Find the average velocity (v_i + v_f) / 2 first, then multiply by t = 8 s."
+      ],
+      "solution": [
+        "Average velocity = (10 m·s⁻¹ + 0 m·s⁻¹) / 2 = 5 m·s⁻¹.",
+        "Displacement = (5 m·s⁻¹)(8 s) = 40 m."
+      ]
+    },
+    {
+      "id": "q-eom-08",
+      "version": 1,
+      "objectives": [
+        "obj-eom-4"
+      ],
+      "category": "CALCULATION",
+      "answerFormat": "NUMERIC",
+      "difficulty": "medium",
+      "marks": 1,
+      "uses": [
+        "PRACTICE",
+        "CHAPTER"
+      ],
+      "prompt": "A scooter starts from rest (initial velocity 0 m·s⁻¹) and accelerates uniformly at 2.5 m·s⁻² for 4 s along a straight road. What is its displacement in metres?",
+      "params": {
+        "vi": 0.0,
+        "a": 2.5,
+        "t": 4.0
+      },
+      "answer": {
+        "valueExpression": "vi * t + 0.5 * a * t^2",
+        "unit": "m",
+        "tolerance": {
+          "relative": 0.01
+        }
+      },
+      "hints": [
+        "Use displacement = v_i × t + (1 / 2) × a × t² and square only t."
+      ],
+      "solution": [
+        "Square time: (4 s)² = 16 s².",
+        "Calculate displacement: (0 m·s⁻¹)(4 s) + (0.5)(2.5 m·s⁻²)(16 s²) = 0 m + 20 m = 20 m."
+      ]
+    },
+    {
+      "id": "q-eom-09",
+      "version": 1,
+      "objectives": [
+        "obj-eom-5"
+      ],
+      "category": "CALCULATION",
+      "answerFormat": "NUMERIC",
+      "difficulty": "medium",
+      "marks": 1,
+      "uses": [
+        "PRACTICE",
+        "CHAPTER"
+      ],
+      "prompt": "An object starts from rest (initial velocity 0 m·s⁻¹) and accelerates uniformly at 4 m·s⁻² over a displacement of 18 m. What is its final velocity in m·s⁻¹?",
+      "params": {
+        "vi": 0.0,
+        "a": 4.0,
+        "dx": 18.0
+      },
+      "answer": {
+        "valueExpression": "sqrt(vi^2 + 2 * a * dx)",
+        "unit": "m·s⁻¹",
+        "tolerance": {
+          "relative": 0.01
+        }
+      },
+      "hints": [
+        "Compute v_f² = v_i² + 2 × a × Δx first, then take the square root."
+      ],
+      "solution": [
+        "v_f² = (0 m·s⁻¹)² + 2(4 m·s⁻²)(18 m) = 144 (m·s⁻¹)².",
+        "Take the square root: v_f = 12 m·s⁻¹."
+      ]
+    },
+    {
+      "id": "q-eom-10",
+      "version": 1,
+      "objectives": [
+        "obj-eom-6"
+      ],
+      "category": "CALCULATION",
+      "answerFormat": "NUMERIC",
+      "difficulty": "medium",
+      "marks": 1,
+      "uses": [
+        "PRACTICE",
+        "CHAPTER"
+      ],
+      "prompt": "A cyclist travels at 36 km·h⁻¹ (which is 10 m·s⁻¹) and brakes uniformly to rest (0 m·s⁻¹) over a displacement of 25 m. What is the acceleration in m·s⁻²?",
+      "params": {
+        "vi": 10.0,
+        "vf": 0.0,
+        "dx": 25.0
+      },
+      "answer": {
+        "valueExpression": "(vf^2 - vi^2) / (2 * dx)",
+        "unit": "m·s⁻²",
+        "tolerance": {
+          "relative": 0.01
+        }
+      },
+      "hints": [
+        "Use v_f² = v_i² + 2 × a × Δx with v_i = 10 m·s⁻¹, v_f = 0 m·s⁻¹, and Δx = 25 m."
+      ],
+      "solution": [
+        "Substitute into v_f² = v_i² + 2 × a × Δx: 0 = (10 m·s⁻¹)² + 2(a)(25 m), so 0 = 100 + 50a.",
+        "Solve for a: a = -100 / 50 = -2 m·s⁻²."
+      ]
+    },
+    {
+      "id": "q-eom-11",
+      "version": 1,
+      "objectives": [
+        "obj-eom-7"
+      ],
+      "category": "CALCULATION",
+      "answerFormat": "NUMERIC",
+      "difficulty": "medium",
+      "marks": 1,
+      "uses": [
+        "PRACTICE",
+        "CHAPTER"
+      ],
+      "prompt": "A stone is dropped from rest (initial velocity 0 m·s⁻¹) and falls freely with acceleration 9.8 m·s⁻² downward for 3 s (air resistance negligible). Taking downward as positive, what is its displacement in metres?",
+      "params": {
+        "vi": 0.0,
+        "g": 9.8,
+        "t": 3.0
+      },
+      "answer": {
+        "valueExpression": "vi * t + 0.5 * g * t^2",
+        "unit": "m",
+        "tolerance": {
+          "relative": 0.01
+        }
+      },
+      "hints": [
+        "Use displacement = v_i × t + (1 / 2) × g × t² with g = 9.8 m·s⁻² and t = 3 s."
+      ],
+      "solution": [
+        "Square time: (3 s)² = 9 s².",
+        "Calculate displacement: (0 m·s⁻¹)(3 s) + (0.5)(9.8 m·s⁻²)(9 s²) = 44.1 m."
+      ]
+    },
+    {
+      "id": "q-eom-12",
+      "version": 1,
+      "objectives": [
+        "obj-eom-8"
+      ],
+      "category": "CALCULATION",
+      "answerFormat": "NUMERIC",
+      "difficulty": "medium",
+      "marks": 1,
+      "uses": [
+        "PRACTICE",
+        "CHAPTER"
+      ],
+      "prompt": "On a velocity-time graph, a straight line runs from (t = 2 s, v = 5 m·s⁻¹) to (t = 7 s, v = 25 m·s⁻¹). What is the acceleration in m·s⁻²?",
+      "params": {
+        "t1": 2.0,
+        "v1": 5.0,
+        "t2": 7.0,
+        "v2": 25.0
+      },
+      "answer": {
+        "valueExpression": "(v2 - v1) / (t2 - t1)",
+        "unit": "m·s⁻²",
+        "tolerance": {
+          "relative": 0.01
+        }
+      },
+      "hints": [
+        "Find the gradient of the v-t graph using (v2 - v1) / (t2 - t1)."
+      ],
+      "solution": [
+        "Change in velocity: 25 m·s⁻¹ - 5 m·s⁻¹ = 20 m·s⁻¹; change in time: 7 s - 2 s = 5 s.",
+        "Gradient = 20 m·s⁻¹ / 5 s = 4 m·s⁻²."
+      ]
+    }
+  ]
+}

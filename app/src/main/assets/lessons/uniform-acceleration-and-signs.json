@@ -1,0 +1,275 @@
+{
+  "id": "uniform-acceleration-and-signs",
+  "title": "Uniform acceleration and sign conventions",
+  "stage": "Classical Mechanics",
+  "blocks": [
+    {
+      "id": "eom1.s0",
+      "type": "section",
+      "text": "Setting up the stage before calculating"
+    },
+    {
+      "id": "eom1.s0.p1",
+      "type": "text",
+      "text": "Imagine a train accelerating along a straight track or a cyclist riding east and then turning west. Before you can plug numbers into equations of motion, you must know what quantities describe the motion and which direction counts as positive."
+    },
+    {
+      "id": "eom1.s0.p2",
+      "type": "text",
+      "text": "In physics, equations of motion apply where acceleration is constant—meaning velocity changes by equal amounts in equal intervals of time. Setting up your signs and quantities carefully from the start prevents sign errors later."
+    },
+    {
+      "id": "eom1.s0.q1",
+      "type": "exercise",
+      "question": "Before applying equations of motion along a straight line, what must you establish first?",
+      "options": [
+        "A chosen positive direction and the known quantities with their signs",
+        "A curved path around a circular track",
+        "A different unit for every single measurement"
+      ],
+      "answer": 0,
+      "right": "Correct. Choosing a positive direction and recording signed quantities keeps vectors consistent.",
+      "wrong": "Not quite. A consistent sign convention and clear list of known quantities come first."
+    },
+    {
+      "id": "eom1.s1",
+      "type": "section",
+      "text": "Constant acceleration and motion variables"
+    },
+    {
+      "id": "eom1.s1.p1",
+      "type": "text",
+      "text": "Uniform acceleration means constant acceleration along a straight line. When acceleration is constant, the standard equations of motion link five motion variables: initial velocity v_i, final velocity v_f, displacement Δx, acceleration a, and time interval Δt (or t)."
+    },
+    {
+      "id": "eom1.s1.p2",
+      "type": "text",
+      "text": "Initial velocity v_i is the velocity at the start of the time interval (in m·s⁻¹), and final velocity v_f is the velocity at the end of the time interval (in m·s⁻¹). Displacement Δx is the change in position (in m), and acceleration a is the rate of change of velocity (in m·s⁻²)."
+    },
+    {
+      "id": "eom1.s1.p3",
+      "type": "text",
+      "text": "To solve for an unknown quantity in constant-acceleration motion, you generally need three known quantities among v_i, v_f, Δx, a, and t. Listing every known value with its unit and sign makes choosing the right equation straightforward."
+    },
+    {
+      "id": "eom1.s1.q1",
+      "type": "exercise",
+      "question": "What does uniform acceleration mean in one-dimensional motion?",
+      "options": [
+        "Velocity changes at a constant rate over time",
+        "Position never changes over time",
+        "Speed always increases regardless of direction"
+      ],
+      "answer": 0,
+      "right": "Correct. Uniform acceleration means constant acceleration—velocity changes by equal amounts in equal times.",
+      "wrong": "Not quite. Constant acceleration means the rate of change of velocity stays constant."
+    },
+    {
+      "id": "eom1.s2",
+      "type": "section",
+      "text": "Sign conventions for position, velocity, and acceleration"
+    },
+    {
+      "id": "eom1.s2.p1",
+      "type": "text",
+      "text": "Because displacement, velocity, and acceleration are vectors in one dimension, we use plus (+) and minus (-) signs to show direction relative to a chosen positive direction. Anything pointing in the chosen positive direction has a positive sign, and anything opposite to it has a negative sign."
+    },
+    {
+      "id": "eom1.s2.p2",
+      "type": "text",
+      "text": "Suppose you walk {eom1.j1.forward} m in the positive direction from a reference point, then turn around and walk {eom1.j1.back} m back toward the start."
+    },
+    {
+      "id": "eom1.j1",
+      "type": "journey",
+      "forward": 10,
+      "back": 4
+    },
+    {
+      "id": "eom1.s2.p3",
+      "type": "text",
+      "text": "The total path length is {eom1.j1.distance} m, while the net displacement is +{eom1.j1.finish} m from the start. Using signs tells you both how far and in which direction the position changed."
+    },
+    {
+      "id": "eom1.s2.p4",
+      "type": "text",
+      "text": "A negative sign on velocity means motion opposite to the chosen positive direction. A negative sign on acceleration means the acceleration vector points in the negative direction—which can speed up an object moving negatively or slow down an object moving positively."
+    },
+    {
+      "id": "eom1.s2.q1",
+      "type": "exercise",
+      "question": "If east is chosen as positive, how is a velocity of 12 m·s⁻¹ west written with a sign?",
+      "options": [
+        "+12 m·s⁻¹",
+        "-12 m·s⁻¹",
+        "0 m·s⁻¹"
+      ],
+      "answer": 1,
+      "right": "Correct. West is opposite to the chosen positive direction (east), so it takes a minus sign: -12 m·s⁻¹.",
+      "wrong": "Not quite. Because east is positive, motion toward the west has a negative sign."
+    },
+    {
+      "id": "eom1.s3",
+      "type": "section",
+      "text": "Direction and two-dimensional components"
+    },
+    {
+      "id": "eom1.s3.p1",
+      "type": "text",
+      "text": "In two dimensions, a vector also has direction relative to a reference axis, which can be split into perpendicular horizontal and vertical components. Below, a vector of magnitude {eom1.v1.magnitude} m is shown at {eom1.v1.angle} degrees above the horizontal."
+    },
+    {
+      "id": "eom1.v1",
+      "type": "vector_components",
+      "magnitude": 10,
+      "angle": 30,
+      "unit": "m",
+      "interactive": true
+    },
+    {
+      "id": "eom1.s3.p2",
+      "type": "text",
+      "text": "At this angle, the horizontal component is {eom1.v1.fx} m and the vertical component is {eom1.v1.fy} m. In one-dimensional motion along a straight line, signs play the role of direction along that single axis."
+    },
+    {
+      "id": "eom1.s3.q1",
+      "type": "exercise",
+      "question": "What does a negative acceleration tell you when a sign convention is set?",
+      "options": [
+        "The acceleration points in the chosen negative direction",
+        "The object must always be at rest",
+        "The object is moving in a circle"
+      ],
+      "answer": 0,
+      "right": "Correct. The sign of acceleration shows its direction along the chosen coordinate axis.",
+      "wrong": "Not quite. A negative sign indicates direction opposite to the positive axis, not rest or circular motion."
+    },
+    {
+      "id": "eom1.s4",
+      "type": "section",
+      "text": "Worked examples with units and signs"
+    },
+    {
+      "id": "eom1.s4.p1",
+      "type": "text",
+      "text": "Worked example 1 (finding displacement with a sign convention): A hiker walks 14 m north along a straight trail, then turns around and walks 22 m south. Take north as positive."
+    },
+    {
+      "id": "eom1.s4.p2",
+      "type": "text",
+      "text": "Write each step with its unit and sign: +14 m north and -22 m south. Add the signed displacements: Δx = +14 m - 22 m = -8 m. The minus sign means 8 m south of the starting point."
+    },
+    {
+      "id": "eom1.s4.q1",
+      "type": "exercise",
+      "question": "Taking north as positive, a walker moves +14 m and then -22 m. What is the net displacement?",
+      "options": [
+        "+36 m",
+        "-8 m",
+        "+8 m"
+      ],
+      "answer": 1,
+      "right": "Correct. +14 m - 22 m = -8 m (8 m south of where the walk began).",
+      "wrong": "Not quite. Subtract 22 m from +14 m while keeping the unit m and the sign."
+    },
+    {
+      "id": "eom1.s4.p3",
+      "type": "text",
+      "text": "Worked example 2 (identifying knowns from a braking car): A car travelling east at +20 m·s⁻¹ brakes uniformly to rest (0 m·s⁻¹) in 4 s. Take east as positive."
+    },
+    {
+      "id": "eom1.s4.p4",
+      "type": "text",
+      "text": "List the known quantities with units: v_i = +20 m·s⁻¹, v_f = 0 m·s⁻¹, and t = 4 s. Because the car slows down while moving east, its change in velocity is Δv = 0 m·s⁻¹ - 20 m·s⁻¹ = -20 m·s⁻¹, giving acceleration a = -20 m·s⁻¹ / 4 s = -5 m·s⁻²."
+    },
+    {
+      "id": "eom1.s4.q2",
+      "type": "exercise",
+      "question": "A car moving at +20 m·s⁻¹ slows to 0 m·s⁻¹ in 4 s. What is its acceleration with units?",
+      "options": [
+        "-5 m·s⁻²",
+        "+5 m·s⁻²",
+        "-80 m·s⁻²"
+      ],
+      "answer": 0,
+      "right": "Correct. (0 m·s⁻¹ - 20 m·s⁻¹) / 4 s = -20 m·s⁻¹ / 4 s = -5 m·s⁻².",
+      "wrong": "Not quite. Subtract initial velocity from final velocity (0 - 20 = -20 m·s⁻¹) and divide by 4 s."
+    },
+    {
+      "id": "eom1.s4.p5",
+      "type": "text",
+      "text": "Worked example 3 (checking units before substituting): A cyclist travels at 54 km·h⁻¹. To use SI units (m and s), convert speed to m·s⁻¹ by dividing by 3.6: 54 km·h⁻¹ / 3.6 = 15 m·s⁻¹."
+    },
+    {
+      "id": "eom1.s4.p6",
+      "type": "text",
+      "text": "Always check that all quantities in a calculation use consistent units (such as m, s, m·s⁻¹, and m·s⁻²) before substituting into motion equations."
+    },
+    {
+      "id": "eom1.s4.q3",
+      "type": "exercise",
+      "question": "What is 54 km·h⁻¹ converted to m·s⁻¹?",
+      "options": [
+        "194.4 m·s⁻¹",
+        "54 m·s⁻¹",
+        "15 m·s⁻¹"
+      ],
+      "answer": 2,
+      "right": "Correct. Dividing 54 km·h⁻¹ by 3.6 gives 15 m·s⁻¹.",
+      "wrong": "Not quite. Divide 54 by 3.6 to convert from km·h⁻¹ to m·s⁻¹."
+    },
+    {
+      "id": "eom1.s5",
+      "type": "section",
+      "text": "Common mistakes"
+    },
+    {
+      "id": "eom1.s5.p1",
+      "type": "text",
+      "text": "Switching the positive direction halfway through a problem is a frequent mistake. Pick one positive direction at the start and keep every displacement, velocity, and acceleration consistent with that choice."
+    },
+    {
+      "id": "eom1.s5.p2",
+      "type": "text",
+      "text": "Assuming a negative acceleration always means slowing down causes confusion when motion is in the negative direction. Check both the sign of velocity and the sign of acceleration together."
+    },
+    {
+      "id": "eom1.s5.p3",
+      "type": "text",
+      "text": "Substituting mixed units—such as km·h⁻¹ alongside seconds—without converting to consistent units leads to wrong answers. Convert units first and carry units through every step."
+    },
+    {
+      "id": "eom1.s5.q1",
+      "type": "exercise",
+      "question": "Which habit prevents sign errors when solving a constant-acceleration problem?",
+      "options": [
+        "Changing the positive direction each time the object turns",
+        "Choosing one positive direction at the beginning and sticking to it",
+        "Dropping plus and minus signs during calculations"
+      ],
+      "answer": 1,
+      "right": "Correct. Keeping one positive direction throughout ensures every vector sign means the same thing.",
+      "wrong": "Not quite. Keep the same positive direction from start to finish and preserve vector signs."
+    },
+    {
+      "id": "eom1.s6",
+      "type": "section",
+      "text": "Summary"
+    },
+    {
+      "id": "eom1.s6.p1",
+      "type": "text",
+      "text": "Equations of motion describe motion with constant acceleration along a straight line using v_i, v_f, Δx, a, and t."
+    },
+    {
+      "id": "eom1.s6.p2",
+      "type": "text",
+      "text": "Choosing a positive direction lets plus and minus signs represent direction for displacement, velocity, and acceleration."
+    },
+    {
+      "id": "eom1.s6.p3",
+      "type": "text",
+      "text": "Listing known quantities in consistent units (m, s, m·s⁻¹, m·s⁻²) before choosing an equation keeps solutions clear and accurate."
+    }
+  ]
+}
